@@ -1,0 +1,136 @@
+{
+ "match_id": 5961,
+ "match": {
+  "id": 5961,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Espanol",
+  "away": "Celta",
+  "home_crest": null,
+  "away_crest": null,
+  "utc_date": "2026-12-14T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3820641502476325,
+  "D": 0.30838633953989586,
+  "A": 0.30954951021247135
+ },
+ "final_probs": {
+  "H": 0.3820641502476325,
+  "D": 0.30838633953989586,
+  "A": 0.30954951021247135
+ },
+ "market_probs": {
+  "H": 0.36731699985095456,
+  "D": 0.30160841433475855,
+  "A": 0.3310745858142869
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini indisponible : Expecting ',' delimiter: line 25 column 6 (char 814)"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Client error '401 Unauthorized' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://deve"
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": false,
+  "reason": "aucune IA n'a répondu correctement — on garde le modèle statistique seul",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": [
+   "Gemini : Gemini indisponible : Expecting ',' delimiter: line 25 column 6 (char 814)",
+   "Claude : Claude indisponible : Client error '401 Unauthorized' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://deve"
+  ]
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.0623745371691309,
+  "A": 0.9937403154624099
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 27,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Espanol (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Celta joue le maintien (motivation forte)"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Celta joue le maintien (motivation forte).",
+  "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer.",
+  "Espanol (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Espanol 9 pts, Celta 1 pts.",
+  "Buts attendus par le modèle : 1.1 – 1.0."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-13T20:27:31+00:00",
+ "sha256": "eedcadb6a48688a58de0da2bd0ea5139d68efbbd13ed1a54c2646c549164eeb4"
+}

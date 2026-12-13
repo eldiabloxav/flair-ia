@@ -1,0 +1,131 @@
+{
+ "match_id": 5932,
+ "match": {
+  "id": 5932,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Hull",
+  "away": "Tottenham",
+  "home_crest": null,
+  "away_crest": null,
+  "utc_date": "2026-12-14T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4551461405432632,
+  "D": 0.29303393571356817,
+  "A": 0.25181992374316864
+ },
+ "final_probs": {
+  "H": 0.4551461405432632,
+  "D": 0.29303393571356817,
+  "A": 0.25181992374316864
+ },
+ "market_probs": {
+  "H": 0.20636416183198975,
+  "D": 0.25351912570071217,
+  "A": 0.5401167124672981
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini indisponible : réponse sans JSON"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Client error '401 Unauthorized' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://deve"
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": false,
+  "reason": "aucune IA n'a répondu correctement — on garde le modèle statistique seul",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": [
+   "Gemini : Gemini indisponible : réponse sans JSON",
+   "Claude : Claude indisponible : Client error '401 Unauthorized' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://deve"
+  ]
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3013832129806377,
+  "A": 0.9120125150856115
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 31,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Tottenham est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 29 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 46%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Le marché voit le match autrement (écart de 29 pts).",
+  "Le favori du marché n'est pas celui du modèle.",
+  "Tottenham est invaincu sur ses 4 derniers matchs."
+ ],
+ "why": [
+  "Hull est nettement mieux classé à l'Elo (+74 points, terrain compris).",
+  "Forme sur 5 matchs : Hull 10 pts, Tottenham 8 pts.",
+  "Buts attendus par le modèle : 1.3 – 0.9."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-13T20:28:29+00:00",
+ "sha256": "96c33315fd8ef1b187afb9b8716daac2aef431596c5f8f455d783cd71bb2392b"
+}
