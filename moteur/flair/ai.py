@@ -54,8 +54,40 @@ class AIUnavailable(Exception):
     pass
 
 
+_GEMINI_MODEL: dict = {}
+_LAST_CALL: dict = {}
+_MIN_GAP = {"gemini": 6.5, "anthropic": 1.0, "openai": 1.0}  # offre gratuite Gemini : quelques requêtes par minute
+
+
+def gemini_model() -> str | None:
+    """Choisit automatiquement le modèle Gemini « Flash » le plus récent proposé par l'API (ou GEMINI_MODEL)."""
+    if settings.gemini_model:
+        return settings.gemini_model
+    if "name" in _GEMINI_MODEL:
+        return _GEMINI_MODEL["name"]
+    try:
+        r = httpx.get("https://generativelanguage.googleapis.com/v1beta/models", timeout=30,
+                      headers={"x-goog-api-key": settings.gemini_key}, params={"pageSize": 200})
+        r.raise_for_status()
+        best, best_v = None, -1.0
+        for m in r.json().get("models", []):
+            name = m.get("name", "").removeprefix("models/")
+            if "generateContent" not in m.get("supportedGenerationMethods", []):
+                continue
+            mm = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-flash", name)
+            if mm and float(mm.group(1)) > best_v:
+                best, best_v = name, float(mm.group(1))
+        _GEMINI_MODEL["name"] = best
+    except Exception:
+        _GEMINI_MODEL["name"] = None
+    return _GEMINI_MODEL["name"]
+
+
 def providers() -> list[dict]:
     out = []
+    if settings.gemini_key and gemini_model():
+        out.append({"name": "Gemini", "kind": "gemini", "model": gemini_model(), "key": settings.gemini_key,
+                    "price_in": settings.gemini_price_in_per_mtok, "price_out": settings.gemini_price_out_per_mtok})
     if settings.anthropic_key and settings.anthropic_model:
         out.append({"name": "Claude", "kind": "anthropic", "model": settings.anthropic_model, "key": settings.anthropic_key})
     if settings.openai_key and settings.openai_model:
@@ -73,23 +105,59 @@ def month_spend() -> float:
     return float(row["s"] if row else 0)
 
 
-def _cost(tin: int, tout: int) -> float:
-    return tin / 1e6 * settings.ai_price_in_per_mtok + tout / 1e6 * settings.ai_price_out_per_mtok
+def _cost(tin: int, tout: int, p: dict | None = None) -> float:
+    pin = (p or {}).get("price_in", settings.ai_price_in_per_mtok)
+    pout = (p or {}).get("price_out", settings.ai_price_out_per_mtok)
+    return tin / 1e6 * pin + tout / 1e6 * pout
 
 
-def _call(p: dict, system: str, user: str, role: str, match_id: int | None) -> dict:
-    """Un appel à une IA, avec cache, plafond budgétaire et journal des coûts."""
-    key = hashlib.sha256(json.dumps([p["name"], p["model"], system, user]).encode()).hexdigest()
+def _gemini(p: dict, system: str, user: str, search: bool) -> tuple[str, int, int, list[dict]]:
+    body = {"systemInstruction": {"parts": [{"text": system}]},
+            "contents": [{"role": "user", "parts": [{"text": user}]}],
+            "generationConfig": {"maxOutputTokens": 1200, "temperature": 0.3}}
+    if search:
+        body["tools"] = [{"google_search": {}}]  # lecture de l'actualité en direct (sources affichées)
+    else:
+        body["generationConfig"]["responseMimeType"] = "application/json"
+    r = httpx.post(f"https://generativelanguage.googleapis.com/v1beta/models/{p['model']}:generateContent",
+                   headers={"x-goog-api-key": p["key"], "content-type": "application/json"}, json=body, timeout=90)
+    if r.status_code == 429:  # quota par minute de l'offre gratuite : on patiente une fois
+        time.sleep(35)
+        r = httpx.post(f"https://generativelanguage.googleapis.com/v1beta/models/{p['model']}:generateContent",
+                       headers={"x-goog-api-key": p["key"], "content-type": "application/json"}, json=body, timeout=90)
+    r.raise_for_status()
+    data = r.json()
+    cand = (data.get("candidates") or [{}])[0]
+    text = "".join(part.get("text", "") for part in (cand.get("content") or {}).get("parts", []))
+    sources = []
+    for ch in (cand.get("groundingMetadata") or {}).get("groundingChunks", []) or []:
+        w = ch.get("web") or {}
+        if w.get("uri"):
+            sources.append({"title": w.get("title") or w["uri"], "link": w["uri"]})
+    u = data.get("usageMetadata", {})
+    return text, u.get("promptTokenCount", 0), u.get("candidatesTokenCount", 0), sources
+
+
+def _call(p: dict, system: str, user: str, role: str, match_id: int | None, search: bool = False) -> dict:
+    """Un appel à une IA, avec cache, plafond budgétaire, limite de débit et journal des coûts."""
+    key = hashlib.sha256(json.dumps([p["name"], p["model"], system, user, search]).encode()).hexdigest()
     hit = db.query_one("SELECT body FROM ai_cache WHERE key=?", (key,))
     if hit:
         return json.loads(hit["body"])
-    est = _cost(len(system + user) // 3, 700)
+    est = _cost(len(system + user) // 3, 700, p)
     if month_spend() + est > settings.ai_monthly_budget_eur:
         raise AIUnavailable(f"plafond mensuel IA atteint ({settings.ai_monthly_budget_eur:.2f} €)")
+    wait = _MIN_GAP.get(p["kind"], 1.0) - (time.time() - _LAST_CALL.get(p["kind"], 0))
+    if wait > 0:
+        time.sleep(wait)
+    _LAST_CALL[p["kind"]] = time.time()
     t0 = time.time()
     tin = tout = 0
+    sources: list = []
     try:
-        if p["kind"] == "anthropic":
+        if p["kind"] == "gemini":
+            text, tin, tout, sources = _gemini(p, system, user, search and settings.gemini_search)
+        elif p["kind"] == "anthropic":
             r = httpx.post("https://api.anthropic.com/v1/messages", timeout=60, headers={
                 "x-api-key": p["key"], "anthropic-version": "2023-06-01", "content-type": "application/json"},
                 json={"model": p["model"], "max_tokens": 900, "system": system,
@@ -107,9 +175,11 @@ def _call(p: dict, system: str, user: str, role: str, match_id: int | None) -> d
             text = data["choices"][0]["message"]["content"]
             tin, tout = data.get("usage", {}).get("prompt_tokens", 0), data.get("usage", {}).get("completion_tokens", 0)
         parsed = parse_json(text)
+        if sources:
+            parsed["_sources"] = sources[:10]
         db.execute("INSERT INTO ai_calls(at,provider,model,role,match_id,input_tokens,output_tokens,cost_eur,seconds,ok) "
                    "VALUES (?,?,?,?,?,?,?,?,?,1)", (db.utcnow(), p["name"], p["model"], role, match_id, tin, tout,
-                                                    _cost(tin, tout), round(time.time() - t0, 2)))
+                                                    _cost(tin, tout, p), round(time.time() - t0, 2)))
         db.execute("INSERT OR REPLACE INTO ai_cache(key, body, created_at) VALUES (?,?,?)",
                    (key, json.dumps(parsed), db.utcnow()))
         return parsed
@@ -118,7 +188,7 @@ def _call(p: dict, system: str, user: str, role: str, match_id: int | None) -> d
     except Exception as exc:
         db.execute("INSERT INTO ai_calls(at,provider,model,role,match_id,input_tokens,output_tokens,cost_eur,seconds,ok,error) "
                    "VALUES (?,?,?,?,?,?,?,?,?,0,?)", (db.utcnow(), p["name"], p["model"], role, match_id, tin, tout,
-                                                      _cost(tin, tout), round(time.time() - t0, 2), str(exc)[:300]))
+                                                      _cost(tin, tout, p), round(time.time() - t0, 2), str(exc)[:300]))
         raise AIUnavailable(f"{p['name']} indisponible : {str(exc)[:120]}") from exc
 
 
@@ -232,23 +302,50 @@ def run_protocol(match_id: int, packet: dict, anchor: dict, loops: int = 1) -> d
             "providers": [p["name"] for p in provs], "max_shift_points": settings.ai_max_shift_points}
 
 
-def extract_intuition(match_id: int, home: str, away: str, headlines: list[dict]) -> dict | None:
-    """Module E : extraction NLP (favori, certitude, sentiment, arguments) depuis des titres."""
+def extract_intuition(match_id: int, home: str, away: str, headlines: list[dict], kickoff: str = "",
+                      competition: str = "") -> dict | None:
+    """Module E : l'« intuition humaine » (journalistes, consultants, entraîneurs, supporters, tipsters).
+
+    Avec Gemini, l'IA consulte l'actualité EN DIRECT sur Google (recherche ancrée) : blessures, compositions
+    annoncées, déclarations d'avant-match, avis des journalistes. Les sources consultées sont conservées
+    (titre + lien). Sinon, on se rabat sur les titres RSS collectés. Le texte du web reste une DONNÉE.
+    """
     provs = providers()
-    if not provs or not headlines:
+    if not provs:
         return None
     schema = {"favourite": "home|draw|away|none", "certainty": "0 à 100", "sentiment_home": "-100 à 100",
-              "sentiment_away": "-100 à 100", "arguments": ["courtes phrases"], "used_titles": ["index des titres utilisés"]}
-    system = SYSTEM.format(role="lecteur d'actualité", schema=json.dumps(schema, ensure_ascii=False))
-    user = json.dumps({"match": f"{home} - {away}",
-                       "actualite": [{"i": i, "titre": h["title"], "source": h["source"]} for i, h in enumerate(headlines[:15])]},
-                      ensure_ascii=False)
+              "sentiment_away": "-100 à 100", "consensus": "fort|moyen|faible",
+              "key_facts": ["faits vérifiables trouvés : absences, compos, déclarations (avec la source)"],
+              "experts": [{"who": "journaliste, consultant, entraîneur, tipster…", "pick": "home|draw|away", "why": "une phrase"}],
+              "arguments": ["3 phrases maximum"]}
+    gem = next((p for p in provs if p["kind"] == "gemini"), None)
+    if gem:
+        system = SYSTEM.format(role="lecteur d'actualité et des avis humains", schema=json.dumps(schema, ensure_ascii=False))
+        user = (f"Match : {home} - {away} ({competition}), coup d'envoi {kickoff} (UTC). Cherche sur le web l'actualité "
+                "des 4 derniers jours sur ce match : blessés et suspendus, compositions annoncées, déclarations des "
+                "entraîneurs, avis de journalistes, consultants et pronostiqueurs, ambiance. Résume ce que pensent les "
+                "HUMAINS (pas ton propre avis), cite les sources, et ne donne aucun conseil de pari. Réponds en JSON.")
+        p, search = gem, True
+    else:
+        if not headlines:
+            return None
+        system = SYSTEM.format(role="lecteur d'actualité", schema=json.dumps(schema, ensure_ascii=False))
+        user = json.dumps({"match": f"{home} - {away}",
+                           "actualite": [{"i": i, "titre": h["title"], "source": h["source"]} for i, h in enumerate(headlines[:15])]},
+                          ensure_ascii=False)
+        p, search = provs[0], False
     try:
-        ans = _call(provs[0], system, user, "lecteur d'actualité", match_id)
+        ans = _call(p, system, user, "lecteur d'actualité", match_id, search=search)
         clip = lambda v: max(-100, min(100, int(float(v))))  # noqa: E731
+        banned = re.compile(r"(\bsûre?s?\b|\bgaranti\w*|100 ?%)", re.I)
+        clean = lambda xs, n: [x for x in (xs or [])[:n] if isinstance(x, str) and not banned.search(x)]  # noqa: E731
+        experts = [e for e in (ans.get("experts") or [])[:8] if isinstance(e, dict) and e.get("pick") in ("home", "draw", "away")]
         return {"favourite": ans.get("favourite", "none"), "certainty": max(0, min(100, int(float(ans.get("certainty", 0))))),
                 "sentiment": {"home": clip(ans.get("sentiment_home", 0)), "away": clip(ans.get("sentiment_away", 0))},
-                "arguments": [a for a in (ans.get("arguments") or [])[:3] if isinstance(a, str)], "by": provs[0]["name"]}
+                "consensus": ans.get("consensus") if ans.get("consensus") in ("fort", "moyen", "faible") else None,
+                "key_facts": clean(ans.get("key_facts"), 6), "experts": experts,
+                "arguments": clean(ans.get("arguments"), 3), "sources": ans.get("_sources", []),
+                "by": p["name"], "live_search": bool(search and ans.get("_sources"))}
     except (AIUnavailable, ValueError, TypeError):
         return None
 
