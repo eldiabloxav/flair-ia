@@ -93,8 +93,9 @@ def build(match_id: int, *, with_ai: bool = False) -> dict | None:
     rk = risk.surprise_risk(m, pred, ctx, form_h, form_a, absences, weather, mk, data_quality)
     advocate = risk.devils_advocate(m, pred, rk, h2h)
 
+    # 1) D'abord l'intuition HUMAINE (actualité, experts, marché) : elle est consultée AVANT les avis des IA
     heads = intuition.headlines_for([m["home"], m["away"]])
-    ai_extract = ai.extract_intuition(match_id, m["home"], m["away"], heads) if with_ai else None
+    ai_extract = ai.extract_intuition(match_id, m["home"], m["away"], heads, m["utc_date"], m["competition"]) if with_ai else None
     intu = intuition.intuition(m, mk, ai_extract, heads)
 
     ai_res: dict = {"enabled": bool(ai.providers()), "reason": "IA désactivées (aucune clé API configurée)"} \
@@ -112,10 +113,17 @@ def build(match_id: int, *, with_ai: bool = False) -> dict | None:
             "meteo": weather or NA, "marche_sans_marge": (mk.get("current") or {}).get("probs") or NA,
             "risque_surprise": {"score": rk["score"], "elements": [i["text"] for i in rk["items"]]},
             "actualite": [h["title"] for h in heads[:10]] or NA,
+            "intuition_humaine": {"score": intu.get("score"), "consensus": intu.get("consensus"),
+                                  "faits": intu.get("key_facts") or NA, "experts": intu.get("experts") or NA} if intu.get("available") else NA,
         }
         ai_res = ai.run_protocol(match_id, packet, pred["probs"], loops=int(db.get_setting_float("ai_loops") or 1))
         if ai_res.get("ok"):
             final = ai_res["synthesis"]
+    # 2) L'intuition humaine pèse sur le pronostic final (borné, affiché, mesuré)
+    intu_points = 0.0
+    if final:
+        final, intu_points = intuition.apply(final, intu, settings.intuition_max_points)
+    intu["applied_points_home"] = intu_points
 
     conf = predict.confidence_level(pred, rk["score"], data_quality)
     if ai_res.get("ok") and ai_res.get("spread_points", 0) >= 10 and conf != "faible":
