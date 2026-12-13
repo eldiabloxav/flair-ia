@@ -1,0 +1,87 @@
+{
+ "match_id": 5941,
+ "match": {
+  "id": 5941,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Lyon",
+  "away": "Marseille",
+  "home_crest": null,
+  "away_crest": null,
+  "utc_date": "2026-12-13T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.457933361962912,
+  "D": 0.23445166207948667,
+  "A": 0.30761497595760134
+ },
+ "final_probs": {
+  "H": 0.457933361962912,
+  "D": 0.23445166207948667,
+  "A": 0.30761497595760134
+ },
+ "market_probs": {
+  "H": 0.43629829304815904,
+  "D": 0.2635082985487457,
+  "A": 0.3001934084030952
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7705201059702047,
+  "A": 1.3897121763942464
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 10,
+  "level": "normal",
+  "items": [
+   {
+    "item": "derby",
+    "points": 10,
+    "text": "Derby : les écarts de niveau comptent moins"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 46%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Derby : les écarts de niveau comptent moins.",
+  "Confrontations directes : l'outsider a gagné 4 des 6 derniers duels."
+ ],
+ "why": [
+  "Lyon est nettement mieux classé à l'Elo (+50 points, terrain compris).",
+  "Forme sur 5 matchs : Lyon 9 pts, Marseille 12 pts.",
+  "Buts attendus par le modèle : 1.8 – 1.4."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-13T08:30:52+00:00",
+ "sha256": "3104a6ed5dfe6ad1e952077a6b49367230343831581121d1794b0eabc471c0c8"
+}

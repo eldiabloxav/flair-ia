@@ -1,0 +1,93 @@
+{
+ "match_id": 5940,
+ "match": {
+  "id": 5940,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Rennes",
+  "away": "Monaco",
+  "home_crest": null,
+  "away_crest": null,
+  "utc_date": "2026-12-13T16:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.42310305766662404,
+  "D": 0.21318947625492124,
+  "A": 0.36370746607845467
+ },
+ "final_probs": {
+  "H": 0.42310305766662404,
+  "D": 0.21318947625492124,
+  "A": 0.36370746607845467
+ },
+ "market_probs": {
+  "H": 0.39629743975388854,
+  "D": 0.26464406204752466,
+  "A": 0.3390584981985868
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.9802999479236687,
+  "A": 1.8498560646855808
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 11,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Monaco est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Monaco est invaincu sur ses 4 derniers matchs.",
+  "Pas de favori net : résultat très ouvert.",
+  "Confrontations directes : l'outsider a gagné 5 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Rennes 4 pts, Monaco 8 pts.",
+  "Buts attendus par le modèle : 2.0 – 1.8."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-13T08:30:50+00:00",
+ "sha256": "fbcdee0f498baac78ddafa72c6cfd60d613a31c08e908f25f10b79b3aa27155c"
+}

@@ -1,0 +1,98 @@
+{
+ "match_id": 5929,
+ "match": {
+  "id": 5929,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Sunderland",
+  "away": "Nott'm Forest",
+  "home_crest": null,
+  "away_crest": null,
+  "utc_date": "2026-12-13T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.34387737385129413,
+  "D": 0.3013145983375506,
+  "A": 0.3548080278111555
+ },
+ "final_probs": {
+  "H": 0.34387737385129413,
+  "D": 0.3013145983375506,
+  "A": 0.3548080278111555
+ },
+ "market_probs": {
+  "H": 0.25272672492154885,
+  "D": 0.3038334166608712,
+  "A": 0.44343985841757994
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.053084967391835,
+  "A": 1.1566755878992576
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 20,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Sunderland joue le maintien (motivation forte)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (9 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 35%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Sunderland joue le maintien (motivation forte).",
+  "Écart notable avec le marché (9 pts).",
+  "Pas de favori net : résultat très ouvert."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Sunderland 7 pts, Nott'm Forest 8 pts.",
+  "Buts attendus par le modèle : 1.1 – 1.2."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-13T08:30:49+00:00",
+ "sha256": "9340372791fc19ad0fb64e53f496cac2ec25ccb9326181749efeec447cf29c58"
+}

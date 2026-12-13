@@ -1,0 +1,80 @@
+{
+ "match_id": 5927,
+ "match": {
+  "id": 5927,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Arsenal",
+  "away": "Bournemouth",
+  "home_crest": null,
+  "away_crest": null,
+  "utc_date": "2026-12-13T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6392642400535669,
+  "D": 0.22836803389015387,
+  "A": 0.13236772605627922
+ },
+ "final_probs": {
+  "H": 0.6392642400535669,
+  "D": 0.22836803389015387,
+  "A": 0.13236772605627922
+ },
+ "market_probs": {
+  "H": 0.594406774537718,
+  "D": 0.2366416686808488,
+  "A": 0.16895155678143323
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.713040511652009,
+  "A": 0.7995749497047212
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 0,
+  "level": "normal",
+  "items": []
+ },
+ "devils_advocate": [
+  "Même à 64%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Arsenal est nettement mieux classé à l'Elo (+223 points, terrain compris).",
+  "Forme sur 5 matchs : Arsenal 7 pts, Bournemouth 10 pts.",
+  "Buts attendus par le modèle : 1.7 – 0.8."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-13T08:30:48+00:00",
+ "sha256": "0b24b2517d6e774775c0b91ede48c554d361f68c52cd8f01ffbcc1deb2752996"
+}

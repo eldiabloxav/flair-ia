@@ -1,0 +1,99 @@
+{
+ "match_id": 5931,
+ "match": {
+  "id": 5931,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Crystal Palace",
+  "away": "Man United",
+  "home_crest": null,
+  "away_crest": null,
+  "utc_date": "2026-12-13T19:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3324559457646874,
+  "D": 0.22855521845813231,
+  "A": 0.4389888357771802
+ },
+ "final_probs": {
+  "H": 0.3324559457646874,
+  "D": 0.22855521845813231,
+  "A": 0.4389888357771802
+ },
+ "market_probs": {
+  "H": 0.30477868271308595,
+  "D": 0.2530085682161799,
+  "A": 0.4422127490707341
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.651301283127994,
+  "A": 1.8475680930250353
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 23,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Crystal Palace joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Man United (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 44%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Man United (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Crystal Palace joue le maintien (motivation forte).",
+  "Pas de favori net : résultat très ouvert.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Man United est nettement mieux classé à l'Elo (+43 points, terrain compris).",
+  "Forme sur 5 matchs : Crystal Palace 1 pts, Man United 4 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.8."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-13T08:30:51+00:00",
+ "sha256": "1698dd44f46920ed92c215ce75f2d2b35fc7acf4e75b749fa1f1a94716fd8479"
+}

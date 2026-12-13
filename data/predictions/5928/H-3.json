@@ -1,0 +1,88 @@
+{
+ "match_id": 5928,
+ "match": {
+  "id": 5928,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Brighton",
+  "away": "Everton",
+  "home_crest": null,
+  "away_crest": null,
+  "utc_date": "2026-12-13T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5838555382448933,
+  "D": 0.2422515686456328,
+  "A": 0.17389289310947392
+ },
+ "final_probs": {
+  "H": 0.5838555382448933,
+  "D": 0.2422515686456328,
+  "A": 0.17389289310947392
+ },
+ "market_probs": {
+  "H": 0.5548155888178917,
+  "D": 0.24233793238376009,
+  "A": 0.20284647879834813
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7351778709856645,
+  "A": 0.8614054113469477
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 6,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Brighton (favori) a peu d'enjeu au classement"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 58%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Brighton (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels.",
+  "3 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Brighton est nettement mieux classé à l'Elo (+155 points, terrain compris).",
+  "Forme sur 5 matchs : Brighton 5 pts, Everton 5 pts.",
+  "Buts attendus par le modèle : 1.7 – 0.9."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-13T08:30:50+00:00",
+ "sha256": "a15206262baa0543f21e88a931253fbbb78691bfde029879e3d4581910a06db6"
+}

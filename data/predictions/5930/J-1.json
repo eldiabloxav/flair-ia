@@ -1,0 +1,92 @@
+{
+ "match_id": 5930,
+ "match": {
+  "id": 5930,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Coventry",
+  "away": "Aston Villa",
+  "home_crest": null,
+  "away_crest": null,
+  "utc_date": "2026-12-13T16:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.27422691043628045,
+  "D": 0.23316878137283115,
+  "A": 0.4926043081908883
+ },
+ "final_probs": {
+  "H": 0.27422691043628045,
+  "D": 0.23316878137283115,
+  "A": 0.4926043081908883
+ },
+ "market_probs": {
+  "H": 0.2566853259460131,
+  "D": 0.2631262367745364,
+  "A": 0.4801884372794505
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3998054684465477,
+  "A": 1.8340750610452734
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 14,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Coventry joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Aston Villa (favori) a peu d'enjeu au classement"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 49%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Coventry joue le maintien (motivation forte).",
+  "Aston Villa (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Aston Villa est nettement mieux classé à l'Elo (+86 points, terrain compris).",
+  "Forme sur 5 matchs : Coventry 6 pts, Aston Villa 7 pts.",
+  "Buts attendus par le modèle : 1.4 – 1.8."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-13T08:30:51+00:00",
+ "sha256": "0db030333cdcb0bda8301779093c3e35c80470d94a71910232c73d4dd35f1353"
+}

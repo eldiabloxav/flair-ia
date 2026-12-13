@@ -1,0 +1,98 @@
+{
+ "match_id": 5932,
+ "match": {
+  "id": 5932,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Hull",
+  "away": "Tottenham",
+  "home_crest": null,
+  "away_crest": null,
+  "utc_date": "2026-12-14T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4551585781430003,
+  "D": 0.2930307553449234,
+  "A": 0.2518106665120763
+ },
+ "final_probs": {
+  "H": 0.4551585781430003,
+  "D": 0.2930307553449234,
+  "A": 0.2518106665120763
+ },
+ "market_probs": {
+  "H": 0.20636416183198975,
+  "D": 0.25351912570071217,
+  "A": 0.5401167124672981
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3014447251040206,
+  "A": 0.9119628076468733
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 31,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Tottenham est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 29 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 46%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Le marché voit le match autrement (écart de 29 pts).",
+  "Le favori du marché n'est pas celui du modèle.",
+  "Tottenham est invaincu sur ses 4 derniers matchs."
+ ],
+ "why": [
+  "Hull est nettement mieux classé à l'Elo (+74 points, terrain compris).",
+  "Forme sur 5 matchs : Hull 10 pts, Tottenham 8 pts.",
+  "Buts attendus par le modèle : 1.3 – 0.9."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-13T08:30:53+00:00",
+ "sha256": "e0e75c6a81e3f0e2fe34cd7393a62811c4879788d629aab8489e740a620374d7"
+}
