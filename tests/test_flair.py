@@ -1,0 +1,202 @@
+"""Tests automatiques Flair IA : python -m pytest tests -q"""
+import json
+import os
+import re
+import tempfile
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+os.environ["FLAIR_DATA_DIR"] = tempfile.mkdtemp()
+os.environ["OFFLINE"] = "1"
+
+import pytest  # noqa: E402
+
+from moteur import db  # noqa: E402
+from moteur.flair import ai, journal, market, performance, predict, risk, share  # noqa: E402
+
+db.init_db()
+ROOT = Path(__file__).resolve().parent.parent
+
+
+# ---------- Journal immuable et paliers (module G) ----------
+def test_paliers():
+    ko = datetime(2027, 1, 10, 20, 0, tzinfo=timezone.utc)
+    iso = ko.isoformat()
+    assert journal.palier_for(iso, ko - timedelta(hours=70)) == "J-3"
+    assert journal.palier_for(iso, ko - timedelta(hours=30)) == "J-2"
+    assert journal.palier_for(iso, ko - timedelta(hours=10)) == "J-1"
+    assert journal.palier_for(iso, ko - timedelta(hours=4)) == "H-3"
+    assert journal.palier_for(iso, ko - timedelta(minutes=50)) == "H-1"
+    assert journal.palier_for(iso, ko - timedelta(hours=100)) is None
+    assert journal.palier_for(iso, ko + timedelta(minutes=1)) is None
+
+
+def test_prediction_figee_jamais_reecrite(tmp_path):
+    p = journal.freeze(tmp_path, 42, "J-1", {"final_probs": {"H": .5, "D": .3, "A": .2}})
+    assert p and p.exists()
+    first = p.read_text()
+    assert journal.freeze(tmp_path, 42, "J-1", {"final_probs": {"H": .9, "D": .05, "A": .05}}) is None
+    assert p.read_text() == first
+    data = json.loads(first)
+    assert journal.verify(data)
+    data["final_probs"]["H"] = 0.99  # falsification
+    assert not journal.verify(data)
+
+
+def test_version_officielle_derniere_avant_coup_envoi(tmp_path):
+    for pal in ("J-3", "J-1"):
+        journal.freeze(tmp_path, 7, pal, {"final_probs": {"H": .4, "D": .3, "A": .3}})
+    items = journal.load_all(tmp_path, 7)
+    future = (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat()
+    assert journal.official(items, future)["palier"] == "J-1"
+    past = "2000-01-01T00:00:00+00:00"
+    assert journal.official(items, past) is None  # publié APRÈS le coup d'envoi = ne compte pas
+    log = journal.changelog(items)
+    assert log[0]["changes"] == ["première publication"]
+
+
+# ---------- Marché (module K) ----------
+def test_retrait_marge_proportionnel():
+    f = market._fair({"H": 2.0, "D": 3.4, "A": 4.0}, ("H", "D", "A"))
+    assert abs(f["H"] + f["D"] + f["A"] - 1) < 1e-9 and f["_margin"] > 0
+    rows = [{"bookmaker": b, "market": "1X2", "selection": s, "price": p}
+            for b in ("A", "B") for s, p in (("H", 2.0), ("D", 3.4), ("A", 4.0))]
+    c = market._consensus(rows)
+    assert c["books"] == 2 and c["reference"] == "moyenne des bookmakers"
+
+
+# ---------- IA : JSON strict, ancre, citations (modules D, J) ----------
+def test_validation_json_ia():
+    ok = ai.validate({"p_home": .5, "p_draw": .3, "p_away": .2, "confidence": "moyen",
+                      "adjustments": [{"data_ref": "absences", "points": 3}, {"data_ref": "inventé", "points": 9}],
+                      "key_arguments": ["Victoire garantie", "Bonne forme récente"]}, {"absences", "elo"})
+    assert len(ok["adjustments"]) == 1 and len(ok["rejected_adjustments"]) == 1
+    assert ok["arguments"] == ["Bonne forme récente"]  # mot interdit filtré
+    with pytest.raises(ValueError):
+        ai.validate({"p_home": .9, "p_draw": .9, "p_away": .9}, set())
+    with pytest.raises(ValueError):
+        ai.validate({"p_home": "abc"}, set())
+
+
+def test_ancre_statistique_bornee():
+    anchor = {"H": .50, "D": .28, "A": .22}
+    out = ai.clamp_to_anchor({"H": .85, "D": .10, "A": .05}, anchor, 10)
+    assert abs(sum(out.values()) - 1) < 1e-9
+    for s in "HDA":
+        assert abs(out[s] - anchor[s]) <= 0.10 + 1e-9  # jamais plus de 10 points d'écart
+    same = ai.clamp_to_anchor({"H": .52, "D": .27, "A": .21}, anchor, 10)
+    assert abs(same["H"] - .52) < 1e-9  # un avis proche n'est pas modifié
+
+
+def test_ia_desactivee_sans_cle():
+    assert ai.providers() == []
+    assert ai.run_protocol(1, {}, {"H": .4, "D": .3, "A": .3})["enabled"] is False
+
+
+def test_extraction_json_dans_texte():
+    assert ai.parse_json('Voici : {"p_home": 0.5} merci') == {"p_home": 0.5}
+
+
+# ---------- Risque de surprise et confiance (module F) ----------
+def _pred(h=.7, d=.18, a=.12):
+    return {"probs": {"H": h, "D": d, "A": a}, "expected_goals": {"H": 1.8, "A": .8}, "internal_disagreement": 3}
+
+
+def test_risque_ne_peut_que_baisser_la_confiance():
+    p = _pred()
+    levels = ["faible", "moyen", "élevé"]
+    base = predict.confidence_level(p, 0, 1.0)
+    for r in (10, 35, 70, 100):
+        assert levels.index(predict.confidence_level(p, r, 1.0)) <= levels.index(base)
+
+
+def test_score_risque_et_avocat():
+    m = {"home": "A", "away": "B"}
+    ctx = {"derby": True, "home": {"warnings": ["seulement 2.5 jours de repos"], "stakes": "5e — milieu de tableau"},
+           "away": {"warnings": [], "stakes": "18e — zone rouge (à 2 pt(s) du maintien)"}}
+    form_h = [{"result": "D"}, {"result": "D"}, {"result": "V"}]
+    mk = {"current": {"probs": {"H": .45, "D": .28, "A": .27}}, "anomalies": [{"selection": "1", "points": -6.0}]}
+    r = risk.surprise_risk(m, _pred(), ctx, form_h, [], [], {"precip_mm": 8, "label": "pluie"}, mk, 0.5)
+    assert 0 <= r["score"] <= 100 and r["score"] > 60 and r["level"] == "match piégeux"
+    assert r["checklist"]["derby"] and r["checklist"]["fatigue"]
+    adv = risk.devils_advocate(m, _pred(), r, {"summary": {"n": 6, "home_wins": 2, "away_wins": 3, "draws": 1}})
+    assert adv and "3 fois sur 10" in adv[0]
+
+
+# ---------- Performance (échecs inclus) ----------
+def test_metriques_et_auc():
+    m = performance._metrics([({"H": .6, "D": .25, "A": .15}, "H"), ({"H": .6, "D": .25, "A": .15}, "A")])
+    assert m["n"] == 2 and m["accuracy"] == 50.0 and m["logloss"] > 0
+    assert performance._auc([80, 70, 10, 5], [1, 1, 0, 0]) == 1.0
+    assert performance._auc([10, 10], [1, 0]) == 0.5
+
+
+def test_performance_vide(tmp_path):
+    out = performance.compute(tmp_path)
+    assert out["n_matches"] == 0 and "message" in out
+
+
+# ---------- Partage, conformité et textes (modules H, C) ----------
+def test_texte_partage_avec_mentions():
+    t = share.share_text({"home": "A", "away": "B"}, {"H": .5, "D": .3, "A": .2}, "moyen")
+    assert "aucun résultat garanti" in t and "18+" in t and "09 74 75 13 13" in t
+
+
+def test_aucun_mot_interdit_ni_lien_operateur_dans_l_app():
+    banned = re.compile(r"\b(quasi sûr|garanti(?!e?s? )|100 ?%|battez les bookmakers)\b", re.I)
+    for f in (ROOT / "site").glob("*.js"):
+        txt = f.read_text(encoding="utf-8")
+        for line in txt.splitlines():
+            if "aucun résultat garanti" in line or "Victoire garantie" in line:
+                continue
+            assert not banned.search(line), f"{f.name}: {line.strip()[:80]}"
+        assert "winamax.fr" not in txt and "betclic.fr" not in txt and "unibet.fr" not in txt
+
+
+def test_mentions_permanentes():
+    html = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
+    assert "09 74 75 13 13" in html and "18+" in html and "aucun résultat garanti" in html
+
+
+def test_cles_jamais_dans_le_code():
+    pat = re.compile(r"(sk-ant-[A-Za-z0-9]{10,}|sk-[A-Za-z0-9]{20,}|eyJ[A-Za-z0-9_-]{30,})")
+    for f in list((ROOT / "moteur").rglob("*.py")) + list((ROOT / "site").glob("*.js")):
+        if f.name == "qrcode.js":
+            continue
+        assert not pat.search(f.read_text(encoding="utf-8")), f.name
+
+
+def test_regle_85_pourcent():
+    # « Un favori à 85 % perd environ 1 match sur 7 » : 1 / (1 - 0.85) = 6,7 → 7
+    assert round(1 / (1 - 0.85)) == 7
+    js = (ROOT / "site" / "app.js").read_text(encoding="utf-8")
+    assert "Math.round(1 / (1 - p))" in js
+
+
+# ---------- Bout en bout sur une vraie base (si disponible) ----------
+REAL_DB = os.environ.get("FLAIR_TEST_DB")
+
+
+@pytest.mark.skipif(not REAL_DB, reason="FLAIR_TEST_DB non défini")
+def test_robot_bout_en_bout(tmp_path):
+    import shutil
+    import subprocess
+    import sys
+    data_dir = tmp_path / "db"
+    data_dir.mkdir()
+    shutil.copy(REAL_DB, data_dir / "flair.sqlite3")
+    env = dict(os.environ, FLAIR_DATA_DIR=str(data_dir), OFFLINE="1")
+    r = subprocess.run([sys.executable, "-m", "moteur.run", "--out", str(tmp_path / "out"), "--no-sync"],
+                       cwd=ROOT, env=env, capture_output=True, text=True, timeout=900)
+    assert r.returncode == 0, r.stderr[-800:]
+    m = json.loads((tmp_path / "out" / "data" / "matches.json").read_text(encoding="utf-8"))
+    assert m["matches"]
+    for c in m["matches"]:
+        if c["probs"]:
+            assert abs(sum(c["probs"].values()) - 1) < 1e-6
+            assert c["confidence"] in ("faible", "moyen", "élevé")
+            assert 0 <= c["risk"]["score"] <= 100
+    d = json.loads(next((tmp_path / "out" / "data" / "match").glob("*.json")).read_text(encoding="utf-8"))
+    for key in ("match_id", "fetched_at", "sources", "official_data", "odds", "market_consensus", "model_probs",
+                "ai_probs", "intuition_score", "surprise_risk", "missing_fields", "confidence", "notes"):
+        assert key in d

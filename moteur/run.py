@@ -1,0 +1,161 @@
+"""Point d'entrée du robot : collecte → calcul → fichiers publics.
+
+Usage :  python -m moteur.run --out sortie            (collecte + calcul)
+         python -m moteur.run --out sortie --no-sync  (calcul seul, données déjà en base)
+
+Arborescence produite (publiée telle quelle sur GitHub Pages) :
+  data/matches.json            cartes des matchs à venir et récents
+  data/match/<id>.json         dossier complet d'un match (module K)
+  data/predictions/<id>/<palier>.json   prédictions figées (immuables)
+  data/performance.json        page Performance (échecs inclus)
+  data/backtest.json           simulation honnête sur les saisons passées
+  data/status.json             état des sources, des IA et du robot
+  data/og/<id>.png  m/<id>.html   partage (aperçu Open Graph)
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from . import db
+from .config import settings
+from .flair import ai, backtest, dossier, groups_backend, intuition, journal, performance, share
+
+AI_PALIERS = tuple(p.strip() for p in os.environ.get("AI_PALIERS", "J-1,H-1").split(",") if p.strip())
+
+
+def _write(path: Path, data) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":"), default=str), encoding="utf-8")
+    tmp.replace(path)
+
+
+def _matches(now: datetime, days_ahead: int, days_back: int) -> list[dict]:
+    comps = settings.competitions
+    q = ",".join("?" * len(comps))
+    return db.query(
+        f"SELECT m.id, m.utc_date, m.status, m.competition_id FROM matches m WHERE m.competition_id IN ({q}) "
+        "AND m.utc_date BETWEEN ? AND ? ORDER BY m.utc_date",
+        (*comps, (now - timedelta(days=days_back)).isoformat(), (now + timedelta(days=days_ahead)).isoformat()))
+
+
+def _game_odds(d: dict) -> dict | None:
+    """Cotes VIRTUELLES du jeu entre amis : justes (sans marge), du marché sinon du modèle."""
+    p = d.get("market_consensus") or d.get("model_probs")
+    if not p:
+        return None
+    return {s: round(max(1.01, 1 / max(p[s], 0.01)), 2) for s in "HDA"} | {
+        "at": d["fetched_at"], "from": "marché sans marge" if d.get("market_consensus") else "modèle Flair"}
+
+
+def card(d: dict, items: list[dict], kickoff: str) -> dict:
+    m = d["match"]
+    probs = d["final_probs"]
+    off = journal.official(items, kickoff) if m["status"] == "terminé" else None
+    # Match terminé sans version figée avant le coup d'envoi : pas de pronostic affiché (il serait recalculé après coup)
+    shown = (off or {}).get("final_probs") if m["status"] == "terminé" else probs
+    fav = max(shown, key=shown.get) if shown else None
+    row = db.query_one("SELECT fthg, ftag FROM matches WHERE id=?", (d["match_id"],))
+    return {
+        "id": d["match_id"], "competition": m["competition"], "competition_id": m["competition_id"],
+        "home": m["home"], "away": m["away"], "home_crest": m["home_crest"], "away_crest": m["away_crest"],
+        "utc_date": m["utc_date"], "status": m["status"], "fthg": row["fthg"], "ftag": row["ftag"],
+        "probs": shown, "model_probs": d["model_probs"], "market_probs": d["market_consensus"],
+        "confidence": (off or {}).get("confidence") or d["confidence"],
+        "risk": {"score": d["surprise_risk"]["score"], "level": d["surprise_risk"]["level"]},
+        "why": (off or {}).get("why") or d["why"], "likely_score": d["model"].get("likely_score"),
+        "pick": fav, "paliers": [x["palier"] for x in items], "official_palier": (off or {}).get("palier"),
+        "ai_used": bool(d["ai_probs"]), "data_quality": d["data_quality"],
+        "game_odds": _game_odds(d), "updated_at": d["fetched_at"],
+        "version": (items[-1]["sha256"][:10] if items else None),
+    }
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--no-sync", action="store_true")
+    ap.add_argument("--days", type=int, default=7)
+    ap.add_argument("--now", help="date simulée (tests), ISO 8601")
+    args = ap.parse_args(argv)
+    root = Path(args.out)
+    data = root / "data"
+    t0 = time.time()
+    db.init_db()
+    report = []
+    if not args.no_sync and not settings.offline:
+        from .services import sync
+        report = sync.run()
+        try:
+            report.append({"source": "Flux RSS", "status": "ok", "message": f"{intuition.sync_feeds()} titres"})
+        except Exception as exc:
+            report.append({"source": "Flux RSS", "status": "erreur", "message": str(exc)[:200]})
+    else:
+        from .services import models
+        models.compute_local_elo(store=False)
+
+    now = datetime.fromisoformat(args.now) if args.now else datetime.now(timezone.utc)
+    cards, errors = [], []
+    for row in _matches(now, args.days, 14):
+        mid, kickoff = row["id"], row["utc_date"]
+        upcoming = datetime.fromisoformat(kickoff) > now
+        try:
+            pal = journal.palier_for(kickoff, now) if upcoming else None
+            existing = journal.load_all(data, mid)
+            new_palier = pal and not any(x["palier"] == pal for x in existing)
+            with_ai = bool(new_palier and pal in AI_PALIERS and ai.providers())
+            d = dossier.build(mid, with_ai=with_ai)
+            if d is None:
+                continue
+            if new_palier and d["final_probs"]:
+                journal.freeze(data, mid, pal, journal.snapshot(d))
+            items = journal.load_all(data, mid)
+            d["history"] = {"paliers": items, "changelog": journal.changelog(items),
+                            "official": (journal.official(items, kickoff) or {}).get("palier")}
+            _write(data / "match" / f"{mid}.json", d)
+            c = card(d, items, kickoff)
+            cards.append(c)
+            if upcoming and c["probs"]:
+                share.share_page(root, {**d["match"], "id": mid}, c["probs"], c["confidence"])
+        except Exception as exc:  # un match en erreur ne bloque pas les autres
+            errors.append({"match_id": mid, "error": str(exc)[:300]})
+            print(f"[erreur] match {mid} : {exc}", file=sys.stderr)
+
+    (root / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")  # période de test : non référencé
+    _write(data / "matches.json", {"generated_at": db.utcnow(), "competitions": list(settings.competitions),
+                                   "matches": cards})
+    _write(data / "performance.json", performance.compute(data))
+    bt_path = data / "backtest.json"
+    stale = True
+    if bt_path.exists():
+        try:
+            old = json.loads(bt_path.read_text(encoding="utf-8"))
+            stale = datetime.now(timezone.utc) - datetime.fromisoformat(old.get("generated_at", "2000-01-01T00:00:00+00:00")) > timedelta(days=7)
+        except Exception:
+            stale = True
+    if stale:
+        from .services.sync import seasons_to_load
+        seasons = sorted(seasons_to_load())[1:]  # la plus ancienne sert seulement d'historique
+        _write(bt_path, backtest.run(settings.competitions, seasons, db.get_setting_float("model_weight_dc")))
+    try:
+        gb = groups_backend.push(cards)
+    except Exception as exc:
+        gb = {"erreur": str(exc)[:200]}
+    srcs = db.query("SELECT source, status, message, MAX(started_at) AS at FROM sync_log GROUP BY source")
+    _write(data / "status.json", {
+        "generated_at": db.utcnow(), "duration_s": round(time.time() - t0, 1), "sources": srcs, "run_report": report,
+        "errors": errors, "ai": ai.usage_summary(), "groups_backend": gb, "ai_paliers": AI_PALIERS,
+        "competitions": list(settings.competitions), "timezone": settings.timezone,
+    })
+    print(f"OK : {len(cards)} matchs, {len(errors)} erreur(s), {time.time() - t0:.0f} s")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

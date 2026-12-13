@@ -1,0 +1,7 @@
+# Dépendances du robot (installées automatiquement par GitHub Actions)
+httpx>=0.27,<1
+numpy>=1.26
+scipy>=1.11
+tzdata>=2024.1
+pillow>=10
+pytest>=8

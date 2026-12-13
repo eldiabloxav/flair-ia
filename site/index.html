@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Flair IA — Pronostics football par IA</title>
+  <meta name="description" content="Flair IA : des probabilités, pas des promesses. Pronostics football informatifs, gratuits, sans pub ni argent réel. 18+.">
+  <meta name="theme-color" content="#0f1b2d">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <link rel="stylesheet" href="/app.css">
+  <meta property="og:title" content="Flair IA — Pronostics football par IA">
+  <meta property="og:description" content="Des probabilités, pas des promesses. Gratuit, sans pub, sans argent réel. 18+.">
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="top">
+    <a href="#/" class="brand" aria-label="Flair IA, accueil">
+      <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><use href="/icon.svg#logo"/></svg>
+      <span><b>Flair IA</b><small>Des probabilités, pas des promesses.</small></span>
+    </a>
+    <button id="modeBtn" class="chip" type="button" aria-pressed="false" title="Basculer mode débutant / expert">Mode débutant</button>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+  <main id="main" tabindex="-1" aria-live="polite"><p class="loading">Chargement…</p></main>
+
+  <footer class="legal" role="contentinfo">
+    Information, aucun résultat garanti. <b>18+</b>. Jouer comporte des risques : endettement, isolement, dépendance.
+    Joueurs Info Service : <a href="tel:0974751313">09 74 75 13 13</a> (appel non surtaxé).
+  </footer>
+
+  <nav class="tabs" aria-label="Navigation principale">
+    <a href="#/" data-tab="matchs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg>Matchs</a>
+    <a href="#/perf" data-tab="perf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Performance</a>
+    <a href="#/jeu" data-tab="jeu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0zM7 6H4a3 3 0 003 4M17 6h3a3 3 0 01-3 4"/></svg>Jeu</a>
+    <a href="#/infos" data-tab="infos"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Infos</a>
+  </nav>
+
+  <dialog id="dlg" aria-labelledby="dlgTitle"></dialog>
+
+  <script src="/config.js"></script>
+  <script src="/vendor/qrcode.js" defer></script>
+  <script src="/app.js" defer></script>
+  <script src="/game.js" defer></script>
+</body>
+</html>
