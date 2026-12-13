@@ -68,50 +68,98 @@ function teamsLine(m, score) {
     <div class="score">${score ?? "–"}</div><div class="t away"><span>${esc(m.away)}</span>${crest(m.away_crest)}</div></div>`;
 }
 
-/* ---------- Écran : liste des matchs ---------- */
+/* ---------- Écran : liste des matchs (v2, inspirée FotMob / LiveScore / Opta) ---------- */
+const dayKey = (iso) => new Date(iso).toLocaleDateString("fr-CA"); // AAAA-MM-JJ local
+function dayLabel(key) {
+  const today = dayKey(new Date().toISOString());
+  const t = new Date(); t.setDate(t.getDate() + 1); const tomorrow = dayKey(t.toISOString());
+  const y = new Date(); y.setDate(y.getDate() - 1); const yesterday = dayKey(y.toISOString());
+  if (key === today) return "Aujourd'hui";
+  if (key === tomorrow) return "Demain";
+  if (key === yesterday) return "Hier";
+  return new Date(key + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" });
+}
+/** Phrase simple à la manière d'Opta : qui est favori, et à quel point. */
+function headline(m) {
+  const p = m.probs; if (!p) return "";
+  const fav = Object.keys(p).reduce((a, b) => (p[a] > p[b] ? a : b));
+  const v = Math.round(p[fav] * 100);
+  if (fav === "D") return `Match très serré : le nul est l'issue la plus probable (${v} %).`;
+  const team = fav === "H" ? m.home : m.away;
+  if (p[fav] < 0.45) return `${team} légèrement favori (${v} %), mais tout reste ouvert.`;
+  return `${team} favori : il gagne dans ${v} % des cas selon Flair.`;
+}
+function favPill(m) {
+  const p = m.probs; if (!p) return '<span class="pill muted">—</span>';
+  const fav = Object.keys(p).reduce((a, b) => (p[a] > p[b] ? a : b));
+  return `<span class="pill p-${fav}" title="Issue la plus probable">${LAB[fav]} · ${Math.round(p[fav] * 100)}%</span>`;
+}
+function miniBar(p) {
+  if (!p) return "";
+  return `<div class="mini" aria-hidden="true"><i class="H" style="flex:${p.H}"></i><i class="D" style="flex:${p.D}"></i><i class="A" style="flex:${p.A}"></i></div>`;
+}
+function icons(m) {
+  let s = "";
+  if (m.ai_used) s += '<span title="Analysé par Claude et Gemini">🤖</span>';
+  if (m.risk && m.risk.score > 60) s += '<span title="Match piégeux">⚠️</span>';
+  else if (m.risk && m.risk.score >= 30) s += '<span title="À surveiller">👀</span>';
+  if ((store.get("votes", {}))[m.id]) s += '<span title="Tu as donné ton avis">🗳️</span>';
+  return s;
+}
+function row(m, now, seen) {
+  const started = new Date(m.utc_date).getTime() < now;
+  const isNew = m.version && seen[m.id] && seen[m.id] !== m.version;
+  const done = m.status === "terminé";
+  const left = done ? `<b>${m.fthg}-${m.ftag}</b><small>Terminé</small>` : started ? `<b>…</b><small>En attente</small>` : `<b>${fmtTime(m.utc_date)}</b>`;
+  let res = "";
+  if (done && m.official_palier && m.probs) {
+    const ok = m.pick === (m.fthg > m.ftag ? "H" : m.fthg === m.ftag ? "D" : "A");
+    res = ok ? '<span class="pill ok">✓ trouvé</span>' : '<span class="pill ko">✗ raté</span>';
+  }
+  return `<a class="mrow${isNew ? " new" : ""}" href="#/match/${m.id}" aria-label="${esc(m.home)} contre ${esc(m.away)}">
+    <span class="when">${left}</span>
+    <span class="tt"><span>${crest(m.home_crest)}${esc(m.home)}</span><span>${crest(m.away_crest)}${esc(m.away)}</span>${miniBar(m.probs)}</span>
+    <span class="right">${res || favPill(m)}<span class="ic">${isNew ? '<span class="dot" title="Mis à jour"></span>' : ""}${icons(m)}</span></span></a>`;
+}
 async function viewMatches(params) {
   const data = await api("matches.json", { fresh: true });
   const seen = store.get("seen", {});
-  const favs = store.get("favs", []);
+  const favTeams = store.get("favTeams", []);
   const all = data.matches || [];
-  const comps = [...new Set(all.map((m) => m.competition))];
-  const filter = params.get("c") || store.get("filter", "all");
   const now = Date.now();
-  const show = (filter === "fav" ? all.filter((m) => favs.includes(m.id)) : filter === "all" ? all : all.filter((m) => m.competition === filter));
-  const upcoming = show.filter((m) => m.status !== "terminé");
-  const done = show.filter((m) => m.status === "terminé").reverse();
+  // Bandeau des jours (comme FotMob) : le jour du match est toujours visible
+  const keys = [...new Set(all.map((m) => dayKey(m.utc_date)))].sort();
+  const todayKey = dayKey(new Date().toISOString());
+  const defaultKey = keys.find((k) => k >= todayKey && all.some((m) => dayKey(m.utc_date) === k && m.status !== "terminé")) || keys[keys.length - 1];
+  const sel = params.get("d") || store.get("day", null) && keys.includes(store.get("day")) && store.get("day") || defaultKey;
+  const q = (params.get("q") || "").toLowerCase();
+  let list = all.filter((m) => dayKey(m.utc_date) === sel);
+  if (q) list = all.filter((m) => (m.home + " " + m.away).toLowerCase().includes(q));
+  const followed = all.filter((m) => m.status !== "terminé" && (favTeams.includes(m.home) || favTeams.includes(m.away))).slice(0, 4);
+  // Match à la une : le plus net parmi les prochains (repère rapide pour le grand public)
+  const next = all.filter((m) => m.status !== "terminé" && new Date(m.utc_date).getTime() > now && m.probs);
+  const star = next.sort((a, b) => Math.max(...Object.values(b.probs)) - Math.max(...Object.values(a.probs)))[0];
   const changed = all.filter((m) => m.version && seen[m.id] && seen[m.id] !== m.version);
-  const chips = [["all", "Tous"], ["fav", "★ Suivis"], ...comps.map((c) => [c, c])]
-    .map(([k, l]) => `<button class="chip" aria-pressed="${filter === k}" data-filter="${esc(k)}">${esc(l)}</button>`).join("");
-
-  const cardHtml = (m) => {
-    const started = new Date(m.utc_date).getTime() < now;
-    const isNew = m.version && seen[m.id] && seen[m.id] !== m.version;
-    const status = m.status === "terminé" ? "Terminé" : started ? "Résultat en attente" : fmtTime(m.utc_date);
-    const res = m.status === "terminé" && m.official_palier ? (m.pick === (m.fthg > m.ftag ? "H" : m.fthg === m.ftag ? "D" : "A")
-      ? '<span class="badge ok">Favori Flair : trouvé</span>' : '<span class="badge ko">Favori Flair : raté</span>') : "";
-    return `<a class="card" href="#/match/${m.id}">
-      <div class="meta"><span>${esc(m.competition)}</span><span>${isNew ? '<span class="badge new">Mis à jour</span> ' : ""}${status}</span></div>
-      ${teamsLine(m, m.status === "terminé" ? `${m.fthg}-${m.ftag}` : null)}
-      ${m.probs ? bar(m.probs) : '<div class="note">Pas de pronostic figé avant ce match.</div>'}
-      <div class="badges">${m.probs ? confBadge(m.confidence) : ""}${riskBadge(m.risk)}${res}
-        ${m.likely_score ? `<span class="badge" title="Score le plus probable selon le modèle">Score probable ${esc(m.likely_score)}</span>` : ""}</div>
-      <ul class="why" aria-label="Pourquoi ?">${(m.why || []).map((w) => `<li>${esc(w)}</li>`).join("")}</ul>
-    </a>`;
-  };
-  let html = `<div class="filters" role="group" aria-label="Filtrer">${chips}</div>`;
-  if (changed.length) html += `<div class="note">🔔 ${changed.length} pronostic(s) mis à jour depuis ta dernière visite (compo, blessure ou cotes).</div>`;
-  if (!upcoming.length && !done.length) html += `<div class="empty">Aucun match ici pour l'instant.</div>`;
-  let day = "";
-  for (const m of upcoming) {
-    const d = fmtDay(m.utc_date);
-    if (d !== day) { html += `<div class="daytitle">${esc(d)}</div>`; day = d; }
-    html += cardHtml(m);
+  const comps = [...new Set(list.map((m) => m.competition))];
+  let html = `<div class="days" role="tablist" aria-label="Jour">${keys.map((k) => `<button role="tab" class="day${k === sel ? " on" : ""}" aria-selected="${k === sel}" data-day="${k}">${esc(dayLabel(k))}</button>`).join("")}</div>
+    <form class="search" role="search"><input type="search" id="q" placeholder="Rechercher une équipe…" value="${esc(q)}" aria-label="Rechercher une équipe"></form>`;
+  if (changed.length) html += `<div class="note">🔔 ${changed.length} pronostic(s) mis à jour depuis ta visite (compo, blessure, avis des IA…). Repère le point vert.</div>`;
+  if (!q && star && sel === defaultKey) html += `<a class="hero" href="#/match/${star.id}"><span class="lab">À la une</span>
+      <span class="hteams">${crest(star.home_crest)}<b>${esc(star.home)}</b><span class="vs">–</span><b>${esc(star.away)}</b>${crest(star.away_crest)}</span>
+      <span class="hl">${esc(headline(star))}</span>${bar(star.probs)}<span class="small muted">${fmtDate(star.utc_date)} · confiance ${esc(star.confidence)}</span></a>`;
+  if (!q && followed.length) html += `<h2 class="gh">★ Mes équipes</h2><div class="league">${followed.map((m) => row(m, now, seen)).join("")}</div>`;
+  if (q && !list.length) html += `<div class="empty">Aucun match trouvé pour « ${esc(q)} ».</div>`;
+  if (!list.length && !q) html += `<div class="empty">Pas de match ce jour-là.</div>`;
+  const groups = q ? [["Résultats de recherche", list]] : comps.map((c) => [c, list.filter((m) => m.competition === c)]);
+  for (const [c, ms] of groups) {
+    html += `<details class="league" open><summary><span>${esc(c)}</span><span class="small muted">${ms.length} match${ms.length > 1 ? "s" : ""}</span></summary>${ms.map((m) => row(m, now, seen)).join("")}</details>`;
   }
-  if (done.length) html += `<h2>Résultats récents</h2>` + done.slice(0, 20).map(cardHtml).join("");
-  html += `<p class="small muted center">Mis à jour ${fmtDate(data.generated_at)} · ${lossPhrase(0.85)}</p>`;
+  html += `<p class="legend small muted">🤖 analysé par Claude et Gemini · 👀 à surveiller · ⚠️ piégeux · ● mis à jour<br>Mis à jour ${fmtDate(data.generated_at)} · ${lossPhrase(0.85)}</p>`;
   main.innerHTML = html;
-  main.querySelectorAll("[data-filter]").forEach((b) => b.addEventListener("click", () => { store.set("filter", b.dataset.filter); viewMatches(new URLSearchParams()); }));
+  main.querySelectorAll("[data-day]").forEach((b) => b.addEventListener("click", () => { store.set("day", b.dataset.day); viewMatches(new URLSearchParams()); }));
+  const qi = $("#q"); let tmr;
+  qi.addEventListener("input", () => { clearTimeout(tmr); tmr = setTimeout(() => { const ps = new URLSearchParams(); if (qi.value.trim()) ps.set("q", qi.value.trim()); viewMatches(ps).then(() => { const n = $("#q"); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }); }, 250); });
+  $(".search").addEventListener("submit", (e) => e.preventDefault());
 }
 
 /* ---------- Écran : dossier du match (module K) ---------- */
@@ -195,7 +243,7 @@ async function viewMatch(id) {
   const ai = d.ai || {};
   let ias;
   if (!ai.enabled) ias = `<p class="grey">IA non branchées pour l'instant. Le pronostic affiché vient du modèle statistique seul. <span class="small">(Il suffit d'ajouter une clé API pour activer Claude et une autre IA : voir le guide.)</span></p>`;
-  else if (!ai.ok) ias = `<p>${esc(ai.reason || "Pas encore consultées pour ce palier.")} Les IA sont consultées à J-1 et H-1.</p>`;
+  else if (!ai.ok) ias = `<p>${esc(ai.reason || "Pas encore consultées pour ce palier.")} Les IA sont consultées à chaque palier, de J-3 à H-1.</p>`;
   else ias = `<table><thead><tr><th>IA</th><th class="num">1</th><th class="num">N</th><th class="num">2</th></tr></thead><tbody>
       ${Object.entries(ai.per_ai).map(([k, v]) => row3(k, v.probs)).join("")}${row3("Synthèse (bornée)", ai.synthesis)}${row3("Modèle (ancre)", d.model_probs)}</tbody></table>
       ${(ai.disagreements || []).map((x) => `<div class="note warn">${esc(x)}</div>`).join("")}
@@ -205,7 +253,7 @@ async function viewMatch(id) {
       <p class="small muted">Écart maximal autorisé par rapport au modèle : ±${ai.max_shift_points} points.</p>`;
   const it = d.intuition_score;
   const intu = !it?.available ? `<p class="grey">Intuition humaine : ${NA} (${esc(it?.reason || "")})</p>`
-    : `<h3>Intuition (presse et marché)</h3><p>Score : ${esc(m.home)} ${it.score.home > 0 ? "+" : ""}${it.score.home} · ${esc(m.away)} ${it.score.away > 0 ? "+" : ""}${it.score.away} (échelle −100 / +100) · consensus ${esc(it.consensus)}</p>
+    : `<h3>Score d'intuition humaine</h3><p>Score : ${esc(m.home)} ${it.score.home > 0 ? "+" : ""}${it.score.home} · ${esc(m.away)} ${it.score.away > 0 ? "+" : ""}${it.score.away} (échelle −100 / +100) · consensus ${esc(it.consensus)}</p>
       <p class="small muted">${esc(it.weight_note)}</p>
       ${it.headlines?.length ? `<ul class="small">${it.headlines.map((h) => `<li><a href="${esc(h.link)}" target="_blank" rel="noopener nofollow">${esc(h.title)}</a> <span class="muted">— ${esc(h.source)}</span></li>`).join("")}</ul>` : ""}`;
 
@@ -228,29 +276,65 @@ async function viewMatch(id) {
     ${d.missing_fields.length ? `<p class="small muted">Données indisponibles : ${[...new Set(d.missing_fields)].map(esc).join(", ")}.</p>` : ""}`;
 
   const after = od.apres_match;
-  main.innerHTML = `<p><a href="#/" class="small">← Tous les matchs</a></p>
-    <div class="meta"><span>${esc(m.competition)}</span><span>${fmtDate(m.utc_date)}</span></div>
-    ${teamsLine(m, m.score)}
-    ${m.status === "terminé" && !d.history?.official ? '<div class="note warn">Aucun pronostic n\'avait été figé avant ce match : les chiffres ci-dessous sont recalculés après coup et ne comptent pas dans la Performance.</div>' : ""}
-    <div class="row"><button class="btn ghost" id="shareBtn" type="button">Partager</button>
-      <button class="btn ghost" id="favBtn" type="button" aria-pressed="${isFav}">${isFav ? "★ Suivi" : "☆ Suivre ce match"}</button>
-      <a class="btn ghost" href="#/jeu/parier/${m.id}">Pari virtuel</a></div>
-    ${sec("Résumé", resume, true)}
-    ${!isNA(after) ? sec("Après-match", `<p>Score final <b>${esc(after.score)}</b> (mi-temps ${esc(after.mi_temps)})</p>`, true) : ""}
-    ${sec("Compos et absences", compos + absHtml)}
-    ${sec("Contexte", contexte)}
-    ${sec("Statistiques", stats)}
-    ${sec("Marché", marche)}
-    ${sec("Avis des IA", ias + intu)}
-    ${sec("Risques", risques, rk.score >= 30)}
-    ${sec("Journal des versions", journalHtml)}
-    ${sec("Sources et données", sources)}
+  // Le duel des avis : statistiques, IA, humains, marché — côte à côte (cœur de Flair IA)
+  const voices = [["📊 Statistiques", d.model_probs, "modèle Dixon-Coles + Elo"]];
+  for (const [k, v] of Object.entries(ai.per_ai || {})) voices.push([k === "Claude" ? "🟠 Claude" : k === "Gemini" ? "🔵 Gemini" : "🤖 " + k, v.probs, v.arguments?.[0] || ""]);
+  if (it?.available && d.model_probs && it.applied_points_home) voices.push(["🧠 Humains", null, `l'actualité et les experts déplacent de ${it.applied_points_home > 0 ? "+" : ""}${it.applied_points_home} pt vers ${it.applied_points_home > 0 ? esc(m.home) : esc(m.away)}`]);
+  if (d.market_consensus) voices.push(["💶 Marché", d.market_consensus, "cotes sans marge (information)"]);
+  const duel = `<div class="duel">${voices.map(([who, pr, note]) => `<div class="voice"><span class="who">${who}</span>${pr ? `<span class="vals">${["H", "D", "A"].map((k) => `<b class="v-${k}">${Math.round(pr[k] * 100)}</b>`).join("")}</span>${miniBar(pr)}` : ""}${note ? `<span class="small muted">${esc(note)}</span>` : ""}</div>`).join("")}
+    <div class="voice final"><span class="who">⭐ Flair IA</span><span class="vals">${p ? ["H", "D", "A"].map((k) => `<b class="v-${k}">${Math.round(p[k] * 100)}</b>`).join("") : "—"}</span>${miniBar(p)}<span class="small muted">synthèse affichée</span></div></div>
+    ${!ai.ok ? `<p class="small muted">${ai.enabled ? "Les IA donneront leur avis au prochain palier (J-3 à H-1)." : "IA non branchées : le pronostic vient des statistiques seules."}</p>` : ai.from_palier ? `<p class="small muted">Avis des IA rendus au palier ${esc(ai.from_palier)}.</p>` : ""}`;
+  const humains = !it?.available ? `<p class="grey">Pas encore d'avis humains collectés pour ce match.</p>` :
+    `${it.live_search ? '<p class="small">🔎 Actualité lue en direct sur le web par Gemini.</p>' : ""}
+     ${(it.key_facts || []).length ? `<h3>Ce que disent les infos</h3><ul class="why">${it.key_facts.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
+     ${(it.experts || []).length ? `<h3>Avis d'experts</h3><ul class="why">${it.experts.map((e) => `<li><b>${esc(e.who)}</b> : ${e.pick === "home" ? esc(m.home) : e.pick === "away" ? esc(m.away) : "match nul"} — ${esc(e.why || "")}</li>`).join("")}</ul>` : ""}
+     ${intu}`;
+  const votes = store.get("votes", {}); const myVote = votes[id];
+  const vote = m.status === "terminé" || new Date(m.utc_date) < new Date() ? "" :
+    `<div class="card vote"><h2>Et toi, tu vois quoi ?</h2><div class="picks">${["H", "D", "A"].map((k) => `<button type="button" data-vote="${k}" aria-pressed="${myVote === k}"><b>${LAB[k]}</b><br><span class="small">${k === "H" ? esc(m.home) : k === "D" ? "Nul" : esc(m.away)}</span></button>`).join("")}</div>
+     <p class="small muted">Ton avis reste sur ton appareil. Tu verras ensuite si tu as fait mieux que l'IA.</p></div>`;
+  const tabs = [["resume", "Résumé"], ["avis", "Avis"], ["stats", "Stats"], ["infos", "Infos"]];
+  const panels = {
+    resume: resume + (!isNA(after) ? `<div class="note">Score final <b>${esc(after.score)}</b> (mi-temps ${esc(after.mi_temps)})</div>` : "") + `<h2>Le duel des avis</h2>` + duel + vote + sec("Risques et avocat du diable", risques, rk.score >= 30),
+    avis: `<h2>Les IA</h2>` + ias + `<h2>Les humains</h2>` + humains,
+    stats: sec("Statistiques", stats, true) + sec("Compos et absences", compos + absHtml) + sec("Contexte", contexte) + sec("Marché (information)", marche),
+    infos: sec("Journal des versions", journalHtml, true) + sec("Sources et données", sources),
+  };
+  const cur = store.get("matchTab", "resume");
+  main.innerHTML = `<p><a href="#/" class="small">← Matchs</a></p>
+    <div class="mhead"><div class="meta"><span>${esc(m.competition)}</span><span>${fmtDate(m.utc_date)}</span></div>
+    ${teamsLine(m, m.score)}<p class="hl center">${esc(headline({ ...m, probs: p }))}</p>
+    ${m.status === "terminé" && !d.history?.official ? '<div class="note warn">Aucun pronostic n\'avait été figé avant ce match : chiffres recalculés après coup, non comptés dans la Performance.</div>' : ""}
+    <div class="row center-row"><button class="btn ghost" id="shareBtn" type="button">↗ Partager</button>
+      <button class="btn ghost" id="favBtn" type="button" aria-pressed="${isFav}">${isFav ? "★ Suivi" : "☆ Suivre"}</button>
+      <button class="btn ghost" id="teamBtn" type="button">♥ Mes équipes</button>
+      <a class="btn ghost" href="#/jeu/parier/${m.id}">🎯 Pari virtuel</a></div></div>
+    <div class="mtabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${k === cur}" class="${k === cur ? "on" : ""}">${l}</button>`).join("")}</div>
+    ${tabs.map(([k]) => `<section class="panel" data-panel="${k}" ${k === cur ? "" : "hidden"}>${panels[k]}</section>`).join("")}
     <p class="small muted center">Information, aucun résultat garanti. 18+. 09 74 75 13 13</p>`;
+  main.querySelectorAll("[data-tab]").forEach((b) => b.addEventListener("click", () => {
+    store.set("matchTab", b.dataset.tab);
+    main.querySelectorAll("[data-tab]").forEach((x) => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-selected", String(on)); });
+    main.querySelectorAll("[data-panel]").forEach((s) => { s.hidden = s.dataset.panel !== b.dataset.tab; });
+  }));
+  main.querySelectorAll("[data-vote]").forEach((b) => b.addEventListener("click", () => {
+    const v = store.get("votes", {}); v[id] = b.dataset.vote; store.set("votes", v);
+    main.querySelectorAll("[data-vote]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  }));
   $("#shareBtn").addEventListener("click", () => share(m, p, d.confidence));
   $("#favBtn").addEventListener("click", (e) => {
     const f = store.get("favs", []); const i = f.indexOf(Number(id));
     if (i >= 0) f.splice(i, 1); else f.push(Number(id));
-    store.set("favs", f); e.target.textContent = i >= 0 ? "☆ Suivre ce match" : "★ Suivi"; e.target.setAttribute("aria-pressed", String(i < 0));
+    store.set("favs", f); e.target.textContent = i >= 0 ? "☆ Suivre" : "★ Suivi"; e.target.setAttribute("aria-pressed", String(i < 0));
+  });
+  $("#teamBtn").addEventListener("click", () => {
+    const cur = store.get("favTeams", []);
+    openDialog(`<div class="dlg"><h2 id="dlgTitle">Mes équipes</h2><p class="small">Tes équipes apparaissent en haut de la liste des matchs.</p>
+      ${[m.home, m.away].map((t) => `<label class="check"><input type="checkbox" data-team="${esc(t)}" ${cur.includes(t) ? "checked" : ""}> ${esc(t)}</label>`).join("")}
+      <div class="row"><button class="btn" type="button" data-close>OK</button></div></div>`);
+    dlg.querySelectorAll("[data-team]").forEach((c) => c.addEventListener("change", () => {
+      const f = new Set(store.get("favTeams", [])); if (c.checked) f.add(c.dataset.team); else f.delete(c.dataset.team); store.set("favTeams", [...f]);
+    }));
   });
 }
 function row3(label, p) { return `<tr><td>${esc(label)}</td>${["H", "D", "A"].map((k) => `<td class="num">${p ? pct(p[k]) : "—"}</td>`).join("")}</tr>`; }
