@@ -1,0 +1,86 @@
+# Le « robot » Flair IA : toutes les 3 heures, il collecte les données, calcule les pronostics,
+# fige les paliers (J-3 … H-1) et publie les fichiers sur la branche gh-pages (GitHub Pages).
+# L'historique de cette branche = journal immuable et daté de toutes les publications.
+name: Robot Flair IA
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # toutes les 3 h (heure UTC, minute 17 pour éviter les heures pleines encombrées)
+  workflow_dispatch: {}      # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: write            # nécessaire pour publier sur gh-pages
+
+concurrency:
+  group: robot-flair
+  cancel-in-progress: false  # jamais deux robots en même temps (immuabilité des paliers)
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      # La base SQLite (historique des matchs et des cotes) est gardée d'une exécution à l'autre
+      - name: Restaurer la base
+        uses: actions/cache/restore@v4
+        with:
+          path: data/flair.sqlite3
+          key: flair-db-${{ github.run_id }}
+          restore-keys: flair-db-
+
+      - name: Récupérer les publications précédentes (gh-pages)
+        run: |
+          git fetch origin gh-pages:gh-pages || true
+          if git show-ref --quiet refs/heads/gh-pages; then
+            git worktree add out gh-pages
+          else
+            git worktree add --orphan -b gh-pages out
+          fi
+
+      - name: Collecte + calcul + publication des fichiers
+        env:
+          FOOTBALL_DATA_ORG_KEY: ${{ secrets.FOOTBALL_DATA_ORG_KEY }}
+          HIGHLIGHTLY_KEY: ${{ secrets.HIGHLIGHTLY_KEY }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          FLAIR_COMPETITIONS: ${{ vars.FLAIR_COMPETITIONS || 'FL1,PL' }}
+          FLAIR_SITE_URL: ${{ vars.FLAIR_SITE_URL }}
+          FLAIR_RSS_FEEDS: ${{ vars.FLAIR_RSS_FEEDS }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          MISTRAL_MODEL: ${{ vars.MISTRAL_MODEL }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL || 'claude-haiku-5-5' }}
+          AI_MONTHLY_BUDGET_EUR: ${{ vars.AI_MONTHLY_BUDGET_EUR || '5' }}
+          AI_MAX_SHIFT_POINTS: ${{ vars.AI_MAX_SHIFT_POINTS || '10' }}
+        run: python -m moteur.run --out out
+
+      - name: Sauvegarder la base
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/flair.sqlite3
+          key: flair-db-${{ github.run_id }}
+
+      - name: Publier sur gh-pages (sans jamais réécrire l'historique)
+        run: |
+          cd out
+          touch .nojekyll
+          git config user.name "robot-flair-ia"
+          git config user.email "robot-flair-ia@users.noreply.github.com"
+          git add -A
+          git commit -m "Publication du $(date -u +%Y-%m-%dT%H:%MZ)" || { echo "rien de neuf"; exit 0; }
+          git push origin gh-pages
