@@ -70,6 +70,12 @@ class Settings:
     openai_model: str = field(default_factory=lambda: os.environ.get("OPENAI_MODEL", "").strip())
     mistral_key: str = field(default_factory=lambda: os.environ.get("MISTRAL_API_KEY", "").strip())
     mistral_model: str = field(default_factory=lambda: os.environ.get("MISTRAL_MODEL", "").strip())
+    gemini_key: str = field(default_factory=lambda: os.environ.get("GEMINI_API_KEY", "").strip())
+    gemini_model: str = field(default_factory=lambda: os.environ.get("GEMINI_MODEL", "").strip())  # vide = choix auto du meilleur « flash »
+    gemini_search: bool = field(default_factory=lambda: _bool("GEMINI_SEARCH", True))  # lecture de l'actualité via Google
+    gemini_price_in_per_mtok: float = field(default_factory=lambda: _float("GEMINI_PRICE_IN_EUR_PER_MTOK", 0))   # offre gratuite
+    gemini_price_out_per_mtok: float = field(default_factory=lambda: _float("GEMINI_PRICE_OUT_EUR_PER_MTOK", 0))
+    intuition_max_points: float = field(default_factory=lambda: _float("INTUITION_MAX_POINTS", 5))
     ai_monthly_budget_eur: float = field(default_factory=lambda: _float("AI_MONTHLY_BUDGET_EUR", 5))
     ai_max_shift_points: float = field(default_factory=lambda: _float("AI_MAX_SHIFT_POINTS", 10))
     ai_price_in_per_mtok: float = field(default_factory=lambda: _float("AI_PRICE_IN_EUR_PER_MTOK", 5))
