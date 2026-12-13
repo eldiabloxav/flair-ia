@@ -26,7 +26,7 @@ from . import db
 from .config import settings
 from .flair import ai, backtest, dossier, groups_backend, intuition, journal, performance, share
 
-AI_PALIERS = tuple(p.strip() for p in os.environ.get("AI_PALIERS", "J-1,H-1").split(",") if p.strip())
+AI_PALIERS = tuple(p.strip() for p in os.environ.get("AI_PALIERS", "J-3,J-2,J-1,H-3,H-1").split(",") if p.strip())
 
 
 def _write(path: Path, data) -> None:
@@ -116,6 +116,15 @@ def main(argv=None) -> int:
             if new_palier and d["final_probs"]:
                 journal.freeze(data, mid, pal, journal.snapshot(d))
             items = journal.load_all(data, mid)
+            last = items[-1] if items else None
+            if upcoming and not with_ai and last and (last.get("ai") or {}).get("ok"):
+                # Entre deux paliers : on garde l'analyse complète (IA + intuition) de la dernière version figée
+                d["ai"] = dict(last["ai"], from_palier=last["palier"])
+                d["ai_probs"] = last.get("ai_probs") or {}
+                d["final_probs"] = last.get("final_probs") or d["final_probs"]
+                d["confidence"] = last.get("confidence") or d["confidence"]
+                if (last.get("intuition_full") or {}).get("available"):
+                    d["intuition_score"] = last["intuition_full"]
             d["history"] = {"paliers": items, "changelog": journal.changelog(items),
                             "official": (journal.official(items, kickoff) or {}).get("palier")}
             _write(data / "match" / f"{mid}.json", d)
