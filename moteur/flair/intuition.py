@@ -1,17 +1,18 @@
 """Module E — « intuition humaine » mesurée.
 
 Sources utilisées :
-- Titres de flux RSS de médias (configurés dans FLAIR_RSS_FEEDS) : on garde
-  UNIQUEMENT titre, source, date et lien — jamais l'article (droit d'auteur).
+- Gemini (si configuré) lit l'actualité EN DIRECT sur le web : blessures,
+  compositions annoncées, déclarations d'avant-match, avis de journalistes,
+  consultants et pronostiqueurs. Les sources (titre + lien) sont conservées.
+- Titres de flux RSS de médias (FLAIR_RSS_FEEDS) : titre, source, date et lien
+  seulement — jamais l'article (droit d'auteur).
 - Mouvements de cotes : l'avis collectif du marché qui bouge.
-Les réseaux sociaux, forums et tipsters ne sont PAS branchés : leur accès est
-souvent payant ou interdit par leurs CGU (à vérifier source par source).
 
 Sortie : score d'intuition -100/+100 par équipe + niveau de consensus.
-La pondération de chaque source se fera par fiabilité MESURÉE (page
-Performance, test A/B « calcul seul » vs « calcul + intuition ») ; tant
-qu'il n'y a pas assez de matchs, toutes les sources pèsent pareil et
-l'intuition n'entre PAS dans le pronostic (poids 0, affichée à part).
+L'intuition est consultée AVANT l'avis des IA (elle leur est transmise) et
+déplace le pronostic final de ±INTUITION_MAX_POINTS au plus (5 par défaut).
+Son effet réel est mesuré sur la page Performance (test A/B « calcul seul »
+contre « calcul + intuition ») : s'il n'apporte rien, on le dira.
 """
 from __future__ import annotations
 
@@ -86,8 +87,16 @@ def intuition(match: dict, market: dict, ai_extract: dict | None, headlines: lis
     home_n, away_n = normalize(match["home"]), normalize(match["away"])
     # 1) Titres de presse (lexique simple, ou extraction IA si disponible)
     if ai_extract:
-        signals.append({"source": f"actualité (lue par {ai_extract['by']})", "home": ai_extract["sentiment"]["home"],
+        label = "actualité lue en direct sur le web" if ai_extract.get("live_search") else "actualité"
+        signals.append({"source": f"{label} (par {ai_extract['by']})", "home": ai_extract["sentiment"]["home"],
                         "away": ai_extract["sentiment"]["away"]})
+        ex = ai_extract.get("experts") or []
+        if ex:
+            n = len(ex)
+            h = sum(1 for e in ex if e["pick"] == "home") / n
+            a = sum(1 for e in ex if e["pick"] == "away") / n
+            signals.append({"source": f"avis d'experts humains ({n})", "home": round(100 * (h - a)),
+                            "away": round(100 * (a - h))})
     elif headlines:
         sh = sa = 0
         for h in headlines:
@@ -114,8 +123,26 @@ def intuition(match: dict, market: dict, ai_extract: dict | None, headlines: lis
     dirs = [1 if s["home"] - s["away"] > 10 else (-1 if s["away"] - s["home"] > 10 else 0) for s in signals]
     consensus = "fort" if len(set(dirs)) == 1 and len(dirs) > 1 else ("faible" if len(set(dirs)) > 2 or 0 in dirs else "moyen")
     return {"available": True, "score": {"home": home, "away": away}, "consensus": consensus, "signals": signals,
-            "weight_in_prediction": 0.0,
-            "weight_note": "Poids 0 tant que le test A/B n'a pas prouvé un gain sur un échantillon suffisant.",
+            "weight_in_prediction": settings.intuition_max_points,
+            "weight_note": (f"L'intuition humaine peut déplacer le pronostic de ±{settings.intuition_max_points:g} points au "
+                            "maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition)."),
             "ai_arguments": (ai_extract or {}).get("arguments", []),
-            "headlines": [{"title": h["title"], "source": h["source"], "link": h["link"], "published": h["published"]}
-                          for h in headlines[:8]]}
+            "key_facts": (ai_extract or {}).get("key_facts", []),
+            "experts": (ai_extract or {}).get("experts", []),
+            "live_search": bool((ai_extract or {}).get("live_search")),
+            "headlines": ([{"title": s["title"], "source": "web", "link": s["link"], "published": None}
+                           for s in (ai_extract or {}).get("sources", [])[:8]] or
+                          [{"title": h["title"], "source": h["source"], "link": h["link"], "published": h["published"]}
+                           for h in headlines[:8]])}
+
+
+def apply(probs: dict, intu: dict, max_points: float) -> tuple[dict, float]:
+    """Applique l'intuition humaine au pronostic (±max_points au plus). Renvoie (probas, points déplacés)."""
+    if not probs or not intu.get("available") or not intu.get("score"):
+        return probs, 0.0
+    diff = (intu["score"]["home"] - intu["score"]["away"]) / 200.0      # -1 … +1
+    conf = {"fort": 1.0, "moyen": 0.7, "faible": 0.4}.get(intu.get("consensus"), 0.5)
+    shift = max(-1.0, min(1.0, diff)) * conf * max_points / 100.0
+    q = {"H": max(probs["H"] + shift, 0.01), "D": probs["D"], "A": max(probs["A"] - shift, 0.01)}
+    tot = sum(q.values())
+    return {k: v / tot for k, v in q.items()}, round(100 * shift, 1)
