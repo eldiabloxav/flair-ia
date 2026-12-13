@@ -1,0 +1,216 @@
+{
+ "match_id": 5960,
+ "match": {
+  "id": 5960,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Real Madrid",
+  "away": "Osasuna",
+  "home_crest": null,
+  "away_crest": null,
+  "utc_date": "2026-12-13T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.8124758495815154,
+  "D": 0.13157598840323445,
+  "A": 0.05594816201525023
+ },
+ "final_probs": {
+  "H": 0.81,
+  "D": 0.13,
+  "A": 0.06
+ },
+ "market_probs": {
+  "H": 0.8457783865019209,
+  "D": 0.09843501769342844,
+  "A": 0.055786595804650625
+ },
+ "ai_probs": {
+  "Gemini": {
+   "H": 0.81,
+   "D": 0.13,
+   "A": 0.06
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "answer": {
+    "probs": {
+     "H": 0.81,
+     "D": 0.13,
+     "A": 0.06
+    },
+    "likely_score": "2-0",
+    "confidence": "élevé",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": "+0.8",
+      "data_ref": "forme_exterieur",
+      "reason": "La série d'invincibilité d'Osasuna sur ses quatre derniers déplacements incite à maintenir une marge pour le nul."
+     },
+     {
+      "direction": "home",
+      "points": "+0.5",
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "L'avantage Elo net de 374,3 points appuie très fortement la supériorité de l'équipe recevante."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le Real Madrid présente un volume offensif projeté largement dominateur avec 2,52 buts attendus contre 0,65 pour son adversaire.",
+     "L'écart de niveau au classement Elo et l'historique des confrontations directes (4 victoires à domicile sur 6) avantagent très nettement les locaux.",
+     "Les deux équipes disposent d'un temps de repos équivalent de plus de sept jours dans des conditions météo idéales."
+    ],
+    "doubts": [
+     "Osasuna affiche une solidité récente avec quatre matchs consécutifs sans défaite à l'extérieur.",
+     "Le Real Madrid a concédé une défaite surprise à domicile contre Alavés lors de ses récents matchs."
+    ]
+   }
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Gemini": {
+    "probs": {
+     "H": 0.81,
+     "D": 0.13,
+     "A": 0.06
+    },
+    "likely_score": "2-0",
+    "confidence": "élevé",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": "+0.8",
+      "data_ref": "forme_exterieur",
+      "reason": "La série d'invincibilité d'Osasuna sur ses quatre derniers déplacements incite à maintenir une marge pour le nul."
+     },
+     {
+      "direction": "home",
+      "points": "+0.5",
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "L'avantage Elo net de 374,3 points appuie très fortement la supériorité de l'équipe recevante."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le Real Madrid présente un volume offensif projeté largement dominateur avec 2,52 buts attendus contre 0,65 pour son adversaire.",
+     "L'écart de niveau au classement Elo et l'historique des confrontations directes (4 victoires à domicile sur 6) avantagent très nettement les locaux.",
+     "Les deux équipes disposent d'un temps de repos équivalent de plus de sept jours dans des conditions météo idéales."
+    ],
+    "doubts": [
+     "Osasuna affiche une solidité récente avec quatre matchs consécutifs sans défaite à l'extérieur.",
+     "Le Real Madrid a concédé une défaite surprise à domicile contre Alavés lors de ses récents matchs."
+    ]
+   }
+  },
+  "synthesis": {
+   "H": 0.81,
+   "D": 0.13,
+   "A": 0.06
+  },
+  "raw_average": {
+   "H": 0.81,
+   "D": 0.13,
+   "A": 0.06
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Claude : Claude indisponible : Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  ]
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.5160144165856755,
+  "A": 0.6549140125780024
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 18,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Real Madrid (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Osasuna est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "qualité des données",
+    "points": 6,
+    "text": "Quelques données manquantes"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 81%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Real Madrid (favori) a peu d'enjeu au classement.",
+  "Osasuna est invaincu sur ses 4 derniers matchs.",
+  "Quelques données manquantes."
+ ],
+ "why": [
+  "Real Madrid est nettement mieux classé à l'Elo (+374 points, terrain compris).",
+  "Forme sur 5 matchs : Real Madrid 10 pts, Osasuna 8 pts.",
+  "Buts attendus par le modèle : 2.5 – 0.7."
+ ],
+ "data_quality": 0.78,
+ "missing_fields": [
+  "absences",
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "lineups_official": false,
+ "palier": "H-1",
+ "published_at": "2026-12-13T19:59:05+00:00",
+ "sha256": "328fe0f0304479252ed2183627190f47c85b5e17d7123baf2227a6750d1ca683"
+}

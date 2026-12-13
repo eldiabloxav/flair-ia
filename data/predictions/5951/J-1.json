@@ -1,0 +1,131 @@
+{
+ "match_id": 5951,
+ "match": {
+  "id": 5951,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Juventus",
+  "away": "Monza",
+  "home_crest": null,
+  "away_crest": null,
+  "utc_date": "2026-12-14T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7433950723162868,
+  "D": 0.15593328117233177,
+  "A": 0.10067164651138141
+ },
+ "final_probs": {
+  "H": 0.7433950723162868,
+  "D": 0.15593328117233177,
+  "A": 0.10067164651138141
+ },
+ "market_probs": {
+  "H": 0.6704141119382546,
+  "D": 0.19847617662790498,
+  "A": 0.13110971143384034
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini indisponible : Expecting ',' delimiter: line 13 column 6 (char 345)"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": false,
+  "reason": "aucune IA n'a répondu correctement — on garde le modèle statistique seul",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": [
+   "Gemini : Gemini indisponible : Expecting ',' delimiter: line 13 column 6 (char 345)",
+   "Claude : Claude indisponible : Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  ]
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.1694338142955156,
+  "A": 0.9420344022929852
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 21,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Juventus (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Monza joue le maintien (motivation forte)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (7 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 74%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Monza joue le maintien (motivation forte).",
+  "Écart notable avec le marché (7 pts).",
+  "Juventus (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Juventus est nettement mieux classé à l'Elo (+328 points, terrain compris).",
+  "Forme sur 5 matchs : Juventus 10 pts, Monza 6 pts.",
+  "Buts attendus par le modèle : 2.2 – 0.9."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-13T20:00:45+00:00",
+ "sha256": "1b9d66bbab85eb1b11e5cc2d36086eb80f35f109ec2906dd66c2801ae9eda8d3"
+}
