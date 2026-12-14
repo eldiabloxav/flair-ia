@@ -238,3 +238,28 @@ details.league > summary .flag { font-size: 17px; margin-right: 8px; }
 .mhead { background: linear-gradient(160deg, var(--card), var(--soft)); border: 1px solid var(--line); border-radius: 18px; padding: 12px 14px; }
 ol.bt { padding-left: 20px; } ol.bt li { margin: 8px 0; }
 .dlg .qr svg { width: 160px; height: 160px; display: block; margin: 6px auto; background: #fff; border-radius: 8px; }
+
+/* v3.2 : rubriques Tickets, mon ticket, sélection du jour */
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; background: var(--soft); border-radius: 12px; padding: 4px; margin: 8px 0 12px; position: sticky; top: 58px; z-index: 5; }
+.seg button { border: 0; background: transparent; padding: 10px 4px; border-radius: 9px; font-weight: 650; cursor: pointer; min-height: 44px; color: var(--muted); font-size: 13px; }
+.seg button.on { background: var(--card); color: var(--ink); box-shadow: var(--shadow); }
+.tk .pick { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; padding: 10px 0; border-bottom: 1px solid var(--line); align-items: center; }
+.tk .pick .pl { text-decoration: none; color: inherit; }
+.tk .pick .p { text-align: right; font-weight: 750; font-size: 18px; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.pick .plus, .pick .x { border: 1px solid var(--line); background: var(--soft); color: var(--ink); border-radius: 10px; min-width: 40px; min-height: 36px; font-size: 18px; cursor: pointer; }
+.pick .plus { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); }
+.aitag { display: inline-block; border-radius: 999px; padding: 1px 7px; margin: 2px 2px 0 0; font-weight: 600; background: var(--soft); }
+.aitag.ok { background: color-mix(in srgb, var(--ok) 22%, transparent); } .aitag.mid { background: color-mix(in srgb, var(--warn) 22%, transparent); }
+.aitag.ko { background: color-mix(in srgb, var(--bad) 22%, transparent); }
+.mklist { max-height: 60vh; overflow: auto; }
+.mkrow { width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 8px; text-align: left; border: 1px solid var(--line); background: var(--card);
+  color: var(--ink); border-radius: 12px; padding: 10px; margin: 6px 0; cursor: pointer; }
+.mkrow .p { font-weight: 750; font-size: 17px; text-align: right; } .mkrow .p.hi { color: var(--ok); }
+#mtQ { width: 100%; min-height: 44px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 0 12px; }
+.hero.sel { border-color: var(--brand); }
+.tabs a { position: relative; }
+.tbadge { position: absolute; top: 6px; right: calc(50% - 22px); background: var(--bad); color: #fff; border-radius: 999px; font-size: 11px; min-width: 18px; height: 18px; display: grid; place-items: center; padding: 0 4px; }
+.toast { position: fixed; left: 50%; bottom: calc(var(--tabs-h) + 16px); transform: translateX(-50%) translateY(20px); opacity: 0; background: var(--ink); color: var(--bg);
+  padding: 10px 16px; border-radius: 999px; font-weight: 600; transition: .2s; z-index: 50; pointer-events: none; max-width: 90vw; }
+.toast.on { opacity: 1; transform: translateX(-50%) translateY(0); }
+.tbadge[hidden] { display: none; }

@@ -39,6 +39,8 @@ SCHEMA_HINT = {
                      "data_ref": "clé EXACTE d'une donnée fournie", "reason": "une phrase"}],
     "key_arguments": ["3 phrases maximum"],
     "doubts": ["ce qui pourrait faire mentir ce pronostic"],
+    "p_plus_1_5_buts": "nombre entre 0 et 1", "p_moins_3_5_buts": "nombre entre 0 et 1",
+    "p_les_deux_marquent": "nombre entre 0 et 1",
     "compte_rendu": "5 phrases maximum : forme, absents, confrontations, xG, cotes et ton verdict (avec sa probabilité)",
 }
 SYSTEM = (
@@ -295,7 +297,21 @@ def validate(ans: dict, data_keys: set[str]) -> dict:
             "confidence": ans.get("confidence") if ans.get("confidence") in ("faible", "moyen", "élevé") else "moyen",
             "adjustments": adj_ok, "rejected_adjustments": adj_rejected, "arguments": args,
             "doubts": [s for s in (ans.get("doubts") or [])[:3] if isinstance(s, str)],
-            "summary": (lambda t: "" if banned.search(t) else t[:900])(str(ans.get("compte_rendu") or ""))}
+            "summary": (lambda t: "" if banned.search(t) else t[:900])(str(ans.get("compte_rendu") or "")),
+            "goals": _goal_probs(ans)}
+
+
+def _goal_probs(ans: dict) -> dict:
+    """Probabilités « buts » données par l'IA (facultatives, ignorées si absentes ou absurdes)."""
+    out = {}
+    for key, name in (("p_plus_1_5_buts", "O1.5"), ("p_moins_3_5_buts", "U3.5"), ("p_les_deux_marquent", "BTTS")):
+        try:
+            v = float(ans.get(key))
+        except (TypeError, ValueError):
+            continue
+        if 0 <= v <= 1:
+            out[name] = v
+    return out
 
 
 def clamp_to_anchor(probs: dict, anchor: dict, max_points: float) -> dict:

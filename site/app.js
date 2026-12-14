@@ -206,6 +206,9 @@ async function viewMatches(params) {
       .map(([k, l]) => `<button type="button" class="chip" data-flt="${esc(k)}" aria-pressed="${flt === k}">${esc(l)}</button>`).join("")}</div>
     <form class="search" role="search"><input type="search" id="q" placeholder="Rechercher une équipe…" value="${esc(q)}" aria-label="Rechercher une équipe"></form>`;
   { const a = ageMin(data.generated_at); if (a > 120) html += `<a class="note warn" href="#/robots">⏱ Données mises à jour il y a ${ageTxt(a)}. Voir l'état des robots.</a>`; }
+  try { const sj = await api("selection.json"); const d0 = (sj.days || []).find((d) => d.picks.length);
+    if (d0 && !q) html += `<a class="hero sel" href="#/tickets" onclick="localStorage.setItem('flair.tkSeg','\"jour\"')"><span class="lab">🎯 Sélection du jour</span>
+      <span class="hl">${d0.picks.length} pari(s) estimés à 80 % et plus pour ${esc(dayLabel(d0.day).toLowerCase())}, validés par les IA quand elles ont donné leur avis.</span><span class="small">Voir la sélection →</span></a>`; } catch { /* pas encore publiée */ }
   if (changed.length) html += `<div class="note">🔔 ${changed.length} pronostic(s) mis à jour depuis ta visite (compo, blessure, avis des IA…). Repère le point vert.</div>`;
   if (!q && star && sel === defaultKey) html += `<a class="hero" href="#/match/${star.id}"><span class="lab">À la une</span>
       <span class="hteams">${crest(star.home_crest)}<b>${esc(star.home)}</b><span class="vs">–</span><b>${esc(star.away)}</b>${crest(star.away_crest)}</span>
@@ -382,6 +385,7 @@ async function viewMatch(id) {
     ${m.status === "terminé" && !d.history?.official ? '<div class="note warn">Aucun pronostic n\'avait été figé avant ce match : chiffres recalculés après coup, non comptés dans la Performance.</div>' : ""}
     <div class="row center-row"><button class="btn ghost" id="shareBtn" type="button">↗ Partager</button>
       <button class="btn ghost" id="favBtn" type="button" aria-pressed="${isFav}">${isFav ? "★ Suivi" : "☆ Suivre"}</button>
+      <button class="btn" id="addTkBtn" type="button">➕ Ajouter à mon ticket</button>
       <button class="btn ghost" id="teamBtn" type="button">♥ Mes équipes</button>
       <a class="btn ghost" href="#/jeu/parier/${m.id}">🎯 Pari virtuel</a></div></div>
     <div class="mtabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${k === cur}" class="${k === cur ? "on" : ""}">${l}</button>`).join("")}</div>
@@ -397,6 +401,7 @@ async function viewMatch(id) {
     main.querySelectorAll("[data-vote]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
   }));
   $("#shareBtn").addEventListener("click", () => share(m, p, d.confidence));
+  $("#addTkBtn")?.addEventListener("click", () => marketDialog(m, d.markets_all || {}, d.ai_markets || {}, id));
   $("#favBtn").addEventListener("click", (e) => {
     const f = store.get("favs", []); const i = f.indexOf(Number(id));
     if (i >= 0) f.splice(i, 1); else f.push(Number(id));
@@ -528,7 +533,121 @@ async function viewInfos() {
 }
 
 /* ---------- Écran : aide à mes tickets ---------- */
+/* ---------- Mon ticket : n'importe quel match, n'importe quel pari ---------- */
+const myTicket = { get: () => store.get("myTicket", []), set: (v) => { store.set("myTicket", v); updateTicketBadge(); } };
+function updateTicketBadge() {
+  const a = document.querySelector('.tabs a[data-tab="tickets"]'); if (!a) return;
+  let b = a.querySelector(".tbadge"); const n = myTicket.get().length;
+  if (!b) { b = document.createElement("span"); b.className = "tbadge"; a.appendChild(b); }
+  b.textContent = n; b.hidden = !n;
+}
+function aiLine(ai) {
+  const e = Object.entries(ai || {});
+  if (!e.length) return '<span class="small muted">IA : avis attendu (veille 18 h / après compos)</span>';
+  return `<span class="small">${e.map(([k, v]) => `<span class="aitag ${v >= 0.75 ? "ok" : v >= 0.6 ? "mid" : "ko"}">${esc(k)} ${Math.round(v * 100)} %</span>`).join(" ")}</span>`;
+}
+function addToTicket(pick) {
+  const t = myTicket.get().filter((x) => x.match_id !== pick.match_id);  // un pari par match (combiné)
+  t.push(pick); myTicket.set(t);
+}
+function marketDialog(m, markets, aiMk, id) {
+  const order = ["1", "N", "2", "1N", "N2", "12", "+0.5", "+1.5", "+2.5", "+3.5", "-1.5", "-2.5", "-3.5", "-4.5", "BTTS_O", "BTTS_N", "DOM_MARQUE", "EXT_MARQUE"];
+  const rows = order.filter((k) => markets[k]).map((k) => {
+    const ai = Object.fromEntries(Object.entries(aiMk || {}).filter(([, v]) => k in v).map(([n, v]) => [n, v[k]]));
+    const p = markets[k].p;
+    return `<button type="button" class="mkrow" data-mk="${k}"><span><b>${esc(markets[k].label)}</b><br>${aiLine(ai)}</span>
+      <span class="p ${p >= 0.8 ? "hi" : ""}">${Math.round(p * 100)} %<br><span class="small muted">cote juste ${nf(1 / p, 2)}</span></span></button>`;
+  }).join("");
+  openDialog(`<div class="dlg"><h2 id="dlgTitle">➕ Ajouter à mon ticket</h2><p class="small muted">${esc(m.home)} - ${esc(m.away)} · touche un pari pour l'ajouter (un seul pari par match).</p>
+    <div class="mklist">${rows || "<p>Pas encore de probabilités pour ce match.</p>"}</div><div class="row"><button class="btn ghost" type="button" data-close>Fermer</button></div></div>`);
+  dlg.querySelectorAll("[data-mk]").forEach((b) => b.addEventListener("click", () => {
+    const k = b.dataset.mk;
+    const ai = Object.fromEntries(Object.entries(aiMk || {}).filter(([, v]) => k in v).map(([n, v]) => [n, v[k]]));
+    addToTicket({ match_id: Number(id), match: `${m.home} - ${m.away}`, competition: m.competition, utc_date: m.utc_date, selection: k,
+      label: markets[k].label, prob: markets[k].p, fair_odds: Math.round(100 / markets[k].p) / 100, ai });
+    dlg.close(); toast(`Ajouté à ton ticket : ${markets[k].label}`);
+  }));
+}
+function toast(msg) {
+  let t = $("#toast"); if (!t) { t = document.createElement("div"); t.id = "toast"; t.className = "toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
+  t.textContent = msg; t.classList.add("on"); clearTimeout(toast.tm); toast.tm = setTimeout(() => t.classList.remove("on"), 2500);
+}
+function pickRow(p, removable) {
+  return `<div class="pick"><a href="#/match/${p.match_id}" class="pl"><b>${esc(p.label)}</b><br><span class="small muted">${esc(p.match)} · ${esc(p.competition || "")} · ${fmtDate(p.utc_date)}</span><br>${aiLine(p.ai)}</a>
+    <span class="p">${Math.round(p.prob * 100)} %<br><span class="small muted">cote juste ${p.fair_odds}</span>
+    ${removable ? `<button class="x" type="button" data-rm="${p.match_id}" aria-label="Retirer ${esc(p.match)}">✕</button>` : `<button class="plus" type="button" data-add='${esc(JSON.stringify(p))}' aria-label="Ajouter à mon ticket">＋</button>`}</span></div>`;
+}
+function bindPickButtons(root, redraw) {
+  root.querySelectorAll("[data-add]").forEach((b) => b.addEventListener("click", () => { addToTicket(JSON.parse(b.dataset.add)); toast("Ajouté à ton ticket"); redraw && redraw(); }));
+  root.querySelectorAll("[data-rm]").forEach((b) => b.addEventListener("click", () => { myTicket.set(myTicket.get().filter((x) => x.match_id !== Number(b.dataset.rm))); redraw && redraw(); }));
+}
+function comboBox(picks, stake) {
+  let p = 1, o = 1; for (const x of picks) { p *= x.prob; o *= x.fair_odds; }
+  return `<div class="combo">${picks.length} pari(s) · chances estimées <b>${Math.round(p * 100)} %</b> (environ ${Math.max(1, Math.round(p * 10))} fois sur 10) · cote juste totale <b>${nf(o, 2)}</b>
+    ${stake ? `<br>Mise ${nf(stake, 2)} € → gain possible <b>${nf(stake * o, 2)} €</b> si tout passe, perte de ${nf(stake, 2)} € sinon.` : ""}</div>`;
+}
 async function viewTickets() {
+  const seg = store.get("tkSeg", "jour");
+  const segs = [["jour", "🎯 Sélection du jour"], ["mon", `🧾 Mon ticket${myTicket.get().length ? ` (${myTicket.get().length})` : ""}`], ["niveaux", "📊 Par niveau"]];
+  const head = `<h1>Tickets</h1><div class="seg" role="tablist">${segs.map(([k, l]) => `<button role="tab" type="button" data-seg="${k}" aria-selected="${k === seg}" class="${k === seg ? "on" : ""}">${l}</button>`).join("")}</div><div id="segBody"></div>`;
+  main.innerHTML = head;
+  main.querySelectorAll("[data-seg]").forEach((b) => b.addEventListener("click", () => { store.set("tkSeg", b.dataset.seg); viewTickets(); }));
+  const body = $("#segBody");
+  if (seg === "jour") return viewSelection(body);
+  if (seg === "mon") return viewMyTicket(body);
+  return viewLevels(body);
+}
+async function viewSelection(body) {
+  const s = await api("selection.json", { fresh: true }).catch(() => null);
+  if (!s) { body.innerHTML = '<div class="empty">La sélection apparaîtra au prochain passage du robot.</div>'; return; }
+  const tr = s.track_record || {};
+  const draw = () => {
+    body.innerHTML = s.days.map((d) => `<div class="card tk"><h2>${esc(dayLabel(d.day))} · ${d.picks.length} pari(s) à 80 % et plus</h2>
+      <p class="small muted">${esc(d.note)}</p>${d.picks.map((p) => pickRow(p, false)).join("")}
+      ${d.picks.length ? comboBox(d.picks, null) + `<div class="row"><button class="btn" type="button" data-allin="${d.day}">Tout ajouter à mon ticket</button>
+        <button class="btn ghost" type="button" data-bt2="${d.day}">🏪 Bar-tabac</button></div>` : ""}</div>`).join("") +
+      `<div class="card"><h2>Est-ce que ça marche vraiment ?</h2>${tr.n ? `<p>Sur <b>${tr.n}</b> paris de la sélection déjà joués : <b>${tr.rate} %</b> de réussite réelle (annoncé : ${tr.announced} %).</p>
+        <p class="small">${tr.days.slice(0, 10).map((x) => `${x.all_ok ? "✅" : "❌"} ${esc(dayLabel(x.day))} ${x.ok}/${x.n}`).join(" · ")}</p>` :
+        "<p>Le compteur démarre : chaque sélection est figée le jour même, puis comparée aux vrais résultats.</p>"}
+      <p class="small muted">80 % estimé veut dire qu'environ 1 pari sur 5 perd, même bien choisi.</p></div>${RESPONSABLE}`;
+    bindPickButtons(body, null);
+    body.querySelectorAll("[data-allin]").forEach((b) => b.addEventListener("click", () => {
+      s.days.find((d) => d.day === b.dataset.allin).picks.forEach(addToTicket); toast("Sélection ajoutée à ton ticket");
+    }));
+    body.querySelectorAll("[data-bt2]").forEach((b) => b.addEventListener("click", () => barTabac(s.days.find((d) => d.day === b.dataset.bt2).picks, null)));
+  };
+  draw();
+}
+async function viewMyTicket(body) {
+  const data = await api("matches.json", { fresh: true });
+  const byId = Object.fromEntries((data.matches || []).map((m) => [m.id, m]));
+  // mise à jour des probabilités et des avis IA, et retrait des matchs commencés
+  let t = myTicket.get().map((p) => { const c = byId[p.match_id]; const mk = c?.markets?.[p.selection];
+    return mk ? { ...p, prob: mk.p, fair_odds: Math.round(100 / mk.p) / 100, ai: Object.fromEntries(Object.entries(c.ai_markets || {}).filter(([, v]) => p.selection in v).map(([n, v]) => [n, v[p.selection]])) } : p; });
+  const started = t.filter((p) => new Date(p.utc_date) <= new Date());
+  t = t.filter((p) => new Date(p.utc_date) > new Date()); myTicket.set(t);
+  const draw = () => {
+    const cur = myTicket.get(), stake = store.get("tkStake", 10);
+    body.innerHTML = `<div class="card tk"><h2>🧾 Mon ticket</h2>
+      ${started.length ? `<p class="small muted">${started.length} match(s) commencé(s) retiré(s) automatiquement.</p>` : ""}
+      ${cur.length ? cur.map((p) => pickRow(p, true)).join("") : '<p>Ton ticket est vide. Ajoute des paris depuis la <b>Sélection du jour</b>, ou ouvre n\'importe quel match et touche <b>« ➕ Ajouter à mon ticket »</b>.</p>'}
+      ${cur.length ? `<div class="row"><label>Mise (€) <input id="mtStake" type="number" min="1" step="1" value="${stake}" inputmode="decimal" style="width:90px"></label></div>
+        <div id="mtCombo">${comboBox(cur, stake)}</div>
+        <div class="row"><button class="btn" type="button" id="mtBar">🏪 Jouer au bar-tabac</button><button class="btn ghost" type="button" id="mtClear">Vider</button></div>` : ""}</div>
+      <div class="card"><h2>Ajouter un match</h2><input type="search" id="mtQ" placeholder="Équipe…" aria-label="Chercher un match à ajouter"><div id="mtRes"></div></div>${RESPONSABLE}`;
+    bindPickButtons(body, draw);
+    $("#mtStake")?.addEventListener("input", (e) => { store.set("tkStake", Number(e.target.value) || 0); $("#mtCombo").innerHTML = comboBox(myTicket.get(), Number(e.target.value) || 0); });
+    $("#mtBar")?.addEventListener("click", () => barTabac(myTicket.get(), store.get("tkStake", 10)));
+    $("#mtClear")?.addEventListener("click", () => { myTicket.set([]); draw(); });
+    const up = (data.matches || []).filter((m) => m.status !== "terminé" && new Date(m.utc_date) > new Date() && m.markets && Object.keys(m.markets).length);
+    const list = (q) => { const r = up.filter((m) => !q || (m.home + " " + m.away).toLowerCase().includes(q.toLowerCase())).slice(0, 12);
+      $("#mtRes").innerHTML = r.map((m) => `<button type="button" class="mkrow" data-pickm="${m.id}"><span><b>${esc(m.home)} - ${esc(m.away)}</b><br><span class="small muted">${esc(m.competition)} · ${fmtDate(m.utc_date)}</span></span><span class="p">＋</span></button>`).join("") || '<p class="small muted">Aucun match à venir trouvé.</p>';
+      $("#mtRes").querySelectorAll("[data-pickm]").forEach((b) => b.addEventListener("click", () => { const m = byId[b.dataset.pickm]; marketDialog(m, m.markets, m.ai_markets, m.id); dlg.addEventListener("close", draw, { once: true }); })); };
+    $("#mtQ").addEventListener("input", (e) => list(e.target.value)); list("");
+  };
+  draw();
+}
+async function viewLevels(body) {
   const t = await api("tickets.json", { fresh: true });
   const lvl = (k, cls) => {
     const L = t.levels[k];
@@ -549,7 +668,7 @@ async function viewTickets() {
     <div class="row"><label>Montant (€) <input id="tkStake" type="number" min="1" step="1" value="${store.get("tkStake", 10)}" inputmode="decimal" style="width:90px"></label>
     <label>Cote visée <input id="tkTarget" type="number" min="1.1" step="0.1" value="${store.get("tkTarget", 2)}" inputmode="decimal" style="width:90px"></label></div>
     <div id="tkOut"></div></div>`;
-  main.innerHTML = `<h1>Aide à mes tickets</h1><p class="muted">Matchs des ${t.horizon_hours} prochaines heures, classés par niveau de risque. Mis à jour ${fmtDate(t.generated_at)}.</p>
+  body.innerHTML = `<p class="muted">Matchs des ${t.horizon_hours} prochaines heures, classés par niveau de risque. Mis à jour ${fmtDate(t.generated_at)}.</p>
     ${builder}
     ${lvl("sur", "sur")}${lvl("moyen", "moyen")}${lvl("risque", "risque")}
     <p class="small">La « cote juste » est la cote qui correspondrait exactement à notre probabilité : si un opérateur propose moins, le pari est défavorable sur la durée.</p>
@@ -582,7 +701,7 @@ async function viewTickets() {
       <div class="row"><button class="btn" type="button" id="btBest">🏪 Jouer ce ticket au bar-tabac</button></div>`;
     $("#btBest").addEventListener("click", () => barTabac(sel, stake));
   };
-  main.querySelectorAll("[data-bt]").forEach((b) => b.addEventListener("click", () => barTabac(t.levels[b.dataset.bt].picks.slice(0, 3), null)));
+  body.querySelectorAll("[data-bt]").forEach((b) => b.addEventListener("click", () => barTabac(t.levels[b.dataset.bt].picks.slice(0, 3), null)));
   $("#tkStake").addEventListener("input", draw); $("#tkTarget").addEventListener("input", draw); draw();
 }
 
@@ -728,6 +847,7 @@ async function route() {
   main.focus({ preventScroll: true });
 }
 updateBotDot(); setInterval(updateBotDot, 10 * 60 * 1000);
+updateTicketBadge();
 window.Flair = { api, esc, pct, store, bar, confBadge, riskBadge, teamsLine, fmtDate, fmtDay, fmtTime, openDialog, shareDialog, qrSvg, lossPhrase, NA, route, main, dlg, LAB };
 /* ---------- Verrou de la période de test (accès privé) ---------- */
 async function sha256(text) {

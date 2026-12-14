@@ -81,6 +81,8 @@ def predict_pure(match: dict, ref_date: str | None = None) -> dict:
     probs = {s: mix(lambda m, s=s: m["1X2"][s]) for s in SEL}
     out["probs"] = probs
     out["over25"] = mix(lambda m: m["OU"]["2.5"]["O"])
+    out["goals"] = {f"O{ln}": mix(lambda m, ln=ln: m["OU"][ln]["O"]) for ln in ("0.5", "1.5", "2.5", "3.5", "4.5")}
+    out["goals"].update({"H_scores": mix(lambda m: 1 - m["clean_sheet"]["A"]), "A_scores": mix(lambda m: 1 - m["clean_sheet"]["H"])})
     out["btts"] = mix(lambda m: m["BTTS"]["Y"])
     base = dc or elo
     out["expected_goals"] = {"H": base["lambda_home"] if dc else elo["lambda_home"],

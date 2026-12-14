@@ -157,3 +157,137 @@ def tickets(cards: list[dict], now: datetime | None = None, hours: int = 48) -> 
         "warning": "Information uniquement, aucun résultat garanti. Ne mise jamais plus que ce que tu peux perdre. 18+. "
                    "Joueurs Info Service : 09 74 75 13 13.",
     }
+
+
+# ---------------------------------------------------------------- Tous les marchés + « Sélection du jour » (≥ 80 %)
+SEL_MIN = 0.80          # probabilité estimée minimale d'un pari de la sélection
+SEL_MAX = 0.94          # au-delà, la cote est trop faible pour être utile (ex. « plus de 0,5 but » à 97 %)
+SEL_COUNT = 6
+AI_MIN = 0.72           # si les IA donnent moins que ça au même pari, on l'écarte (désaccord)
+
+
+def markets(final: dict | None, pred: dict, home: str, away: str) -> dict:
+    """Toutes les formes de paris chiffrées : 1N2, double chance, buts, les deux marquent, chaque équipe marque."""
+    out = {}
+    if final:
+        out.update({"1": (final["H"], f"Victoire {home}"), "N": (final["D"], "Match nul"), "2": (final["A"], f"Victoire {away}"),
+                    "1N": (final["H"] + final["D"], f"{home} ou nul"), "N2": (final["D"] + final["A"], f"Nul ou {away}"),
+                    "12": (final["H"] + final["A"], "Pas de match nul")})
+    g = pred.get("goals") or {}
+    for ln in ("0.5", "1.5", "2.5", "3.5"):
+        if f"O{ln}" in g:
+            out[f"+{ln}"] = (g[f"O{ln}"], f"Plus de {ln.replace('.', ',')} buts")
+    for ln in ("1.5", "2.5", "3.5", "4.5"):
+        if f"O{ln}" in g:
+            out[f"-{ln}"] = (1 - g[f"O{ln}"], f"Moins de {ln.replace('.', ',')} buts")
+    if pred.get("btts") is not None:
+        out["BTTS_O"] = (pred["btts"], "Les deux équipes marquent")
+        out["BTTS_N"] = (1 - pred["btts"], "Au moins une équipe ne marque pas")
+    if "H_scores" in g:
+        out["DOM_MARQUE"] = (g["H_scores"], f"{home} marque")
+        out["EXT_MARQUE"] = (g["A_scores"], f"{away} marque")
+    return {k: {"p": round(p, 4), "label": lab} for k, (p, lab) in out.items()}
+
+
+def ai_markets(per_ai: dict) -> dict:
+    """Avis chiffré de chaque IA sur les mêmes marchés (quand elle l'a donné)."""
+    res = {}
+    for name, a in (per_ai or {}).items():
+        p, g = a.get("probs") or {}, a.get("goals") or {}
+        m = {}
+        if p:
+            m.update({"1": p["H"], "N": p["D"], "2": p["A"], "1N": p["H"] + p["D"], "N2": p["D"] + p["A"], "12": p["H"] + p["A"]})
+        if "O1.5" in g:
+            m["+1.5"] = g["O1.5"]
+            m["-1.5"] = 1 - g["O1.5"]
+        if "U3.5" in g:
+            m["-3.5"] = g["U3.5"]
+            m["+3.5"] = 1 - g["U3.5"]
+        if "BTTS" in g:
+            m["BTTS_O"] = g["BTTS"]
+            m["BTTS_N"] = 1 - g["BTTS"]
+        res[name] = {k: round(v, 3) for k, v in m.items()}
+    return res
+
+
+def outcome(key: str, fh: int, fa: int) -> bool | None:
+    """Le pari est-il gagnant au score final ?"""
+    t = fh + fa
+    table = {"1": fh > fa, "N": fh == fa, "2": fa > fh, "1N": fh >= fa, "N2": fa >= fh, "12": fh != fa,
+             "BTTS_O": fh > 0 and fa > 0, "BTTS_N": fh == 0 or fa == 0, "DOM_MARQUE": fh > 0, "EXT_MARQUE": fa > 0}
+    if key in table:
+        return table[key]
+    if key[:1] in "+-":
+        ln = float(key[1:])
+        return t > ln if key[0] == "+" else t < ln
+    return None
+
+
+def _paris_day(iso: str) -> str:
+    from zoneinfo import ZoneInfo
+    return datetime.fromisoformat(iso).astimezone(ZoneInfo("Europe/Paris")).date().isoformat()
+
+
+def selection(cards: list[dict], day: str, now: datetime | None = None) -> dict:
+    """5 à 6 paris à au moins 80 % estimés pour la journée `day` (heure de Paris), avec l'avis de chaque IA."""
+    now = now or datetime.now(timezone.utc)
+    cands = []
+    for c in cards:
+        if c.get("status") == "terminé" or _paris_day(c["utc_date"]) != day or datetime.fromisoformat(c["utc_date"]) <= now:
+            continue
+        if (c.get("risk") or {}).get("score", 0) >= 50 or (c.get("data_quality") or 0) < 0.5:
+            continue
+        best = None
+        for key, mk in (c.get("markets") or {}).items():
+            p = mk["p"]
+            if not SEL_MIN <= p <= SEL_MAX:
+                continue
+            ai = {n: v[key] for n, v in (c.get("ai_markets") or {}).items() if key in v}
+            if ai and min(ai.values()) < AI_MIN:
+                continue          # une IA n'y croit pas : on écarte
+            score = min([p] + list(ai.values()))
+            # on préfère le pari le moins « évident » (meilleure cote) parmi ceux qui passent le seuil
+            if best is None or p < best["prob"]:
+                best = {"match_id": c["id"], "match": f"{c['home']} - {c['away']}", "competition": c["competition"],
+                        "utc_date": c["utc_date"], "selection": key, "label": mk["label"], "prob": p, "fair_odds": round(1 / p, 2),
+                        "ai": ai, "ai_count": len(ai), "score": score, "confidence": c.get("confidence"),
+                        "risk": (c.get("risk") or {}).get("score")}
+        if best:
+            cands.append(best)
+    cands.sort(key=lambda x: (x["ai_count"] == 0, -x["score"]))   # d'abord les paris validés par les IA
+    picks = cands[:SEL_COUNT]
+    p_all = 1.0
+    for x in picks:
+        p_all *= x["prob"]
+    return {"day": day, "picks": picks, "threshold": SEL_MIN, "available": len(cands),
+            "combo": {"prob": round(p_all, 3), "fair_odds": round(1 / p_all, 2) if picks else None} if picks else None,
+            "note": (f"Chaque pari est estimé à au moins {round(SEL_MIN * 100)} % de chances. Joués ensemble, ils passent "
+                     f"environ {round(p_all * 100)} fois sur 100." if picks else
+                     "Aucun pari n'atteint 80 % estimés avec l'accord des IA pour cette journée : mieux vaut s'abstenir.")}
+
+
+def evaluate_selections(root, matches_by_id: dict) -> dict:
+    """Taux de réussite RÉEL des sélections figées (comparé aux 80 % annoncés)."""
+    import json as _json
+    days, n, ok, annonce = [], 0, 0, 0.0
+    for f in sorted((root / "selections").glob("*.json")) if (root / "selections").exists() else []:
+        try:
+            sel = _json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        rows = []
+        for p in sel.get("picks", []):
+            m = matches_by_id.get(p["match_id"])
+            if not m or m.get("fthg") is None or m.get("status") != "FINISHED":
+                continue
+            r = outcome(p["selection"], m["fthg"], m["ftag"])
+            if r is None:
+                continue
+            rows.append(r)
+            n += 1
+            ok += int(r)
+            annonce += p["prob"]
+        if rows:
+            days.append({"day": sel["day"], "n": len(rows), "ok": sum(rows), "all_ok": all(rows)})
+    return {"n": n, "ok": ok, "rate": round(100 * ok / n, 1) if n else None,
+            "announced": round(100 * annonce / n, 1) if n else None, "days": days[-30:][::-1]}

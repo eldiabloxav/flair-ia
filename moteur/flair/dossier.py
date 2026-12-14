@@ -195,5 +195,7 @@ def build(match_id: int, *, with_ai: bool = False) -> dict | None:
         "confidence": conf,
         "why": why,
         "compte_rendu": compte_rendu,
+        "markets_all": report.markets(final, pred, m["home"], m["away"]),
+        "ai_markets": report.ai_markets(ai_res.get("per_ai")),
         "notes": "Information, aucun résultat garanti. 18+. Joueurs Info Service : 09 74 75 13 13.",
     }

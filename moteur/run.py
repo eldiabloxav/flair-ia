@@ -80,6 +80,7 @@ def card(d: dict, items: list[dict], kickoff: str) -> dict:
         "best_odds": {k: v for k, v in (((d.get("compte_rendu") or {}).get("cotes") or {}).get("meilleures") or {}).items() if k in ("H", "D", "A")},
         "report_paliers": [x["palier"] for x in items if x["palier"] in journal.SPECIAL],
         "ai_names": sorted((d.get("ai_probs") or {}).keys()),
+        "markets": d.get("markets_all") or {}, "ai_markets": d.get("ai_markets") or {},
     }
 
 
@@ -135,6 +136,7 @@ def main(argv=None) -> int:
                 # Entre deux paliers : on garde l'analyse complète (IA + intuition) de la dernière version figée
                 d["ai"] = dict(last["ai"], from_palier=last["palier"])
                 d["ai_probs"] = last.get("ai_probs") or {}
+                d["ai_markets"] = last.get("ai_markets") or d.get("ai_markets")
                 d["final_probs"] = last.get("final_probs") or d["final_probs"]
                 d["confidence"] = last.get("confidence") or d["confidence"]
                 if (last.get("intuition_full") or {}).get("available"):
@@ -155,6 +157,21 @@ def main(argv=None) -> int:
     _write(data / "matches.json", {"generated_at": db.utcnow(), "competitions": list(settings.competitions),
                                    "matches": cards})
     _write(data / "tickets.json", compte_rendu.tickets(cards))
+    # Sélection du jour (≥ 80 % estimés) : aujourd'hui et demain, puis figée une fois pour mesurer sa réussite réelle
+    from zoneinfo import ZoneInfo
+    paris_now = datetime.now(ZoneInfo("Europe/Paris"))
+    days = [paris_now.date().isoformat(), (paris_now + timedelta(days=1)).date().isoformat()]
+    sels = [compte_rendu.selection(cards, dday, now) for dday in days]
+    for sel in sels:
+        fpath = data / "selections" / f"{sel['day']}.json"
+        first_ko = min((c["utc_date"] for c in cards if compte_rendu._paris_day(c["utc_date"]) == sel["day"]), default=None)
+        veille_18h = sel["day"] != days[0] and paris_now.hour >= 18
+        soon = first_ko and (datetime.fromisoformat(first_ko) - now).total_seconds() < 3 * 3600
+        if sel["picks"] and not fpath.exists() and (veille_18h or soon or sel["day"] == days[0]):
+            _write(fpath, dict(sel, frozen_at=db.utcnow()))
+    by_id = {r["id"]: r for r in db.query("SELECT id, status, fthg, ftag FROM matches WHERE status='FINISHED'")}
+    _write(data / "selection.json", {"generated_at": db.utcnow(), "days": sels,
+                                     "track_record": compte_rendu.evaluate_selections(data, by_id)})
     _write(data / "performance.json", performance.compute(data))
     bt_path = data / "backtest.json"
     stale = True

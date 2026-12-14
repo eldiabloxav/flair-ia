@@ -237,6 +237,7 @@ def test_verifier_sortie(tmp_path):
     (d / "status.json").write_text("{}")
     (d / "performance.json").write_text("{}")
     (d / "tickets.json").write_text("{}")
+    (d / "selection.json").write_text("{}")
     ok = subprocess.run([sys.executable, str(ROOT / "outils" / "verifier_sortie.py"), str(tmp_path)])
     assert ok.returncode == 0
     (d / "matches.json").write_text("{cassé")
@@ -325,3 +326,21 @@ def test_titres_presse_nettoyes_et_mot_entier(monkeypatch):
     assert "Pari tra Napoli e Milan, la Juve può accorciare" in titres
     hs = intuition.headlines_for(["Inter"])
     assert [h["link"] for h in hs] == ["https://ex.it/2"]   # « International » ne compte pas pour « Inter »
+
+
+def test_selection_du_jour_80():
+    from moteur.flair import report
+    pred = {"goals": {"O0.5": .95, "O1.5": .82, "O2.5": .55, "O3.5": .30, "O4.5": .12, "H_scores": .85, "A_scores": .70}, "btts": .6}
+    mk = report.markets({"H": .55, "D": .27, "A": .18}, pred, "Lens", "Lille")
+    assert round(mk["1N"]["p"], 2) == .82 and mk["-4.5"]["p"] == .88 and mk["+0.5"]["p"] == .95
+    now = datetime(2027, 1, 10, 9, tzinfo=timezone.utc)
+    card = {"id": 7, "home": "Lens", "away": "Lille", "competition": "L1", "utc_date": "2027-01-10T19:00:00+00:00",
+            "status": "programmé", "risk": {"score": 20}, "data_quality": .8, "markets": mk,
+            "ai_markets": {"Claude": {"1N": .80}, "Mistral": {"1N": .84}}}
+    sel = report.selection([card], "2027-01-10", now)
+    p = sel["picks"][0]
+    assert p["selection"] == "1N" and p["prob"] >= .80 and set(p["ai"]) == {"Claude", "Mistral"}   # le moins évident ≥ 80 %
+    card["ai_markets"]["Claude"]["1N"] = .60       # une IA n'y croit pas : on prend un autre pari
+    assert report.selection([card], "2027-01-10", now)["picks"][0]["selection"] != "1N"
+    assert report.outcome("1N", 1, 1) and not report.outcome("+1.5", 1, 0) and report.outcome("-3.5", 2, 1)
+    assert report.outcome("BTTS_N", 2, 0) and not report.outcome("EXT_MARQUE", 3, 0)

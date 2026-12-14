@@ -165,5 +165,6 @@ def snapshot(dossier: dict) -> dict:
         "data_quality": dossier["data_quality"], "missing_fields": dossier["missing_fields"],
         "unverified": dossier["unverified"],
         "compte_rendu": dossier.get("compte_rendu"),
+        "markets_all": dossier.get("markets_all"), "ai_markets": dossier.get("ai_markets"),
         "lineups_official": isinstance(lineups, list) and any(lu.get("kind") == "officielle" for lu in lineups),
     }
