@@ -231,3 +231,18 @@ def test_verifier_sortie(tmp_path):
     (d / "matches.json").write_text("{cassé")
     ko = subprocess.run([sys.executable, str(ROOT / "outils" / "verifier_sortie.py"), str(tmp_path)])
     assert ko.returncode == 1
+
+
+def test_paliers_veille_et_compos():
+    ko = "2027-01-10T20:00:00+00:00"   # 21 h à Paris
+    t = lambda iso: datetime.fromisoformat(iso)  # noqa: E731
+    assert journal.due_palier(ko, set(), now=t("2027-01-09T16:30:00+00:00")) == "J-2"          # 17 h 30 Paris la veille (27 h 30 avant)
+    assert journal.due_palier(ko, {"J-1"}, now=t("2027-01-09T17:07:00+00:00")) == "VEILLE"     # 18 h 07 Paris
+    assert journal.due_palier(ko, {"J-1", "VEILLE"}, now=t("2027-01-10T16:00:00+00:00")) == "H-3"
+    assert journal.due_palier(ko, {"J-1", "VEILLE", "H-3"}, now=t("2027-01-10T18:40:00+00:00")) is None
+    assert journal.due_palier(ko, {"J-1", "VEILLE", "H-3"}, True, now=t("2027-01-10T18:40:00+00:00")) == "COMPOS"
+    assert journal.due_palier(ko, {"J-1", "VEILLE", "H-3"}, now=t("2027-01-10T19:10:00+00:00")) == "COMPOS"
+    assert journal.due_palier(ko, {"VEILLE", "COMPOS"}, now=t("2027-01-10T19:30:00+00:00")) is None
+    assert journal.due_palier(ko, set(), now=t("2027-01-10T20:01:00+00:00")) is None
+    # Robot en retard : la VEILLE est rattrapée le jour J tant qu'il reste plus de 1 h 30
+    assert journal.due_palier(ko, {"J-1"}, now=t("2027-01-10T10:00:00+00:00")) == "VEILLE"

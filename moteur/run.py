@@ -26,7 +26,7 @@ from . import db
 from .config import settings
 from .flair import ai, backtest, dossier, groups_backend, intuition, journal, performance, share
 
-AI_PALIERS = tuple(p.strip() for p in os.environ.get("AI_PALIERS", "J-3,J-2,J-1,H-3,H-1").split(",") if p.strip())
+AI_PALIERS = tuple(p.strip() for p in os.environ.get("AI_PALIERS", "VEILLE,COMPOS").split(",") if p.strip())
 
 
 def _write(path: Path, data) -> None:
@@ -112,9 +112,11 @@ def main(argv=None) -> int:
         mid, kickoff = row["id"], row["utc_date"]
         upcoming = datetime.fromisoformat(kickoff) > now
         try:
-            pal = journal.palier_for(kickoff, now) if upcoming else None
             existing = journal.load_all(data, mid)
-            new_palier = pal and not any(x["palier"] == pal for x in existing)
+            have = {x["palier"] for x in existing}
+            lu = db.query_one("SELECT COUNT(*) AS n FROM lineups WHERE match_id=? AND kind='officielle'", (mid,))
+            pal = journal.due_palier(kickoff, have, bool(lu and lu["n"]), now) if upcoming else None
+            new_palier = bool(pal)
             with_ai = bool(new_palier and pal in AI_PALIERS and ai.providers())
             d = dossier.build(mid, with_ai=with_ai)
             if d is None:

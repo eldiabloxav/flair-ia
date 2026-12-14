@@ -244,7 +244,7 @@ async function viewMatch(id) {
   const ai = d.ai || {};
   let ias;
   if (!ai.enabled) ias = `<p class="grey">IA non branchées pour l'instant. Le pronostic affiché vient du modèle statistique seul. <span class="small">(Il suffit d'ajouter une clé API pour activer Claude et une autre IA : voir le guide.)</span></p>`;
-  else if (!ai.ok) ias = `<p>${esc(ai.reason || "Pas encore consultées pour ce palier.")} Les IA sont consultées à chaque palier, de J-3 à H-1.</p>`;
+  else if (!ai.ok) ias = `<p>${esc(ai.reason || "Pas encore consultées pour ce palier.")} Les IA font leur compte rendu la veille à 18 h, puis un ajustement le jour J après l'annonce des compositions.</p>`;
   else ias = `<table><thead><tr><th>IA</th><th class="num">1</th><th class="num">N</th><th class="num">2</th></tr></thead><tbody>
       ${Object.entries(ai.per_ai).map(([k, v]) => row3(k, v.probs)).join("")}${row3("Synthèse (bornée)", ai.synthesis)}${row3("Modèle (ancre)", d.model_probs)}</tbody></table>
       ${(ai.disagreements || []).map((x) => `<div class="note warn">${esc(x)}</div>`).join("")}
@@ -284,7 +284,7 @@ async function viewMatch(id) {
   if (d.market_consensus) voices.push(["💶 Marché", d.market_consensus, "cotes sans marge (information)"]);
   const duel = `<div class="duel">${voices.map(([who, pr, note]) => `<div class="voice"><span class="who">${who}</span>${pr ? `<span class="vals">${["H", "D", "A"].map((k) => `<b class="v-${k}">${Math.round(pr[k] * 100)}</b>`).join("")}</span>${miniBar(pr)}` : ""}${note ? `<span class="small muted">${esc(note)}</span>` : ""}</div>`).join("")}
     <div class="voice final"><span class="who">⭐ Flair IA</span><span class="vals">${p ? ["H", "D", "A"].map((k) => `<b class="v-${k}">${Math.round(p[k] * 100)}</b>`).join("") : "—"}</span>${miniBar(p)}<span class="small muted">synthèse affichée</span></div></div>
-    ${!ai.ok ? `<p class="small muted">${ai.enabled ? "Les IA donneront leur avis au prochain palier (J-3 à H-1)." : "IA non branchées : le pronostic vient des statistiques seules."}</p>` : ai.from_palier ? `<p class="small muted">Avis des IA rendus au palier ${esc(ai.from_palier)}.</p>` : ""}`;
+    ${!ai.ok ? `<p class="small muted">${ai.enabled ? "Les IA donneront leur avis la veille du match à 18 h, puis après les compositions." : "IA non branchées : le pronostic vient des statistiques seules."}</p>` : ai.from_palier ? `<p class="small muted">Avis des IA rendus au palier ${esc(ai.from_palier)}.</p>` : ""}`;
   const humains = !it?.available ? `<p class="grey">Pas encore d'avis humains collectés pour ce match.</p>` :
     `${it.live_search ? '<p class="small">🔎 Actualité lue en direct sur le web par Gemini.</p>' : ""}
      ${(it.key_facts || []).length ? `<h3>Ce que disent les infos</h3><ul class="why">${it.key_facts.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}

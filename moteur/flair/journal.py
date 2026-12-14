@@ -19,11 +19,15 @@ from __future__ import annotations
 
 import hashlib
 import json
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 PALIERS = [("J-3", 48, 84), ("J-2", 24, 48), ("J-1", 6, 24), ("H-3", 2, 6), ("H-1", 0, 2)]
-ORDER = [p[0] for p in PALIERS]
+# Paliers « comptes rendus IA » : la VEILLE à 18 h (heure de Paris) et le jour J après les COMPOS
+SPECIAL = ("VEILLE", "COMPOS")
+ORDER = ["J-3", "J-2", "J-1", "VEILLE", "H-3", "COMPOS", "H-1"]
+VEILLE_HOUR = 18          # heure locale (Europe/Paris) du compte rendu de la veille
+COMPOS_MAX_HOURS = 0.9    # ajustement « compos » au plus tôt 54 min avant le match (compos annoncées ~1 h avant)
 
 
 class ImmutableError(Exception):
@@ -36,6 +40,33 @@ def palier_for(kickoff_iso: str, now: datetime | None = None) -> str | None:
     for name, lo, hi in PALIERS:
         if lo < hours <= hi:
             return name
+    return None
+
+
+def due_palier(kickoff_iso: str, existing: set[str], lineups_official: bool = False,
+               now: datetime | None = None, tz: str = "Europe/Paris") -> str | None:
+    """Le palier à figer MAINTENANT (ou None).
+
+    - COMPOS : le jour J, dès que les compositions officielles sont connues (≤ 1 h 30 avant),
+      sinon au plus tard 54 min avant le coup d'envoi ;
+    - VEILLE : à partir de 18 h (heure de Paris) la veille du match, tant qu'il reste plus de 1 h 30 ;
+    - sinon les paliers statistiques classiques J-3, J-2, J-1, H-3 (sans IA).
+    """
+    from zoneinfo import ZoneInfo
+    now = now or datetime.now(timezone.utc)
+    ko = datetime.fromisoformat(kickoff_iso)
+    hours = (ko - now).total_seconds() / 3600
+    if hours <= 0:
+        return None
+    if "COMPOS" not in existing and (hours <= COMPOS_MAX_HOURS or (lineups_official and hours <= 1.5)):
+        return "COMPOS"
+    local_ko = ko.astimezone(ZoneInfo(tz))
+    veille = (local_ko - timedelta(days=1)).replace(hour=VEILLE_HOUR, minute=0, second=0, microsecond=0)
+    if "VEILLE" not in existing and now >= veille and hours > 1.5:
+        return "VEILLE"
+    pal = palier_for(kickoff_iso, now)
+    if pal and pal != "H-1" and pal not in existing:
+        return pal
     return None
 
 
@@ -75,7 +106,7 @@ def load_all(out_dir: Path, match_id: int) -> list[dict]:
             items.append(json.loads(f.read_text(encoding="utf-8")))
         except Exception:
             continue
-    return sorted(items, key=lambda x: ORDER.index(x["palier"]) if x.get("palier") in ORDER else 99)
+    return sorted(items, key=lambda x: (x.get("published_at") or "", ORDER.index(x["palier"]) if x.get("palier") in ORDER else 99))
 
 
 def official(items: list[dict], kickoff_iso: str) -> dict | None:

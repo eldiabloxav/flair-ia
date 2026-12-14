@@ -70,6 +70,7 @@ def _raise_for(r: httpx.Response, who: str) -> None:
 
 
 _GEMINI_MODEL: dict = {}
+_DOWN: dict = {}  # IA mises de côté pour ce passage (quota épuisé…), avec la raison
 _LAST_CALL: dict = {}
 _MIN_GAP = {"gemini": 6.5, "anthropic": 1.0, "openai": 1.0}  # offre gratuite Gemini : quelques requêtes par minute
 
@@ -136,7 +137,7 @@ def _gemini(p: dict, system: str, user: str, search: bool) -> tuple[str, int, in
         body["generationConfig"]["responseMimeType"] = "application/json"
     r = httpx.post(f"https://generativelanguage.googleapis.com/v1beta/models/{p['model']}:generateContent",
                    headers={"x-goog-api-key": p["key"], "content-type": "application/json"}, json=body, timeout=90)
-    for wait in (35, 65):  # quota par minute de l'offre gratuite : on patiente puis on réessaie
+    for wait in (35,):  # quota par minute de l'offre gratuite : on patiente puis on réessaie
         if r.status_code not in (429, 500, 503):
             break
         time.sleep(wait)
@@ -160,17 +161,21 @@ def _gemini(p: dict, system: str, user: str, search: bool) -> tuple[str, int, in
 ANTHROPIC_FALLBACKS = ("claude-haiku-5-5", "claude-sonnet-5-5", "claude-haiku-4-5", "claude-sonnet-4-5")
 
 
-def _anthropic(p: dict, system: str, user: str) -> dict:
+def _anthropic(p: dict, system: str, user: str, json_out: bool = False) -> dict:
     """Appel Claude. Si le modèle demandé n'existe pas (404), essaie les suivants de la liste et retient le bon."""
     models_to_try = [p["model"]] + [m for m in ANTHROPIC_FALLBACKS if m != p["model"]]
     last = None
     for i, model in enumerate(models_to_try):
         r = None
         for attempt in range(3):
+            body = {"model": model, "max_tokens": 2000, "system": system,
+                    "messages": [{"role": "user", "content": user}]}
+            if json_out:  # réponse structurée imposée : plus de JSON mal formé
+                body["tools"] = [{"name": "reponse", "description": "Ta réponse, au format demandé",
+                                  "input_schema": {"type": "object"}}]
+                body["tool_choice"] = {"type": "tool", "name": "reponse"}
             r = httpx.post("https://api.anthropic.com/v1/messages", timeout=90, headers={
-                "x-api-key": p["key"], "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                json={"model": model, "max_tokens": 2000, "system": system,
-                      "messages": [{"role": "user", "content": user}]})
+                "x-api-key": p["key"], "anthropic-version": "2023-06-01", "content-type": "application/json"}, json=body)
             if r.status_code not in (429, 500, 529):
                 break
             time.sleep(20 * (attempt + 1))
@@ -192,6 +197,8 @@ def _call(p: dict, system: str, user: str, role: str, match_id: int | None, sear
     hit = db.query_one("SELECT body FROM ai_cache WHERE key=?", (key,))
     if hit:
         return json.loads(hit["body"])
+    if p["name"] in _DOWN:
+        raise AIUnavailable(f"{p['name']} mise de côté pour ce passage : {_DOWN[p['name']]}")
     est = _cost(len(system + user) // 3, 700, p)
     if month_spend() + est > settings.ai_monthly_budget_eur:
         raise AIUnavailable(f"plafond mensuel IA atteint ({settings.ai_monthly_budget_eur:.2f} €)")
@@ -206,8 +213,10 @@ def _call(p: dict, system: str, user: str, role: str, match_id: int | None, sear
         if p["kind"] == "gemini":
             text, tin, tout, sources = _gemini(p, system, user, search and settings.gemini_search)
         elif p["kind"] == "anthropic":
-            data = _anthropic(p, system, user)
-            text = "".join(b.get("text", "") for b in data.get("content", []))
+            data = _anthropic(p, system, user, json_out=True)
+            tool = next((b for b in data.get("content", []) if b.get("type") == "tool_use"), None)
+            text = json.dumps(tool["input"], ensure_ascii=False) if tool else \
+                "".join(b.get("text", "") for b in data.get("content", []))
             tin, tout = data.get("usage", {}).get("input_tokens", 0), data.get("usage", {}).get("output_tokens", 0)
         else:
             r = httpx.post(p["url"], timeout=60, headers={"Authorization": f"Bearer {p['key']}"},
@@ -229,6 +238,8 @@ def _call(p: dict, system: str, user: str, role: str, match_id: int | None, sear
     except AIUnavailable:
         raise
     except Exception as exc:
+        if "429" in str(exc) or "quota" in str(exc).lower():
+            _DOWN[p["name"]] = "quota épuisé"
         db.execute("INSERT INTO ai_calls(at,provider,model,role,match_id,input_tokens,output_tokens,cost_eur,seconds,ok,error) "
                    "VALUES (?,?,?,?,?,?,?,?,?,0,?)", (db.utcnow(), p["name"], p["model"], role, match_id, tin, tout,
                                                       _cost(tin, tout, p), round(time.time() - t0, 2), str(exc)[:300]))
