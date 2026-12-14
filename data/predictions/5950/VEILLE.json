@@ -1,0 +1,135 @@
+{
+ "match_id": 5950,
+ "match": {
+  "id": 5950,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Atalanta",
+  "away": "Genoa",
+  "home_crest": "https://media.api-sports.io/football/teams/499.png",
+  "away_crest": "https://media.api-sports.io/football/teams/495.png",
+  "utc_date": "2026-12-14T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5819821265151351,
+  "D": 0.2251784040617414,
+  "A": 0.19283946942312333
+ },
+ "final_probs": {
+  "H": 0.5819821265151351,
+  "D": 0.2251784040617414,
+  "A": 0.19283946942312333
+ },
+ "market_probs": {
+  "H": 0.527566246490205,
+  "D": 0.24612876315537893,
+  "A": 0.22630499035441606
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "probabilités absentes ou invalides"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "error": "Mistral indisponible : Mistral HTTP 402  : {'object': 'error', 'message': 'You need a subscription to access this API.', 'type': 'billing_no_ap"
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": false,
+  "reason": "aucune IA n'a répondu correctement — on garde le modèle statistique seul",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : probabilités absentes ou invalides",
+   "Mistral : Mistral indisponible : Mistral HTTP 402  : {'object': 'error', 'message': 'You need a subscription to access this API.', 'type': 'billing_no_ap"
+  ]
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.6867765783747242,
+  "A": 1.0062382564172903
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 22,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Atalanta (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Atalanta : 85 absents connus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Genoa : 56 absents connus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 58%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Atalanta : 85 absents connus.",
+  "Atalanta (favori) a peu d'enjeu au classement.",
+  "Genoa : 56 absents connus."
+ ],
+ "why": [
+  "Atalanta est nettement mieux classé à l'Elo (+166 points, terrain compris).",
+  "Forme sur 5 matchs : Atalanta 8 pts, Genoa 7 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.0."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-14T13:05:46+00:00",
+ "sha256": "63cb07fa5a5bf73db4e401849fb7fbbec45f9c2230ed3bd2699c57d7c4fc6347"
+}

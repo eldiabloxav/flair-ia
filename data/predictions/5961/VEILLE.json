@@ -1,0 +1,235 @@
+{
+ "match_id": 5961,
+ "match": {
+  "id": 5961,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Espanol",
+  "away": "Celta",
+  "home_crest": "https://media.api-sports.io/football/teams/540.png",
+  "away_crest": "https://media.api-sports.io/football/teams/538.png",
+  "utc_date": "2026-12-14T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3820592494659395,
+  "D": 0.3083997269237365,
+  "A": 0.3095410236103241
+ },
+ "final_probs": {
+  "H": 0.37,
+  "D": 0.3,
+  "A": 0.33
+ },
+ "market_probs": {
+  "H": 0.36731699985095456,
+  "D": 0.30160841433475855,
+  "A": 0.3310745858142869
+ },
+ "ai_probs": {
+  "Claude": {
+   "H": 0.37,
+   "D": 0.3,
+   "A": 0.33
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "answer": {
+    "probs": {
+     "H": 0.37,
+     "D": 0.3,
+     "A": 0.33
+    },
+    "likely_score": "1-1",
+    "confidence": "faible",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": "-1.3",
+      "data_ref": "modele_statistique",
+      "reason": "Le modèle statistique donne 38,2 % à domicile ; la probabilité retenue est ramenée à 37 % pour rapprocher la sortie du marché sans marge (36,7 %)."
+     },
+     {
+      "direction": "away",
+      "points": "+2.0",
+      "data_ref": "marche_sans_marge",
+      "reason": "Le marché sans marge accorde 33,1 % à l'extérieur contre 31 % dans le modèle statistique, ce qui justifie de relever légèrement le Celta."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le modèle statistique (38,2 % / 30,8 % / 31 %) et le modèle Elo (39,8 % / 30,2 % / 30,1 %) sont très proches, sans favori net.",
+     "Le Celta joue le maintien (16e) tandis que l'Espanol est 14e, ce qui peut donner de la motivation supplémentaire aux visiteurs.",
+     "Les buts attendus (1,06 pour l'Espanol, 0,99 pour le Celta) annoncent un match serré, où le nul 1-1 reste le score le plus probable."
+    ],
+    "doubts": [
+     "Les listes d'absences sont très longues et contiennent des doublons (55 absences signalées côté Espanol, 42 côté Celta) : la fiabilité de ces données est incertaine.",
+     "Les compositions ne sont pas disponibles (« indisponible »), et les actualités et l'intuition humaine sont également absentes.",
+     "Un seul but peut faire basculer ce match fermé, et les confrontations directes (4 matchs seulement) ont peu de valeur statistique."
+    ]
+   }
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "error": "Mistral indisponible : Mistral HTTP 402  : {'object': 'error', 'message': 'You need a subscription to access this API.', 'type': 'billing_no_ap"
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Claude": {
+    "probs": {
+     "H": 0.37,
+     "D": 0.3,
+     "A": 0.33
+    },
+    "likely_score": "1-1",
+    "confidence": "faible",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": "-1.3",
+      "data_ref": "modele_statistique",
+      "reason": "Le modèle statistique donne 38,2 % à domicile ; la probabilité retenue est ramenée à 37 % pour rapprocher la sortie du marché sans marge (36,7 %)."
+     },
+     {
+      "direction": "away",
+      "points": "+2.0",
+      "data_ref": "marche_sans_marge",
+      "reason": "Le marché sans marge accorde 33,1 % à l'extérieur contre 31 % dans le modèle statistique, ce qui justifie de relever légèrement le Celta."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le modèle statistique (38,2 % / 30,8 % / 31 %) et le modèle Elo (39,8 % / 30,2 % / 30,1 %) sont très proches, sans favori net.",
+     "Le Celta joue le maintien (16e) tandis que l'Espanol est 14e, ce qui peut donner de la motivation supplémentaire aux visiteurs.",
+     "Les buts attendus (1,06 pour l'Espanol, 0,99 pour le Celta) annoncent un match serré, où le nul 1-1 reste le score le plus probable."
+    ],
+    "doubts": [
+     "Les listes d'absences sont très longues et contiennent des doublons (55 absences signalées côté Espanol, 42 côté Celta) : la fiabilité de ces données est incertaine.",
+     "Les compositions ne sont pas disponibles (« indisponible »), et les actualités et l'intuition humaine sont également absentes.",
+     "Un seul but peut faire basculer ce match fermé, et les confrontations directes (4 matchs seulement) ont peu de valeur statistique."
+    ]
+   }
+  },
+  "synthesis": {
+   "H": 0.37,
+   "D": 0.3,
+   "A": 0.33
+  },
+  "raw_average": {
+   "H": 0.37,
+   "D": 0.3,
+   "A": 0.33
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Mistral : Mistral indisponible : Mistral HTTP 402  : {'object': 'error', 'message': 'You need a subscription to access this API.', 'type': 'billing_no_ap"
+  ]
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.0623096657084168,
+  "A": 0.9936601265073657
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 43,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Espanol (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Celta joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Espanol : 55 absents connus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Celta : 42 absents connus"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Espanol : 55 absents connus.",
+  "Celta joue le maintien (motivation forte).",
+  "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Espanol 9 pts, Celta 1 pts.",
+  "Buts attendus par le modèle : 1.1 – 1.0."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-14T13:05:55+00:00",
+ "sha256": "36497e47c14a751f48c475848af87bf33defbeb7f2e62121a36622be556bf35e"
+}

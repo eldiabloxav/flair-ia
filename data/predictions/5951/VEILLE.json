@@ -1,0 +1,242 @@
+{
+ "match_id": 5951,
+ "match": {
+  "id": 5951,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Juventus",
+  "away": "Monza",
+  "home_crest": "https://media.api-sports.io/football/teams/496.png",
+  "away_crest": "https://media.api-sports.io/football/teams/1579.png",
+  "utc_date": "2026-12-14T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7433950723978591,
+  "D": 0.1559332810757763,
+  "A": 0.10067164652636473
+ },
+ "final_probs": {
+  "H": 0.72,
+  "D": 0.17,
+  "A": 0.11
+ },
+ "market_probs": {
+  "H": 0.6704141119382546,
+  "D": 0.19847617662790498,
+  "A": 0.13110971143384034
+ },
+ "ai_probs": {
+  "Claude": {
+   "H": 0.72,
+   "D": 0.17,
+   "A": 0.11
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "answer": {
+    "probs": {
+     "H": 0.72,
+     "D": 0.17,
+     "A": 0.11
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": "1.4",
+      "data_ref": "marche_sans_marge",
+      "reason": "Le marché sans marge donne un nul plus élevé (19,8 %) que le modèle (15,6 %), ce qui justifie un léger relèvement du nul."
+     },
+     {
+      "direction": "home",
+      "points": "-2.3",
+      "data_ref": "risque_surprise",
+      "reason": "Le score de risque de surprise (37) et l'écart de 7 pts avec le marché incitent à tempérer légèrement la probabilité domicile."
+     },
+     {
+      "direction": "away",
+      "points": "1.0",
+      "data_ref": "forme_exterieur",
+      "reason": "Monza a gagné ses deux derniers matchs à l'extérieur... (note : la forme liste 2 victoires, 3 défaites ; ajustement limité à la motivation de maintien)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le modèle statistique place la Juventus largement favorite (H 74,3 %) et l'Elo donne un écart de 327,7 points avec avantage domicile.",
+     "Les buts attendus (2,17 pour la Juventus contre 0,94 pour Monza) soutiennent un score de type 2-0.",
+     "Monza joue le maintien (14e) tandis que la Juventus est en milieu de tableau, ce qui peut accroître la motivation adverse."
+    ],
+    "doubts": [
+     "[",
+     "\"",
+     "L"
+    ]
+   }
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "error": "Mistral indisponible : Mistral HTTP 402  : {'object': 'error', 'message': 'You need a subscription to access this API.', 'type': 'billing_no_ap"
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Claude": {
+    "probs": {
+     "H": 0.72,
+     "D": 0.17,
+     "A": 0.11
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": "1.4",
+      "data_ref": "marche_sans_marge",
+      "reason": "Le marché sans marge donne un nul plus élevé (19,8 %) que le modèle (15,6 %), ce qui justifie un léger relèvement du nul."
+     },
+     {
+      "direction": "home",
+      "points": "-2.3",
+      "data_ref": "risque_surprise",
+      "reason": "Le score de risque de surprise (37) et l'écart de 7 pts avec le marché incitent à tempérer légèrement la probabilité domicile."
+     },
+     {
+      "direction": "away",
+      "points": "1.0",
+      "data_ref": "forme_exterieur",
+      "reason": "Monza a gagné ses deux derniers matchs à l'extérieur... (note : la forme liste 2 victoires, 3 défaites ; ajustement limité à la motivation de maintien)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le modèle statistique place la Juventus largement favorite (H 74,3 %) et l'Elo donne un écart de 327,7 points avec avantage domicile.",
+     "Les buts attendus (2,17 pour la Juventus contre 0,94 pour Monza) soutiennent un score de type 2-0.",
+     "Monza joue le maintien (14e) tandis que la Juventus est en milieu de tableau, ce qui peut accroître la motivation adverse."
+    ],
+    "doubts": [
+     "[",
+     "\"",
+     "L"
+    ]
+   }
+  },
+  "synthesis": {
+   "H": 0.72,
+   "D": 0.17,
+   "A": 0.11
+  },
+  "raw_average": {
+   "H": 0.72,
+   "D": 0.17,
+   "A": 0.11
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Mistral : Mistral indisponible : Mistral HTTP 402  : {'object': 'error', 'message': 'You need a subscription to access this API.', 'type': 'billing_no_ap"
+  ]
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.1694338160185946,
+  "A": 0.9420344030945105
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 37,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Juventus (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Monza joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Juventus : 103 absents connus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Monza : 73 absents connus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (7 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 74%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Juventus : 103 absents connus.",
+  "Monza joue le maintien (motivation forte).",
+  "Écart notable avec le marché (7 pts)."
+ ],
+ "why": [
+  "Juventus est nettement mieux classé à l'Elo (+328 points, terrain compris).",
+  "Forme sur 5 matchs : Juventus 10 pts, Monza 6 pts.",
+  "Buts attendus par le modèle : 2.2 – 0.9."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-14T13:05:51+00:00",
+ "sha256": "175e484697948b00e094fc7ab704d6755e401cf338ada565f9649f1a7579a10d"
+}
