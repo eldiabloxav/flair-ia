@@ -51,6 +51,16 @@ def _bool(name: str, default: bool) -> bool:
     return val.strip().lower() in {"1", "true", "oui", "yes", "on"}
 
 
+# Flux RSS publics de presse sportive (titres + liens seulement, usage prévu par ces flux)
+DEFAULT_RSS = ",".join([
+    "https://dwh.lequipe.fr/api/edito/rss?path=/Football/",
+    "https://rmcsport.bfmtv.com/rss/football/",
+    "https://www.footmercato.net/flux-rss",
+    "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "https://www.skysports.com/rss/12040",
+])
+
+
 @dataclass
 class Settings:
     # Clés API (toutes facultatives : l'application marche sans aucune clé)
@@ -86,7 +96,7 @@ class Settings:
     ai_price_out_per_mtok: float = field(default_factory=lambda: _float("AI_PRICE_OUT_EUR_PER_MTOK", 25))
     # Actualité (module E) : flux RSS séparés par des virgules (titres + liens seulement)
     rss_feeds: tuple = field(default_factory=lambda: tuple(
-        u.strip() for u in os.environ.get("FLAIR_RSS_FEEDS", "").split(",") if u.strip()))
+        u.strip() for u in (os.environ.get("FLAIR_RSS_FEEDS", "").strip() or DEFAULT_RSS).split(",") if u.strip()))
 
     # Données
     history_seasons: int = field(default_factory=lambda: _int("HISTORY_SEASONS", 4))

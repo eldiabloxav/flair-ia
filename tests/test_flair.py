@@ -304,3 +304,9 @@ def test_value_bet_garde_fous():
     # Flair IA ne dépasse pas le marché de 3 points : pas de value bet
     assert not report.value_bets({"H": .3, "D": .25, "A": .46}, None, None, best, "a", "b", {"H": .3, "D": .25, "A": .45})
     assert report.value_bets({"H": .3, "D": .2, "A": .5}, None, None, best, "a", "b", {"H": .35, "D": .2, "A": .45})
+
+
+def test_cotes_operateurs_francais_seulement():
+    from moteur.flair import market
+    assert market.is_fr_book("Winamax (FR)") and market.is_fr_book("Betclic") and market.is_fr_book("PMU (FR)")
+    assert not market.is_fr_book("1xBet") and not market.is_fr_book("Unibet (SE)") and not market.is_fr_book("Bet365")

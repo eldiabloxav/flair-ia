@@ -24,7 +24,16 @@ SEL_LABELS = {"H": "1", "D": "N", "A": "2", "O": "Plus", "U": "Moins", "Y": "Oui
 WANTED_MARKETS = ["1X2", "Double chance", "Remboursé si nul", "Handicap européen", "AH", "Score exact",
                   "Mi-temps / fin de match", "OU", "BTTS", "Buts par équipe", "Buteur", "Cartons", "Corners", "Tirs"]
 DERIVED = {"Double chance": "calculée depuis le 1/N/2", "Remboursé si nul": "calculée depuis le 1/N/2"}
-ANOMALY_POINTS = 5.0  # un mouvement de plus de 5 points de % est signalé (indice de contexte, pas une preuve)
+ANOMALY_POINTS = 5.0
+# Opérateurs agréés en France (ANJ) : seules leurs cotes servent aux value bets et aux tickets,
+# puisque ce sont les seules auxquelles un parieur en France a accès.
+FR_BOOKS = ("betclic", "winamax", "pmu", "unibet (fr)", "unibet fr", "netbet", "parions", "zebet", "genybet", "vbet",
+            "feelingbet", "olybet", "circus", "dazn", "betsson (fr)", "bwin (fr)", "bet365 (fr)", "pokerstars")
+
+
+def is_fr_book(name: str) -> bool:
+    n = (name or "").lower()
+    return "(fr)" in n or any(b in n for b in FR_BOOKS)  # un mouvement de plus de 5 points de % est signalé (indice de contexte, pas une preuve)
 
 
 def _fair(prices: dict, sels: tuple) -> dict | None:
@@ -102,6 +111,8 @@ def match_market(match_id: int) -> dict:
         if o["bookmaker"] in models.SYNTHETIC_BOOKS or not o["price"] or "exchange" in o["bookmaker"].lower() \
                 or "betfair" in o["bookmaker"].lower():
             continue  # bourses de paris exclues : cotes hors commission, non proposées en France
+        if not is_fr_book(o["bookmaker"]):
+            continue  # cote d'un opérateur non agréé en France : inutilisable pour un parieur en France
         key = {("1X2", "H"): "H", ("1X2", "D"): "D", ("1X2", "A"): "A", ("BTTS", "Y"): "BTTS_Y",
                ("BTTS", "N"): "BTTS_N"}.get((o["market"], o["selection"]))
         if o["market"] == "OU" and abs((o["line"] or 0) - 2.5) < 1e-9:
