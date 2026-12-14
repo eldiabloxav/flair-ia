@@ -1,0 +1,348 @@
+{
+ "match_id": 5932,
+ "match": {
+  "id": 5932,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Hull",
+  "away": "Tottenham",
+  "home_crest": "https://media.api-sports.io/football/teams/64.png",
+  "away_crest": "https://media.api-sports.io/football/teams/47.png",
+  "utc_date": "2026-12-14T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.45517446225981173,
+  "D": 0.2930212666915129,
+  "A": 0.2518042710486754
+ },
+ "final_probs": {
+  "H": 0.45517446225981173,
+  "D": 0.2930212666915129,
+  "A": 0.2518042710486754
+ },
+ "market_probs": {
+  "H": 0.20636416183198975,
+  "D": 0.25351912570071217,
+  "A": 0.5401167124672981
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.301543392772207,
+  "A": 0.9119423241181744
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 47,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Tottenham est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Hull : 132 absents connus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Tottenham : 91 absents connus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 29 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 46%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Le marché voit le match autrement (écart de 29 pts).",
+  "Hull : 132 absents connus.",
+  "Le favori du marché n'est pas celui du modèle."
+ ],
+ "why": [
+  "Hull est nettement mieux classé à l'Elo (+74 points, terrain compris).",
+  "Forme sur 5 matchs : Hull 10 pts, Tottenham 8 pts.",
+  "Buts attendus par le modèle : 1.3 – 0.9."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVVD",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 2-0 vs Bournemouth",
+     "N 1-1 vs Nott'm Forest",
+     "V 3-2 vs Crystal Palace",
+     "V 2-0 vs Brighton",
+     "D 0-1 vs Arsenal"
+    ]
+   },
+   "away": {
+    "serie": "NNVVD",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs Arsenal",
+     "N 1-1 vs Fulham",
+     "V 2-0 vs Sunderland",
+     "V 2-0 vs Ipswich",
+     "D 0-1 vs Leeds"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Butland",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Gelhardt",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Gyabi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Jacob",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Morita",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Zambrano",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Butland",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Gelhardt",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Gyabi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Jacob",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Zambrano",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Butland",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "M. Kudus",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Kulusevski",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Porro",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. M. Sarr",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. van de Ven",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Kulusevski",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Maddison",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. M. Sarr",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Kulusevski",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Maddison",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Kulusevski",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Richarlison",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.301543392772207,
+    "A": 0.9119423241181744
+   },
+   "saison": {
+    "home": {
+     "pour": 1.1,
+     "contre": 1.46
+    },
+    "away": {
+     "pour": 1.31,
+     "contre": 1.07
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.75,
+     "book": "Bwin"
+    },
+    "D": {
+     "price": 3.75,
+     "book": "Betfred"
+    },
+    "H": {
+     "price": 4.75,
+     "book": "Bet365"
+    },
+    "O25": {
+     "price": 1.91,
+     "book": "Bet365"
+    },
+    "U25": {
+     "price": 1.91,
+     "book": "Bet365"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.20636416183198975,
+    "D": 0.25351912570071217,
+    "A": 0.5401167124672981
+   },
+   "reference": "moyenne des bookmakers"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.45517446225981173,
+    "D": 0.2930212666915129,
+    "A": 0.2518042710486754
+   },
+   "plus_de_2_5": 0.38090000401590063,
+   "les_deux_marquent": 0.43955099895446875,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Hull",
+   "prob": 0.455
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 47,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.619,
+    "best_price": 1.91,
+    "bookmaker": "Bet365",
+    "fair_price": 1.62,
+    "edge_pct": 18.2
+   },
+   {
+    "selection": "D",
+    "label": "Match nul",
+    "prob": 0.293,
+    "best_price": 3.75,
+    "bookmaker": "Betfred",
+    "fair_price": 3.41,
+    "edge_pct": 9.9
+   }
+  ],
+  "avis_ia": {}
+ },
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-14T14:07:23+00:00",
+ "sha256": "c780357a29c57a60f8733ce889076379f9dc12bad2843fa15a7a386ca1637c7b"
+}

@@ -1,0 +1,339 @@
+{
+ "match_id": 5951,
+ "match": {
+  "id": 5951,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Juventus",
+  "away": "Monza",
+  "home_crest": "https://media.api-sports.io/football/teams/496.png",
+  "away_crest": "https://media.api-sports.io/football/teams/1579.png",
+  "utc_date": "2026-12-14T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7433950723382989,
+  "D": 0.15593328114631,
+  "A": 0.10067164651539087
+ },
+ "final_probs": {
+  "H": 0.7433950723382989,
+  "D": 0.15593328114631,
+  "A": 0.10067164651539087
+ },
+ "market_probs": {
+  "H": 0.6704141119382546,
+  "D": 0.19847617662790498,
+  "A": 0.13110971143384034
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.1694338147614776,
+  "A": 0.9420344025081252
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 37,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Juventus (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Monza joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Juventus : 103 absents connus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Monza : 73 absents connus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (7 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 74%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Juventus : 103 absents connus.",
+  "Monza joue le maintien (motivation forte).",
+  "Écart notable avec le marché (7 pts)."
+ ],
+ "why": [
+  "Juventus est nettement mieux classé à l'Elo (+328 points, terrain compris).",
+  "Forme sur 5 matchs : Juventus 10 pts, Monza 6 pts.",
+  "Buts attendus par le modèle : 2.2 – 0.9."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDVNV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 4-0 vs Udinese",
+     "D 0-3 vs Como",
+     "V 4-0 vs Venezia",
+     "N 2-2 vs Fiorentina",
+     "V 2-0 vs Napoli"
+    ]
+   },
+   "away": {
+    "serie": "VDVDD",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 2-0 vs Como",
+     "D 0-4 vs Roma",
+     "V 3-0 vs Fiorentina",
+     "D 0-1 vs Atalanta",
+     "D 1-2 vs Bologna"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Boga",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Cabal",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Cambiaso",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Durmisi",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "J. Ekhator",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Kelly",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Locatelli",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Milik",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Rugani",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Thuram",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Yildiz",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Zhegrova",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "E. Akinsanmiro",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Colombo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Mota",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "D. Thiam",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "I. Toure",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Toure",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Varela",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ciurria",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ciurria",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ciurria",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Touré",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Ziółkowski",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 4,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.1694338147614776,
+    "A": 0.9420344025081252
+   },
+   "saison": {
+    "home": {
+     "pour": 1.43,
+     "contre": 0.77
+    },
+    "away": {
+     "pour": 1.52,
+     "contre": 1.56
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 8.0,
+     "book": "Bet365"
+    },
+    "D": {
+     "price": 5.0,
+     "book": "Betfred"
+    },
+    "H": {
+     "price": 1.43,
+     "book": "Bwin"
+    },
+    "O25": {
+     "price": 1.73,
+     "book": "Bet365"
+    },
+    "U25": {
+     "price": 2.1,
+     "book": "Bet365"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6704141119382546,
+    "D": 0.19847617662790498,
+    "A": 0.13110971143384034
+   },
+   "reference": "moyenne des bookmakers"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7433950723382989,
+    "D": 0.15593328114631,
+    "A": 0.10067164651539087
+   },
+   "plus_de_2_5": 0.6012946169909323,
+   "les_deux_marquent": 0.45533631284022835,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Juventus",
+   "prob": 0.743
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 37,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Juventus",
+    "prob": 0.743,
+    "best_price": 1.43,
+    "bookmaker": "Bwin",
+    "fair_price": 1.35,
+    "edge_pct": 6.3
+   }
+  ],
+  "avis_ia": {}
+ },
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-14T14:07:22+00:00",
+ "sha256": "95aa8bb7835b8668b2936449cd896d029efbe953774e1fb387a4ca43ec62c3b8"
+}

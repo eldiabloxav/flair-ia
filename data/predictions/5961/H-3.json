@@ -1,0 +1,344 @@
+{
+ "match_id": 5961,
+ "match": {
+  "id": 5961,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Espanol",
+  "away": "Celta",
+  "home_crest": "https://media.api-sports.io/football/teams/540.png",
+  "away_crest": "https://media.api-sports.io/football/teams/538.png",
+  "utc_date": "2026-12-14T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3820593747142409,
+  "D": 0.30839986561161103,
+  "A": 0.3095407596741482
+ },
+ "final_probs": {
+  "H": 0.3820593747142409,
+  "D": 0.30839986561161103,
+  "A": 0.3095407596741482
+ },
+ "market_probs": {
+  "H": 0.36731699985095456,
+  "D": 0.30160841433475855,
+  "A": 0.3310745858142869
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.062310016174976,
+  "A": 0.9936586129186967
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 43,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Espanol (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Celta joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Espanol : 55 absents connus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Celta : 42 absents connus"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Espanol : 55 absents connus.",
+  "Celta joue le maintien (motivation forte).",
+  "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Espanol 9 pts, Celta 1 pts.",
+  "Buts attendus par le modèle : 1.1 – 1.0."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NNVNV",
+    "points_sur_15": 9,
+    "matchs": [
+     "N 2-2 vs Alaves",
+     "N 0-0 vs Getafe",
+     "V 1-0 vs Ath Bilbao",
+     "N 0-0 vs La Coruna",
+     "V 1-0 vs Villarreal"
+    ]
+   },
+   "away": {
+    "serie": "DDDND",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 1-4 vs Barcelona",
+     "D 1-2 vs Villarreal",
+     "D 1-2 vs Real Madrid",
+     "N 0-0 vs Levante",
+     "D 0-3 vs Vallecano"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "K. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Puado",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Cabrera",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "K. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Puado",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Cabrera",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "K. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Puado",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Zaragoza",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Gorosabel",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Puado",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Antanon",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Aspas",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Antanon",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Aspas",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Duran",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. El Abdellaoui",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Iglesias",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Roman",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Starfelt",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Duran",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. El Abdellaoui",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Iglesias",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 3,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 2.75
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.062310016174976,
+    "A": 0.9936586129186967
+   },
+   "saison": {
+    "home": {
+     "pour": 1.0,
+     "contre": 1.29
+    },
+    "away": {
+     "pour": 1.14,
+     "contre": 1.44
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.88,
+     "book": "Betfred"
+    },
+    "D": {
+     "price": 3.2,
+     "book": "Bet365"
+    },
+    "H": {
+     "price": 2.6,
+     "book": "Bet365"
+    },
+    "O25": {
+     "price": 2.1,
+     "book": "Bet365"
+    },
+    "U25": {
+     "price": 1.73,
+     "book": "Bet365"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.36731699985095456,
+    "D": 0.30160841433475855,
+    "A": 0.3310745858142869
+   },
+   "reference": "moyenne des bookmakers"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.3820593747142409,
+    "D": 0.30839986561161103,
+    "A": 0.3095407596741482
+   },
+   "plus_de_2_5": 0.33846872312556825,
+   "les_deux_marquent": 0.4135439133120866,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Espanol",
+   "prob": 0.382
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 43,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.662,
+    "best_price": 1.73,
+    "bookmaker": "Bet365",
+    "fair_price": 1.51,
+    "edge_pct": 14.4
+   }
+  ],
+  "avis_ia": {}
+ },
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-14T14:07:23+00:00",
+ "sha256": "0a5400678603604c65924a8a147d87078593289016df46c965c4857ec864014f"
+}
