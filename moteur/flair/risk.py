@@ -57,11 +57,13 @@ def surprise_risk(match: dict, pred: dict, ctx: dict, form_home: list, form_away
     for side, name, _ in sides:
         n = sum(1 for a in absences if a.get("team_side") == side and a.get("kind") in ("Blessure", "Suspension"))
         if n >= 3:
-            add("absences", 12 if side == fav_side else 4, f"{name} : {n} absents connus")
+            add("absences", min(12, 3 * n) if side == fav_side else 4, f"{name} : {n} blessés ou suspendus")
     # Conditions
     if weather:
-        if (weather.get("precip_mm") or 0) >= 5 or (weather.get("wind_kmh") or 0) >= 40:
-            add("conditions", 8, f"Météo difficile ({weather.get('label') or 'pluie/vent'}) : plus de hasard")
+        from .report import weather_effect
+        lvl, txt = weather_effect(weather)
+        if lvl:
+            add("conditions", {1: 4, 2: 8, 3: 12}[lvl], f"Météo ({weather.get('label') or '?'}) : {txt[0].lower() + txt[1:]}")
     # Style : match fermé = plus de nuls et de surprises
     xg = pred.get("expected_goals")
     if xg and xg["H"] + xg["A"] < 2.2:

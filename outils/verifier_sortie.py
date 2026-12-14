@@ -11,7 +11,7 @@ from pathlib import Path
 def main(root: str) -> int:
     data = Path(root) / "data"
     problems = []
-    for name in ("matches.json", "status.json", "performance.json", "tickets.json", "selection.json"):
+    for name in ("matches.json", "status.json", "performance.json", "tickets.json", "selection.json", "bilan.json"):
         f = data / name
         if not f.exists():
             problems.append(f"{name} absent")

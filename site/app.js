@@ -85,17 +85,52 @@ function crBlock(cr, m, title, aiSummaries) {
   return `<div class="card cr"><h2>${esc(title)}</h2>
     ${cr.favori?.label ? `<p><b>${esc(cr.favori.label)}</b> : ${pct(cr.favori.prob)} · ${confBadge(cr.confiance)} ${cr.risque_surprise?.score != null ? riskBadge({ score: cr.risque_surprise.score, level: cr.risque_surprise.niveau }) : ""}</p>` : ""}
     <h3>Forme (5 derniers)</h3><div class="grid2"><div>${esc(m.home)}<br><span class="serie">${esc(f.home?.serie || "—")}</span> · ${f.home?.points_sur_15 ?? "?"}/15 pts</div><div>${esc(m.away)}<br><span class="serie">${esc(f.away?.serie || "—")}</span> · ${f.away?.points_sur_15 ?? "?"}/15 pts</div></div>
-    <h3>Absents ${cr.compositions_officielles ? "· compos officielles connues ✅" : ""}</h3><p class="small">${esc(m.home)} : ${absList(ab.home)}<br>${esc(m.away)} : ${absList(ab.away)}</p>
+    ${cr.meteo ? `<h3>Météo au coup d'envoi</h3><p class="small">${cr.meteo.disponible ? `${wIcon(cr.meteo)} <b>${esc(cr.meteo.ciel)}</b>, ${Math.round(cr.meteo.temp_c)} °C · pluie ${cr.meteo.pluie_mm} mm · vent ${Math.round(cr.meteo.vent_kmh)} km/h<br>` : ""}<span class="${cr.meteo.niveau >= 2 ? "warn" : ""}">${esc(cr.meteo.effet)}</span></p>` : ""}
+    <h3>Absents (blessés, suspendus) ${cr.compositions_officielles ? "· compos officielles connues ✅" : ""}</h3><p class="small">${esc(m.home)} : ${absList(ab.home)}<br>${esc(m.away)} : ${absList(ab.away)}</p>
     <h3>Confrontations</h3><p class="small">${h.n ? `${h.n} derniers : ${esc(m.home)} ${h.home_wins} V · ${h.draws} N · ${esc(m.away)} ${h.away_wins} V · ${h.goals_avg} buts/match` : NA}</p>
     <h3>xG</h3><p class="small">Buts attendus (modèle) : ${xa ? `${nf(xa.H, 2)} – ${nf(xa.A, 2)}` : NA}<br>Saison : ${esc(m.home)} ${nf(xgs.home?.pour)} pour / ${nf(xgs.home?.contre)} contre · ${esc(m.away)} ${nf(xgs.away?.pour)} pour / ${nf(xgs.away?.contre)} contre</p>
     <h3>Cotes</h3><p class="small">${best.H ? `Meilleures : 1 ${best.H.price} (${esc(best.H.book)}) · N ${best.D?.price ?? "—"} · 2 ${best.A?.price ?? "—"}` : "Pas de cote collectée pour ce match."}${co.marche_sans_marge ? `<br>Marché sans marge : 1 ${pct(co.marche_sans_marge.H)} · N ${pct(co.marche_sans_marge.D)} · 2 ${pct(co.marche_sans_marge.A)}` : ""}</p>
-    <h3>Probabilités</h3>${bar(pr.final)}<p class="small">Plus de 2,5 buts : ${pct(pr.plus_de_2_5)} · Les deux marquent : ${pct(pr.les_deux_marquent)} · Score probable : ${esc(pr.score_probable || "—")}</p>
+    <h3>Probabilités</h3>${bar(pr.final, m)}<p class="small">Plus de 2,5 buts : ${pct(pr.plus_de_2_5)} · Les deux marquent : ${pct(pr.les_deux_marquent)} · Score probable : ${esc(pr.score_probable || "—")}</p>
     <h3>Value bets</h3>${(cr.value_bets || []).length ? cr.value_bets.map((v) => `<div class="vb"><span>${esc(v.label)}<br><span class="small muted">proba ${pct(v.prob)} · cote juste ${v.fair_price}</span></span><span>cote <b>${v.best_price}</b><br><span class="small muted">${esc(v.bookmaker)} · +${v.edge_pct} %</span></span></div>`).join("") + '<p class="small muted">Un value bet est une cote d\'un opérateur agréé en France qui paraît trop généreuse selon nos calculs. Il perd souvent : ce n\'est pas un conseil de pari.</p>' : '<p class="small muted">Aucun : les cotes ne semblent pas trop généreuses (ou pas de cotes).</p>'}
     ${sums.length ? `<h3>L'avis des IA</h3>${sums.map(([k, t]) => `<p class="small"><b>${esc(k)}</b> : ${esc(t)}</p>`).join("")}` : ""}
   </div>`;
 }
-function bar(p) {
+/* Jauge de risque 0-100 en trois zones, avec un repère */
+function riskGauge(score) {
+  const s = Math.max(0, Math.min(100, score || 0));
+  return `<div class="gauge" role="img" aria-label="Risque de surprise ${s} sur 100">
+    <div class="zones"><span class="z1"></span><span class="z2"></span><span class="z3"></span></div>
+    <i class="mark" style="left:${s}%"><b>${s}</b></i>
+    <div class="gl"><span>Normal</span><span>À surveiller</span><span>Piégeux</span></div></div>`;
+}
+/* Barres horizontales simples (une seule couleur), valeur écrite au bout */
+function hbars(rows, max, unit = "") {
+  const mx = max || Math.max(...rows.map((r) => r.v), 1);
+  return `<div class="hbars">${rows.map((r) => `<div class="hb" title="${esc(r.label)} : ${r.v}${unit}"><span class="l">${esc(r.label)}</span>
+    <span class="t"><i style="width:${Math.max(2, 100 * r.v / mx)}%"></i></span><span class="v">${r.v}${unit}</span></div>`).join("")}</div>`;
+}
+/* Duel domicile / extérieur, façon SofaScore : la plus grande valeur ressort */
+function duelBar(label, a, b, opts = {}) {
+  if (a == null && b == null) return "";
+  const x = Number(a) || 0, y = Number(b) || 0, tot = x + y || 1;
+  const better = opts.lowerIsBetter ? (x < y ? "H" : x > y ? "A" : "") : (x > y ? "H" : x < y ? "A" : "");
+  const f = (v) => (v == null ? "—" : (Number.isInteger(+v) ? v : nf(v, opts.dec ?? 1)) + (opts.unit || ""));
+  return `<div class="duel"><div class="dl"><b class="${better === "H" ? "win" : ""}">${f(a)}</b><span>${esc(label)}</span><b class="${better === "A" ? "win" : ""}">${f(b)}</b></div>
+    <div class="dbar"><span class="h${better === "A" ? " lo" : ""}" style="width:${100 * x / tot}%"></span><span class="a${better === "H" ? " lo" : ""}" style="width:${100 * y / tot}%"></span></div></div>`;
+}
+function wIcon(w) {
+  const c = (w.ciel || w.label || "").toLowerCase();
+  return c.includes("orage") ? "⛈️" : c.includes("neige") || c.includes("grésil") ? "❄️" : c.includes("pluie") || c.includes("averse") || c.includes("bruine") ? "🌧️"
+    : c.includes("brouillard") ? "🌫️" : c.includes("couvert") || c.includes("nuageux") ? "☁️" : "☀️";
+}
+function bar(p, m) {
   if (!p) return '<div class="note">Pas assez de données pour calculer ce match.</div>';
+  if (m) {
+    const seg = (k) => `<div class="${k}" style="flex:${Math.max(p[k], 0.04)}"></div>`;
+    const lg = (k, name) => `<span><i class="sw ${k}"></i>${esc(name)} <b>${Math.round(p[k] * 100)} %</b></span>`;
+    return `<div class="bar" role="img" aria-label="${esc(m.home)} ${pct(p.H)}, nul ${pct(p.D)}, ${esc(m.away)} ${pct(p.A)}">${seg("H")}${seg("D")}${seg("A")}</div>
+      <div class="barlegend named">${lg("H", m.home)}${lg("D", "Nul")}${lg("A", m.away)}</div>`;
+  }
   const seg = (k) => `<div class="${k}" style="flex:${Math.max(p[k], 0.04)}" title="${LAB[k]} : ${pct(p[k])}">${p[k] >= 0.12 ? LAB[k] + " " + Math.round(p[k] * 100) + "%" : ""}</div>`;
   return `<div class="bar" role="img" aria-label="Victoire domicile ${pct(p.H)}, nul ${pct(p.D)}, victoire extérieur ${pct(p.A)}">${seg("H")}${seg("D")}${seg("A")}</div>
           <div class="barlegend"><span>1 = domicile</span><span>N = nul</span><span>2 = extérieur</span></div>`;
@@ -107,13 +142,21 @@ function riskBadge(r) {
   const icon = r.score > 60 ? "⚠️" : r.score >= 30 ? "👀" : "✓";
   return `<span class="badge ${cls}" title="Score de risque de surprise ${r.score}/100">${icon} Surprise ${r.score}/100 · ${esc(r.level)}</span>`;
 }
+function uniqAbs(l) {
+  const seen = new Set();
+  return l.filter((a) => { const k = a.team_side + "|" + (a.player_name || "").toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
+}
+function formRow(name, list) {
+  const l = (list || []).slice(0, 5).reverse();
+  return `<div class="frow"><span class="fn">${esc(name)}</span><span class="fb">${l.map((x) => `<span class="fr"><i class="${x.result}">${x.result}</i><small>${x.gf}-${x.ga}</small></span>`).join("") || '<span class="muted small">—</span>'}</span></div>`;
+}
 function formDots(list) {
   return `<span class="form" aria-label="Forme">${(list || []).slice(0, 5).map((m) => `<i class="${m.result}" title="${esc(m.opponent)} ${m.gf}-${m.ga}">${m.result}</i>`).join("")}</span>`;
 }
 function teamsLine(m, score) {
   const mid = score ?? (m.utc_date ? fmtTime(m.utc_date) : "–");
   return `<div class="teams big"><div class="t col">${crest(m.home_crest)}<span>${esc(m.home)}</span></div>
-    <div class="score">${esc(mid)}</div><div class="t col"><span>${esc(m.away)}</span>${crest(m.away_crest)}</div></div>`;
+    <div class="score">${esc(mid)}</div><div class="t col">${crest(m.away_crest)}<span>${esc(m.away)}</span></div></div>`;
 }
 
 /* ---------- Écran : liste des matchs (v2, inspirée FotMob / LiveScore / Opta) ---------- */
@@ -244,11 +287,24 @@ async function viewMatch(id) {
   const sec = (title, body, open = false, extra = "") => `<details class="sec" ${open ? "open" : ""}><summary>${title}${extra}</summary><div class="in">${body}</div></details>`;
 
   // Résumé
-  let resume = `<div class="big3">${["H", "D", "A"].map((k) => `<div><span class="lab">${k === "H" ? esc(m.home) : k === "D" ? "Match nul" : esc(m.away)}</span><b>${p ? Math.round(p[k] * 100) + "%" : "—"}</b></div>`).join("")}</div>
-    ${bar(p)}<div class="badges">${confBadge(d.confidence)}${riskBadge(d.surprise_risk)}
-    ${d.model.likely_score ? `<span class="badge">Score probable ${esc(d.model.likely_score)}</span>` : ""}</div>
-    <h3>Pourquoi ?</h3><ul class="why">${(d.why || []).map((w) => `<li>${esc(w)}</li>`).join("")}</ul>
-    ${p ? `<div class="note">${lossPhrase(p[fav])} Une probabilité n'est pas une promesse.</div>` : ""}
+  const fmH = od.historique?.forme?.home, fmA = od.historique?.forme?.away;
+  let resume = `<div class="card pcard"><h2>Qui va gagner ?</h2>
+    <div class="big3">${["H", "D", "A"].map((k) => `<div class="b-${k}${k === fav ? " fav" : ""}"><span class="lab">${k === "H" ? esc(m.home) : k === "D" ? "Nul" : esc(m.away)}</span><b>${p ? Math.round(p[k] * 100) + " %" : "—"}</b></div>`).join("")}</div>
+    ${p ? `<div class="bar thin" role="img" aria-label="${esc(m.home)} ${pct(p.H)}, nul ${pct(p.D)}, ${esc(m.away)} ${pct(p.A)}">${["H", "D", "A"].map((k) => `<div class="${k}" style="flex:${Math.max(p[k], 0.04)}"></div>`).join("")}</div>` : bar(null)}
+    <div class="badges">${confBadge(d.confidence)}${riskBadge(d.surprise_risk)}${d.model.likely_score ? `<span class="badge">Score probable ${esc(d.model.likely_score)}</span>` : ""}</div>
+    ${p ? `<p class="small muted">${lossPhrase(p[fav])} Une probabilité n'est pas une promesse.</p>` : ""}</div>
+    ${(() => { const w = d.official_data?.contexte?.meteo?.value; const ab = Array.isArray(d.official_data?.absences?.value) ? uniqAbs(d.official_data.absences.value) : null;
+      const n = (side) => Array.isArray(ab) ? ab.filter((a) => a.team_side === side && ["Blessure", "Suspension"].includes(a.kind)).length : null;
+      return `<div class="card"><h2>En bref</h2><div class="facts">
+        <div class="fact"><span class="ic">${!isNA(w) && w.label ? wIcon(w) : "🌡️"}</span><span><b>Météo</b><br>${!isNA(w) && w.label ? `${esc(w.label)}, ${Math.round(w.temp_c)} °C · vent ${Math.round(w.wind_kmh)} km/h` : "Disponible quelques jours avant"}</span></div>
+        <div class="fact"><span class="ic">🚑</span><span><b>Blessés et suspendus</b><br>${n("home") != null ? `${esc(m.home)} ${n("home")} · ${esc(m.away)} ${n("away")}` : "Pas d'information"}</span></div>
+        <div class="fact"><span class="ic">⚽</span><span><b>Buts attendus</b><br>${d.model.expected_goals ? `${esc(m.home)} ${nf(d.model.expected_goals.H, 1)} · ${esc(m.away)} ${nf(d.model.expected_goals.A, 1)}` : "—"}</span></div>
+      </div></div>`; })()}
+    ${fmH || fmA ? `<div class="card"><h2>Forme (5 derniers matchs)</h2>${formRow(m.home, fmH)}${formRow(m.away, fmA)}<p class="small muted">V = victoire, N = nul, D = défaite. Le plus récent est à droite.</p></div>` : ""}
+    ${(() => { const mk = d.markets_all || {}; const order = ["1N", "N2", "12", "+0.5", "+1.5", "-3.5", "-2.5", "+2.5", "BTTS_O", "BTTS_N", "DOM_MARQUE", "EXT_MARQUE", "1", "N", "2"];
+      const rows = order.filter((k) => mk[k]).map((k) => ({ label: mk[k].label, v: Math.round(mk[k].p * 100) })).sort((a, b) => b.v - a.v).slice(0, 6);
+      return rows.length ? `<div class="card"><h2>Les paris les plus probables</h2>${hbars(rows, 100, " %")}<p class="small muted">Chances estimées. Plus c'est probable, plus la cote est basse.</p></div>` : ""; })()}
+    <div class="card"><h2>Pourquoi ce pronostic ?</h2><ul class="why">${(d.why || []).map((w) => `<li>${esc(w)}</li>`).join("")}</ul></div>
     ${d.unverified?.length ? `<div class="note warn">À confirmer : ${d.unverified.map(esc).join(", ")}. Confiance plafonnée.</div>` : ""}
     <div class="expert-only"><table><thead><tr><th>Source du chiffre</th><th class="num">1</th><th class="num">N</th><th class="num">2</th></tr></thead><tbody>
       ${row3("Flair IA (affiché)", p)}${row3("Modèle statistique (ancre)", d.model_probs)}${row3("Marché sans marge", d.market_consensus)}
@@ -260,9 +316,12 @@ async function viewMatch(id) {
   const compos = isNA(lu) ? `<p>${NA} — les compositions officielles sont publiées environ 1 h avant le match (source : ${esc(od.compositions.source)}). Aucune source gratuite ne fournit les compositions probables.</p>`
     : lu.map((x) => `<h3>${x.side === "home" ? esc(m.home) : esc(m.away)} — ${esc(x.kind)} ${x.formation ? "(" + esc(x.formation) + ")" : ""}</h3>
       <p class="small">${x.starters.map((s) => esc(s.name)).join(", ")}</p>${x.bench?.length ? `<p class="small muted">Remplaçants : ${x.bench.map((s) => esc(s.name)).join(", ")}</p>` : ""}`).join("");
-  const abs = od.absences.value;
-  const absHtml = isNA(abs) ? `<p>Blessés / suspendus : ${NA}. <span class="small muted">Aucune source gratuite fiable en temps réel : sans information, l'incertitude est plus grande.</span></p>`
-    : `<table><tbody>${abs.map((a) => `<tr><td>${a.team_side === "home" ? esc(m.home) : esc(m.away)}</td><td>${esc(a.player_name)}</td><td>${esc(a.kind)}</td></tr>`).join("")}</tbody></table>`;
+  const abs = isNA(od.absences.value) ? od.absences.value : uniqAbs(od.absences.value);
+  const absIcon = (k) => (k === "Suspension" ? "🟥" : k === "Incertain" ? "❓" : k === "Sélection" ? "🏳️" : "🚑");
+  const absCol = (side, name) => { const l = isNA(abs) ? [] : abs.filter((a) => a.team_side === side);
+    return `<div class="abscol"><h3>${esc(name)} <span class="muted small">(${l.length})</span></h3>${l.length ? `<ul class="abslist">${l.map((a) => `<li><span>${absIcon(a.kind)}</span><span>${esc(a.player_name)}<br><small class="muted">${esc(a.kind)}${a.detail ? " · " + esc(a.detail) : ""}</small></span></li>`).join("")}</ul>` : '<p class="small muted">Aucun absent signalé</p>'}</div>`; };
+  const absHtml = isNA(abs) ? `<p>Blessés / suspendus : ${NA}. <span class="small muted">Sans information, l'incertitude est plus grande.</span></p>`
+    : `<div class="abs2">${absCol("home", m.home)}${absCol("away", m.away)}</div><p class="small muted">🚑 blessé · 🟥 suspendu · ❓ incertain. Source : API-Football, liste du dernier match connu.</p>`;
 
   // Contexte
   const id0 = od.identite, ctx = od.contexte, rep = od.historique.repos_calendrier;
@@ -282,8 +341,14 @@ async function viewMatch(id) {
   // Statistiques
   const ts = od.stats_avancees.value, h2h = od.historique.confrontations;
   const st = (k, lab, unit = "") => `<tr><td>${lab}</td><td class="num">${ts.home?.[k] ?? "—"}${unit}</td><td class="num">${ts.away?.[k] ?? "—"}${unit}</td></tr>`;
-  const stats = `<p>Forme (5 derniers) : ${esc(m.home)} ${formDots(od.historique.forme.home)} · ${esc(m.away)} ${formDots(od.historique.forme.away)}</p>
-    ${isNA(ts) ? NA : `<div class="scroll"><table><thead><tr><th>Moyenne par match (saison)</th><th class="num">${esc(m.home)}</th><th class="num">${esc(m.away)}</th></tr></thead><tbody>
+  const stats = `${formRow(m.home, od.historique.forme.home)}${formRow(m.away, od.historique.forme.away)}
+    ${isNA(ts) ? "" : `<div class="duels"><div class="dhead"><span class="h">${esc(m.home)}</span><span>Moyenne par match</span><span class="a">${esc(m.away)}</span></div>
+      ${duelBar("Points", ts.home?.points_per_game, ts.away?.points_per_game, { dec: 2 })}${duelBar("Buts marqués", ts.home?.goals_for, ts.away?.goals_for, { dec: 2 })}
+      ${duelBar("Buts encaissés", ts.home?.goals_against, ts.away?.goals_against, { dec: 2, lowerIsBetter: true })}${duelBar("xG pour", ts.home?.xg_for, ts.away?.xg_for, { dec: 2 })}
+      ${duelBar("xG contre", ts.home?.xg_against, ts.away?.xg_against, { dec: 2, lowerIsBetter: true })}${duelBar("Tirs cadrés", ts.home?.sot_for, ts.away?.sot_for)}
+      ${duelBar("Corners", ts.home?.corners_for, ts.away?.corners_for)}${duelBar("Matchs sans encaisser", ts.home?.clean_sheet, ts.away?.clean_sheet, { unit: " %", dec: 0 })}
+      ${duelBar("Plus de 2,5 buts", ts.home?.over25, ts.away?.over25, { unit: " %", dec: 0 })}</div>`}
+    ${isNA(ts) ? NA : `<div class="scroll expert-only"><table><thead><tr><th>Moyenne par match (saison)</th><th class="num">${esc(m.home)}</th><th class="num">${esc(m.away)}</th></tr></thead><tbody>
       ${st("points_per_game", "Points")}${st("goals_for", "Buts marqués")}${st("goals_against", "Buts encaissés")}${st("xg_for", "xG pour")}${st("xg_against", "xG contre")}
       ${st("shots_for", "Tirs")}${st("sot_for", "Tirs cadrés")}${st("corners_for", "Corners")}${st("yellow", "Cartons jaunes")}${st("clean_sheet", "Matchs sans encaisser", " %")}${st("btts", "Les deux marquent", " %")}${st("over25", "Plus de 2,5 buts", " %")}
     </tbody></table></div><p class="small muted">Possession et pressing : ${NA} (pas dans nos sources gratuites).</p>`}
@@ -328,8 +393,8 @@ async function viewMatch(id) {
 
   // Risques (module F)
   const rk = d.surprise_risk;
-  const risques = `<p>${riskBadge(rk)}</p><p class="small muted">Moins de 30 : normal · 30 à 60 : à surveiller · plus de 60 : match piégeux. Ce score ne peut que baisser la confiance.</p>
-    ${rk.items.length ? `<ul>${rk.items.map((i) => `<li>${esc(i.text)} <span class="muted small">(+${i.points})</span></li>`).join("")}</ul>` : "<p>Rien d'anormal repéré.</p>"}
+  const risques = `${riskGauge(rk.score)}<p class="small muted">Ce score ne peut que baisser la confiance, jamais l'augmenter.</p>
+    ${rk.items.length ? `<h3>Ce qui fait monter le risque</h3><div class="risky">${hbars([...rk.items].sort((a, b) => b.points - a.points).map((i) => ({ label: i.text, v: i.points })), 20, " pts")}</div>` : "<p>Rien d'anormal repéré.</p>"}
     <h3>L'avocat du diable</h3><ul>${(d.devils_advocate || []).map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
     <div class="expert-only"><h3>Check-list</h3><p class="small">${Object.entries(rk.checklist).map(([k, v]) => `${v ? "⚠️" : "✓"} ${esc(k)}`).join(" · ")}</p></div>`;
 
@@ -370,7 +435,7 @@ async function viewMatch(id) {
   if (veille) comptes += crBlock(veille.compte_rendu, m, `Compte rendu de la veille · ${fmtDate(veille.published_at)}`, sumOf(veille));
   if (!comptes && d.compte_rendu) comptes = crBlock(d.compte_rendu, m, "Compte rendu (provisoire)", null) +
     '<p class="small muted center">Le compte rendu des IA est publié la veille à 18 h, puis ajusté le jour J après l\'annonce des compositions.</p>';
-  const tabs = [["resume", "Résumé"], ["cr", "Compte rendu"], ["avis", "Avis"], ["stats", "Stats"], ["infos", "Infos"]];
+  const tabs = [["resume", "Aperçu"], ["cr", "Analyse"], ["avis", "Avis"], ["stats", "Stats"], ["infos", "Infos"]];
   const panels = {
     resume: resume + (!isNA(after) ? `<div class="note">Score final <b>${esc(after.score)}</b> (mi-temps ${esc(after.mi_temps)})</div>` : "") + `<h2>Le duel des avis</h2>` + duel + vote + sec("Risques et avocat du diable", risques, rk.score >= 30),
     cr: comptes + linksBlock(),
@@ -383,11 +448,11 @@ async function viewMatch(id) {
     <div class="mhead"><div class="meta"><span>${esc(m.competition)}</span><span>${fmtDate(m.utc_date)}</span></div>
     ${teamsLine(m, m.score)}<p class="hl center">${esc(headline({ ...m, probs: p }))}</p>
     ${m.status === "terminé" && !d.history?.official ? '<div class="note warn">Aucun pronostic n\'avait été figé avant ce match : chiffres recalculés après coup, non comptés dans la Performance.</div>' : ""}
-    <div class="row center-row"><button class="btn ghost" id="shareBtn" type="button">↗ Partager</button>
-      <button class="btn ghost" id="favBtn" type="button" aria-pressed="${isFav}">${isFav ? "★ Suivi" : "☆ Suivre"}</button>
-      <button class="btn" id="addTkBtn" type="button">➕ Ajouter à mon ticket</button>
-      <button class="btn ghost" id="teamBtn" type="button">♥ Mes équipes</button>
-      <a class="btn ghost" href="#/jeu/parier/${m.id}">🎯 Pari virtuel</a></div></div>
+    <button class="btn wide" id="addTkBtn" type="button">➕ Ajouter à mon ticket</button>
+    <div class="iconrow"><button class="ib" id="favBtn" type="button" aria-pressed="${isFav}"><span>${isFav ? "★" : "☆"}</span>${isFav ? "Suivi" : "Suivre"}</button>
+      <button class="ib" id="teamBtn" type="button"><span>♥</span>Mes équipes</button>
+      <a class="ib" href="#/jeu/parier/${m.id}"><span>🎯</span>Pari virtuel</a>
+      <button class="ib" id="shareBtn" type="button"><span>↗</span>Partager</button></div></div>
     <div class="mtabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${k === cur}" class="${k === cur ? "on" : ""}">${l}</button>`).join("")}</div>
     ${tabs.map(([k]) => `<section class="panel" data-panel="${k}" ${k === cur ? "" : "hidden"}>${panels[k]}</section>`).join("")}
     <p class="small muted center">Information, aucun résultat garanti. 18+. 09 74 75 13 13</p>`;
@@ -476,7 +541,8 @@ function metricsTable(obj) {
 }
 async function viewPerf() {
   const [perf, bt, st] = await Promise.all([api("performance.json", { fresh: true }), api("backtest.json").catch(() => null), api("status.json").catch(() => null)]);
-  let html = `<h1>Performance de Flair IA</h1><p class="muted">Tous les résultats, y compris les échecs. ${esc(perf.rule)}</p>`;
+  let html = `<h1>Performance de Flair IA</h1><p class="muted">Tous les résultats, y compris les échecs. ${esc(perf.rule)}</p>
+    <a class="hero sel" href="#/bilan"><span class="lab">📋 Bilan des paris proposés</span><span class="hl">Chaque pari proposé par l'app, vérifié le lendemain : par type de pari, par rubrique, jour par jour.</span><span class="small">Voir le bilan →</span></a>`;
   if (!perf.n_matches) html += `<div class="card"><p>${esc(perf.message)}</p></div>`;
   else {
     html += `<div class="card"><h2>En conditions réelles (${perf.n_matches} matchs)</h2>${metricsTable(perf.metrics)}
@@ -587,15 +653,81 @@ function comboBox(picks, stake) {
     ${stake ? `<br>Mise ${nf(stake, 2)} € → gain possible <b>${nf(stake * o, 2)} €</b> si tout passe, perte de ${nf(stake, 2)} € sinon.` : ""}</div>`;
 }
 async function viewTickets() {
-  const seg = store.get("tkSeg", "jour");
-  const segs = [["jour", "🎯 Sélection du jour"], ["mon", `🧾 Mon ticket${myTicket.get().length ? ` (${myTicket.get().length})` : ""}`], ["niveaux", "📊 Par niveau"]];
+  const seg = store.get("tkSeg", "dix");
+  const segs = [["dix", "🔟 10 tickets"], ["jour", "🎯 Sélection"], ["mon", `🧾 Ticket${myTicket.get().length ? ` (${myTicket.get().length})` : ""}`], ["niveaux", "📊 Niveaux"], ["bilan", "📋 Bilan"]];
   const head = `<h1>Tickets</h1><div class="seg" role="tablist">${segs.map(([k, l]) => `<button role="tab" type="button" data-seg="${k}" aria-selected="${k === seg}" class="${k === seg ? "on" : ""}">${l}</button>`).join("")}</div><div id="segBody"></div>`;
   main.innerHTML = head;
   main.querySelectorAll("[data-seg]").forEach((b) => b.addEventListener("click", () => { store.set("tkSeg", b.dataset.seg); viewTickets(); }));
   const body = $("#segBody");
   if (seg === "jour") return viewSelection(body);
   if (seg === "mon") return viewMyTicket(body);
+  if (seg === "bilan") return viewBilan(body);
+  if (seg === "dix") return viewDix(body);
   return viewLevels(body);
+}
+/* ---------- 10 tickets du jour ---------- */
+async function viewDix(body) {
+  const [x, b] = await Promise.all([api("dix_tickets.json", { fresh: true }).catch(() => null), api("bilan.json").catch(() => null)]);
+  if (!x) { body.innerHTML = '<div class="empty">Les 10 tickets apparaîtront au prochain passage du robot.</div>'; return; }
+  const formStats = Object.fromEntries((b?.formules || []).map((f) => [f.nom, f]));
+  const lastDay = (b?.jours || []).find((d) => d.combos.some((c) => c.nom));
+  const hier = lastDay ? lastDay.combos.filter((c) => c.nom).sort((a, c) => a.nom.localeCompare(c.nom, "fr", { numeric: true })) : [];
+  const legRow = (l) => `<li><a href="#/match/${l.match_id}"><b>${esc(l.label)}</b><br><span class="small muted">${esc(l.match)} · ${fmtTime(l.utc_date)}</span></a>
+      <span class="p">${Math.round(l.prob * 100)} %</span></li>`;
+  const draw = () => {
+    const st = store.get("dixStake", 2);
+    body.innerHTML = `${hier.length ? `<div class="card"><h2>Résultats ${esc(dayLabel(lastDay.day).toLowerCase())} : ${hier.filter((c) => c.won).length}/${hier.length} tickets gagnants</h2>
+        <ul class="tres">${hier.map((c) => `<li><span>${c.won ? "✅" : "❌"}</span><span><b>${esc(c.nom)}</b><br><small class="muted">${(c.detail || []).map((t, i) => `${c.legs_won?.[i] ? "✓" : "✗"} ${esc(t)}`).join(" · ")}</small></span></li>`).join("")}</ul>
+        <a class="small" href="#/bilan">Tout le bilan →</a></div>` : ""}
+      <div class="card row"><label>Mise par ticket (€) <input id="dixStake" type="number" min="1" step="1" value="${st}" inputmode="decimal" style="width:80px"></label>
+        <span class="small muted">Total pour 10 tickets : ${nf(st * 10, 2)} €</span></div>
+      ${x.days.map((d) => `<h2 class="dayh">${esc(dayLabel(d.day))} · ${d.tickets.length} tickets</h2>
+        ${d.tickets.length ? d.tickets.map((t, i) => `<div class="card dix"><div class="dh"><div><h3>${esc(t.nom)}</h3><p class="small muted">${esc(t.idee)}</p>${formStats[t.nom] ? `<span class="fbadge ${formStats[t.nom].gain_pour_1_euro >= 0 ? "pos" : "neg"}">Cette formule : ${formStats[t.nom].ok}/${formStats[t.nom].n} gagnés (${formStats[t.nom].rate} %)</span>` : ""}</div>
+            <div class="dp"><b>${Math.round(t.prob * 100)} %</b><small>cote juste ${t.fair_odds}</small></div></div>
+          <ul class="legs">${t.legs.map(legRow).join("")}</ul>
+          <p class="small">${esc(t.phrase)} Mise ${nf(st, 2)} € → gain possible <b>${nf(st * t.fair_odds, 2)} €</b> (à la cote juste).</p>
+          <div class="row"><button class="btn ghost" type="button" data-dadd="${d.day}|${i}">➕ Mon ticket</button><button class="btn ghost" type="button" data-dbt="${d.day}|${i}">🏪 Bar-tabac</button></div></div>`).join("")
+        : `<p class="small muted">${esc(d.note)}</p>`}`).join("")}
+      <p class="small muted">${esc(x.days[0]?.note || "")} Plus un ticket a de matchs, plus il perd souvent. 18+ · 09 74 75 13 13.</p>`;
+    $("#dixStake").addEventListener("change", (e) => { store.set("dixStake", Number(e.target.value) || 1); draw(); });
+    const get = (v) => { const [day, i] = v.split("|"); return x.days.find((d) => d.day === day).tickets[Number(i)]; };
+    body.querySelectorAll("[data-dadd]").forEach((bt) => bt.addEventListener("click", () => { get(bt.dataset.dadd).legs.forEach(addToTicket); toast("Ticket ajouté à « Mon ticket »"); }));
+    body.querySelectorAll("[data-dbt]").forEach((bt) => bt.addEventListener("click", () => barTabac(get(bt.dataset.dbt).legs, store.get("dixStake", 2))));
+  };
+  draw();
+}
+/* ---------- Bilan : tout ce qui a été proposé, vérifié le lendemain ---------- */
+async function viewBilan(body) {
+  const b = await api("bilan.json", { fresh: true }).catch(() => null);
+  const target = body || main;
+  if (!body) main.innerHTML = "<h1>Bilan des paris</h1>";
+  if (!b || !b.total) { target.insertAdjacentHTML("beforeend", '<div class="empty">Le bilan démarre : chaque pari proposé est noté avant le match puis vérifié le lendemain.</div>'); return; }
+  const rate = (a) => (a && a.n ? `${a.rate} %` : "—");
+  const done = (b.jours || []).filter((d) => d.n || d.combos?.length);
+  const last = done[0];
+  const rows = (obj) => Object.entries(obj || {}).sort((x, y) => y[1].n - x[1].n);
+  const cmp = (name, a) => `<div class="cmp"><div class="ct"><b>${esc(name)}</b><span class="small muted">${a.ok}/${a.n} gagnés</span></div>
+    <div class="cb"><span class="lab">Réel</span><span class="t"><i class="real" style="width:${a.rate}%"></i></span><b>${a.rate} %</b></div>
+    <div class="cb"><span class="lab">Annoncé</span><span class="t"><i class="ann" style="width:${a.announced}%"></i></span><span>${a.announced} %</span></div></div>`;
+  target.insertAdjacentHTML("beforeend", `
+    <div class="card hero2"><span class="lab">${last ? esc(dayLabel(last.day)) : "Depuis le début"}</span>
+      ${last && last.n ? `<b class="big">${last.ok}/${last.n}</b><span>paris gagnés (${Math.round(100 * last.ok / last.n)} %)${last.pending ? ` · ${last.pending} en attente` : ""}</span>` : '<span>Les premiers résultats arrivent après les matchs.</span>'}
+      <span class="small muted">Au total : ${b.total.ok}/${b.total.n} gagnés (${rate(b.total)}) pour ${b.total.announced ?? "—"} % annoncés.</span></div>
+    ${b.dix_tickets?.n ? `<div class="card"><h2>Les 10 tickets du jour</h2>${cmp("Tickets gagnants", b.dix_tickets)}</div>` : ""}
+    ${(b.formules || []).length ? `<div class="card"><h2>Quelle formule marche le mieux ?</h2><p class="small muted">Classement après chaque journée. ${esc(b.formules_note)}</p>
+      <div class="scroll"><table class="ftab"><thead><tr><th>Formule</th><th class="num">Réussite</th><th class="num">Gain / 1 €</th><th>10 derniers</th></tr></thead><tbody>
+      ${b.formules.map((f, i) => `<tr><td>${i === 0 && f.gain_pour_1_euro > 0 ? "🏆 " : ""}${esc(f.nom.replace(/^\d+\.\s*/, ""))}<br><small class="muted">${f.ok}/${f.n} · annoncé ${f.announced} %</small></td>
+        <td class="num"><b>${f.rate} %</b></td><td class="num ${f.gain_pour_1_euro >= 0 ? "pos" : "neg"}">${f.gain_pour_1_euro >= 0 ? "+" : ""}${nf(f.gain_pour_1_euro, 2)} €</td>
+        <td><span class="serie2">${f.derniers.map((w) => `<i class="${w ? "w" : "l"}"></i>`).join("")}</span></td></tr>`).join("")}</tbody></table></div></div>` : ""}
+    ${b.total.n ? `<div class="card"><h2>Par type de pari</h2><p class="small muted">Barre verte : réussite réelle. Barre grise : ce que l'app annonçait. Si le vert dépasse, l'app a été prudente.</p>${rows(b.par_type).map(([k, a]) => cmp(k, a)).join("")}</div>
+    <div class="card"><h2>Par rubrique</h2>${rows(b.par_rubrique).map(([k, a]) => cmp(k, a)).join("")}</div>` : ""}
+    <div class="card"><h2>Jour par jour</h2>${done.length ? done.slice(0, 30).map((d) => `<details class="dday"><summary><span>${esc(dayLabel(d.day))}</span>
+        <span class="t"><i style="width:${d.n ? 100 * d.ok / d.n : 0}%"></i></span><b>${d.ok}/${d.n}</b></summary>
+        ${d.combos.length ? `<p class="small">Combinés : ${d.combos.map((c) => `${c.won ? "✅" : "❌"} ${esc(c.nom || c.rubrique)} (${c.legs} match${c.legs > 1 ? "s" : ""})`).join(" · ")}</p>` : ""}
+        <ul class="dlist">${d.details.map((x) => `<li><span>${x.won ? "✅" : "❌"}</span><span><b>${esc(x.label)}</b> · ${esc(x.match)} <span class="muted">${esc(x.score)}</span><br>
+          <small class="muted">${esc(x.rubrique)} · ${esc(x.famille)} · annoncé ${Math.round(x.prob * 100)} %${x.price ? ` · cote ${x.price}` : ""}</small></span></li>`).join("")}</ul></details>`).join("")
+        : '<p class="small muted">Pas encore de match terminé parmi les paris notés.</p>'}</div>
+    <p class="small muted">${esc(b.note)} Un pari peut toujours perdre. 18+ · 09 74 75 13 13.</p>`);
 }
 async function viewSelection(body) {
   const s = await api("selection.json", { fresh: true }).catch(() => null);
@@ -823,7 +955,7 @@ async function route() {
   const [path, qs] = hash.split("?");
   const params = new URLSearchParams(qs || "");
   const parts = path.split("/").filter(Boolean);
-  const tab = parts[0] === "tickets" ? "tickets" : parts[0] === "perf" ? "perf" : parts[0] === "jeu" ? "jeu" : parts[0] === "infos" ? "infos" : "matchs";
+  const tab = parts[0] === "tickets" || parts[0] === "bilan" ? "tickets" : parts[0] === "perf" ? "perf" : parts[0] === "jeu" ? "jeu" : parts[0] === "infos" ? "infos" : "matchs";
   document.querySelectorAll(".tabs a").forEach((a) => {
     if (a.dataset.tab === tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
@@ -835,6 +967,7 @@ async function route() {
     else if (parts[0] === "robots") await viewRobots();
     else if (tab === "tickets") await viewTickets();
     else if (parts[0] === "liens") await viewLiens();
+    else if (parts[0] === "bilan") await viewBilan(null);
     else if (tab === "jeu") await (window.FlairGame ? window.FlairGame.render(parts.slice(1), params) : Promise.resolve());
     else await viewMatches(params);
   } catch (e) {

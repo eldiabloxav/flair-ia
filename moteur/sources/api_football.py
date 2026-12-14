@@ -55,25 +55,40 @@ def _team(t: dict, comp: str) -> int | None:
 
 
 def sync_injuries(comp: str, season_year: int, force: bool = False) -> int:
+    """Absents ACTUELS par équipe.
+
+    L'API renvoie une ligne par joueur ET par match de la saison : un joueur blessé 15 matchs apparaît 15 fois,
+    et des joueurs guéris depuis longtemps restent dans la liste. On ne garde donc, pour chaque équipe, que la
+    liste du match le plus récent (ou à venir) qu'elle mentionne, sans doublon, et seulement si elle date
+    de moins de 3 semaines."""
     items = _get("/injuries", {"league": LEAGUE_IDS[comp], "season": season_year}, ttl=180, force=force)
     now = db.utcnow()
-    teams_seen = set()
-    n = 0
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=21)).isoformat()[:10]
+    by_team: dict[int, dict] = {}
     for it in items:
         p, t, fx = it.get("player") or {}, it.get("team") or {}, it.get("fixture") or {}
         tid = _team(t, comp)
         if not tid or not p.get("name"):
             continue
-        if tid not in teams_seen:
-            # On remplace les absences automatiques de l'équipe (pas les saisies manuelles)
-            db.execute("UPDATE absences SET active=0 WHERE team_id=? AND source=?", (tid, SOURCE))
-            teams_seen.add(tid)
-        reason = p.get("reason") or ""
-        kind = "Suspension" if any(w in reason.lower() for w in ("suspen", "card", "red", "yellow")) else KIND.get(p.get("type"), "Blessure")
-        db.execute(
-            "INSERT INTO absences(team_id, player_name, kind, detail, since, active, source, updated_at) VALUES (?,?,?,?,?,1,?,?)",
-            (tid, p["name"], kind, reason, (fx.get("date") or "")[:10], SOURCE, now))
-        n += 1
+        day = (fx.get("date") or "")[:10]
+        cur = by_team.setdefault(tid, {"day": "", "players": {}})
+        if day > cur["day"]:
+            cur["day"], cur["players"] = day, {}
+        if day == cur["day"]:
+            cur["players"][p["name"]] = p
+    n = 0
+    for tid, cur in by_team.items():
+        # On remplace les absences automatiques de l'équipe (pas les saisies manuelles)
+        db.execute("UPDATE absences SET active=0 WHERE team_id=? AND source=?", (tid, SOURCE))
+        if cur["day"] < cutoff:
+            continue
+        for name, p in cur["players"].items():
+            reason = p.get("reason") or ""
+            kind = "Suspension" if any(w in reason.lower() for w in ("suspen", "card", "red", "yellow")) else KIND.get(p.get("type"), "Blessure")
+            db.execute(
+                "INSERT INTO absences(team_id, player_name, kind, detail, since, active, source, updated_at) VALUES (?,?,?,?,?,1,?,?)",
+                (tid, name, kind, reason, cur["day"], SOURCE, now))
+            n += 1
     return n
 
 

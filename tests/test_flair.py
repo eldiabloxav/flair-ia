@@ -238,6 +238,7 @@ def test_verifier_sortie(tmp_path):
     (d / "performance.json").write_text("{}")
     (d / "tickets.json").write_text("{}")
     (d / "selection.json").write_text("{}")
+    (d / "bilan.json").write_text("{}")
     ok = subprocess.run([sys.executable, str(ROOT / "outils" / "verifier_sortie.py"), str(tmp_path)])
     assert ok.returncode == 0
     (d / "matches.json").write_text("{cassé")
@@ -344,3 +345,72 @@ def test_selection_du_jour_80():
     assert report.selection([card], "2027-01-10", now)["picks"][0]["selection"] != "1N"
     assert report.outcome("1N", 1, 1) and not report.outcome("+1.5", 1, 0) and report.outcome("-3.5", 2, 1)
     assert report.outcome("BTTS_N", 2, 0) and not report.outcome("EXT_MARQUE", 3, 0)
+
+
+def test_meteo_et_absents():
+    from moteur.flair import report
+    assert report.weather_effect(None)[0] == 0
+    assert report.weather_effect({"code": 3, "precip_mm": 0, "wind_kmh": 18, "temp_c": 11})[0] == 0
+    assert report.weather_effect({"code": 65, "precip_mm": 7, "wind_kmh": 10, "temp_c": 8})[0] == 2
+    assert report.weather_effect({"code": 73, "precip_mm": 1, "wind_kmh": 10, "temp_c": -1})[0] == 3
+    m = report.meteo({"code": 61, "label": "Pluie faible", "precip_mm": 1.2, "wind_kmh": 12, "temp_c": 9})
+    assert m["disponible"] and m["niveau"] == 1 and "Pluie" in m["effet"]
+
+
+def test_absents_derniere_liste_sans_doublon(monkeypatch, tmp_path):
+    from datetime import datetime, timedelta, timezone
+    from moteur import db
+    from moteur.sources import api_football as af
+    db.init_db(); db.execute("DELETE FROM absences")
+    today = datetime.now(timezone.utc).date()
+    old, new = (today - timedelta(days=40)).isoformat(), (today + timedelta(days=1)).isoformat()
+    team = {"id": 64, "name": "Hull"}
+    rows = [{"player": {"name": "A", "type": "Missing Fixture", "reason": "Knee"}, "team": team, "fixture": {"date": d}} for d in (old, new, new)]
+    rows += [{"player": {"name": "B", "type": "Missing Fixture", "reason": "Ankle"}, "team": team, "fixture": {"date": old}}]
+    monkeypatch.setattr(af, "_get", lambda *a, **k: rows)
+    monkeypatch.setattr(af, "_team", lambda t, c: 1)
+    if not db.query_one("SELECT id FROM teams WHERE id=1"):
+        db.execute("INSERT INTO teams(id, name) VALUES (1, 'Hull FC test')")
+    assert af.sync_injuries("PL", 2026) == 1
+    act = db.query("SELECT player_name FROM absences WHERE active=1")
+    assert [r["player_name"] for r in act] == ["A"]          # B guéri (absent seulement d'une vieille liste), A sans doublon
+
+
+def test_bilan_verifie_toutes_les_propositions(tmp_path):
+    from moteur.flair import report
+    now = datetime(2027, 1, 10, 9, tzinfo=timezone.utc)
+    ko = "2027-01-10T19:00:00+00:00"
+    items = [{"source": "selection", "match_id": 1, "match": "A - B", "competition": "L1", "utc_date": ko, "selection": "1N", "label": "A ou nul", "prob": .82},
+             {"source": "sur", "match_id": 2, "match": "C - D", "competition": "L1", "utc_date": ko, "selection": "H", "label": "C gagne", "prob": .7},
+             {"source": "value", "match_id": 2, "match": "C - D", "competition": "L1", "utc_date": ko, "selection": "U25", "label": "Moins de 2,5", "prob": .6}]
+    combos = [{"source": "selection", "legs": [[1, "1N"], [2, "H"]], "prob": .57}]
+    assert report.record_proposals(tmp_path, items, combos, now) == 3
+    items[0]["prob"] = .99                                   # une modification plus tard n'écrase pas la 1re version
+    assert report.record_proposals(tmp_path, items, combos, now) == 0
+    b = report.bilan(tmp_path, {1: {"fthg": 1, "ftag": 1}, 2: {"fthg": 0, "ftag": 1}})
+    assert b["total"] == {"n": 3, "ok": 2, "rate": 66.7, "announced": 70.7}
+    assert b["par_type"]["Double chance"]["ok"] == 1 and b["par_type"]["Résultat (1N2)"]["ok"] == 0
+    assert b["jours"][0]["combos"][0]["won"] is False
+
+
+def test_dix_tickets_et_bilan(tmp_path):
+    from moteur.flair import report
+    now = datetime(2027, 1, 10, 9, tzinfo=timezone.utc)
+    pred = {"goals": {"O0.5": .93, "O1.5": .78, "O2.5": .55, "O3.5": .30, "O4.5": .12, "H_scores": .85, "A_scores": .66}, "btts": .58}
+    cards = []
+    for i in range(6):
+        mk = report.markets({"H": .55 + i * .03, "D": .25, "A": .20 - i * .03}, pred, f"E{i}", f"F{i}")
+        cards.append({"id": i, "home": f"E{i}", "away": f"F{i}", "competition": "L1", "utc_date": "2027-01-10T19:00:00+00:00",
+                      "status": "programmé", "risk": {"score": 20}, "markets": mk, "ai_markets": {"Claude": {"1N": .8}},
+                      "value_bets": [{"selection": "U25", "label": "Moins de 2,5 buts", "prob": .45, "fair_price": 2.22, "best_price": 2.5, "bookmaker": "X (FR)"}] if i == 0 else []})
+    d = report.ten_tickets(cards, "2027-01-10", now)
+    assert len(d["tickets"]) == 10
+    for t in d["tickets"]:
+        ids = [x["match_id"] for x in t["legs"]]
+        assert len(ids) == len(set(ids)) and 0 < t["prob"] <= 1
+    items, combos = report.proposals_from(cards, {"levels": {}}, [], [d])
+    report.record_proposals(tmp_path, items, combos, now)
+    b = report.bilan(tmp_path, {i: {"fthg": 2, "ftag": 1} for i in range(6)})
+    assert b["dix_tickets"]["n"] == 10 and len([c for c in b["jours"][0]["combos"] if c["nom"]]) == 10
+    assert len(b["formules"]) == 10 and all(f["n"] == 1 for f in b["formules"])
+    assert b["formules"][0]["gain_pour_1_euro"] >= b["formules"][-1]["gain_pour_1_euro"]

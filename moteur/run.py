@@ -156,7 +156,8 @@ def main(argv=None) -> int:
     (root / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")  # période de test : non référencé
     _write(data / "matches.json", {"generated_at": db.utcnow(), "competitions": list(settings.competitions),
                                    "matches": cards})
-    _write(data / "tickets.json", compte_rendu.tickets(cards))
+    tk = compte_rendu.tickets(cards)
+    _write(data / "tickets.json", tk)
     # Sélection du jour (≥ 80 % estimés) : aujourd'hui et demain, puis figée une fois pour mesurer sa réussite réelle
     from zoneinfo import ZoneInfo
     paris_now = datetime.now(ZoneInfo("Europe/Paris"))
@@ -170,6 +171,12 @@ def main(argv=None) -> int:
         if sel["picks"] and not fpath.exists() and (veille_18h or soon or sel["day"] == days[0]):
             _write(fpath, dict(sel, frozen_at=db.utcnow()))
     by_id = {r["id"]: r for r in db.query("SELECT id, status, fthg, ftag FROM matches WHERE status='FINISHED'")}
+    # Bilan : on note TOUTES les propositions (avant le match), puis on les vérifie au résultat
+    dix = [compte_rendu.ten_tickets(cards, dday, now) for dday in days]
+    _write(data / "dix_tickets.json", {"generated_at": db.utcnow(), "days": dix})
+    items, combos = compte_rendu.proposals_from(cards, tk, sels, dix)
+    compte_rendu.record_proposals(data, items, combos, now)
+    _write(data / "bilan.json", dict(compte_rendu.bilan(data, by_id), generated_at=db.utcnow()))
     _write(data / "selection.json", {"generated_at": db.utcnow(), "days": sels,
                                      "track_record": compte_rendu.evaluate_selections(data, by_id)})
     _write(data / "performance.json", performance.compute(data))

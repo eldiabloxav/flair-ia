@@ -69,8 +69,13 @@ def build(match_id: int, *, with_ai: bool = False) -> dict | None:
         lu["side"] = "home" if lu["team_id"] == m["home_id"] else "away"
     absences = db.query("SELECT player_name, kind, detail, expected_return, source, updated_at, team_id FROM absences "
                         "WHERE active=1 AND team_id IN (?,?)", (m["home_id"], m["away_id"]))
+    seen_abs, uniq = set(), []
     for a in absences:
         a["team_side"] = "home" if a["team_id"] == m["home_id"] else "away"
+        key = (a["team_id"], a["player_name"].strip().lower())
+        if key not in seen_abs:
+            seen_abs.add(key); uniq.append(a)
+    absences = uniq
     mk = market.match_market(match_id)
 
     # Prédiction pure (ancre)
@@ -137,6 +142,14 @@ def build(match_id: int, *, with_ai: bool = False) -> dict | None:
         conf = "moyen"  # info non vérifiée = confiance plafonnée
 
     why = predict.why(pred, m, ctx, form_h, form_a)
+    # Absents et météo : toujours expliqués, car ils peuvent tout changer
+    nabs = {side: sum(1 for a in absences if a["team_side"] == side and a["kind"] in ("Blessure", "Suspension")) for side in ("home", "away")}
+    if absences:
+        why.append(f"Blessés ou suspendus : {m['home']} {nabs['home']}, {m['away']} {nabs['away']}.")
+    lvl, eff = report.weather_effect(weather)
+    if weather:
+        why.append(f"Météo au coup d'envoi : {weather.get('label')}, {round(weather.get('temp_c') or 0)} °C, "
+                   f"pluie {weather.get('precip_mm') or 0} mm, vent {round(weather.get('wind_kmh') or 0)} km/h. {eff}")
     status_fr = {"SCHEDULED": "programmé", "TIMED": "programmé", "LIVE": "en cours", "IN_PLAY": "en cours",
                  "FINISHED": "terminé", "POSTPONED": "reporté", "CANCELLED": "annulé"}.get(m["status"], m["status"].lower())
 
@@ -169,7 +182,7 @@ def build(match_id: int, *, with_ai: bool = False) -> dict | None:
     if mk.get("available"):
         missing += [f"cotes: {x}" for x in mk.get("missing_markets", [])]
 
-    compte_rendu = report.build(m, final, pred, form_h, form_a, absences, h2h, ts, mk, conf, rk, ai_res, lineups)
+    compte_rendu = report.build(m, final, pred, form_h, form_a, absences, h2h, ts, mk, conf, rk, ai_res, lineups, weather)
     sources_used = sorted({s for s in (m["sources"] or "").split(",") if s} | set(mk.get("sources", [])))
     return {
         "schema": SCHEMA_VERSION, "match_id": match_id, "fetched_at": now,
