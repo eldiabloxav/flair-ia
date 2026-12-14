@@ -1,0 +1,30 @@
+{
+ "day": "2026-12-17",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 7022,
+   "match": "Universitatea Craiova - FC Copenhagen",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "H",
+   "label": "Victoire Universitatea Craiova",
+   "prob": 0.421,
+   "price": 2.5,
+   "noted_at": "2026-12-14T20:41:08+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 7021,
+   "match": "Gent - Brann",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.256,
+   "price": 4.3,
+   "noted_at": "2026-12-14T20:41:08+00:00"
+  }
+ ],
+ "combos": []
+}
