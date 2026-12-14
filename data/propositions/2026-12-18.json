@@ -1,0 +1,18 @@
+{
+ "day": "2026-12-18",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 6415,
+   "match": "Frosinone - Lazio",
+   "competition": "Serie A",
+   "utc_date": "2026-12-18T17:30:00+00:00",
+   "selection": "A",
+   "label": "Victoire Lazio",
+   "prob": 0.501,
+   "price": 2.1,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  }
+ ],
+ "combos": []
+}

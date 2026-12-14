@@ -1,0 +1,268 @@
+{
+ "day": "2026-12-14",
+ "items": [
+  {
+   "source": "selection",
+   "match_id": 5961,
+   "match": "Espanol - Celta",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-14T20:00:00+00:00",
+   "selection": "-3.5",
+   "label": "Moins de 3,5 buts",
+   "prob": 0.8487,
+   "price": null,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5932,
+   "match": "Hull - Tottenham",
+   "competition": "Premier League",
+   "utc_date": "2026-12-14T20:00:00+00:00",
+   "selection": "-3.5",
+   "label": "Moins de 3,5 buts",
+   "prob": 0.8245,
+   "price": null,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5951,
+   "match": "Juventus - Monza",
+   "competition": "Serie A",
+   "utc_date": "2026-12-14T19:45:00+00:00",
+   "selection": "HD",
+   "label": "Juventus ou nul (1N)",
+   "prob": 0.891,
+   "price": null,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 5932,
+   "match": "Hull - Tottenham",
+   "competition": "Premier League",
+   "utc_date": "2026-12-14T20:00:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.297,
+   "price": 3.58,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5961,
+   "match": "Espanol - Celta",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-14T20:00:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.664,
+   "price": 1.65,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5932,
+   "match": "Hull - Tottenham",
+   "competition": "Premier League",
+   "utc_date": "2026-12-14T20:00:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.63,
+   "price": 1.73,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5932,
+   "match": "Hull - Tottenham",
+   "competition": "Premier League",
+   "utc_date": "2026-12-14T20:00:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.297,
+   "price": 3.58,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  }
+ ],
+ "combos": [
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5961,
+     "-3.5"
+    ],
+    [
+     5932,
+     "-3.5"
+    ]
+   ],
+   "prob": 0.7,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "1. Le plus sûr",
+   "legs": [
+    [
+     5961,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.867,
+   "labels": [
+    "Plus de 0,5 buts (Espanol - Celta)"
+   ],
+   "dates": [
+    "2026-12-14T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "2. Doublé sûr",
+   "legs": [
+    [
+     5932,
+     "-4.5"
+    ],
+    [
+     5951,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.848,
+   "labels": [
+    "Moins de 4,5 buts (Hull - Tottenham)",
+    "Juventus marque (Juventus - Monza)"
+   ],
+   "dates": [
+    "2026-12-14T20:00:00+00:00",
+    "2026-12-14T19:45:00+00:00"
+   ],
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "3. Triplé",
+   "legs": [
+    [
+     5932,
+     "-4.5"
+    ],
+    [
+     5951,
+     "DOM_MARQUE"
+    ],
+    [
+     5961,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.735,
+   "labels": [
+    "Moins de 4,5 buts (Hull - Tottenham)",
+    "Juventus marque (Juventus - Monza)",
+    "Plus de 0,5 buts (Espanol - Celta)"
+   ],
+   "dates": [
+    "2026-12-14T20:00:00+00:00",
+    "2026-12-14T19:45:00+00:00",
+    "2026-12-14T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "4. Spécial buts",
+   "legs": [
+    [
+     5932,
+     "-4.5"
+    ],
+    [
+     5961,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.806,
+   "labels": [
+    "Moins de 4,5 buts (Hull - Tottenham)",
+    "Plus de 0,5 buts (Espanol - Celta)"
+   ],
+   "dates": [
+    "2026-12-14T20:00:00+00:00",
+    "2026-12-14T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "5. Double chance x3",
+   "legs": [
+    [
+     5951,
+     "1N"
+    ],
+    [
+     5932,
+     "1N"
+    ],
+    [
+     5961,
+     "1N"
+    ]
+   ],
+   "prob": 0.467,
+   "labels": [
+    "Juventus ou nul (Juventus - Monza)",
+    "Hull ou nul (Hull - Tottenham)",
+    "Espanol ou nul (Espanol - Celta)"
+   ],
+   "dates": [
+    "2026-12-14T19:45:00+00:00",
+    "2026-12-14T20:00:00+00:00",
+    "2026-12-14T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "7. Favori du jour",
+   "legs": [
+    [
+     5951,
+     "1"
+    ]
+   ],
+   "prob": 0.731,
+   "labels": [
+    "Victoire Juventus (Juventus - Monza)"
+   ],
+   "dates": [
+    "2026-12-14T19:45:00+00:00"
+   ],
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "9. Value bet",
+   "legs": [
+    [
+     5961,
+     "U25"
+    ]
+   ],
+   "prob": 0.664,
+   "labels": [
+    "Moins de 2,5 buts (Espanol - Celta)"
+   ],
+   "dates": [
+    "2026-12-14T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  }
+ ]
+}

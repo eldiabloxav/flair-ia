@@ -1,0 +1,90 @@
+{
+ "day": "2026-12-19",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 6413,
+   "match": "Sassuolo - Parma",
+   "competition": "Serie A",
+   "utc_date": "2026-12-19T14:00:00+00:00",
+   "selection": "A",
+   "label": "Victoire Parma",
+   "prob": 0.28,
+   "price": 4.1,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6413,
+   "match": "Sassuolo - Parma",
+   "competition": "Serie A",
+   "utc_date": "2026-12-19T14:00:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.597,
+   "price": 1.89,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5962,
+   "match": "Leeds - Fulham",
+   "competition": "Premier League",
+   "utc_date": "2026-12-19T15:00:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.649,
+   "price": 1.74,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6195,
+   "match": "Valencia - Espanol",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-19T15:15:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.65,
+   "price": 1.63,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6412,
+   "match": "Milan - Como",
+   "competition": "Serie A",
+   "utc_date": "2026-12-19T17:00:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.583,
+   "price": 1.92,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6196,
+   "match": "Osasuna - Villarreal",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-19T17:30:00+00:00",
+   "selection": "A",
+   "label": "Victoire Villarreal",
+   "prob": 0.541,
+   "price": 2.25,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5970,
+   "match": "Liverpool - Tottenham",
+   "competition": "Premier League",
+   "utc_date": "2026-12-19T17:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Liverpool",
+   "prob": 0.607,
+   "price": 1.85,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  }
+ ],
+ "combos": []
+}

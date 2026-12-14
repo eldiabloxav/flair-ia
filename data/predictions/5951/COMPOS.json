@@ -1,0 +1,822 @@
+{
+ "match_id": 5951,
+ "match": {
+  "id": 5951,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Juventus",
+  "away": "Monza",
+  "home_crest": "https://media.api-sports.io/football/teams/496.png",
+  "away_crest": "https://media.api-sports.io/football/teams/1579.png",
+  "utc_date": "2026-12-14T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7624298034367429,
+  "D": 0.14609550884917982,
+  "A": 0.09147468771407716
+ },
+ "final_probs": {
+  "H": 0.7305,
+  "D": 0.16000000000000003,
+  "A": 0.10950000000000001
+ },
+ "market_probs": {
+  "H": 0.6864895421141888,
+  "D": 0.19129451667608818,
+  "A": 0.122215941209723
+ },
+ "ai_probs": {
+  "Claude": {
+   "H": 0.74,
+   "D": 0.16,
+   "A": 0.1
+  },
+  "Mistral": {
+   "H": 0.72,
+   "D": 0.16,
+   "A": 0.12
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "answer": {
+    "probs": {
+     "H": 0.72,
+     "D": 0.16,
+     "A": 0.12
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": "-4",
+      "data_ref": "contexte.home.warnings",
+      "reason": "La Juventus a joué en coupe d'Europe il y a 4.1 jours, ce qui peut réduire sa fraîcheur physique et justifie une baisse par rapport au modèle statistique (H = 0.762)."
+     },
+     {
+      "direction": "away",
+      "points": "+3",
+      "data_ref": "risque_surprise.elements",
+      "reason": "Monza joue le maintien (14e, lutte pour le maintien) avec une motivation forte, ce qui relève légèrement sa probabilité de ne pas perdre par rapport au modèle (A = 0.091)."
+     },
+     {
+      "direction": "draw",
+      "points": "+1",
+      "data_ref": "risque_surprise.score",
+      "reason": "Le score de risque de surprise élevé (57) et l'écart notable avec le marché (8 pts) justifient une petite hausse du nul."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le modèle statistique donne la Juventus favorite (H = 0.762) et l'Elo (probabilité 0.831) confirme cette domination, avec des buts attendus de 2.18 pour la Juventus contre 0.95 pour Monza.",
+     "La Juventus a remporté ses 4 dernières confrontations directes, mais la forme récente est contrastée : 4 victoires sur ses 5 derniers matchs contre 2 défaites de Monza sur ses 5 derniers (dont 0-4 contre la Roma).",
+     "La Juventus compte 8 blessés ou suspendus, notamment Locatelli, Thuram et Yildiz, alors que Monza en compte 4, ce qui réduit la profondeur de son effectif."
+    ],
+    "doubts": [
+     "La Juventus a joué en coupe d'Europe il y a 4.1 jours, avec seulement 4.1 jours de repos contre 9.2 pour Monza.",
+     "Monza joue le maintien avec une forte motivation, alors que la Juventus (7e) a peu d'enjeu au classement.",
+     "Les compositions sont indisponibles, et les modèles internes divergent de 17.1 points, ce qui limite la fiabilité du pronostic."
+    ],
+    "summary": "La Juventus (7e) reçoit Monza (14e, lutte pour le maintien) et part favorite selon le modèle statistique (H = 0.762) et l'Elo (0.831). Sur la forme, la Juventus a gagné 4 de ses 5 derniers matchs, tandis que Monza a pris 4 buts à Rome et perdu 3 de ses 5 derniers. Les buts attendus donnent 2.18 pour la Juventus contre 0.95 pour Monza, et les 4 dernières confrontations directes ont toutes été remportées par la Juventus. Le marché (0.686 pour la Juventus) reste plus prudent que le modèle, et les 8 absences côté Juventus ainsi que la coupe d'Europe disputée il y a 4.1 jours justifient une prudence sur l'ampleur de la victoire ; verdict : victoire de la Juventus, probabilité d'environ 72 %.\"]",
+    "goals": {
+     "O1.5": 0.82,
+     "U3.5": 0.68,
+     "BTTS": 0.42
+    }
+   }
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.72,
+     "D": 0.16,
+     "A": 0.12
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 4,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (1660 vs 1354) et la différence avec l'avantage domicile (365.9) justifient un ajustement à la hausse."
+     },
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise (57) et les 8 absences à la Juventus réduisent légèrement la probabilité."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "forme_exterieur",
+      "reason": "La forme récente de Monza (2V-3D) et son statut de relégable motivé limitent son potentiel."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "La Juventus, malgré 8 absences, conserve un avantage Elo et une dynamique offensive récente (5 victoires en 5 matchs).",
+     "Monza, en lutte pour le maintien, pourrait jouer un pressing haut mais manque de régularité défensive.",
+     "Les confrontations directes (4 victoires juve, 0 nul) et l'écart de niveau suggèrent une victoire turinoise."
+    ],
+    "doubts": [
+     "Fatigue accumulée par la Juventus après un match en coupe d'Europe il y a 4 jours.",
+     "L'absence de plusieurs titulaires clés (Grabara, Milik, Yildiz incertain) pourrait fragiliser l'attaque.",
+     "Monza, malgré son statut de relégable, a battu la Fiorentina (3-0) et l'Atalanta (1-2) récemment."
+    ],
+    "summary": "La Juventus aligne une forme exceptionnelle à domicile (4 victoires consécutives en Serie A) mais doit composer avec 8 absences majeures. Monza, en difficulté en déplacement (0V en 5 matchs), mise sur son pressing pour surprendre. Les modèles internes divergent (H: 76% vs 83% Elo), mais l'écart Elo et les confrontations passées (4-0) penchent pour une victoire turinoise. Le score probable (2-0) reflète un avantage offensif (2.18 xG vs 0.95) et une défense monzese fragile. Verdict : victoire de la Juventus avec une probabilité estimée à 72%.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.65,
+     "BTTS": 0.52
+    }
+   }
+  },
+  {
+   "step": "critique croisée 1",
+   "ai": "Claude",
+   "answer": {
+    "probs": {
+     "H": 0.74,
+     "D": 0.16,
+     "A": 0.1
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": "2",
+      "data_ref": "risque_surprise",
+      "reason": "Le score de risque de surprise (57) et l'écart de 17,1 pts entre les deux modèles internes justifient de relever légèrement le nul par rapport au modèle statistique."
+     },
+     {
+      "direction": "away",
+      "points": "1.5",
+      "data_ref": "marche_sans_marge",
+      "reason": "Le marché sans marge accorde 12,2 % à Monza, bien au-dessus des 9,1 % du modèle statistique, ce qui justifie un léger relèvement de l'extérieur."
+     },
+     {
+      "direction": "home",
+      "points": "-2.5",
+      "data_ref": "contexte",
+      "reason": "La Juventus a joué en coupe d'Europe il y a 4,1 jours contre 9,2 jours de repos pour Monza, ce qui réduit l'avantage domicile."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le modèle statistique (76,2 %) et l'Elo (83,1 %) donnent un net avantage à la Juventus, avec 2,18 buts attendus contre 0,95 pour Monza.",
+     "La Juventus joue en Ligue Europa il y a 4,1 jours alors que Monza a 9,2 jours de repos, et la liste des absents est lourde côté turinois (8 blessés ou suspendus).",
+     "Monza joue sa survie en Serie A (14e) alors que la Juventus (7e) a peu d'enjeu, ce qui peut favoriser une équipe qui se bat pour le maintien."
+    ],
+    "doubts": [
+     "[",
+     "\"",
+     "L"
+    ],
+    "summary": "La Juventus (5 victoires en 5 matchs, dont 4-0 contre Udinese et 4-0 contre Venezia) reçoit Monza, qui a perdu ses trois derniers déplacements sur la forme fournie. Les absences sont lourdes côté turinois (8 blessés ou suspendus contre 4 pour Monza), et la compétition européenne il y a 4,1 jours réduit la fraîcheur. Les confrontations directes sont en faveur de la Juventus (4 victoires sur 4), avec 2,5 buts en moyenne et 2 matchs avec les deux équipes qui marquent, et les xG attendus sont de 2,18 pour la Juventus contre 0,95 pour Monza. Les cotes sans marge donnent 68,6 % à la Juventus, et le modèle retient 74 % pour une victoire turinoise, mais le risque de surprise (57/100) invite à la prudence ; verdict : victoire de la Juventus avec une probabilité de 74 %.\"]",
+    "goals": {
+     "U3.5": 0.68,
+     "BTTS": 0.42
+    }
+   }
+  },
+  {
+   "step": "critique croisée 1",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.72,
+     "D": 0.16,
+     "A": 0.12
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "Écart Elo ajusté à 365.9 points, soit une domination moins écrasante que le modèle statistique ne le suggère."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "risque_surprise.score",
+      "reason": "Risque de surprise élevé (57/100) en raison des absences massives (8 joueurs) et de la fatigue post-Coupe d'Europe."
+     },
+     {
+      "direction": "away",
+      "points": 1,
+      "data_ref": "confrontations.btts",
+      "reason": "Les deux équipes ont marqué dans 2 des 4 dernières confrontations, suggérant une probabilité accrue de buts."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "forme_exterieur[1]",
+      "reason": "Monza a battu la Roma 4-0 en Serie A, une performance défensive et offensive notable malgré des défaites récentes."
+     }
+    ],
+    "arguments": [
+     "La Juventus domine statistiquement (H=0.762, buts attendus 2.18 vs 0.95), mais son effectif est décimé (8 absents) et fatigué (match en Coupe d'Europe il y a 4 jours).",
+     "Monza, en lutte pour le maintien, a montré des signes de résilience avec une victoire 4-0 contre la Roma et des absences majeures chez la Juventus.",
+     "Les confrontations directes (4 victoires juve, 0 nul) et les buts attendus favorisent la Juventus, mais le risque de surprise reste élevé."
+    ],
+    "doubts": [
+     "L'impact réel des absences (notamment Locatelli, Thuram, Yildiz) sur la performance de la Juventus n'est pas quantifié.",
+     "La forme récente de Monza (2 défaites en 5 matchs) pourrait sous-estimer sa capacité à résister malgré son statut de favori.",
+     "Les conditions météo (ciel couvert, vent faible) pourraient influencer un jeu plus lent ou défensif."
+    ],
+    "summary": "La Juventus part favorite malgré 8 absents et une fatigue post-Coupe d'Europe, avec des buts attendus élevés (2.18). Monza, en difficulté au classement, a battu la Roma 4-0 et compte 4 absents, mais sa motivation pour le maintien pourrait jouer en sa faveur. Les confrontations directes (4 victoires juve) et les xG (2.18 vs 0.95) soutiennent une victoire juve, mais le risque de surprise (57/100) et les ajustements Elo réduisent la confiance. Verdict : victoire probable de la Juventus (2-1) avec une probabilité moyenne, mais Monza pourrait créer la surprise.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.65
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Claude": {
+    "probs": {
+     "H": 0.74,
+     "D": 0.16,
+     "A": 0.1
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": "2",
+      "data_ref": "risque_surprise",
+      "reason": "Le score de risque de surprise (57) et l'écart de 17,1 pts entre les deux modèles internes justifient de relever légèrement le nul par rapport au modèle statistique."
+     },
+     {
+      "direction": "away",
+      "points": "1.5",
+      "data_ref": "marche_sans_marge",
+      "reason": "Le marché sans marge accorde 12,2 % à Monza, bien au-dessus des 9,1 % du modèle statistique, ce qui justifie un léger relèvement de l'extérieur."
+     },
+     {
+      "direction": "home",
+      "points": "-2.5",
+      "data_ref": "contexte",
+      "reason": "La Juventus a joué en coupe d'Europe il y a 4,1 jours contre 9,2 jours de repos pour Monza, ce qui réduit l'avantage domicile."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le modèle statistique (76,2 %) et l'Elo (83,1 %) donnent un net avantage à la Juventus, avec 2,18 buts attendus contre 0,95 pour Monza.",
+     "La Juventus joue en Ligue Europa il y a 4,1 jours alors que Monza a 9,2 jours de repos, et la liste des absents est lourde côté turinois (8 blessés ou suspendus).",
+     "Monza joue sa survie en Serie A (14e) alors que la Juventus (7e) a peu d'enjeu, ce qui peut favoriser une équipe qui se bat pour le maintien."
+    ],
+    "doubts": [
+     "[",
+     "\"",
+     "L"
+    ],
+    "summary": "La Juventus (5 victoires en 5 matchs, dont 4-0 contre Udinese et 4-0 contre Venezia) reçoit Monza, qui a perdu ses trois derniers déplacements sur la forme fournie. Les absences sont lourdes côté turinois (8 blessés ou suspendus contre 4 pour Monza), et la compétition européenne il y a 4,1 jours réduit la fraîcheur. Les confrontations directes sont en faveur de la Juventus (4 victoires sur 4), avec 2,5 buts en moyenne et 2 matchs avec les deux équipes qui marquent, et les xG attendus sont de 2,18 pour la Juventus contre 0,95 pour Monza. Les cotes sans marge donnent 68,6 % à la Juventus, et le modèle retient 74 % pour une victoire turinoise, mais le risque de surprise (57/100) invite à la prudence ; verdict : victoire de la Juventus avec une probabilité de 74 %.\"]",
+    "goals": {
+     "U3.5": 0.68,
+     "BTTS": 0.42
+    }
+   },
+   "Mistral": {
+    "probs": {
+     "H": 0.72,
+     "D": 0.16,
+     "A": 0.12
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "Écart Elo ajusté à 365.9 points, soit une domination moins écrasante que le modèle statistique ne le suggère."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "risque_surprise.score",
+      "reason": "Risque de surprise élevé (57/100) en raison des absences massives (8 joueurs) et de la fatigue post-Coupe d'Europe."
+     },
+     {
+      "direction": "away",
+      "points": 1,
+      "data_ref": "confrontations.btts",
+      "reason": "Les deux équipes ont marqué dans 2 des 4 dernières confrontations, suggérant une probabilité accrue de buts."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "forme_exterieur[1]",
+      "reason": "Monza a battu la Roma 4-0 en Serie A, une performance défensive et offensive notable malgré des défaites récentes."
+     }
+    ],
+    "arguments": [
+     "La Juventus domine statistiquement (H=0.762, buts attendus 2.18 vs 0.95), mais son effectif est décimé (8 absents) et fatigué (match en Coupe d'Europe il y a 4 jours).",
+     "Monza, en lutte pour le maintien, a montré des signes de résilience avec une victoire 4-0 contre la Roma et des absences majeures chez la Juventus.",
+     "Les confrontations directes (4 victoires juve, 0 nul) et les buts attendus favorisent la Juventus, mais le risque de surprise reste élevé."
+    ],
+    "doubts": [
+     "L'impact réel des absences (notamment Locatelli, Thuram, Yildiz) sur la performance de la Juventus n'est pas quantifié.",
+     "La forme récente de Monza (2 défaites en 5 matchs) pourrait sous-estimer sa capacité à résister malgré son statut de favori.",
+     "Les conditions météo (ciel couvert, vent faible) pourraient influencer un jeu plus lent ou défensif."
+    ],
+    "summary": "La Juventus part favorite malgré 8 absents et une fatigue post-Coupe d'Europe, avec des buts attendus élevés (2.18). Monza, en difficulté au classement, a battu la Roma 4-0 et compte 4 absents, mais sa motivation pour le maintien pourrait jouer en sa faveur. Les confrontations directes (4 victoires juve) et les xG (2.18 vs 0.95) soutiennent une victoire juve, mais le risque de surprise (57/100) et les ajustements Elo réduisent la confiance. Verdict : victoire probable de la Juventus (2-1) avec une probabilité moyenne, mais Monza pourrait créer la surprise.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.65
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.73,
+   "D": 0.16,
+   "A": 0.11
+  },
+  "raw_average": {
+   "H": 0.73,
+   "D": 0.16,
+   "A": 0.11
+  },
+  "spread_points": 2.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 10,
+   "away": 5
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (par Claude)",
+    "home": 10,
+    "away": 5
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [
+   "Les titres disponibles annoncent des nouvelles d'effectif côté Juventus, dont le retour de Yildiz dans la liste et le choix officiel de Juric concernant Varela. Ils ne contiennent aucun pronostic de journaliste ni de consultant sur l'issue du match. Le consensus est donc faible et aucun favori n'est retenu."
+  ],
+  "key_facts": [
+   "Juric a fait un choix officiel pour Varela avant Juve-Monza (source : tuttosport.com, titre 'Varela, dubbio sciolto verso Juve-Monza')",
+   "Yildiz figure de nouveau dans la liste des convoqués pour le Monza, plus de trois mois après une grave blessure (source : corrieredellosport.it, titre 'Juve, Yildiz torna tra i convocati per il Monza')",
+   "Une liste complète des convoqués de la Juve pour ce match est annoncée (source : tuttosport.com, titre 'Juve, i convocati per il Monza: novità Yildiz, la lista completa')",
+   "Molina, de la Roma, est absent, mais ce titre ne concerne pas le match Juventus-Monza (source : football-italia.net, titre 'Roma lose Molina for Juventus clash')",
+   "Les compositions probables et les modalités de diffusion TV sont publiées (source : football-italia.net et corrieredellosport.it, titres 'probable line-ups' et 'Dove vedere Juve-Monza in tv?')"
+  ],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Juventus, deposta una corona di fiori all'Allianz Training Center in ricordo di Ale & Ricky",
+    "source": "web",
+    "link": "https://www.tuttomercatoweb.com/altre-notizie/juventus-deposta-corona-fiori-allianz-training-center-ricordo-ale-ricky-2303785",
+    "published": null
+   },
+   {
+    "title": "Roma lose Molina for Juventus clash, could give Ghilardi new role",
+    "source": "web",
+    "link": "https://football-italia.net/roma-lose-molina-for-juventus-clash-ghilardi/",
+    "published": null
+   },
+   {
+    "title": "Serie A Week 15 Liveblog: Juventus vs. Monza and Atalanta vs. Genoa",
+    "source": "web",
+    "link": "https://football-italia.net/serie-a-liveblog-juventus-monza-atalanta-genoa/",
+    "published": null
+   },
+   {
+    "title": "Juve-Monza, diretta: formazioni e risultato in tempo reale. Le scelte di Spalletti",
+    "source": "web",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/14-153291786/juve-monza_diretta_formazioni_e_risultato_in_tempo_reale_le_scelte_di_spalletti/",
+    "published": null
+   },
+   {
+    "title": "Juventus 2026/27 home, away and third kit details leaked",
+    "source": "web",
+    "link": "https://www.90min.com/juventus-2026-27-home-away-third-kit-details-leaked?utm_source=RSS",
+    "published": null
+   },
+   {
+    "title": "Juventus release stunning vineyard-inspired 2025/26 third kit",
+    "source": "web",
+    "link": "https://www.90min.com/juventus-release-stunning-vineyard-inspired-2025-26-third-kit?utm_source=RSS",
+    "published": null
+   },
+   {
+    "title": "Itália: antigo CEO de Milan e Monza eleito presidente da federação",
+    "source": "web",
+    "link": "https://maisfutebol.iol.pt/italia/internacional/italia-antigo-ceo-de-milan-e-monza-eleito-o-novo-presidente-da-federacao",
+    "published": null
+   },
+   {
+    "title": "Serie A: Juventus vs. Monza – probable line-ups, where to watch on TV",
+    "source": "web",
+    "link": "https://football-italia.net/serie-a-juventus-v-monza-line-ups-watch-tv/",
+    "published": null
+   }
+  ],
+  "applied_points_home": 0.1
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 10,
+   "away": 5
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.1807357138168477,
+  "A": 0.9473019205532192
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 57,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Juventus : a joué en coupe d'Europe il y a 4.1 j"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Juventus (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Monza joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Juventus : 8 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Monza : 4 blessés ou suspendus"
+   },
+   {
+    "item": "qualité des données",
+    "points": 8,
+    "text": "Les deux modèles internes divergent (17.1 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 76%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Juventus : a joué en coupe d'Europe il y a 4.1 j.",
+  "Juventus : 8 blessés ou suspendus.",
+  "Monza joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Juventus est nettement mieux classé à l'Elo (+366 points, terrain compris).",
+  "Forme sur 5 matchs : Juventus 12 pts, Monza 6 pts.",
+  "Attention : Juventus : a joué en coupe d'Europe il y a 4.1 j.",
+  "Blessés ou suspendus : Juventus 8, Monza 4.",
+  "Météo au coup d'envoi : Couvert, 6 °C, pluie 0 mm, vent 3 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVDVV",
+    "points_sur_15": 12,
+    "matchs": [
+     "V 5-1 vs Hapoel Beer Sheva",
+     "V 4-0 vs Udinese",
+     "D 0-3 vs Como",
+     "V 4-1 vs Omonia Nicosia",
+     "V 4-0 vs Venezia"
+    ]
+   },
+   "away": {
+    "serie": "VDVDD",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 2-0 vs Como",
+     "D 0-4 vs Roma",
+     "V 3-0 vs Fiorentina",
+     "D 0-1 vs Atalanta",
+     "D 1-2 vs Bologna"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Cabal",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Grabara",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Locatelli",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Milik",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Rugani",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Thuram",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Yildiz",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Zhegrova",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "S. Birindelli",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ciurria",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Lucchesi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Ngonge",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 6.1,
+   "pluie_mm": 0.0,
+   "vent_kmh": 3.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 4,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.1807357138168477,
+    "A": 0.9473019205532192
+   },
+   "saison": {
+    "home": {
+     "pour": 1.43,
+     "contre": 0.77
+    },
+    "away": {
+     "pour": 1.52,
+     "contre": 1.56
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 8.0,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 5.3,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.35,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.57,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.04,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6864895421141888,
+    "D": 0.19129451667608818,
+    "A": 0.122215941209723
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7305,
+    "D": 0.16000000000000003,
+    "A": 0.10950000000000001
+   },
+   "plus_de_2_5": 0.6048493911770355,
+   "les_deux_marquent": 0.4306835579552933,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Juventus",
+   "prob": 0.731
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 57,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Claude": "La Juventus (5 victoires en 5 matchs, dont 4-0 contre Udinese et 4-0 contre Venezia) reçoit Monza, qui a perdu ses trois derniers déplacements sur la forme fournie. Les absences sont lourdes côté turinois (8 blessés ou suspendus contre 4 pour Monza), et la compétition européenne il y a 4,1 jours réduit la fraîcheur. Les confrontations directes sont en faveur de la Juventus (4 victoires sur 4), avec 2,5 buts en moyenne et 2 matchs avec les deux équipes qui marquent, et les xG attendus sont de 2,18 pour la Juventus contre 0,95 pour Monza. Les cotes sans marge donnent 68,6 % à la Juventus, et le modèle retient 74 % pour une victoire turinoise, mais le risque de surprise (57/100) invite à la prudence ; verdict : victoire de la Juventus avec une probabilité de 74 %.\"]",
+   "Mistral": "La Juventus part favorite malgré 8 absents et une fatigue post-Coupe d'Europe, avec des buts attendus élevés (2.18). Monza, en difficulté au classement, a battu la Roma 4-0 et compte 4 absents, mais sa motivation pour le maintien pourrait jouer en sa faveur. Les confrontations directes (4 victoires juve) et les xG (2.18 vs 0.95) soutiennent une victoire juve, mais le risque de surprise (57/100) et les ajustements Elo réduisent la confiance. Verdict : victoire probable de la Juventus (2-1) avec une probabilité moyenne, mais Monza pourrait créer la surprise."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7305,
+   "label": "Victoire Juventus"
+  },
+  "N": {
+   "p": 0.16,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1095,
+   "label": "Victoire Monza"
+  },
+  "1N": {
+   "p": 0.8905,
+   "label": "Juventus ou nul"
+  },
+  "N2": {
+   "p": 0.2695,
+   "label": "Nul ou Monza"
+  },
+  "12": {
+   "p": 0.84,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9582,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8171,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6048,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3814,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1829,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3952,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6186,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7934,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4307,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5693,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.912,
+   "label": "Juventus marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.477,
+   "label": "Monza marque"
+  }
+ },
+ "ai_markets": {
+  "Claude": {
+   "1": 0.74,
+   "N": 0.16,
+   "2": 0.1,
+   "1N": 0.9,
+   "N2": 0.26,
+   "12": 0.84,
+   "-3.5": 0.68,
+   "+3.5": 0.32,
+   "BTTS_O": 0.42,
+   "BTTS_N": 0.58
+  },
+  "Mistral": {
+   "1": 0.72,
+   "N": 0.16,
+   "2": 0.12,
+   "1N": 0.88,
+   "N2": 0.28,
+   "12": 0.84,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.65,
+   "BTTS_N": 0.35
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2026-12-14T18:55:51+00:00",
+ "sha256": "229d3194baa324b709695c0e6720c8423344d41e94c935a2cf43fc3572805321"
+}

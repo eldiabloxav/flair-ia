@@ -1,0 +1,42 @@
+{
+ "day": "2026-12-20",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 6417,
+   "match": "Fiorentina - Bologna",
+   "competition": "Serie A",
+   "utc_date": "2026-12-20T11:30:00+00:00",
+   "selection": "A",
+   "label": "Victoire Bologna",
+   "prob": 0.406,
+   "price": 3.0,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6418,
+   "match": "Genoa - Udinese",
+   "competition": "Serie A",
+   "utc_date": "2026-12-20T17:00:00+00:00",
+   "selection": "H",
+   "label": "Victoire Genoa",
+   "prob": 0.502,
+   "price": 2.15,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6416,
+   "match": "Atalanta - Napoli",
+   "competition": "Serie A",
+   "utc_date": "2026-12-20T19:45:00+00:00",
+   "selection": "H",
+   "label": "Victoire Atalanta",
+   "prob": 0.421,
+   "price": 2.82,
+   "noted_at": "2026-12-14T18:54:41+00:00"
+  }
+ ],
+ "combos": []
+}
