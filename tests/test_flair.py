@@ -200,3 +200,34 @@ def test_robot_bout_en_bout(tmp_path):
     for key in ("match_id", "fetched_at", "sources", "official_data", "odds", "market_consensus", "model_probs",
                 "ai_probs", "intuition_score", "surprise_risk", "missing_fields", "confidence", "notes"):
         assert key in d
+
+
+# ---------- IA : lecture robuste des réponses et messages d'erreur ----------
+def test_parse_json_variantes():
+    assert ai.parse_json('```json\n{"p_home": 0.5}\n```') == {"p_home": 0.5}
+    assert ai.parse_json('Voici : {"a": {"b": 1}} et du texte {x}') == {"a": {"b": 1}}
+    with pytest.raises(ValueError):
+        ai.parse_json("pas de json")
+
+
+def test_erreur_http_lisible():
+    import httpx
+    r = httpx.Response(400, json={"type": "error", "error": {"type": "invalid_request_error",
+                                                              "message": "Your credit balance is too low"}})
+    with pytest.raises(RuntimeError, match="credit balance"):
+        ai._raise_for(r, "Claude")
+    ai._raise_for(httpx.Response(200, json={}), "Claude")
+
+
+def test_verifier_sortie(tmp_path):
+    import subprocess, sys
+    d = tmp_path / "data"
+    d.mkdir()
+    (d / "matches.json").write_text(json.dumps({"matches": [{"id": 1, "probs": {"H": .5, "D": .3, "A": .2}}]}))
+    (d / "status.json").write_text("{}")
+    (d / "performance.json").write_text("{}")
+    ok = subprocess.run([sys.executable, str(ROOT / "outils" / "verifier_sortie.py"), str(tmp_path)])
+    assert ok.returncode == 0
+    (d / "matches.json").write_text("{cassé")
+    ko = subprocess.run([sys.executable, str(ROOT / "outils" / "verifier_sortie.py"), str(tmp_path)])
+    assert ko.returncode == 1

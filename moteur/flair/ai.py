@@ -21,7 +21,7 @@ import hashlib
 import json
 import re
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import httpx
 
@@ -52,6 +52,21 @@ SYSTEM = (
 
 class AIUnavailable(Exception):
     pass
+
+
+def _raise_for(r: httpx.Response, who: str) -> None:
+    """Comme raise_for_status, mais garde le message d'erreur renvoyé par l'API (clé, crédit, modèle…)."""
+    if r.status_code < 400:
+        return
+    try:
+        j = r.json()
+        err = j.get("error") if isinstance(j, dict) else None
+        msg = (err.get("message") if isinstance(err, dict) else err) or j
+    except Exception:
+        msg = r.text[:300]
+    hint = {401: "clé API refusée", 403: "accès refusé", 404: "modèle introuvable", 429: "quota/débit dépassé",
+            400: "requête refusée", 529: "service surchargé"}.get(r.status_code, "")
+    raise RuntimeError(f"{who} HTTP {r.status_code} {hint} : {str(msg)[:220]}")
 
 
 _GEMINI_MODEL: dict = {}
@@ -114,20 +129,24 @@ def _cost(tin: int, tout: int, p: dict | None = None) -> float:
 def _gemini(p: dict, system: str, user: str, search: bool) -> tuple[str, int, int, list[dict]]:
     body = {"systemInstruction": {"parts": [{"text": system}]},
             "contents": [{"role": "user", "parts": [{"text": user}]}],
-            "generationConfig": {"maxOutputTokens": 1200, "temperature": 0.3}}
+            "generationConfig": {"maxOutputTokens": 8192, "temperature": 0.3}}
     if search:
         body["tools"] = [{"google_search": {}}]  # lecture de l'actualité en direct (sources affichées)
     else:
         body["generationConfig"]["responseMimeType"] = "application/json"
     r = httpx.post(f"https://generativelanguage.googleapis.com/v1beta/models/{p['model']}:generateContent",
                    headers={"x-goog-api-key": p["key"], "content-type": "application/json"}, json=body, timeout=90)
-    if r.status_code == 429:  # quota par minute de l'offre gratuite : on patiente une fois
-        time.sleep(35)
+    for wait in (35, 65):  # quota par minute de l'offre gratuite : on patiente puis on réessaie
+        if r.status_code not in (429, 500, 503):
+            break
+        time.sleep(wait)
         r = httpx.post(f"https://generativelanguage.googleapis.com/v1beta/models/{p['model']}:generateContent",
-                       headers={"x-goog-api-key": p["key"], "content-type": "application/json"}, json=body, timeout=90)
-    r.raise_for_status()
+                       headers={"x-goog-api-key": p["key"], "content-type": "application/json"}, json=body, timeout=120)
+    _raise_for(r, "Gemini")
     data = r.json()
     cand = (data.get("candidates") or [{}])[0]
+    if not (cand.get("content") or {}).get("parts"):
+        raise RuntimeError(f"Gemini : réponse vide (raison : {cand.get('finishReason') or data.get('promptFeedback') or '?'})")
     text = "".join(part.get("text", "") for part in (cand.get("content") or {}).get("parts", []))
     sources = []
     for ch in (cand.get("groundingMetadata") or {}).get("groundingChunks", []) or []:
@@ -136,6 +155,35 @@ def _gemini(p: dict, system: str, user: str, search: bool) -> tuple[str, int, in
             sources.append({"title": w.get("title") or w["uri"], "link": w["uri"]})
     u = data.get("usageMetadata", {})
     return text, u.get("promptTokenCount", 0), u.get("candidatesTokenCount", 0), sources
+
+
+ANTHROPIC_FALLBACKS = ("claude-haiku-5-5", "claude-sonnet-5-5", "claude-haiku-4-5", "claude-sonnet-4-5")
+
+
+def _anthropic(p: dict, system: str, user: str) -> dict:
+    """Appel Claude. Si le modèle demandé n'existe pas (404), essaie les suivants de la liste et retient le bon."""
+    models_to_try = [p["model"]] + [m for m in ANTHROPIC_FALLBACKS if m != p["model"]]
+    last = None
+    for i, model in enumerate(models_to_try):
+        r = None
+        for attempt in range(3):
+            r = httpx.post("https://api.anthropic.com/v1/messages", timeout=90, headers={
+                "x-api-key": p["key"], "anthropic-version": "2023-06-01", "content-type": "application/json"},
+                json={"model": model, "max_tokens": 2000, "system": system,
+                      "messages": [{"role": "user", "content": user}]})
+            if r.status_code not in (429, 500, 529):
+                break
+            time.sleep(20 * (attempt + 1))
+        if r.status_code == 404 or (r.status_code == 400 and "model" in r.text.lower() and "not" in r.text.lower()):
+            last = r
+            continue
+        _raise_for(r, "Claude")
+        if model != p["model"]:
+            p["model"] = model
+            db.set_setting("anthropic_model_effectif", model)
+        return r.json()
+    _raise_for(last, "Claude")
+    return {}
 
 
 def _call(p: dict, system: str, user: str, role: str, match_id: int | None, search: bool = False) -> dict:
@@ -158,19 +206,14 @@ def _call(p: dict, system: str, user: str, role: str, match_id: int | None, sear
         if p["kind"] == "gemini":
             text, tin, tout, sources = _gemini(p, system, user, search and settings.gemini_search)
         elif p["kind"] == "anthropic":
-            r = httpx.post("https://api.anthropic.com/v1/messages", timeout=60, headers={
-                "x-api-key": p["key"], "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                json={"model": p["model"], "max_tokens": 900, "system": system,
-                      "messages": [{"role": "user", "content": user}]})
-            r.raise_for_status()
-            data = r.json()
+            data = _anthropic(p, system, user)
             text = "".join(b.get("text", "") for b in data.get("content", []))
             tin, tout = data.get("usage", {}).get("input_tokens", 0), data.get("usage", {}).get("output_tokens", 0)
         else:
             r = httpx.post(p["url"], timeout=60, headers={"Authorization": f"Bearer {p['key']}"},
-                           json={"model": p["model"], "max_tokens": 900, "response_format": {"type": "json_object"},
+                           json={"model": p["model"], "max_tokens": 2000, "response_format": {"type": "json_object"},
                                  "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]})
-            r.raise_for_status()
+            _raise_for(r, p["name"])
             data = r.json()
             text = data["choices"][0]["message"]["content"]
             tin, tout = data.get("usage", {}).get("prompt_tokens", 0), data.get("usage", {}).get("completion_tokens", 0)
@@ -193,10 +236,18 @@ def _call(p: dict, system: str, user: str, role: str, match_id: int | None, sear
 
 
 def parse_json(text: str) -> dict:
-    m = re.search(r"\{.*\}", text, re.S)
-    if not m:
-        raise ValueError("réponse sans JSON")
-    return json.loads(m.group(0))
+    text = re.sub(r"```(?:json)?", "", text or "")
+    start = text.find("{")
+    if start < 0:
+        raise ValueError(f"réponse sans JSON : {text[:80]!r}")
+    try:
+        obj, _ = json.JSONDecoder().raw_decode(text[start:])
+        return obj
+    except json.JSONDecodeError:
+        m = re.search(r"\{.*\}", text, re.S)
+        if not m:
+            raise ValueError("JSON incomplet (réponse coupée ?)")
+        return json.loads(m.group(0))
 
 
 def validate(ans: dict, data_keys: set[str]) -> dict:
@@ -350,9 +401,47 @@ def extract_intuition(match_id: int, home: str, away: str, headlines: list[dict]
         return None
 
 
+def health_check() -> list[dict]:
+    """Test de connexion minuscule de chaque IA (quelques jetons) : dit clairement ce qui coince."""
+    out = []
+    for p in providers():
+        t0 = time.time()
+        res = {"provider": p["name"], "model": p["model"]}
+        try:
+            if p["kind"] == "gemini":
+                r = httpx.post(f"https://generativelanguage.googleapis.com/v1beta/models/{p['model']}:generateContent",
+                               headers={"x-goog-api-key": p["key"], "content-type": "application/json"}, timeout=60,
+                               json={"contents": [{"role": "user", "parts": [{"text": "Réponds juste OK"}]}],
+                                     "generationConfig": {"maxOutputTokens": 512}})
+                _raise_for(r, "Gemini")
+            elif p["kind"] == "anthropic":
+                _anthropic(dict(p), "Réponds juste OK", "Test de connexion")
+                res["model"] = db.get_setting("anthropic_model_effectif") or p["model"]
+            else:
+                r = httpx.post(p["url"], timeout=30, headers={"Authorization": f"Bearer {p['key']}"},
+                               json={"model": p["model"], "max_tokens": 5, "messages": [{"role": "user", "content": "OK"}]})
+                _raise_for(r, p["name"])
+            res.update(ok=True, message="répond correctement")
+        except Exception as exc:
+            res.update(ok=False, message=str(exc)[:300])
+        res["seconds"] = round(time.time() - t0, 2)
+        out.append(res)
+    return out
+
+
 def usage_summary() -> dict:
     month = datetime.now(timezone.utc).strftime("%Y-%m")
     rows = db.query("SELECT provider, COUNT(*) AS calls, SUM(ok) AS ok, ROUND(SUM(cost_eur),4) AS cost, "
                     "ROUND(AVG(seconds),2) AS avg_s FROM ai_calls WHERE substr(at,1,7)=? GROUP BY provider", (month,))
+    for r in rows:
+        last = db.query("SELECT at, model, role, error FROM ai_calls WHERE provider=? AND ok=0 ORDER BY at DESC LIMIT 3",
+                        (r["provider"],))
+        r["last_errors"] = last
+        ok_row = db.query_one("SELECT MAX(at) AS at FROM ai_calls WHERE provider=? AND ok=1", (r["provider"],))
+        r["last_ok"] = ok_row["at"] if ok_row else None
+        day = db.query_one("SELECT COUNT(*) AS n, SUM(ok) AS ok FROM ai_calls WHERE provider=? AND at >= ?",
+                           (r["provider"], (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()))
+        r["last24h"] = {"calls": day["n"], "ok": day["ok"] or 0}
     return {"month": month, "budget_eur": settings.ai_monthly_budget_eur, "spent_eur": round(month_spend(), 4),
-            "by_provider": rows, "providers_configured": [p["name"] for p in providers()]}
+            "by_provider": rows, "providers_configured": [p["name"] for p in providers()],
+            "anthropic_model": db.get_setting("anthropic_model_effectif") or settings.anthropic_model}

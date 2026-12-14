@@ -1,15 +1,19 @@
-# Le « robot » Flair IA : toutes les 3 heures, il collecte les données, calcule les pronostics,
-# fige les paliers (J-3 … H-1) et publie les fichiers sur la branche gh-pages (GitHub Pages).
+# Le « robot » Flair IA : collecte les données, calcule les pronostics, fige les paliers
+# et publie les fichiers sur la branche gh-pages (GitHub Pages), relayée par Netlify sous /data/.
 # L'historique de cette branche = journal immuable et daté de toutes les publications.
+#
+# Planification : GitHub saute souvent des créneaux planifiés. On en prévoit donc un toutes les
+# 30 minutes, et le workflow « Veilleur » relance le robot si les données ont plus de 75 minutes.
 name: Robot Flair IA
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # toutes les 3 h (heure UTC, minute 17 pour éviter les heures pleines encombrées)
-  workflow_dispatch: {}      # bouton « Run workflow » pour lancer à la main
+    - cron: "7,37 * * * *"   # toutes les 30 min (heure UTC ; minutes décalées des heures pleines encombrées)
+  workflow_dispatch: {}      # bouton « Run workflow » (et relance automatique par le Veilleur)
 
 permissions:
-  contents: write            # nécessaire pour publier sur gh-pages
+  contents: write            # publier sur gh-pages
+  issues: write              # ouvrir une alerte en cas de panne
 
 concurrency:
   group: robot-flair
@@ -29,6 +33,9 @@ jobs:
 
       - name: Installer les dépendances
         run: pip install -r requirements.txt
+
+      - name: Tests automatiques (rien n'est publié s'ils échouent)
+        run: python -m pytest tests -q
 
       # La base SQLite (historique des matchs et des cotes) est gardée d'une exécution à l'autre
       - name: Restaurer la base
@@ -53,6 +60,7 @@ jobs:
           HIGHLIGHTLY_KEY: ${{ secrets.HIGHLIGHTLY_KEY }}
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          API_FOOTBALL_DAILY_BUDGET: ${{ vars.API_FOOTBALL_DAILY_BUDGET || '1500' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
@@ -65,10 +73,12 @@ jobs:
           FLAIR_SITE_URL: ${{ vars.FLAIR_SITE_URL }}
           FLAIR_RSS_FEEDS: ${{ vars.FLAIR_RSS_FEEDS }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
-          MISTRAL_MODEL: ${{ vars.MISTRAL_MODEL }}
+          MISTRAL_MODEL: ${{ vars.MISTRAL_MODEL || 'mistral-small-latest' }}
           ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL || 'claude-haiku-5-5' }}
           AI_MONTHLY_BUDGET_EUR: ${{ vars.AI_MONTHLY_BUDGET_EUR || '5' }}
           AI_MAX_SHIFT_POINTS: ${{ vars.AI_MAX_SHIFT_POINTS || '10' }}
+          GITHUB_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          GITHUB_EVENT: ${{ github.event_name }}
         run: python -m moteur.run --out out
 
       - name: Sauvegarder la base
@@ -78,6 +88,9 @@ jobs:
           path: data/flair.sqlite3
           key: flair-db-${{ github.run_id }}
 
+      - name: Contrôle de la sortie (rien n'est publié si elle est cassée)
+        run: python outils/verifier_sortie.py out
+
       - name: Publier sur gh-pages (sans jamais réécrire l'historique)
         run: |
           cd out
@@ -86,4 +99,29 @@ jobs:
           git config user.email "robot-flair-ia@users.noreply.github.com"
           git add -A
           git commit -m "Publication du $(date -u +%Y-%m-%dT%H:%MZ)" || { echo "rien de neuf"; exit 0; }
-          git push origin gh-pages
+          for i in 1 2 3; do git push origin gh-pages && exit 0; git pull --rebase origin gh-pages || true; sleep 5; done
+          exit 1
+
+      - name: Alerte en cas de panne
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create alerte-robot --color B60205 --description "Panne du robot Flair IA" --force || true
+          URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          N=$(gh issue list --label alerte-robot --state open --json number --jq '.[0].number')
+          if [ -n "$N" ]; then
+            gh issue comment "$N" --body "Nouvel échec du robot le $(date -u '+%d/%m %H:%M') UTC : $URL"
+          else
+            gh issue create --label alerte-robot --title "⚠️ Le robot Flair IA est en panne" \
+              --body "@eldiabloxav le robot a échoué le $(date -u '+%d/%m %H:%M') UTC. Journal : $URL — l'alerte se ferme toute seule dès que le robot refonctionne."
+          fi
+
+      - name: Fermer l'alerte quand tout refonctionne
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for N in $(gh issue list --label alerte-robot --state open --json number --jq '.[].number' 2>/dev/null); do
+            gh issue close "$N" --comment "Le robot refonctionne ($(date -u '+%d/%m %H:%M') UTC)." || true
+          done

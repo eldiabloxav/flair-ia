@@ -1,0 +1,50 @@
+# Le « Veilleur » : vérifie toutes les heures (deux créneaux décalés) que les données publiées sont fraîches.
+# Si elles ont plus de 75 minutes, il relance le robot ; au-delà de 3 heures, il ouvre une alerte (e-mail GitHub).
+# Il vérifie aussi que le site Netlify relaie bien les données de GitHub Pages.
+name: Veilleur Flair IA
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+    - cron: "52 */2 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  actions: write     # relancer le robot
+  contents: read
+  issues: write      # ouvrir / fermer l'alerte
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Vérifier la fraîcheur des données et le relais Netlify
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SITE: ${{ vars.FLAIR_SITE_URL || 'https://wondrous-beijinho-e30c14.netlify.app' }}
+        run: |
+          set -u
+          git fetch --depth=1 origin gh-pages
+          GEN=$(git show origin/gh-pages:data/status.json | python3 -c "import json,sys;print(json.load(sys.stdin)['generated_at'])")
+          AGE=$(python3 -c "from datetime import datetime,timezone;print(int((datetime.now(timezone.utc)-datetime.fromisoformat('$GEN')).total_seconds()//60))")
+          echo "Dernière publication : $GEN (il y a $AGE min)"
+          NETLIFY=$(curl -s -m 30 "$SITE/data/status.json" | python3 -c "import json,sys;print(json.load(sys.stdin).get('generated_at',''))" 2>/dev/null || echo "")
+          echo "Vu par Netlify : ${NETLIFY:-injoignable}"
+          RUNNING=$(gh run list --workflow robot.yml --limit 5 --json status --jq '[.[]|select(.status!="completed")]|length')
+          PROBLEM=""
+          if [ "$AGE" -gt 75 ] && [ "$RUNNING" = "0" ]; then
+            echo "Données trop vieilles : relance du robot"
+            gh workflow run robot.yml
+          fi
+          [ "$AGE" -gt 180 ] && PROBLEM="Aucune publication depuis $AGE minutes (dernière : $GEN UTC)."
+          [ -z "$NETLIFY" ] && PROBLEM="$PROBLEM Le site Netlify ne relaie plus /data/status.json."
+          gh label create alerte-robot --color B60205 --description "Panne du robot Flair IA" --force || true
+          N=$(gh issue list --label alerte-robot --state open --json number --jq '.[0].number')
+          if [ -n "$PROBLEM" ]; then
+            if [ -n "$N" ]; then gh issue comment "$N" --body "Veilleur, $(date -u '+%d/%m %H:%M') UTC : $PROBLEM";
+            else gh issue create --label alerte-robot --title "⚠️ Données Flair IA plus à jour" --body "@eldiabloxav $PROBLEM Le veilleur a relancé le robot ; l'alerte se fermera toute seule."; fi
+          fi

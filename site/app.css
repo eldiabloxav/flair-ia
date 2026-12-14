@@ -183,3 +183,8 @@ details.league > summary::-webkit-details-marker { display: none; }
 .vote h2 { margin-top: 0; }
 @media (min-width: 700px) { .mrow { grid-template-columns: 70px 1fr auto; } }
 .search input { padding: 11px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); font-size: 16px; }
+
+/* Voyant de l'état des robots (en-tête) */
+.botdot { width: 14px; height: 14px; border-radius: 50%; display: inline-block; background: var(--muted); box-shadow: 0 0 0 3px var(--soft); }
+.botdot.ok { background: var(--ok); } .botdot.warn { background: var(--warn); } .botdot.bad { background: var(--bad); }
+a.note { display: block; text-decoration: none; color: inherit; }

@@ -143,6 +143,7 @@ async function viewMatches(params) {
   const comps = [...new Set(list.map((m) => m.competition))];
   let html = `<div class="days" role="tablist" aria-label="Jour">${keys.map((k) => `<button role="tab" class="day${k === sel ? " on" : ""}" aria-selected="${k === sel}" data-day="${k}">${esc(dayLabel(k))}</button>`).join("")}</div>
     <form class="search" role="search"><input type="search" id="q" placeholder="Rechercher une équipe…" value="${esc(q)}" aria-label="Rechercher une équipe"></form>`;
+  { const a = ageMin(data.generated_at); if (a > 120) html += `<a class="note warn" href="#/robots">⏱ Données mises à jour il y a ${ageTxt(a)}. Voir l'état des robots.</a>`; }
   if (changed.length) html += `<div class="note">🔔 ${changed.length} pronostic(s) mis à jour depuis ta visite (compo, blessure, avis des IA…). Repère le point vert.</div>`;
   if (!q && star && sel === defaultKey) html += `<a class="hero" href="#/match/${star.id}"><span class="lab">À la une</span>
       <span class="hteams">${crest(star.home_crest)}<b>${esc(star.home)}</b><span class="vs">–</span><b>${esc(star.away)}</b>${crest(star.away_crest)}</span>
@@ -447,6 +448,47 @@ async function viewInfos() {
   $("#onbBtn").addEventListener("click", () => onboarding(true));
 }
 
+/* ---------- Écran : état des robots ---------- */
+const ageMin = (iso) => Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+const ageTxt = (m) => (m < 60 ? `${m} min` : m < 2880 ? `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, "0")}` : `${Math.round(m / 1440)} jours`);
+async function updateBotDot() {
+  const dot = $("#botDot"); if (!dot) return;
+  try {
+    const st = await api("status.json", { fresh: true });
+    const a = ageMin(st.generated_at);
+    const aiKo = (st.ai_check || []).some((c) => !c.ok);
+    const lvl = a > 180 ? "bad" : (a > 75 || aiKo) ? "warn" : "ok";
+    dot.className = "botdot " + lvl;
+    dot.title = `Robots : données d'il y a ${ageTxt(a)}${aiKo ? " · une IA ne répond pas" : ""}`;
+    dot.setAttribute("aria-label", dot.title);
+  } catch { dot.className = "botdot bad"; dot.title = "Robots : état inconnu"; }
+}
+async function viewRobots() {
+  const st = await api("status.json", { fresh: true });
+  const a = ageMin(st.generated_at);
+  const lvl = a > 180 ? "bad" : a > 75 ? "warn" : "ok";
+  const icon = (ok) => (ok === "ok" || ok === true ? "🟢" : ok === "ignoré" ? "⚪" : ok === "warn" ? "🟠" : "🔴");
+  const prov = Object.fromEntries((st.ai?.by_provider || []).map((p) => [p.provider, p]));
+  let html = `<h1>État des robots</h1>
+  <div class="card"><h2>${icon(lvl)} Robot de collecte</h2>
+    <p>Dernière publication : <b>${fmtDate(st.generated_at)}</b> (il y a ${ageTxt(a)}) · durée ${st.duration_s} s</p>
+    <p class="small muted">Passage prévu toutes les 30 minutes. Un second robot (le veilleur) le relance si les données ont plus de 75 minutes et ouvre une alerte au-delà de 3 heures.</p>
+    ${lvl !== "ok" ? `<div class="note warn">Les données ne sont pas fraîches : le veilleur va relancer le robot. Si ça dure, regarde les alertes sur GitHub.</div>` : ""}
+    ${st.run?.url ? `<p class="small"><a href="${esc(st.run.url)}" target="_blank" rel="noopener">Voir le journal du dernier passage</a> (${esc(st.run.event || "")})</p>` : ""}</div>
+  <div class="card"><h2>Les IA</h2>${(st.ai_check || []).length ? `<table><tbody>${st.ai_check.map((c) => {
+      const p = prov[c.provider] || {};
+      return `<tr><td>${icon(c.ok)} <b>${esc(c.provider)}</b><br><span class="small muted">${esc(c.model || "")}</span></td>
+        <td class="small">${esc(c.message)}${p.last24h ? `<br><span class="muted">24 h : ${p.last24h.ok}/${p.last24h.calls} appels réussis${p.last_ok ? " · dernier succès " + fmtDate(p.last_ok) : ""}</span>` : ""}
+        ${(p.last_errors || []).length ? `<details><summary class="small">Dernières erreurs</summary><ul class="small">${p.last_errors.map((e) => `<li>${fmtDate(e.at)} (${esc(e.role)}) : ${esc(e.error)}</li>`).join("")}</ul></details>` : ""}</td></tr>`;
+    }).join("")}</tbody></table>` : `<p class="small muted">Test de connexion pas encore disponible (il apparaît au prochain passage du robot).</p>`}
+    <p class="small">Budget IA du mois : ${st.ai?.spent_eur ?? 0} € dépensés sur ${st.ai?.budget_eur ?? "?"} €.</p></div>
+  <div class="card"><h2>Sources de données</h2><table><tbody>${(st.sources || []).map((s) => `<tr><td>${icon(s.status)} ${esc(s.source)}</td><td class="small">${esc(s.status)}<br><span class="muted">${esc((s.message || "").slice(0, 160))}</span></td><td class="small muted">${s.at ? fmtDate(s.at) : ""}</td></tr>`).join("")}</tbody></table></div>
+  ${(st.errors || []).length ? `<div class="card"><h2>Matchs en erreur (${st.errors.length})</h2><ul class="small">${st.errors.slice(0, 20).map((e) => `<li>Match ${esc(e.match_id)} : ${esc(e.error)}</li>`).join("")}</ul></div>` : ""}
+  <p class="center"><button class="btn ghost" id="refreshBots" type="button">↻ Actualiser</button></p>`;
+  main.innerHTML = html;
+  $("#refreshBots").addEventListener("click", () => { cache.clear(); viewRobots(); updateBotDot(); });
+}
+
 /* ---------- Dialogue & accueil ---------- */
 const dlg = $("#dlg");
 function openDialog(html) {
@@ -493,6 +535,7 @@ async function route() {
     if (parts[0] === "match" && parts[1]) await viewMatch(parts[1]);
     else if (tab === "perf") await viewPerf();
     else if (tab === "infos") await viewInfos();
+    else if (parts[0] === "robots") await viewRobots();
     else if (tab === "jeu") await (window.FlairGame ? window.FlairGame.render(parts.slice(1), params) : Promise.resolve());
     else await viewMatches(params);
   } catch (e) {
@@ -504,6 +547,7 @@ async function route() {
   window.scrollTo(0, 0);
   main.focus({ preventScroll: true });
 }
+updateBotDot(); setInterval(updateBotDot, 10 * 60 * 1000);
 window.Flair = { api, esc, pct, store, bar, confBadge, riskBadge, teamsLine, fmtDate, fmtDay, fmtTime, openDialog, shareDialog, qrSvg, lossPhrase, NA, route, main, dlg, LAB };
 /* ---------- Verrou de la période de test (accès privé) ---------- */
 async function sha256(text) {

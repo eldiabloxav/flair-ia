@@ -60,7 +60,7 @@ WEATHER_CODES = {
 def sync_clubelo(force: bool = False) -> int:
     """Charge le classement Elo du jour pour tous les clubs connus."""
     today = datetime.now(timezone.utc).date().isoformat()
-    text = fetch("clubelo", f"http://api.clubelo.com/{today}", as_json=False, ttl_minutes=60 * 12, force=force)
+    text = fetch("clubelo", f"http://api.clubelo.com/{today}", as_json=False, ttl_minutes=60 * 12, force=force, timeout=90)
     n = 0
     rows = []
     for row in csv.DictReader(io.StringIO(text)):

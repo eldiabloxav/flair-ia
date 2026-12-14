@@ -69,7 +69,7 @@ class Settings:
     openai_key: str = field(default_factory=lambda: os.environ.get("OPENAI_API_KEY", "").strip())
     openai_model: str = field(default_factory=lambda: os.environ.get("OPENAI_MODEL", "").strip())
     mistral_key: str = field(default_factory=lambda: os.environ.get("MISTRAL_API_KEY", "").strip())
-    mistral_model: str = field(default_factory=lambda: os.environ.get("MISTRAL_MODEL", "").strip())
+    mistral_model: str = field(default_factory=lambda: os.environ.get("MISTRAL_MODEL", "").strip() or "mistral-small-latest")
     gemini_key: str = field(default_factory=lambda: os.environ.get("GEMINI_API_KEY", "").strip())
     gemini_model: str = field(default_factory=lambda: os.environ.get("GEMINI_MODEL", "").strip())  # vide = choix auto du meilleur « flash »
     gemini_search: bool = field(default_factory=lambda: _bool("GEMINI_SEARCH", True))  # lecture de l'actualité via Google

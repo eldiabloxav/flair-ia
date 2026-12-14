@@ -89,6 +89,12 @@ def main(argv=None) -> int:
     t0 = time.time()
     db.init_db()
     report = []
+    try:
+        ai_check = ai.health_check() if not settings.offline else []
+    except Exception as exc:
+        ai_check = [{"provider": "?", "ok": False, "message": str(exc)[:200]}]
+    for c in ai_check:
+        print(f"[IA] {c['provider']} ({c.get('model')}) : {'OK' if c['ok'] else 'ÉCHEC'} — {c['message']}")
     if not args.no_sync and not settings.offline:
         from .services import sync
         report = sync.run()
@@ -136,6 +142,7 @@ def main(argv=None) -> int:
             errors.append({"match_id": mid, "error": str(exc)[:300]})
             print(f"[erreur] match {mid} : {exc}", file=sys.stderr)
 
+    root.mkdir(parents=True, exist_ok=True)
     (root / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")  # période de test : non référencé
     _write(data / "matches.json", {"generated_at": db.utcnow(), "competitions": list(settings.competitions),
                                    "matches": cards})
@@ -159,7 +166,9 @@ def main(argv=None) -> int:
     srcs = db.query("SELECT source, status, message, MAX(started_at) AS at FROM sync_log GROUP BY source")
     _write(data / "status.json", {
         "generated_at": db.utcnow(), "duration_s": round(time.time() - t0, 1), "sources": srcs, "run_report": report,
-        "errors": errors, "ai": ai.usage_summary(), "groups_backend": gb, "ai_paliers": AI_PALIERS,
+        "errors": errors, "ai": ai.usage_summary(), "ai_check": ai_check,
+        "run": {"url": os.environ.get("GITHUB_RUN_URL"), "event": os.environ.get("GITHUB_EVENT"),
+                "schedule": "toutes les 30 min (+ veilleur)"}, "groups_backend": gb, "ai_paliers": AI_PALIERS,
         "competitions": list(settings.competitions), "timezone": settings.timezone,
     })
     print(f"OK : {len(cards)} matchs, {len(errors)} erreur(s), {time.time() - t0:.0f} s")
