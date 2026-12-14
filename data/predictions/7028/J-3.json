@@ -1,0 +1,230 @@
+{
+ "match_id": 7028,
+ "match": {
+  "id": 7028,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Kauno Žalgiris",
+  "away": "Freiburg",
+  "home_crest": "https://media.api-sports.io/football/teams/3872.png",
+  "away_crest": "https://media.api-sports.io/football/teams/160.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.24238461253069885,
+  "D": 0.24513367820611864,
+  "A": 0.5124817092631824
+ },
+ "final_probs": {
+  "H": 0.24238461253069885,
+  "D": 0.24513367820611864,
+  "A": 0.5124817092631824
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.0526394997021726,
+  "A": 1.6473605002978275
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 27,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Freiburg : 24 absents connus"
+   },
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 51%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Freiburg : 24 absents connus."
+ ],
+ "why": [
+  "Freiburg est nettement mieux classé à l'Elo (+96 points, terrain compris).",
+  "Forme sur 5 matchs : Kauno Žalgiris 3 pts, Freiburg 11 pts.",
+  "Buts attendus par le modèle : 1.1 – 1.6."
+ ],
+ "data_quality": 0.5,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "cotes",
+  "xg_saison",
+  "meteo",
+  "compositions",
+  "entraineurs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVDDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-3 vs Egnatia Rrogozhinë",
+     "V 2-0 vs Riga",
+     "D 0-3 vs FC Lugano",
+     "D 1-4 vs Brann",
+     "D 0-4 vs Brighton"
+    ]
+   },
+   "away": {
+    "serie": "VVNNV",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 4-1 vs Mainz",
+     "V 2-1 vs Panathinaikos",
+     "N 1-1 vs Hoffenheim",
+     "N 2-2 vs RB Leipzig",
+     "V 2-1 vs Twente"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "F. Muslija",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Osterhage",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Yamamoto",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Muslija",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Osterhage",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Yamamoto",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Osterhage",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Osterhage",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Ogbus",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Yilmaz",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Suzuki",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "B. Yilmaz",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.0526394997021726,
+    "A": 1.6473605002978275
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": 1.74,
+     "contre": 1.2
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.24238461253069885,
+    "D": 0.24513367820611864,
+    "A": 0.5124817092631824
+   },
+   "plus_de_2_5": 0.5063748325769198,
+   "les_deux_marquent": 0.5256325380075213,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Freiburg",
+   "prob": 0.512
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 27,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-14T16:02:24+00:00",
+ "sha256": "a6ab43bd54d1e2dc1f7cd5a9236be2770e1ad30db4c4f19cd88cc7e1c9d8769a"
+}

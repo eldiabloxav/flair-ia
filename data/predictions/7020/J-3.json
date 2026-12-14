@@ -1,0 +1,287 @@
+{
+ "match_id": 7020,
+ "match": {
+  "id": 7020,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Panathinaikos",
+  "away": "Brighton",
+  "home_crest": "https://media.api-sports.io/football/teams/617.png",
+  "away_crest": "https://media.api-sports.io/football/teams/51.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3303083944961079,
+  "D": 0.2569789288112322,
+  "A": 0.41271267669266004
+ },
+ "final_probs": {
+  "H": 0.3303083944961079,
+  "D": 0.2569789288112322,
+  "A": 0.41271267669266004
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Everton are facing another existential crisis after slipping to defeat at Brighton",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/brighton-everton-reaction-david-moyes-defeat-relatable",
+    "published": "2026-12-13T16:23:47+00:00"
+   },
+   {
+    "title": "Watch Brighton vs Everton for FREE: Live streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-brighton-everton-premier-league-2026-27-free",
+    "published": "2026-12-13T11:15:00+00:00"
+   },
+   {
+    "title": "Brighton breekt decembervloek, Verbruggen troeft Raya en Oblak af",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/brighton-breekt-decembervloek-verbruggen-troeft-raya-en-oblak-af",
+    "published": "2026-12-14T11:51:14+00:00"
+   },
+   {
+    "title": "Le Tissier scores at both ends as Man Utd held by Brighton",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-13T18:04:34+00:00"
+   },
+   {
+    "title": "Brighton end winless run with victory against Everton",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-13T21:28:04+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2604814256440933,
+  "A": 1.439518574355907
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 32,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Brighton : 174 absents connus"
+   },
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 41%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Brighton : 174 absents connus.",
+  "Pas de favori net : résultat très ouvert."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Panathinaikos 9 pts, Brighton 6 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.4."
+ ],
+ "data_quality": 0.5,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "cotes",
+  "xg_saison",
+  "meteo",
+  "compositions",
+  "entraineurs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVVV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 1-2 vs Freiburg",
+     "D 2-3 vs FC Nordsjaelland",
+     "V 2-1 vs CSKA Sofia",
+     "V 5-1 vs Kairat Almaty",
+     "V 2-1 vs Borac Banja Luka"
+    ]
+   },
+   "away": {
+    "serie": "VNNND",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 2-1 vs Everton",
+     "N 2-2 vs Monaco",
+     "N 0-0 vs Nott'm Forest",
+     "N 0-0 vs Bournemouth",
+     "D 0-1 vs Newcastle"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "C. Baleba",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Minteh",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. O'Riley",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hinshelwood",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Minteh",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Orozco",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hinshelwood",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Minteh",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Rutter",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Svoboda",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Wieffer",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hinshelwood",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2604814256440933,
+    "A": 1.439518574355907
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": 1.86,
+     "contre": 1.4
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.3303083944961079,
+    "D": 0.2569789288112322,
+    "A": 0.41271267669266004
+   },
+   "plus_de_2_5": 0.506375276023032,
+   "les_deux_marquent": 0.5466460776195791,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Brighton",
+   "prob": 0.413
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 32,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-14T16:02:24+00:00",
+ "sha256": "33b305dfa9c93129d47fc2a5f5465efdc5dfa12a208b1c8c878275bf5c34b8c0"
+}

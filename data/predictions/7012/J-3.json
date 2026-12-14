@@ -1,0 +1,298 @@
+{
+ "match_id": 7012,
+ "match": {
+  "id": 7012,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Ajax",
+  "away": "Getafe",
+  "home_crest": "https://media.api-sports.io/football/teams/194.png",
+  "away_crest": "https://media.api-sports.io/football/teams/546.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6922560811608485,
+  "D": 0.19510579766866626,
+  "A": 0.11263812117048534
+ },
+ "final_probs": {
+  "H": 0.6966310811608485,
+  "D": 0.19510579766866626,
+  "A": 0.10826312117048534
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Intervention de la police : ça a dégénéré au Stayen lors de STVV - Ajax",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-11/intervention-de-la-police-ca-a-degenere-au-stayen-lors-de-stvv-ajax",
+    "published": "2026-12-11T10:20:00+00:00"
+   },
+   {
+    "title": "Ajax-trainer op vingers getikt door eigen vrouw nadat hij hand van STVV-coach Jonas De Roeck weigerde: “Ze zei dat het leek alsof ik controle kwijt was”",
+    "source": "hln.be",
+    "link": "https://www.hln.be/stvv/ajax-trainer-op-vingers-getikt-door-eigen-vrouw-nadat-hij-hand-van-stvv-coach-jonas-de-roeck-weigerde-ze-zei-dat-het-leek-alsof-ik-controle-kwijt-was~ae4c63ec/",
+    "published": "2026-12-14T07:51:00+00:00"
+   },
+   {
+    "title": "Míchel over zware eerste maanden bij Ajax: 'Eredivisie totaal anders dan La Liga'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/michel-over-zware-eerste-maanden-bij-ajax-eredivisie-totaal-anders-dan-la-liga",
+    "published": "2026-12-14T13:24:27+00:00"
+   },
+   {
+    "title": "Transfers Ajax: kleine kans dat Bisiwu nog naar Amsterdam komt",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/volg-in-dit-liveblog-alle-transferperikelen-rondom-ajax-2026-27",
+    "published": "2026-12-14T13:14:07+00:00"
+   },
+   {
+    "title": "De comeback én de toekomst van Ajax-huurling Gastón Ávila",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/pro/de-comeback-en-de-toekomst-van-ajax-huurling-gaston-avila",
+    "published": "2026-12-14T13:30:00+00:00"
+   },
+   {
+    "title": "Ajax boekt dankzij invallers benauwde zege op Cambuur en blijft in spoor van koploper PSV",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/ajax-boekt-dankzij-invallers-benauwde-zege-op-cambuur-en-blijft-in-spoor-van-koploper-psv~a0b788f7/",
+    "published": "2026-12-13T21:11:00+00:00"
+   },
+   {
+    "title": "Ajax-trainer Míchel over incident na nederlaag bij STVV: ‘Mijn vrouw zei dat het eruitzag alsof ik de controle verloor’",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/ajax-trainer-michel-over-incident-na-nederlaag-bij-stvv-mijn-vrouw-zei-dat-het-eruitzag-alsof-ik-de-controle-verloor~a8d42057/",
+    "published": "2026-12-13T22:19:00+00:00"
+   },
+   {
+    "title": "Getafe kent rommelige generale voor duel met Ajax: politie grijpt in bij ruzie tussen trainer en directie",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/getafe-kent-rommelige-generale-voor-duel-met-ajax-politie-grijpt-in-bij-ruzie-tussen-trainer-en-directie~ad414609/",
+    "published": "2026-12-14T12:24:03+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.028268262564643,
+  "A": 0.6717317374353571
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 10,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Getafe : 93 absents connus"
+   },
+   {
+    "item": "qualité des données",
+    "points": 6,
+    "text": "Quelques données manquantes"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 69%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Quelques données manquantes.",
+  "Getafe : 93 absents connus."
+ ],
+ "why": [
+  "Ajax est nettement mieux classé à l'Elo (+230 points, terrain compris).",
+  "Forme sur 5 matchs : Ajax 9 pts, Getafe 4 pts.",
+  "Buts attendus par le modèle : 2.0 – 0.7."
+ ],
+ "data_quality": 0.62,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "cotes",
+  "xg_saison",
+  "compositions",
+  "entraineurs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 0-2 vs St. Truiden",
+     "V 4-0 vs FC Thun",
+     "V 6-1 vs FC Midtjylland",
+     "V 2-0 vs Atalanta",
+     "D 1-2 vs HNK Hajduk Split"
+    ]
+   },
+   "away": {
+    "serie": "DVDND",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-2 vs Sociedad",
+     "V 4-1 vs Inter Club d'Escaldes",
+     "D 0-3 vs Valencia",
+     "N 0-0 vs Espanol",
+     "D 0-1 vs Saburtalo"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "Juanmi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Uche",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Juanmi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Kiko Femenia",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Martin",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Uche",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Abqar",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Juanmi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Martin",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Uche",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Abqar",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Francho",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.028268262564643,
+    "A": 0.6717317374353571
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": 0.72,
+     "contre": 1.62
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6966310811608485,
+    "D": 0.19510579766866626,
+    "A": 0.10826312117048534
+   },
+   "plus_de_2_5": 0.5063708436529332,
+   "les_deux_marquent": 0.42481854786574125,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Ajax",
+   "prob": 0.697
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 10,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-14T16:02:24+00:00",
+ "sha256": "736b4d87c3ff997ed72ffeb333f49fa3ebc8f8adb2a872f0700b6af3329cbc5d"
+}

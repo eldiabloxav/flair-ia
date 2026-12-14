@@ -1,0 +1,183 @@
+{
+ "match_id": 7016,
+ "match": {
+  "id": 7016,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Twente",
+  "away": "Kairat Almaty",
+  "home_crest": "https://media.api-sports.io/football/teams/415.png",
+  "away_crest": "https://media.api-sports.io/football/teams/664.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5940123506799021,
+  "D": 0.22686301871195716,
+  "A": 0.17912463060814066
+ },
+ "final_probs": {
+  "H": 0.5940123506799021,
+  "D": 0.22686301871195716,
+  "A": 0.17912463060814066
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.816630104357364,
+  "A": 0.8833698956426361
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 25,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Twente (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 59%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Twente (favori) a perdu 2 de ses 3 derniers matchs."
+ ],
+ "why": [
+  "Twente est nettement mieux classé à l'Elo (+153 points, terrain compris).",
+  "Forme sur 5 matchs : Twente 9 pts, Kairat Almaty 5 pts.",
+  "Buts attendus par le modèle : 1.8 – 0.9."
+ ],
+ "data_quality": 0.38,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "cotes",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVVV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 0-1 vs Aarhus GF",
+     "D 1-2 vs Freiburg",
+     "V 3-1 vs Pafos",
+     "V 4-1 vs Lincoln Red Imps FC",
+     "V 1-0 vs FC Thun"
+    ]
+   },
+   "away": {
+    "serie": "DVNDN",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 0-3 vs Universitatea Craiova",
+     "V 1-0 vs Mjallby AIF",
+     "N 1-1 vs Atalanta",
+     "D 1-5 vs Panathinaikos",
+     "N 1-1 vs Riga"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.816630104357364,
+    "A": 0.8833698956426361
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5940123506799021,
+    "D": 0.22686301871195716,
+    "A": 0.17912463060814066
+   },
+   "plus_de_2_5": 0.5063738267653566,
+   "les_deux_marquent": 0.491245016105475,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Twente",
+   "prob": 0.594
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 25,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-14T16:02:25+00:00",
+ "sha256": "19e461be91def41e255629543b46d0a3602b23b0ea7382e5f227dcfbc752b58b"
+}

@@ -1,0 +1,183 @@
+{
+ "match_id": 7022,
+ "match": {
+  "id": 7022,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Universitatea Craiova",
+  "away": "FC Copenhagen",
+  "home_crest": "https://media.api-sports.io/football/teams/632.png",
+  "away_crest": "https://media.api-sports.io/football/teams/400.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.421164171880525,
+  "D": 0.25645316032313004,
+  "A": 0.3223826677963449
+ },
+ "final_probs": {
+  "H": 0.421164171880525,
+  "D": 0.25645316032313004,
+  "A": 0.3223826677963449
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.4573724968830448,
+  "A": 1.2426275031169554
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 20,
+  "level": "normal",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Pas de favori net : résultat très ouvert."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Universitatea Craiova 10 pts, FC Copenhagen 8 pts.",
+  "Buts attendus par le modèle : 1.5 – 1.2."
+ ],
+ "data_quality": 0.38,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "cotes",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDVVN",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 3-0 vs Kairat Almaty",
+     "D 0-4 vs Brighton",
+     "V 2-0 vs Egnatia Rrogozhinë",
+     "V 3-1 vs Inter Club d'Escaldes",
+     "N 1-1 vs Getafe"
+    ]
+   },
+   "away": {
+    "serie": "NDVNV",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs FC Lugano",
+     "D 0-2 vs Inter Club d'Escaldes",
+     "V 2-1 vs Saburtalo",
+     "N 2-2 vs FK Crvena Zvezda",
+     "V 3-0 vs SC Braga"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.4573724968830448,
+    "A": 1.2426275031169554
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.421164171880525,
+    "D": 0.25645316032313004,
+    "A": 0.3223826677963449
+   },
+   "plus_de_2_5": 0.5063752593767129,
+   "les_deux_marquent": 0.5457332874247776,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Universitatea Craiova",
+   "prob": 0.421
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 20,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-14T16:02:25+00:00",
+ "sha256": "6edfb39c3e222eccea1746b75ddda2c58e8b72f8c158a9337862cb5582c1b4eb"
+}

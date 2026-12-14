@@ -1,0 +1,183 @@
+{
+ "match_id": 7026,
+ "match": {
+  "id": 7026,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Borac Banja Luka",
+  "away": "Riga",
+  "home_crest": "https://media.api-sports.io/football/teams/3364.png",
+  "away_crest": "https://media.api-sports.io/football/teams/10124.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.47093737742578906,
+  "D": 0.2515299947778747,
+  "A": 0.2775326277963365
+ },
+ "final_probs": {
+  "H": 0.47093737742578906,
+  "D": 0.2515299947778747,
+  "A": 0.2775326277963365
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.5613870966047672,
+  "A": 1.138612903395233
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 25,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Borac Banja Luka (favori) a perdu 3 de ses 3 derniers matchs"
+   },
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 47%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Borac Banja Luka (favori) a perdu 3 de ses 3 derniers matchs."
+ ],
+ "why": [
+  "Borac Banja Luka est nettement mieux classé à l'Elo (+68 points, terrain compris).",
+  "Forme sur 5 matchs : Borac Banja Luka 3 pts, Riga 3 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.1."
+ ],
+ "data_quality": 0.38,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "cotes",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDDVD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 0-1 vs Heart Of Midlothian",
+     "D 2-3 vs Atalanta",
+     "D 0-2 vs Mjallby AIF",
+     "V 2-0 vs KuPS",
+     "D 1-2 vs Panathinaikos"
+    ]
+   },
+   "away": {
+    "serie": "DDNNN",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-6 vs Atalanta",
+     "D 0-2 vs Kauno Žalgiris",
+     "N 1-1 vs FK Jablonec",
+     "N 1-1 vs Pafos",
+     "N 1-1 vs Kairat Almaty"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.5613870966047672,
+    "A": 1.138612903395233
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.47093737742578906,
+    "D": 0.2515299947778747,
+    "A": 0.2775326277963365
+   },
+   "plus_de_2_5": 0.5063750902161424,
+   "les_deux_marquent": 0.5370976439287475,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Borac Banja Luka",
+   "prob": 0.471
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 25,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-14T16:02:25+00:00",
+ "sha256": "250c5a86c28312a8dcb9304000cd53cc91aaca49588adb0f0d622d4c668e30ce"
+}

@@ -1,0 +1,183 @@
+{
+ "match_id": 7019,
+ "match": {
+  "id": 7019,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "FC Lugano",
+  "away": "St. Truiden",
+  "home_crest": "https://media.api-sports.io/football/teams/606.png",
+  "away_crest": "https://media.api-sports.io/football/teams/735.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4824823136566131,
+  "D": 0.24995619223664936,
+  "A": 0.26756149410673746
+ },
+ "final_probs": {
+  "H": 0.4824823136566131,
+  "D": 0.24995619223664936,
+  "A": 0.26756149410673746
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.585321140302176,
+  "A": 1.114678859697824
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 21,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "St. Truiden est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "St. Truiden est invaincu sur ses 4 derniers matchs."
+ ],
+ "why": [
+  "FC Lugano est nettement mieux classé à l'Elo (+76 points, terrain compris).",
+  "Forme sur 5 matchs : FC Lugano 10 pts, St. Truiden 13 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.1."
+ ],
+ "data_quality": 0.38,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "cotes",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDVVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "N 1-1 vs FC Copenhagen",
+     "D 0-2 vs FK Jablonec",
+     "V 3-0 vs Kauno Žalgiris",
+     "V 5-2 vs Getafe",
+     "V 3-2 vs FK Crvena Zvezda"
+    ]
+   },
+   "away": {
+    "serie": "VVNVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 2-0 vs Ajax",
+     "V 2-0 vs HNK Hajduk Split",
+     "N 1-1 vs Brann",
+     "V 1-0 vs FC Midtjylland",
+     "V 2-0 vs Saburtalo"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.585321140302176,
+    "A": 1.114678859697824
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4824823136566131,
+    "D": 0.24995619223664936,
+    "A": 0.26756149410673746
+   },
+   "plus_de_2_5": 0.5063750309105373,
+   "les_deux_marquent": 0.5343027864271662,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire FC Lugano",
+   "prob": 0.482
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 21,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-14T16:02:24+00:00",
+ "sha256": "6fb9e98d357acc50dcec2f197bf94b61f7eedc855ef00eb4a64eeca77ed597c3"
+}

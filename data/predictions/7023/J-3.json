@@ -1,0 +1,183 @@
+{
+ "match_id": 7023,
+ "match": {
+  "id": 7023,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "CSKA Sofia",
+  "away": "FC Thun",
+  "home_crest": "https://media.api-sports.io/football/teams/853.png",
+  "away_crest": "https://media.api-sports.io/football/teams/1012.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4829538625618843,
+  "D": 0.24988854294589274,
+  "A": 0.2671575944922231
+ },
+ "final_probs": {
+  "H": 0.4829538625618843,
+  "D": 0.24988854294589274,
+  "A": 0.2671575944922231
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.5862977555242197,
+  "A": 1.1137022444757805
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 25,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "CSKA Sofia (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "CSKA Sofia (favori) a perdu 2 de ses 3 derniers matchs."
+ ],
+ "why": [
+  "CSKA Sofia est nettement mieux classé à l'Elo (+76 points, terrain compris).",
+  "Forme sur 5 matchs : CSKA Sofia 4 pts, FC Thun 3 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.1."
+ ],
+ "data_quality": 0.38,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "cotes",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDDND",
+    "points_sur_15": 4,
+    "matchs": [
+     "V 1-0 vs KuPS",
+     "D 1-2 vs Trabzonspor",
+     "D 1-2 vs Panathinaikos",
+     "N 2-2 vs FC Nordsjaelland",
+     "D 1-2 vs Monaco"
+    ]
+   },
+   "away": {
+    "serie": "DDVDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 2-3 vs Gent",
+     "D 0-4 vs Ajax",
+     "V 3-1 vs Heart Of Midlothian",
+     "D 0-1 vs HNK Hajduk Split",
+     "D 0-1 vs Twente"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.5862977555242197,
+    "A": 1.1137022444757805
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4829538625618843,
+    "D": 0.24988854294589274,
+    "A": 0.2671575944922231
+   },
+   "plus_de_2_5": 0.5063750283028083,
+   "les_deux_marquent": 0.534182272710148,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire CSKA Sofia",
+   "prob": 0.483
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 25,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-14T16:02:24+00:00",
+ "sha256": "add86c138e5f333d65586fb0f4baff914533f86508e19bb8e0818e9f3ce696c5"
+}

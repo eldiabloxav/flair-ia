@@ -1,0 +1,273 @@
+{
+ "match_id": 7017,
+ "match": {
+  "id": 7017,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Atalanta",
+  "away": "Mjallby AIF",
+  "home_crest": "https://media.api-sports.io/football/teams/499.png",
+  "away_crest": "https://media.api-sports.io/football/teams/2240.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6286055995850821,
+  "D": 0.21688946204704043,
+  "A": 0.1545049383678772
+ },
+ "final_probs": {
+  "H": 0.6286055995850822,
+  "D": 0.2168894620470405,
+  "A": 0.15450493836787724
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Atalanta-Genoa: probabili formazioni aggiornate e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/12-153235144/atalanta-genoa_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2026-12-14T09:02:00+00:00"
+   },
+   {
+    "title": "Dove vedere Atalanta-Genoa in tv? Dazn o Sky, orario",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/14-153291804/dove_vedere_atalanta-genoa_in_tv_dazn_o_sky_orario/",
+    "published": "2026-12-14T08:34:42+00:00"
+   },
+   {
+    "title": "Atalanta, Gasperini: \"Con De Ketelaere ho sfruttato il lavoro del Milan\"",
+    "source": "gazzetta.it",
+    "link": "https://www.gazzetta.it/Calcio/Serie-A/Atalanta/27-01-2024/atalanta-gasperini-con-de-ketelaere-ho-sfruttato-il-lavoro-del-milan.shtml",
+    "published": "2024-01-27T18:40:32+00:00"
+   },
+   {
+    "title": "Atalanta-Udinese, le pagelle: De Ketelaere show da 7,5. Disastro Joao Ferreira: 4,5",
+    "source": "gazzetta.it",
+    "link": "https://www.gazzetta.it/Calcio/Serie-A/Atalanta/27-01-2024/atalanta-udinese-le-pagelle.shtml",
+    "published": "2024-01-27T18:55:18+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.8897120711074877,
+  "A": 0.8102879288925124
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 18,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Atalanta : 85 absents connus"
+   },
+   {
+    "item": "qualité des données",
+    "points": 6,
+    "text": "Quelques données manquantes"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 63%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Atalanta : 85 absents connus.",
+  "Quelques données manquantes."
+ ],
+ "why": [
+  "Atalanta est nettement mieux classé à l'Elo (+179 points, terrain compris).",
+  "Forme sur 5 matchs : Atalanta 11 pts, Mjallby AIF 7 pts.",
+  "Buts attendus par le modèle : 1.9 – 0.8."
+ ],
+ "data_quality": 0.75,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "cotes",
+  "compositions",
+  "entraineurs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 6-1 vs Riga",
+     "N 2-2 vs Lazio",
+     "V 2-1 vs Lecce",
+     "V 3-2 vs Borac Banja Luka",
+     "N 4-4 vs Inter"
+    ]
+   },
+   "away": {
+    "serie": "DDVNV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-1 vs Pafos",
+     "D 0-1 vs Kairat Almaty",
+     "V 2-0 vs Borac Banja Luka",
+     "N 1-1 vs Saburtalo",
+     "V 2-0 vs Inter Club d'Escaldes"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "H. Ahanor",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Kristensen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Ahanor",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Kristensen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Sulemana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Sulemana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Sulemana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Hien",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Hien",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Hien",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Hien",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Gaetano",
+     "motif": "Suspension"
+    }
+   ],
+   "away": []
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.8897120711074877,
+    "A": 0.8102879288925124
+   },
+   "saison": {
+    "home": {
+     "pour": 1.67,
+     "contre": 1.87
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6286055995850822,
+    "D": 0.2168894620470405,
+    "A": 0.15450493836787724
+   },
+   "plus_de_2_5": 0.5063730805160888,
+   "les_deux_marquent": 0.47135978938596745,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Atalanta",
+   "prob": 0.629
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 18,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-14T16:02:24+00:00",
+ "sha256": "eeceb6175590d1e1386cf1a4d2056d3bef4a53c873faca6be1f2df6687205c6f"
+}
