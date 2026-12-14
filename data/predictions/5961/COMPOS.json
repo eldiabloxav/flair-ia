@@ -1,0 +1,596 @@
+{
+ "match_id": 5961,
+ "match": {
+  "id": 5961,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Espanol",
+  "away": "Celta",
+  "home_crest": "https://media.api-sports.io/football/teams/540.png",
+  "away_crest": "https://media.api-sports.io/football/teams/538.png",
+  "utc_date": "2026-12-14T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.39040858833688374,
+  "D": 0.3106543527541018,
+  "A": 0.29893705890901445
+ },
+ "final_probs": {
+  "H": 0.42750000000000005,
+  "D": 0.3,
+  "A": 0.27249999999999996
+ },
+ "market_probs": {
+  "H": 0.3576371314537847,
+  "D": 0.3079966463308619,
+  "A": 0.3343662222153535
+ },
+ "ai_probs": {
+  "Claude": {
+   "H": 0.4,
+   "D": 0.3,
+   "A": 0.3
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "answer": {
+    "probs": {
+     "H": 0.4,
+     "D": 0.3,
+     "A": 0.3
+    },
+    "likely_score": "1-1",
+    "confidence": "faible",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": "-1",
+      "data_ref": "absences",
+      "reason": "Espanyol a 5 blessés ou suspendus, mais Celta compte aussi 2 absences (Aspas, Nunez) : ajustement minime, la liste ne désavantage pas clairement une seule équipe."
+     },
+     {
+      "direction": "away",
+      "points": "-1",
+      "data_ref": "contexte.away.rest_days",
+      "reason": "Celta n'a joué que 4.1 jours après une rencontre européenne, ce qui pèse légèrement sur sa fraîcheur."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le modèle statistique donne l'avantage à domicile (H 0.39 contre A 0.299), et l'Elo confirme une probabilité domicile de 0.417 malgré un écart de 47 points en faveur de Celta après avantage domicile.",
+     "Le Celta arrive après une coupe d'Europe il y a 4.1 jours et a perdu ses quatre derniers matchs selon sa forme récente, ce qui fragilise son déplacement.",
+     "Espanyol enregistre 5 blessés ou suspendus, mais les deux équipes ont des buts attendus proches (1.05 contre 1.00), ce qui rend le match très ouvert."
+    ],
+    "doubts": [
+     "Le Celta joue le maintien avec une forte motivation et un effectif qui peut réagir à la moindre occasion.",
+     "Le modèle Elo place Celta légèrement devant, et les cotes sans marge donnent un léger avantage à l'extérieur (A 0.334 contre H 0.358), ce qui contredit l'avantage domicile.",
+     "Le match est attendu fermé (2.0 buts attendus), un seul but peut changer le résultat ; les confrontations récentes sont pourtant riches en buts (moyenne 2.75)."
+    ],
+    "summary": "Espanyol reçoit le Celta dans un match de lutte pour le maintien, avec une forme domicile récente irrégulière (deux victoires 1-0, trois nuls) et une forme extérieure du Celta marquée par quatre défaites. Les absences sont nombreuses côté Espanyol (5 blessés ou suspendus) et deux joueurs manquent au Celta (Aspas, Nunez), tandis que les confrontations directes donnent trois victoires domicile sur quatre. Les buts attendus (1.05 contre 1.00) et les cotes sans marge (H 0.358, D 0.308, A 0.334) dessinent un match très ouvert, les cotes accordant même un léger avantage au Celta. Verdict : victoire de l'Espanyol avec une probabilité de 40 %, nul à 30 %, et une victoire du Celta à 30 %.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.74,
+     "BTTS": 0.52
+    }
+   }
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "error": "Mistral indisponible : Mistral HTTP 502  : {'detail': 'Authentication service unreachable'}"
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Claude": {
+    "probs": {
+     "H": 0.4,
+     "D": 0.3,
+     "A": 0.3
+    },
+    "likely_score": "1-1",
+    "confidence": "faible",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": "-1",
+      "data_ref": "absences",
+      "reason": "Espanyol a 5 blessés ou suspendus, mais Celta compte aussi 2 absences (Aspas, Nunez) : ajustement minime, la liste ne désavantage pas clairement une seule équipe."
+     },
+     {
+      "direction": "away",
+      "points": "-1",
+      "data_ref": "contexte.away.rest_days",
+      "reason": "Celta n'a joué que 4.1 jours après une rencontre européenne, ce qui pèse légèrement sur sa fraîcheur."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le modèle statistique donne l'avantage à domicile (H 0.39 contre A 0.299), et l'Elo confirme une probabilité domicile de 0.417 malgré un écart de 47 points en faveur de Celta après avantage domicile.",
+     "Le Celta arrive après une coupe d'Europe il y a 4.1 jours et a perdu ses quatre derniers matchs selon sa forme récente, ce qui fragilise son déplacement.",
+     "Espanyol enregistre 5 blessés ou suspendus, mais les deux équipes ont des buts attendus proches (1.05 contre 1.00), ce qui rend le match très ouvert."
+    ],
+    "doubts": [
+     "Le Celta joue le maintien avec une forte motivation et un effectif qui peut réagir à la moindre occasion.",
+     "Le modèle Elo place Celta légèrement devant, et les cotes sans marge donnent un léger avantage à l'extérieur (A 0.334 contre H 0.358), ce qui contredit l'avantage domicile.",
+     "Le match est attendu fermé (2.0 buts attendus), un seul but peut changer le résultat ; les confrontations récentes sont pourtant riches en buts (moyenne 2.75)."
+    ],
+    "summary": "Espanyol reçoit le Celta dans un match de lutte pour le maintien, avec une forme domicile récente irrégulière (deux victoires 1-0, trois nuls) et une forme extérieure du Celta marquée par quatre défaites. Les absences sont nombreuses côté Espanyol (5 blessés ou suspendus) et deux joueurs manquent au Celta (Aspas, Nunez), tandis que les confrontations directes donnent trois victoires domicile sur quatre. Les buts attendus (1.05 contre 1.00) et les cotes sans marge (H 0.358, D 0.308, A 0.334) dessinent un match très ouvert, les cotes accordant même un léger avantage au Celta. Verdict : victoire de l'Espanyol avec une probabilité de 40 %, nul à 30 %, et une victoire du Celta à 30 %.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.74,
+     "BTTS": 0.52
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.4,
+   "D": 0.3,
+   "A": 0.3
+  },
+  "raw_average": {
+   "H": 0.4,
+   "D": 0.3,
+   "A": 0.3
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Mistral : Mistral indisponible : Mistral HTTP 502  : {'detail': 'Authentication service unreachable'}"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 55,
+   "away": -55
+  },
+  "consensus": "fort",
+  "signals": [
+   {
+    "source": "actualité (par Claude)",
+    "home": 10,
+    "away": -10
+   },
+   {
+    "source": "avis d'experts humains (2)",
+    "home": 100,
+    "away": -100
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [
+   "Les titres disponibles décrivent un match d'avant-match où les deux équipes sont présentées comme ambitieuses et sous pression, sans pronostic clair. Les déclarations recueillies viennent surtout de l'Espanyol et témoignent d'une forte motivation locale. Le cambriolage touchant le gardien du Celta est signalé par plusieurs médias, mais sa disponibilité pour le match n'est pas confirmée dans les sources fournies."
+  ],
+  "key_facts": [
+   "Eder Sarabia (entraîneur de l'Espanyol) annonce deux nouveautés dans sa convocation pour le match contre le Celta (mundodeportivo.com, titre 0 ; le contenu détaillé des noms n'est pas fourni)",
+   "Espanyol y Celta, entre la ambición y la necesidad (mundodeportivo.com, titre 3) : article d'avant-match décrivant les deux équipes comme ambitieuses et en quête de résultat",
+   "Pace : « El compromiso con el Espanyol es máximo » (feeds.as.com, titre 5) : déclaration d'un joueur ou membre de l'effectif de l'Espanyol sur son engagement",
+   "Eder Sarabia : « Lo nuestro es el Espanyol y vamos a defenderlo a muerte » (e00-marca.uecdn.es, titre 8) : déclaration de l'entraîneur de l'Espanyol affichant une forte détermination",
+   "Le gardien du Celta Ionut Radu a été victime d'un cambriolage à son domicile, où il a été ligoté et séquestré (footmercato.net, titre 1 ; maisfutebol.iol.pt, titre 2 ; mundodeportivo.com, titre 4). Ces titres ne précisent pas si le joueur sera disponible pour le match : information non confirmée sur sa convocation",
+   "Des fiches de saison (plantilla, fichajes, bajas) existent pour l'Espanyol et le Celta (feeds.as.com, titres 6 et 7), mais leur contenu détaillé n'est pas fourni"
+  ],
+  "experts": [
+   {
+    "who": "Eder Sarabia, entraîneur de l'Espanyol (déclaration rapportée par Marca)",
+    "pick": "home",
+    "why": "Il affirme que l'Espanyol doit être défendu « à muerte », signe d'une forte détermination à domicile."
+   },
+   {
+    "who": "Pace, joueur ou membre de l'Espanyol (déclaration rapportée par AS)",
+    "pick": "home",
+    "why": "Il met en avant un engagement « máximo » envers le club."
+   }
+  ],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Dos novedades en la convocatoria de Eder Sarabia para enfrentarse al Celta",
+    "source": "web",
+    "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261214/1004263061/dos-novedades-convocatoria-eder-sarabia-enfrentarse-celta.html",
+    "published": null
+   },
+   {
+    "title": "Celta Vigo : Ionut Radu ligoté et séquestré lors d’un cambriolage",
+    "source": "web",
+    "link": "https://www.footmercato.net/a4501004764368836561-celta-vigo-ionut-radu-ligote-et-sequestre-lors-dun-cambriolage",
+    "published": null
+   },
+   {
+    "title": "Guarda-redes do Celta de Vigo assaltado e amarrado em casa",
+    "source": "web",
+    "link": "https://maisfutebol.iol.pt/internacional/celta-de-vigo/guarda-redes-do-celta-de-vigo-assaltado-e-amarrado-em-casa",
+    "published": null
+   },
+   {
+    "title": "Espanyol y Celta, entre la ambición y la necesidad",
+    "source": "web",
+    "link": "https://www.mundodeportivo.com/futbol/laliga/20261214/1004262690/espanyol-celta-ambicion-necesidad.html",
+    "published": null
+   },
+   {
+    "title": "Asaltan la vivienda del portero del Celta Ionut Radu",
+    "source": "web",
+    "link": "https://www.mundodeportivo.com/futbol/celta-vigo/20261214/1004262841/asaltan-vivienda-portero-celta-ionut-radu.html",
+    "published": null
+   },
+   {
+    "title": "Pace saca genio: “El compromiso con el Espanyol es máximo”",
+    "source": "web",
+    "link": "https://as.com/futbol/primera/pace-saca-genio-el-compromiso-con-el-espanyol-es-maximo-f202612-n/",
+    "published": null
+   },
+   {
+    "title": "Espanyol en LaLiga EA Sports 2026/27: plantilla, fichajes, bajas, figuras y claves de la temporada",
+    "source": "web",
+    "link": "https://as.com/futbol/primera/espanyol-en-laliga-ea-sports-202627-plantilla-fichajes-bajas-figuras-y-claves-de-la-temporada-f202608-n/",
+    "published": null
+   },
+   {
+    "title": "Celta de Vigo en LaLiga EA Sports 2026/27: plantilla, fichajes, bajas, figuras y claves de la temporada",
+    "source": "web",
+    "link": "https://as.com/futbol/primera/celta-de-vigo-en-laliga-ea-sports-202627-plantilla-fichajes-bajas-figuras-y-claves-de-la-temporada-f202608-n/",
+    "published": null
+   }
+  ],
+  "applied_points_home": 2.8
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 55,
+   "away": -55
+  },
+  "consensus": "fort"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.0491974784911804,
+  "A": 0.9971642865808924
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 37,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Celta : a joué en coupe d'Europe il y a 4.1 j"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Celta joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Espanol : 5 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.0 buts attendus) : un seul but peut tout changer"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 39%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Espanol : 5 blessés ou suspendus.",
+  "Celta joue le maintien (motivation forte).",
+  "Match attendu fermé (2.0 buts attendus) : un seul but peut tout changer."
+ ],
+ "why": [
+  "Espanol est nettement mieux classé à l'Elo (+47 points, terrain compris).",
+  "Forme sur 5 matchs : Espanol 9 pts, Celta 1 pts.",
+  "Attention : Celta : a joué en coupe d'Europe il y a 4.1 j.",
+  "Blessés ou suspendus : Espanol 5, Celta 2.",
+  "Météo au coup d'envoi : Ciel dégagé, 10 °C, pluie 0 mm, vent 7 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NNVNV",
+    "points_sur_15": 9,
+    "matchs": [
+     "N 2-2 vs Alaves",
+     "N 0-0 vs Getafe",
+     "V 1-0 vs Ath Bilbao",
+     "N 0-0 vs La Coruna",
+     "V 1-0 vs Villarreal"
+    ]
+   },
+   "away": {
+    "serie": "NDDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "N 1-1 vs Marseille",
+     "D 1-4 vs Barcelona",
+     "D 1-2 vs Villarreal",
+     "D 1-2 vs Bournemouth",
+     "D 1-2 vs Real Madrid"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Calatrava",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. El Hilali",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "K. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "U. Gonzalez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Moscardo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Hinojo",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "I. Aspas",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Nunez",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 9.6,
+   "pluie_mm": 0.0,
+   "vent_kmh": 7.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 3,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 2.75
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.0491974784911804,
+    "A": 0.9971642865808924
+   },
+   "saison": {
+    "home": {
+     "pour": 1.0,
+     "contre": 1.29
+    },
+    "away": {
+     "pour": 1.14,
+     "contre": 1.44
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.75,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.2,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.62,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.93,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.65,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.3576371314537847,
+    "D": 0.3079966463308619,
+    "A": 0.3343662222153535
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.42750000000000005,
+    "D": 0.3,
+    "A": 0.27249999999999996
+   },
+   "plus_de_2_5": 0.335870102473535,
+   "les_deux_marquent": 0.4108380703385909,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Espanol",
+   "prob": 0.428
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 37,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Espanol",
+    "prob": 0.428,
+    "best_price": 2.62,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.34,
+    "edge_pct": 12.0
+   },
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.664,
+    "best_price": 1.65,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.51,
+    "edge_pct": 9.6
+   }
+  ],
+  "avis_ia": {
+   "Claude": "Espanyol reçoit le Celta dans un match de lutte pour le maintien, avec une forme domicile récente irrégulière (deux victoires 1-0, trois nuls) et une forme extérieure du Celta marquée par quatre défaites. Les absences sont nombreuses côté Espanyol (5 blessés ou suspendus) et deux joueurs manquent au Celta (Aspas, Nunez), tandis que les confrontations directes donnent trois victoires domicile sur quatre. Les buts attendus (1.05 contre 1.00) et les cotes sans marge (H 0.358, D 0.308, A 0.334) dessinent un match très ouvert, les cotes accordant même un léger avantage au Celta. Verdict : victoire de l'Espanyol avec une probabilité de 40 %, nul à 30 %, et une victoire du Celta à 30 %."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4275,
+   "label": "Victoire Espanol"
+  },
+  "N": {
+   "p": 0.3,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2725,
+   "label": "Victoire Celta"
+  },
+  "1N": {
+   "p": 0.7275,
+   "label": "Espanol ou nul"
+  },
+  "N2": {
+   "p": 0.5725,
+   "label": "Nul ou Celta"
+  },
+  "12": {
+   "p": 0.7,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8665,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6107,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3359,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1513,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3893,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6641,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8487,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9431,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4108,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5892,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6705,
+   "label": "Espanol marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6068,
+   "label": "Celta marque"
+  }
+ },
+ "ai_markets": {
+  "Claude": {
+   "1": 0.4,
+   "N": 0.3,
+   "2": 0.3,
+   "1N": 0.7,
+   "N2": 0.6,
+   "12": 0.7,
+   "+1.5": 0.78,
+   "-1.5": 0.22,
+   "-3.5": 0.74,
+   "+3.5": 0.26,
+   "BTTS_O": 0.52,
+   "BTTS_N": 0.48
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-14T19:41:24+00:00",
+ "sha256": "1d712529d1bdcc5ae8ec8b4991ced605f2088fbd0a3a0626a204e89617ec6884"
+}

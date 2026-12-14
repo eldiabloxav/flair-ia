@@ -84,6 +84,42 @@
    "prob": 0.297,
    "price": 3.58,
    "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5932,
+   "match": "Hull - Tottenham",
+   "competition": "Premier League",
+   "utc_date": "2026-12-14T20:00:00+00:00",
+   "selection": "HD",
+   "label": "Hull ou nul (1N)",
+   "prob": 0.774,
+   "price": null,
+   "noted_at": "2026-12-14T19:40:23+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 5961,
+   "match": "Espanol - Celta",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-14T20:00:00+00:00",
+   "selection": "H",
+   "label": "Espanol gagne",
+   "prob": 0.428,
+   "price": 2.62,
+   "noted_at": "2026-12-14T19:40:23+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5961,
+   "match": "Espanol - Celta",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-14T20:00:00+00:00",
+   "selection": "H",
+   "label": "Victoire Espanol",
+   "prob": 0.428,
+   "price": 2.62,
+   "noted_at": "2026-12-14T19:40:23+00:00"
   }
  ],
  "combos": [
@@ -263,6 +299,21 @@
     "2026-12-14T20:00:00+00:00"
    ],
    "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     5951,
+     "HD"
+    ],
+    [
+     5932,
+     "HD"
+    ]
+   ],
+   "prob": 0.69,
+   "noted_at": "2026-12-14T19:40:23+00:00"
   }
  ]
 }
