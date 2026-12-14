@@ -38,7 +38,7 @@ _MIN_INTERVAL = {
     "football-data.org": 6.5,   # 10 requêtes / minute
     "highlightly": 1.0,
     "the-odds-api": 1.0,
-    "api-football": 6.5,        # 10 requêtes / minute (offre gratuite)
+    "api-football": float(__import__("os").environ.get("API_FOOTBALL_MIN_INTERVAL", "0.5")),  # offre Pro : 300 req/min
     "football-data.co.uk": 1.0,
     "clubelo": 1.0,
     "open-meteo": 0.3,

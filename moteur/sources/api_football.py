@@ -6,6 +6,9 @@ et cartons), il faut l'offre Pro (19 $/mois, 7 500 requêtes/jour).
 """
 from __future__ import annotations
 
+import json
+from datetime import datetime, timedelta, timezone
+
 from .. import db
 from ..config import settings
 from ..services import store
@@ -101,12 +104,107 @@ def sync_top(comp: str, season_year: int, season: str, endpoint: str, force: boo
     return n
 
 
+# ------------------------------------------------------------------ calendrier, cotes, compositions
+BETS = {1: "1X2", 5: "OU", 8: "BTTS"}           # Match Winner, Goals Over/Under, Both Teams Score
+SEL_1X2 = {"Home": "H", "Draw": "D", "Away": "A"}
+
+
+def sync_fixtures(comp: str, season_year: int, days: int = 3, force: bool = False) -> int:
+    """Associe les matchs à venir à leur identifiant API-Football (nécessaire pour les cotes et les compos)."""
+    today = datetime.now(timezone.utc).date()
+    items = _get("/fixtures", {"league": LEAGUE_IDS[comp], "season": season_year, "from": today.isoformat(),
+                               "to": (today + timedelta(days=days)).isoformat(), "timezone": "UTC"}, ttl=180, force=force)
+    n = 0
+    for it in items:
+        fx, teams = it.get("fixture") or {}, it.get("teams") or {}
+        hid, aid = _team(teams.get("home") or {}, comp), _team(teams.get("away") or {}, comp)
+        if not (hid and aid and fx.get("id") and fx.get("date")):
+            continue
+        m = store.find_match(comp, hid, aid, fx["date"], apif_id=fx["id"])
+        if m:
+            db.execute("UPDATE matches SET apif_id=? WHERE id=? AND (apif_id IS NULL OR apif_id=?)", (fx["id"], m["id"], fx["id"]))
+        else:
+            store.upsert_match(comp, hid, aid, fx["date"], SOURCE, apif_id=fx["id"], status="SCHEDULED")
+        n += 1
+    return n
+
+
+def sync_odds(comp: str, season_year: int, days: int = 3, force: bool = False) -> int:
+    """Cotes d'avant-match (1/N/2, plus/moins de buts, les deux marquent) de nombreux bookmakers."""
+    today = datetime.now(timezone.utc).date()
+    now = db.utcnow()
+    rows = []
+    for d in range(days):
+        page, pages = 1, 1
+        while page <= pages and page <= 5:
+            data = fetch(SOURCE, f"{BASE}/odds", params={"league": LEAGUE_IDS[comp], "season": season_year,
+                                                         "date": (today + timedelta(days=d)).isoformat(), "page": page},
+                         ttl_minutes=60, force=force, headers={"x-apisports-key": settings.api_football_key},
+                         budget=settings.api_football_daily_budget, remaining_header="x-ratelimit-requests-remaining")
+            pages = ((data or {}).get("paging") or {}).get("total") or 1
+            for it in (data or {}).get("response", []):
+                fid = (it.get("fixture") or {}).get("id")
+                m = db.query_one("SELECT id FROM matches WHERE apif_id=?", (fid,)) if fid else None
+                if not m:
+                    continue
+                for bk in it.get("bookmakers") or []:
+                    book = bk.get("name") or "?"
+                    for bet in bk.get("bets") or []:
+                        market = BETS.get(bet.get("id"))
+                        for v in bet.get("values") or [] if market else []:
+                            try:
+                                price = float(v.get("odd"))
+                            except (TypeError, ValueError):
+                                continue
+                            val = str(v.get("value", ""))
+                            if market == "1X2" and val in SEL_1X2:
+                                rows.append((m["id"], book, "1X2", SEL_1X2[val], 0, price, "live", now, SOURCE))
+                            elif market == "OU" and val.split(" ")[0] in ("Over", "Under"):
+                                try:
+                                    line = float(val.split(" ")[1])
+                                except (IndexError, ValueError):
+                                    continue
+                                rows.append((m["id"], book, "OU", "O" if val.startswith("Over") else "U", line, price, "live", now, SOURCE))
+                            elif market == "BTTS" and val in ("Yes", "No"):
+                                rows.append((m["id"], book, "BTTS", "Y" if val == "Yes" else "N", 0, price, "live", now, SOURCE))
+            page += 1
+    return store.add_odds(rows)
+
+
+def sync_lineups(force: bool = False) -> int:
+    """Compositions officielles des matchs qui commencent dans moins de 90 minutes."""
+    now = datetime.now(timezone.utc)
+    matches = db.query("SELECT id, apif_id, home_id, away_id FROM matches WHERE apif_id IS NOT NULL AND utc_date BETWEEN ? AND ?",
+                       ((now - timedelta(minutes=15)).isoformat(), (now + timedelta(minutes=90)).isoformat()))
+    n = 0
+    for m in matches:
+        items = _get("/fixtures/lineups", {"fixture": m["apif_id"]}, ttl=10, force=force)
+        for it in items:
+            tid = db.query_one("SELECT id FROM teams WHERE apif_id=?", ((it.get("team") or {}).get("id"),))
+            team_id = tid["id"] if tid else None
+            if team_id not in (m["home_id"], m["away_id"]):
+                continue
+            pl = lambda xs: [{"name": (x.get("player") or {}).get("name"), "number": (x.get("player") or {}).get("number"),  # noqa: E731
+                              "position": (x.get("player") or {}).get("pos")} for x in xs or []]
+            starters = pl(it.get("startXI"))
+            if not starters:
+                continue
+            db.execute(
+                "INSERT INTO lineups(match_id, team_id, kind, formation, starters, bench, source, updated_at) VALUES (?,?,?,?,?,?,?,?) "
+                "ON CONFLICT(match_id, team_id, kind) DO UPDATE SET formation=excluded.formation, starters=excluded.starters, "
+                "bench=excluded.bench, source=excluded.source, updated_at=excluded.updated_at",
+                (m["id"], team_id, "officielle", it.get("formation"), json.dumps(starters, ensure_ascii=False),
+                 json.dumps(pl(it.get("substitutes")), ensure_ascii=False), SOURCE, db.utcnow()))
+            n += 1
+    return n
+
+
 def sync_all(progress=None, force: bool = False) -> dict:
     if not enabled():
         return {"ignoré": "pas de clé API_FOOTBALL_KEY"}
     season = store.current_season()
     year = int(season[:4])
-    total = {"absences": 0, "joueurs": 0}
+    total = {"absences": 0, "joueurs": 0, "matchs liés": 0, "cotes": 0, "compos": 0}
     for i, comp in enumerate(LEAGUE_IDS, 1):
         if progress:
             progress(f"API-Football : {comp}", i / (len(LEAGUE_IDS) + 1))
@@ -114,9 +212,15 @@ def sync_all(progress=None, force: bool = False) -> dict:
             total["absences"] += sync_injuries(comp, year, force)
             for ep in ("topscorers", "topassists", "topyellowcards"):
                 total["joueurs"] += sync_top(comp, year, season, ep, force)
+            total["matchs liés"] += sync_fixtures(comp, year, force=force)
+            total["cotes"] += sync_odds(comp, year, force=force)
         except PlanRestricted as exc:
             db.log_sync(SOURCE, "erreur", str(exc))
             return {"erreur": str(exc)}
         except Exception as exc:
             db.log_sync(SOURCE, "erreur", f"{comp} : {exc}")
+    try:
+        total["compos"] = sync_lineups(force)
+    except Exception as exc:
+        db.log_sync(SOURCE, "erreur", f"compositions : {exc}")
     return total

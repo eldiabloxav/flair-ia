@@ -104,3 +104,25 @@ def test_saison():
 
 if __name__ == "__main__":
     pytest.main([__file__, "-q"])
+
+
+def test_api_football_cotes(monkeypatch):
+    from moteur import db
+    from moteur.sources import api_football as af
+    from moteur.services import store
+    db.init_db()
+    h = db.execute("INSERT INTO teams(name, country) VALUES ('Equipe A','France')")
+    a = db.execute("INSERT INTO teams(name, country) VALUES ('Equipe B','France')")
+    db.execute("INSERT OR IGNORE INTO competitions(id, name) VALUES ('FL1','Ligue 1')")
+    mid = store.upsert_match("FL1", h, a, "2030-01-05T20:00:00+00:00", "test", apif_id=987654)
+    page = {"paging": {"total": 1}, "response": [{"fixture": {"id": 987654}, "bookmakers": [
+        {"name": "Betclic", "bets": [
+            {"id": 1, "values": [{"value": "Home", "odd": "2.10"}, {"value": "Draw", "odd": "3.30"}, {"value": "Away", "odd": "3.60"}]},
+            {"id": 5, "values": [{"value": "Over 2.5", "odd": "1.95"}, {"value": "Under 2.5", "odd": "1.85"}]},
+            {"id": 8, "values": [{"value": "Yes", "odd": "1.80"}, {"value": "No", "odd": "1.95"}]}]}]}]}
+    monkeypatch.setattr(af, "fetch", lambda *a, **k: page)
+    monkeypatch.setattr(af.settings, "api_football_key", "x")
+    assert af.sync_odds("FL1", 2029, days=1) == 7
+    rows = db.query("SELECT market, selection, line, price FROM odds WHERE match_id=? AND source='api-football'", (mid,))
+    assert {(r["market"], r["selection"]) for r in rows} == {("1X2", "H"), ("1X2", "D"), ("1X2", "A"), ("OU", "O"), ("OU", "U"), ("BTTS", "Y"), ("BTTS", "N")}
+    assert any(r["line"] == 2.5 for r in rows)
