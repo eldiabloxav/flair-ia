@@ -76,7 +76,11 @@ class Settings:
     gemini_price_in_per_mtok: float = field(default_factory=lambda: _float("GEMINI_PRICE_IN_EUR_PER_MTOK", 0))   # offre gratuite
     gemini_price_out_per_mtok: float = field(default_factory=lambda: _float("GEMINI_PRICE_OUT_EUR_PER_MTOK", 0))
     intuition_max_points: float = field(default_factory=lambda: _float("INTUITION_MAX_POINTS", 5))
-    ai_monthly_budget_eur: float = field(default_factory=lambda: _float("AI_MONTHLY_BUDGET_EUR", 5))
+    ai_monthly_budget_eur: float = field(default_factory=lambda: _float("AI_MONTHLY_BUDGET_EUR", 15))
+    # Plafond par IA (€/mois), aligné sur les crédits prépayés : Claude 5 €, Mistral 10 €, Gemini gratuit
+    ai_budget_by_provider: dict = field(default_factory=lambda: {
+        "Claude": _float("CLAUDE_BUDGET_EUR", 5), "Mistral": _float("MISTRAL_BUDGET_EUR", 10),
+        "Gemini": _float("GEMINI_BUDGET_EUR", 5), "OpenAI": _float("OPENAI_BUDGET_EUR", 5)})
     ai_max_shift_points: float = field(default_factory=lambda: _float("AI_MAX_SHIFT_POINTS", 10))
     ai_price_in_per_mtok: float = field(default_factory=lambda: _float("AI_PRICE_IN_EUR_PER_MTOK", 5))
     ai_price_out_per_mtok: float = field(default_factory=lambda: _float("AI_PRICE_OUT_EUR_PER_MTOK", 25))

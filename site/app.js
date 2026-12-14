@@ -615,7 +615,7 @@ async function viewRobots() {
   <div class="card"><h2>Les IA</h2>${(st.ai_check || []).length ? `<table><tbody>${st.ai_check.map((c) => {
       const p = prov[c.provider] || {};
       return `<tr><td>${icon(c.ok)} <b>${esc(c.provider)}</b><br><span class="small muted">${esc(c.model || "")}</span></td>
-        <td class="small">${esc(c.message)}${p.last24h ? `<br><span class="muted">24 h : ${p.last24h.ok}/${p.last24h.calls} appels réussis${p.last_ok ? " · dernier succès " + fmtDate(p.last_ok) : ""}</span>` : ""}
+        <td class="small">${esc(c.message)}${p.budget_eur != null ? `<br><span class="muted">Ce mois : ${p.spent_eur ?? 0} € sur ${p.budget_eur} €</span>` : ""}${p.last24h ? `<br><span class="muted">24 h : ${p.last24h.ok}/${p.last24h.calls} appels réussis${p.last_ok ? " · dernier succès " + fmtDate(p.last_ok) : ""}</span>` : ""}
         ${(p.last_errors || []).length ? `<details><summary class="small">Dernières erreurs</summary><ul class="small">${p.last_errors.map((e) => `<li>${fmtDate(e.at)} (${esc(e.role)}) : ${esc(e.error)}</li>`).join("")}</ul></details>` : ""}</td></tr>`;
     }).join("")}</tbody></table>` : `<p class="small muted">Test de connexion pas encore disponible (il apparaît au prochain passage du robot).</p>`}
     <p class="small">Budget IA du mois : ${st.ai?.spent_eur ?? 0} € dépensés sur ${st.ai?.budget_eur ?? "?"} €.</p></div>

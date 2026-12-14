@@ -116,9 +116,10 @@ def providers() -> list[dict]:
     return out
 
 
-def month_spend() -> float:
+def month_spend(provider: str | None = None) -> float:
     month = datetime.now(timezone.utc).strftime("%Y-%m")
-    row = db.query_one("SELECT COALESCE(SUM(cost_eur),0) AS s FROM ai_calls WHERE substr(at,1,7)=?", (month,))
+    sql = "SELECT COALESCE(SUM(cost_eur),0) AS s FROM ai_calls WHERE substr(at,1,7)=?"
+    row = db.query_one(sql + (" AND provider=?" if provider else ""), (month, provider) if provider else (month,))
     return float(row["s"] if row else 0)
 
 
@@ -203,6 +204,10 @@ def _call(p: dict, system: str, user: str, role: str, match_id: int | None, sear
     est = _cost(len(system + user) // 3, 700, p)
     if month_spend() + est > settings.ai_monthly_budget_eur:
         raise AIUnavailable(f"plafond mensuel IA atteint ({settings.ai_monthly_budget_eur:.2f} €)")
+    cap = settings.ai_budget_by_provider.get(p["name"])
+    if cap is not None and month_spend(p["name"]) + est > cap:
+        _DOWN[p["name"]] = f"plafond mensuel atteint ({cap:.2f} €)"
+        raise AIUnavailable(f"{p['name']} : plafond mensuel atteint ({cap:.2f} €)")
     wait = _MIN_GAP.get(p["kind"], 1.0) - (time.time() - _LAST_CALL.get(p["kind"], 0))
     if wait > 0:
         time.sleep(wait)
@@ -447,6 +452,8 @@ def usage_summary() -> dict:
     rows = db.query("SELECT provider, COUNT(*) AS calls, SUM(ok) AS ok, ROUND(SUM(cost_eur),4) AS cost, "
                     "ROUND(AVG(seconds),2) AS avg_s FROM ai_calls WHERE substr(at,1,7)=? GROUP BY provider", (month,))
     for r in rows:
+        r["budget_eur"] = settings.ai_budget_by_provider.get(r["provider"])
+        r["spent_eur"] = round(month_spend(r["provider"]), 3)
         last = db.query("SELECT at, model, role, error FROM ai_calls WHERE provider=? AND ok=0 ORDER BY at DESC LIMIT 3",
                         (r["provider"],))
         r["last_errors"] = last

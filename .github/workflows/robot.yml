@@ -75,7 +75,9 @@ jobs:
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           MISTRAL_MODEL: ${{ vars.MISTRAL_MODEL || 'mistral-small-latest' }}
           ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL || 'claude-haiku-5-5' }}
-          AI_MONTHLY_BUDGET_EUR: ${{ vars.AI_MONTHLY_BUDGET_EUR || '5' }}
+          AI_MONTHLY_BUDGET_EUR: ${{ vars.AI_MONTHLY_BUDGET_EUR || '15' }}
+          CLAUDE_BUDGET_EUR: ${{ vars.CLAUDE_BUDGET_EUR || '5' }}
+          MISTRAL_BUDGET_EUR: ${{ vars.MISTRAL_BUDGET_EUR || '10' }}
           AI_MAX_SHIFT_POINTS: ${{ vars.AI_MAX_SHIFT_POINTS || '10' }}
           GITHUB_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           GITHUB_EVENT: ${{ github.event_name }}
