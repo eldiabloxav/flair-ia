@@ -310,3 +310,4 @@ def test_cotes_operateurs_francais_seulement():
     from moteur.flair import market
     assert market.is_fr_book("Winamax (FR)") and market.is_fr_book("Betclic") and market.is_fr_book("PMU (FR)")
     assert not market.is_fr_book("1xBet") and not market.is_fr_book("Unibet (SE)") and not market.is_fr_book("Bet365")
+    assert not market.is_fr_book("Winamax (DE)") and market.is_fr_book("Winamax (FR)")

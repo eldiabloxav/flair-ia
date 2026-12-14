@@ -12,6 +12,7 @@ le plus « juste », sert de référence s'il est présent, sinon la moyenne.
 """
 from __future__ import annotations
 
+import re
 from collections import defaultdict
 
 from .. import db
@@ -33,7 +34,10 @@ FR_BOOKS = ("betclic", "winamax", "pmu", "unibet (fr)", "unibet fr", "netbet", "
 
 def is_fr_book(name: str) -> bool:
     n = (name or "").lower()
-    return "(fr)" in n or any(b in n for b in FR_BOOKS)  # un mouvement de plus de 5 points de % est signalé (indice de contexte, pas une preuve)
+    pays = re.search(r"\((\w{2})\)", n)
+    if pays:  # « Winamax (DE) », « Unibet (SE) »… : version étrangère, inaccessible depuis la France
+        return pays.group(1) == "fr"
+    return any(b in n for b in FR_BOOKS)  # un mouvement de plus de 5 points de % est signalé (indice de contexte, pas une preuve)
 
 
 def _fair(prices: dict, sels: tuple) -> dict | None:
