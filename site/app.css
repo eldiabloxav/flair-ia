@@ -216,3 +216,25 @@ a.note { display: block; text-decoration: none; color: inherit; }
 .dots10 { display: inline-flex; gap: 3px; } .dots10 i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
 .dots10 .ok { background: var(--ok); } .dots10 .ko { background: var(--bad); }
 .pill.vbp { background: var(--brand); color: var(--brand-ink); }
+
+/* v3.1 : liste compacte façon FotMob / SofaScore */
+details.league > summary { padding: 9px 12px; font-size: 14px; letter-spacing: .01em; background: transparent; border-bottom: 1px solid var(--line); }
+details.league > summary .flag { font-size: 17px; margin-right: 8px; }
+.mrow { grid-template-columns: 52px 1fr auto; min-height: 58px; padding: 8px 12px; gap: 8px; }
+.mrow .when b { font-size: 14px; } .mrow .tt span { font-size: 15px; }
+.mrow .mini { display: none; }
+.chips3 { display: inline-flex; gap: 3px; }
+.chips3 .c3 { display: inline-flex; flex-direction: column; align-items: center; min-width: 32px; padding: 3px 4px; border-radius: 8px;
+  background: var(--soft); font-weight: 700; font-size: 13px; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.chips3 .c3 small { font-size: 10px; font-weight: 600; color: var(--muted); }
+.chips3 .c3.fav { color: #fff; } .chips3 .c3.fav small { color: rgba(255,255,255,.85); }
+.chips3 .c3.fav.p-H { background: var(--home); } .chips3 .c3.fav.p-D { background: var(--draw); } .chips3 .c3.fav.p-A { background: var(--away); }
+.mrow .right { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; }
+.teams.big { grid-template-columns: 1fr auto 1fr; margin: 14px 0 6px; }
+.teams.big .t.col { flex-direction: column; text-align: center; justify-content: center; gap: 6px; }
+.teams.big .t.col span { white-space: normal; font-size: 16px; }
+.teams.big img { width: 52px; height: 52px; }
+.teams.big .score { font-size: 28px; font-weight: 800; }
+.mhead { background: linear-gradient(160deg, var(--card), var(--soft)); border: 1px solid var(--line); border-radius: 18px; padding: 12px 14px; }
+ol.bt { padding-left: 20px; } ol.bt li { margin: 8px 0; }
+.dlg .qr svg { width: 160px; height: 160px; display: block; margin: 6px auto; background: #fff; border-radius: 8px; }

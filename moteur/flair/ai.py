@@ -387,36 +387,44 @@ def extract_intuition(match_id: int, home: str, away: str, headlines: list[dict]
               "key_facts": ["faits vérifiables trouvés : absences, compos, déclarations (avec la source)"],
               "experts": [{"who": "journaliste, consultant, entraîneur, tipster…", "pick": "home|draw|away", "why": "une phrase"}],
               "arguments": ["3 phrases maximum"]}
-    gem = next((p for p in provs if p["kind"] == "gemini"), None)
-    if gem:
+    clip = lambda v: max(-100, min(100, int(float(v))))  # noqa: E731
+    banned = re.compile(r"(\bsûre?s?\b|\bgaranti\w*|100 ?%)", re.I)
+    clean = lambda xs, n: [x for x in (xs or [])[:n] if isinstance(x, str) and not banned.search(x)]  # noqa: E731
+    attempts = []
+    gem = next((p for p in provs if p["kind"] == "gemini" and p["name"] not in _DOWN), None)
+    if gem:  # 1) Gemini lit l'actualité EN DIRECT sur le web (sources affichées)
         system = SYSTEM.format(role="lecteur d'actualité et des avis humains", schema=json.dumps(schema, ensure_ascii=False))
         user = (f"Match : {home} - {away} ({competition}), coup d'envoi {kickoff} (UTC). Cherche sur le web l'actualité "
-                "des 4 derniers jours sur ce match : blessés et suspendus, compositions annoncées, déclarations des "
-                "entraîneurs, avis de journalistes, consultants et pronostiqueurs, ambiance. Résume ce que pensent les "
-                "HUMAINS (pas ton propre avis), cite les sources, et ne donne aucun conseil de pari. Réponds en JSON.")
-        p, search = gem, True
-    else:
-        if not headlines:
-            return None
-        system = SYSTEM.format(role="lecteur d'actualité", schema=json.dumps(schema, ensure_ascii=False))
-        user = json.dumps({"match": f"{home} - {away}",
-                           "actualite": [{"i": i, "titre": h["title"], "source": h["source"]} for i, h in enumerate(headlines[:15])]},
+                "des 4 derniers jours sur ce match, dans la presse de tous les pays concernés : blessés et suspendus, "
+                "compositions annoncées, déclarations des entraîneurs, avis de journalistes, consultants et pronostiqueurs, "
+                "ambiance. Résume ce que pensent les HUMAINS (pas ton propre avis), cite les sources, et ne donne aucun "
+                "conseil de pari. Réponds en JSON.")
+        attempts.append((gem, system, user, True))
+    if headlines:  # 2) Repli : une autre IA lit les titres collectés dans la presse de 6 pays (flux RSS)
+        system = SYSTEM.format(role="lecteur de la presse sportive internationale", schema=json.dumps(schema, ensure_ascii=False))
+        user = json.dumps({"match": f"{home} - {away}", "competition": competition, "coup_envoi_utc": kickoff,
+                           "consigne": "Ces titres viennent de médias de plusieurs pays et langues. Résume ce que pensent les "
+                                       "journalistes et supporters (pas ton avis). Ne retiens que ce qui concerne ce match.",
+                           "actualite": [{"i": i, "titre": h["title"], "media": h["source"]} for i, h in enumerate(headlines[:25])]},
                           ensure_ascii=False)
-        p, search = provs[0], False
-    try:
-        ans = _call(p, system, user, "lecteur d'actualité", match_id, search=search)
-        clip = lambda v: max(-100, min(100, int(float(v))))  # noqa: E731
-        banned = re.compile(r"(\bsûre?s?\b|\bgaranti\w*|100 ?%)", re.I)
-        clean = lambda xs, n: [x for x in (xs or [])[:n] if isinstance(x, str) and not banned.search(x)]  # noqa: E731
-        experts = [e for e in (ans.get("experts") or [])[:8] if isinstance(e, dict) and e.get("pick") in ("home", "draw", "away")]
-        return {"favourite": ans.get("favourite", "none"), "certainty": max(0, min(100, int(float(ans.get("certainty", 0))))),
-                "sentiment": {"home": clip(ans.get("sentiment_home", 0)), "away": clip(ans.get("sentiment_away", 0))},
-                "consensus": ans.get("consensus") if ans.get("consensus") in ("fort", "moyen", "faible") else None,
-                "key_facts": clean(ans.get("key_facts"), 6), "experts": experts,
-                "arguments": clean(ans.get("arguments"), 3), "sources": ans.get("_sources", []),
-                "by": p["name"], "live_search": bool(search and ans.get("_sources"))}
-    except (AIUnavailable, ValueError, TypeError):
-        return None
+        for p in [x for x in provs if x["kind"] != "gemini" and x["name"] not in _DOWN][:1] or \
+                 [x for x in provs if x["name"] not in _DOWN][:1]:
+            attempts.append((p, system, user, False))
+    for p, system, user, search in attempts:
+        try:
+            ans = _call(p, system, user, "lecteur d'actualité", match_id, search=search)
+            experts = [e for e in (ans.get("experts") or [])[:8] if isinstance(e, dict) and e.get("pick") in ("home", "draw", "away")]
+            return {"favourite": ans.get("favourite", "none"), "certainty": max(0, min(100, int(float(ans.get("certainty", 0))))),
+                    "sentiment": {"home": clip(ans.get("sentiment_home", 0)), "away": clip(ans.get("sentiment_away", 0))},
+                    "consensus": ans.get("consensus") if ans.get("consensus") in ("fort", "moyen", "faible") else None,
+                    "key_facts": clean(ans.get("key_facts"), 6), "experts": experts,
+                    "arguments": clean(ans.get("arguments"), 3),
+                    "sources": ans.get("_sources", []) or [{"title": h["title"], "link": h["link"]} for h in headlines[:8]],
+                    "by": p["name"], "live_search": bool(search and ans.get("_sources")),
+                    "media": sorted({h["source"] for h in headlines})}
+        except (AIUnavailable, ValueError, TypeError):
+            continue
+    return None
 
 
 def health_check() -> list[dict]:

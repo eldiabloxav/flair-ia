@@ -16,6 +16,7 @@ contre « calcul + intuition ») : s'il n'apporte rien, on le dira.
 """
 from __future__ import annotations
 
+import html
 import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -43,7 +44,7 @@ def sync_feeds(force: bool = False) -> int:
             continue
         source = re.sub(r"^https?://(www\.)?", "", url).split("/")[0]
         for item in root.iter("item"):
-            title = (item.findtext("title") or "").strip()
+            title = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(html.unescape(item.findtext("title") or "")))).strip()
             link = (item.findtext("link") or "").strip()
             if not title or not link:
                 continue
@@ -63,17 +64,32 @@ def sync_feeds(force: bool = False) -> int:
     return n
 
 
-def headlines_for(team_names: list[str], since_days: int = 4) -> list[dict]:
+def team_keys(team_id: int | None, name: str) -> list[str]:
+    """Noms sous lesquels la presse peut citer un club : nom affiché + alias connus (« Barça », « Man City »…)."""
+    keys = {normalize(name)}
+    if team_id:
+        for r in db.query("SELECT alias_norm FROM team_aliases WHERE team_id=?", (team_id,)):
+            keys.add(r["alias_norm"])
+    return sorted(k for k in keys if k and len(k) >= 4)
+
+
+def headlines_for(team_names: list[str], since_days: int = 4, team_ids: list[int] | None = None,
+                  per_source: int = 4, limit: int = 25) -> list[dict]:
+    """Titres des médias de tous les pays qui citent l'une des équipes (mot entier), variés par source."""
     since = (datetime.now(timezone.utc) - timedelta(days=since_days)).isoformat()
-    rows = db.query("SELECT source, title, link, published FROM news_items WHERE fetched_at >= ? ORDER BY id DESC LIMIT 400",
+    rows = db.query("SELECT source, title, link, published FROM news_items WHERE fetched_at >= ? ORDER BY id DESC LIMIT 5000",
                     (since,))
-    keys = [normalize(n) for n in team_names if n]
-    out = []
+    ids = team_ids or [None] * len(team_names)
+    keys = [k for n, i in zip(team_names, ids) for k in team_keys(i, n)]
+    out, per = [], {}
     for r in rows:
-        t = normalize(r["title"])
-        if any(k and k in t for k in keys):
+        t = f" {normalize(r['title'])} "
+        if any(f" {k} " in t for k in keys) and per.get(r["source"], 0) < per_source:
+            per[r["source"]] = per.get(r["source"], 0) + 1
             out.append(r)
-    return out[:20]
+        if len(out) >= limit:
+            break
+    return out
 
 
 def _lexical(title: str) -> int:
@@ -100,11 +116,11 @@ def intuition(match: dict, market: dict, ai_extract: dict | None, headlines: lis
     elif headlines:
         sh = sa = 0
         for h in headlines:
-            t = normalize(h["title"])
+            t = f" {normalize(h['title'])} "
             s = _lexical(h["title"])
-            if home_n in t:
+            if f" {home_n} " in t:
                 sh += s
-            if away_n in t:
+            if f" {away_n} " in t:
                 sa += s
         signals.append({"source": "actualité (lexique simple)", "home": max(-100, min(100, sh * 25)),
                         "away": max(-100, min(100, sa * 25))})

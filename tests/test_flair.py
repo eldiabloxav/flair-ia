@@ -311,3 +311,17 @@ def test_cotes_operateurs_francais_seulement():
     assert market.is_fr_book("Winamax (FR)") and market.is_fr_book("Betclic") and market.is_fr_book("PMU (FR)")
     assert not market.is_fr_book("1xBet") and not market.is_fr_book("Unibet (SE)") and not market.is_fr_book("Bet365")
     assert not market.is_fr_book("Winamax (DE)") and market.is_fr_book("Winamax (FR)")
+
+
+def test_titres_presse_nettoyes_et_mot_entier(monkeypatch):
+    from moteur.flair import intuition
+    rss = ('<rss><channel><item><title>&lt;p&gt;Pari tra Napoli e Milan, la Juve pu&amp;ograve; accorciare&lt;/p&gt;</title>'
+           '<link>https://ex.it/1</link></item><item><title>Internazionale: Inter in forma</title><link>https://ex.it/2</link></item>'
+           '<item><title>International break news</title><link>https://ex.it/3</link></item></channel></rss>')
+    monkeypatch.setattr(intuition, "fetch", lambda *a, **k: rss)
+    monkeypatch.setattr(intuition.settings, "rss_feeds", ("https://ex.it/rss",))
+    intuition.sync_feeds(force=True)
+    titres = [r["title"] for r in db.query("SELECT title FROM news_items WHERE link LIKE 'https://ex.it/%'")]
+    assert "Pari tra Napoli e Milan, la Juve può accorciare" in titres
+    hs = intuition.headlines_for(["Inter"])
+    assert [h["link"] for h in hs] == ["https://ex.it/2"]   # « International » ne compte pas pour « Inter »

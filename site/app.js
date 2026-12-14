@@ -69,6 +69,9 @@ function linksBlock() {
 }
 
 /* ---------- Compte rendu (veille 18 h / après compos) ---------- */
+const MEDIA_FLAG = [[/lequipe|rmcsport|footmercato|sofoot/, "🇫🇷"], [/bbc|skysports|guardian/, "🇬🇧"], [/marca|as\.com|mundodeportivo/, "🇪🇸"],
+  [/gazzetta|corrieredellosport|tuttosport|football-italia/, "🇮🇹"], [/kicker|transfermarkt\.de/, "🇩🇪"], [/record\.pt|abola/, "🇵🇹"], [/espn/, "🌍"]];
+const mediaFlag = (src) => (MEDIA_FLAG.find(([re]) => re.test(String(src || ""))) || [null, "📰"])[1];
 function crBlock(cr, m, title, aiSummaries) {
   if (!cr) return "";
   const f = cr.forme || {}, ab = cr.absents || {}, h = cr.confrontations || {}, xg = cr.xg || {}, pr = cr.probabilites || {}, co = cr.cotes || {};
@@ -105,8 +108,9 @@ function formDots(list) {
   return `<span class="form" aria-label="Forme">${(list || []).slice(0, 5).map((m) => `<i class="${m.result}" title="${esc(m.opponent)} ${m.gf}-${m.ga}">${m.result}</i>`).join("")}</span>`;
 }
 function teamsLine(m, score) {
-  return `<div class="teams"><div class="t">${crest(m.home_crest)}<span>${esc(m.home)}</span></div>
-    <div class="score">${score ?? "–"}</div><div class="t away"><span>${esc(m.away)}</span>${crest(m.away_crest)}</div></div>`;
+  const mid = score ?? (m.utc_date ? fmtTime(m.utc_date) : "–");
+  return `<div class="teams big"><div class="t col">${crest(m.home_crest)}<span>${esc(m.home)}</span></div>
+    <div class="score">${esc(mid)}</div><div class="t col"><span>${esc(m.away)}</span>${crest(m.away_crest)}</div></div>`;
 }
 
 /* ---------- Écran : liste des matchs (v2, inspirée FotMob / LiveScore / Opta) ---------- */
@@ -148,6 +152,13 @@ function icons(m) {
   if ((store.get("votes", {}))[m.id]) s += '<span title="Tu as donné ton avis">🗳️</span>';
   return s;
 }
+const FLAGS = { PL: "🏴󠁧󠁢󠁥󠁮󠁧󠁿", PD: "🇪🇸", SA: "🇮🇹", BL1: "🇩🇪", FL1: "🇫🇷", CL: "🇪🇺", EL: "🇪🇺", ECL: "🇪🇺", PPL: "🇵🇹", DED: "🇳🇱" };
+function probChips(m) {
+  const p = m.probs; if (!p) return '<span class="pill muted">—</span>';
+  const fav = Object.keys(p).reduce((a, b) => (p[a] > p[b] ? a : b));
+  return `<span class="chips3" aria-label="1 ${Math.round(p.H * 100)} %, nul ${Math.round(p.D * 100)} %, 2 ${Math.round(p.A * 100)} %">${["H", "D", "A"].map((k) =>
+    `<span class="c3${k === fav ? " fav p-" + k : ""}"><small>${LAB[k]}</small>${Math.round(p[k] * 100)}</span>`).join("")}</span>`;
+}
 function row(m, now, seen) {
   const started = new Date(m.utc_date).getTime() < now;
   const isNew = m.version && seen[m.id] && seen[m.id] !== m.version;
@@ -161,7 +172,7 @@ function row(m, now, seen) {
   return `<a class="mrow${isNew ? " new" : ""}" href="#/match/${m.id}" aria-label="${esc(m.home)} contre ${esc(m.away)}">
     <span class="when">${left}</span>
     <span class="tt"><span>${crest(m.home_crest)}${esc(m.home)}</span><span>${crest(m.away_crest)}${esc(m.away)}</span>${miniBar(m.probs)}</span>
-    <span class="right">${res || favPill(m)}<span class="ic">${isNew ? '<span class="dot" title="Mis à jour"></span>' : ""}${icons(m)}</span></span></a>`;
+    <span class="right">${res || probChips(m)}<span class="ic">${isNew ? '<span class="dot" title="Mis à jour"></span>' : ""}${icons(m)}</span></span></a>`;
 }
 async function viewMatches(params) {
   const data = await api("matches.json", { fresh: true });
@@ -201,10 +212,12 @@ async function viewMatches(params) {
   if (!list.length && !q) html += `<div class="empty">${flt === "all" ? "Pas de match ce jour-là." : "Aucun match ne correspond à ce filtre ce jour-là."}</div>`;
   const groups = q ? [["Résultats de recherche", list]] : comps.map((c) => [c, list.filter((m) => m.competition === c)]);
   for (const [c, ms] of groups) {
-    html += `<details class="league" open><summary><span>${esc(c)}</span><span class="small muted">${ms.length} match${ms.length > 1 ? "s" : ""}</span></summary>${ms.map((m) => row(m, now, seen)).join("")}</details>`;
+    const cid = (ms[0] || {}).competition_id;
+    html += `<details class="league" open><summary><span><span class="flag" aria-hidden="true">${FLAGS[cid] || "⚽"}</span>${esc(c)}</span><span class="small muted">${ms.length} match${ms.length > 1 ? "s" : ""}</span></summary>${ms.map((m) => row(m, now, seen)).join("")}</details>`;
   }
   html += `<p class="legend small muted">🤖 analysé par les IA · 💎 value bet · 👀 à surveiller · ⚠️ piégeux · ● mis à jour<br>Mis à jour ${fmtDate(data.generated_at)} · ${lossPhrase(0.85)}</p>`;
   main.innerHTML = html;
+  main.querySelector(".day.on")?.scrollIntoView({ inline: "center", block: "nearest" });
   main.querySelectorAll("[data-flt]").forEach((b) => b.addEventListener("click", () => { store.set("filter", b.dataset.flt); viewMatches(new URLSearchParams()); }));
   main.querySelectorAll("[data-day]").forEach((b) => b.addEventListener("click", () => { store.set("day", b.dataset.day); viewMatches(new URLSearchParams()); }));
   const qi = $("#q"); let tmr;
@@ -305,7 +318,7 @@ async function viewMatch(id) {
   const intu = !it?.available ? `<p class="grey">Intuition humaine : ${NA} (${esc(it?.reason || "")})</p>`
     : `<h3>Score d'intuition humaine</h3><p>Score : ${esc(m.home)} ${it.score.home > 0 ? "+" : ""}${it.score.home} · ${esc(m.away)} ${it.score.away > 0 ? "+" : ""}${it.score.away} (échelle −100 / +100) · consensus ${esc(it.consensus)}</p>
       <p class="small muted">${esc(it.weight_note)}</p>
-      ${it.headlines?.length ? `<ul class="small">${it.headlines.map((h) => `<li><a href="${esc(h.link)}" target="_blank" rel="noopener nofollow">${esc(h.title)}</a> <span class="muted">— ${esc(h.source)}</span></li>`).join("")}</ul>` : ""}`;
+      ${it.headlines?.length ? `<h3>La presse lue (${new Set(it.headlines.map((h) => h.source)).size} média(s))</h3><ul class="small">${it.headlines.map((h) => `<li>${mediaFlag(h.source || h.link)} <a href="${esc(h.link)}" target="_blank" rel="noopener nofollow">${esc(h.title)}</a> <span class="muted">— ${esc(h.source)}</span></li>`).join("")}</ul>` : ""}`;
 
   // Risques (module F)
   const rk = d.surprise_risk;
@@ -519,7 +532,8 @@ async function viewTickets() {
     return `<div class="card tk ${cls}"><h2>${k === "sur" ? "🟢" : k === "moyen" ? "🟠" : "🔴"} ${esc(L.titre)}</h2><p class="small muted">${esc(L.note)}</p>
       ${L.picks.length ? L.picks.map((p) => `<a class="pick" href="#/match/${p.match_id}"><span><b>${esc(p.label)}</b><br><span class="small muted">${esc(p.match)} · ${esc(p.competition)} · ${fmtDate(p.utc_date)}</span><br><span class="small">${esc(p.why)}</span></span>
         <span class="p">${Math.round(p.prob * 100)} %<br><span class="small muted">cote juste ${p.fair_odds}${p.best_price ? ` · vue à ${p.best_price}` : ""}</span></span></a>`).join("") : '<p class="small">Rien dans cette catégorie pour les 48 prochaines heures.</p>'}
-      ${L.combo ? `<div class="combo">Combiné des 3 premiers : <b>${Math.round(L.combo.prob * 100)} %</b> de chances (cote juste ${L.combo.fair_odds}). ${esc(L.combo.phrase)}</div>` : ""}</div>`;
+      ${L.combo ? `<div class="combo">Combiné des 3 premiers : <b>${Math.round(L.combo.prob * 100)} %</b> de chances (cote juste ${L.combo.fair_odds}). ${esc(L.combo.phrase)}</div>` : ""}
+      ${L.picks.length ? `<div class="row"><button class="btn ghost" type="button" data-bt="${k}">🏪 Bar-tabac (${Math.min(3, L.picks.length)} premiers)</button></div>` : ""}</div>`;
   };
   // Candidats du ticket « meilleure chance » : la sélection la plus probable de chaque match (une seule par match)
   const byMatch = new Map();
@@ -561,9 +575,33 @@ async function viewTickets() {
       <div class="combo">Cote totale <b>${nf(odds, 2)}</b> · chances estimées <b>${Math.round(prob * 100)} %</b> (environ ${Math.max(1, Math.round(prob * 10))} fois sur 10)<br>
       Mise ${nf(stake, 2)} € → gain possible <b>${nf(stake * odds, 2)} €</b> (dont ${nf(stake * odds - stake, 2)} € de bénéfice) · perte de ${nf(stake, 2)} € s'il ne passe pas.
       ${reached ? "" : "<br>⚠️ Cote visée non atteinte avec les matchs disponibles."}
-      <br><span class="small muted">Les cotes « juste » sont nos estimations : la cote réelle chez l'opérateur peut être plus basse.</span></div>`;
+      <br><span class="small muted">Les cotes « juste » sont nos estimations : la cote réelle chez l'opérateur peut être plus basse.</span></div>
+      <div class="row"><button class="btn" type="button" id="btBest">🏪 Jouer ce ticket au bar-tabac</button></div>`;
+    $("#btBest").addEventListener("click", () => barTabac(sel, stake));
   };
+  main.querySelectorAll("[data-bt]").forEach((b) => b.addEventListener("click", () => barTabac(t.levels[b.dataset.bt].picks.slice(0, 3), null)));
   $("#tkStake").addEventListener("input", draw); $("#tkTarget").addEventListener("input", draw); draw();
+}
+
+/* ---------- Bar-tabac : préparer le ticket pour l'app officielle Parions Sport Point de Vente (FDJ) ---------- */
+const FDJ_PDV = "https://www.pointdevente.parionssport.fdj.fr/";
+function barTabac(picks, stake) {
+  if (!picks.length) return;
+  const lib = (p) => ({ H: "1", D: "N", A: "2", HD: "1N (double chance)", DA: "N2 (double chance)" })[p.selection] || p.selection;
+  const lines = picks.map((p, i) => `${i + 1}. ${p.match} (${p.competition}, ${fmtDate(p.utc_date)}) : ${lib(p)} — ${p.label}`);
+  const text = `Mon ticket Flair IA${stake ? ` (mise prévue ${nf(stake, 2)} €)` : ""}\n${lines.join("\n")}\nÀ préparer dans Parions Sport Point de Vente, puis à faire scanner au bar-tabac. 18+. 09 74 75 13 13`;
+  openDialog(`<div class="dlg"><h2 id="dlgTitle">🏪 Jouer au bar-tabac</h2>
+    <ol class="bt">${picks.map((p) => `<li><b>${esc(p.match)}</b><br><span class="small muted">${esc(p.competition)} · ${fmtDate(p.utc_date)}</span><br>Pari 1N2 : <b>${esc(lib(p))}</b> <span class="small">(${esc(p.label)})</span></li>`).join("")}</ol>
+    <p class="small"><b>Comment faire :</b> 1) ouvre l'app officielle <b>Parions Sport Point de Vente</b> (FDJ, sans inscription) ; 2) ajoute ces paris au panier ; 3) elle génère <b>le QR code</b> ; 4) le buraliste le scanne et tu règles en espèces ou par carte.</p>
+    <div class="row"><button class="btn" type="button" id="btCopy">Copier la liste</button>
+      <a class="btn ghost" href="${FDJ_PDV}" target="_blank" rel="noopener">Site Parions Sport PDV ↗</a></div>
+    <div class="row"><a class="btn ghost" href="https://apps.apple.com/fr/app/parions-sport/id496184783" target="_blank" rel="noopener">App iPhone ↗</a>
+      <a class="btn ghost" href="https://play.google.com/store/search?q=parions%20sport%20point%20de%20vente&c=apps" target="_blank" rel="noopener">App Android ↗</a></div>
+    <p class="small muted">Sur ordinateur ? Scanne ce code avec ton téléphone pour ouvrir le site Parions Sport Point de Vente :</p>
+    <div class="qr" aria-label="QR code vers le site Parions Sport Point de Vente">${qrSvg(FDJ_PDV)}</div>
+    <div class="note warn small">Ce QR code ouvre le site de la FDJ : ce n'est pas ton ticket. Seule l'app FDJ crée le QR code que le buraliste scanne. Les cotes en bar-tabac sont différentes de celles affichées ici et tous les matchs ou combinés n'y sont pas forcément proposés : chances et gains Flair IA sont indicatifs.</div>
+    ${RESPONSABLE}<div class="row"><button class="btn ghost" type="button" data-close>Fermer</button></div></div>`);
+  $("#btCopy").addEventListener("click", async (e) => { try { await navigator.clipboard.writeText(text); e.target.textContent = "Liste copiée ✓"; } catch { prompt("Copie cette liste :", text); } });
 }
 
 /* ---------- Écran : liens utiles (info sportive, journalisme, stats, résultats) ---------- */

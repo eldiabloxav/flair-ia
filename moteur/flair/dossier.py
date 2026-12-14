@@ -94,7 +94,7 @@ def build(match_id: int, *, with_ai: bool = False) -> dict | None:
     advocate = risk.devils_advocate(m, pred, rk, h2h)
 
     # 1) D'abord l'intuition HUMAINE (actualité, experts, marché) : elle est consultée AVANT les avis des IA
-    heads = intuition.headlines_for([m["home"], m["away"]])
+    heads = intuition.headlines_for([m["home"], m["away"]], team_ids=[m["home_id"], m["away_id"]])
     ai_extract = ai.extract_intuition(match_id, m["home"], m["away"], heads, m["utc_date"], m["competition"]) if with_ai else None
     intu = intuition.intuition(m, mk, ai_extract, heads)
 

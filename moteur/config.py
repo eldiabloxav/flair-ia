@@ -58,6 +58,21 @@ DEFAULT_RSS = ",".join([
     "https://www.footmercato.net/flux-rss",
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
     "https://www.skysports.com/rss/12040",
+    # Espagne
+    "https://e00-marca.uecdn.es/rss/futbol/primera-division.xml",
+    "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/subsection/primera/",
+    "https://www.mundodeportivo.com/rss/futbol",
+    # Italie
+    "https://www.gazzetta.it/rss/calcio.xml",
+    "https://www.corrieredellosport.it/rss/calcio",
+    "https://www.tuttosport.com/rss/calcio",
+    "https://www.football-italia.net/feed",
+    # Allemagne
+    "https://newsfeed.kicker.de/news/fussball",
+    "https://www.transfermarkt.de/rss/news",
+    # Portugal et international
+    "https://www.record.pt/rss",
+    "https://www.espn.com/espn/rss/soccer/news",
 ])
 
 
