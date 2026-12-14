@@ -1,0 +1,223 @@
+{
+ "match_id": 5950,
+ "match": {
+  "id": 5950,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Atalanta",
+  "away": "Genoa",
+  "home_crest": "https://media.api-sports.io/football/teams/499.png",
+  "away_crest": "https://media.api-sports.io/football/teams/495.png",
+  "utc_date": "2026-12-14T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5819821265046687,
+  "D": 0.2251784040677918,
+  "A": 0.19283946942753932
+ },
+ "final_probs": {
+  "H": 0.55,
+  "D": 0.24,
+  "A": 0.21
+ },
+ "market_probs": {
+  "H": 0.527566246490205,
+  "D": 0.24612876315537893,
+  "A": 0.22630499035441606
+ },
+ "ai_probs": {
+  "Gemini": {
+   "H": 0.55,
+   "D": 0.24,
+   "A": 0.21
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "answer": {
+    "probs": {
+     "H": 0.55,
+     "D": 0.24,
+     "A": 0.21
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": "-3.2",
+      "data_ref": "marche_sans_marge.H",
+      "reason": "L'estimation du marché sans marge pour la victoire à domicile est en deçà du modèle statistique initial."
+     },
+     {
+      "direction": "draw",
+      "points": "+1.5",
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Le marché sans marge réévalue la probabilité d'un score de parité à la hausse."
+     },
+     {
+      "direction": "away",
+      "points": "+1.7",
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Le marché concède une probabilité légèrement accrue de succès pour le Genoa."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "L'Atalanta affiche un avantage historique très marqué avec cinq victoires et un match nul sur les six dernières confrontations directes.",
+     "Le modèle de buts attendus donne l'avantage aux Bergamasques avec 1.69 xG contre 1.01 xG pour les Génois.",
+     "L'évaluation Elo appuie cette hiérarchie avec un écart net de 165.5 points en faveur de l'Atalanta avec l'avantage du terrain."
+    ],
+    "doubts": [
+     "L'Atalanta a montré des faiblesses défensives à domicile en concédant notamment quatre buts face à l'Inter et trois contre Parme.",
+     "Le Genoa a prouvé sa capacité à prendre des points en déplacement, avec des victoires récentes à Sassuolo et à Lecce."
+    ]
+   }
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Expecting ',' delimiter: line 1 column 767 (char 766)"
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Gemini": {
+    "probs": {
+     "H": 0.55,
+     "D": 0.24,
+     "A": 0.21
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": "-3.2",
+      "data_ref": "marche_sans_marge.H",
+      "reason": "L'estimation du marché sans marge pour la victoire à domicile est en deçà du modèle statistique initial."
+     },
+     {
+      "direction": "draw",
+      "points": "+1.5",
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Le marché sans marge réévalue la probabilité d'un score de parité à la hausse."
+     },
+     {
+      "direction": "away",
+      "points": "+1.7",
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Le marché concède une probabilité légèrement accrue de succès pour le Genoa."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "L'Atalanta affiche un avantage historique très marqué avec cinq victoires et un match nul sur les six dernières confrontations directes.",
+     "Le modèle de buts attendus donne l'avantage aux Bergamasques avec 1.69 xG contre 1.01 xG pour les Génois.",
+     "L'évaluation Elo appuie cette hiérarchie avec un écart net de 165.5 points en faveur de l'Atalanta avec l'avantage du terrain."
+    ],
+    "doubts": [
+     "L'Atalanta a montré des faiblesses défensives à domicile en concédant notamment quatre buts face à l'Inter et trois contre Parme.",
+     "Le Genoa a prouvé sa capacité à prendre des points en déplacement, avec des victoires récentes à Sassuolo et à Lecce."
+    ]
+   }
+  },
+  "synthesis": {
+   "H": 0.55,
+   "D": 0.24,
+   "A": 0.21
+  },
+  "raw_average": {
+   "H": 0.55,
+   "D": 0.24,
+   "A": 0.21
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Claude : Claude indisponible : Expecting ',' delimiter: line 1 column 767 (char 766)"
+  ]
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.686776578294504,
+  "A": 1.0062382564263235
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 22,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Atalanta (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Atalanta : 85 absents connus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Genoa : 56 absents connus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 58%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Atalanta : 85 absents connus.",
+  "Atalanta (favori) a peu d'enjeu au classement.",
+  "Genoa : 56 absents connus."
+ ],
+ "why": [
+  "Atalanta est nettement mieux classé à l'Elo (+166 points, terrain compris).",
+  "Forme sur 5 matchs : Atalanta 8 pts, Genoa 7 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.0."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-14T12:53:37+00:00",
+ "sha256": "60f77fb8327457d9b308033c3f67f2b3ac3885cdc17f08946688335670f7d51c"
+}
