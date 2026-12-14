@@ -1,0 +1,816 @@
+{
+ "match_id": 5950,
+ "match": {
+  "id": 5950,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Atalanta",
+  "away": "Genoa",
+  "home_crest": "https://media.api-sports.io/football/teams/499.png",
+  "away_crest": "https://media.api-sports.io/football/teams/495.png",
+  "utc_date": "2026-12-14T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6029132572895122,
+  "D": 0.21814168327461556,
+  "A": 0.17894505943587244
+ },
+ "final_probs": {
+  "H": 0.5555,
+  "D": 0.24000000000000002,
+  "A": 0.20450000000000004
+ },
+ "market_probs": {
+  "H": 0.525461478545666,
+  "D": 0.24363502138082263,
+  "A": 0.23090350007351126
+ },
+ "ai_probs": {
+  "Claude": {
+   "H": 0.57,
+   "D": 0.23,
+   "A": 0.2
+  },
+  "Mistral": {
+   "H": 0.54,
+   "D": 0.25,
+   "A": 0.21
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "answer": {
+    "probs": {
+     "H": 0.58,
+     "D": 0.23,
+     "A": 0.19
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": "-2.3",
+      "data_ref": "contexte.home.warnings",
+      "reason": "Atalanta a joué en coupe d'Europe il y a 4 jours et a un match européen dans 3 jours, ce qui augmente le risque de rotation et réduit légèrement la probabilité de victoire par rapport au modèle statistique (0.603)."
+     },
+     {
+      "direction": "draw",
+      "points": "+1.2",
+      "data_ref": "risque_surprise.score",
+      "reason": "Le score de risque de surprise élevé (53) et l'écart de 8 points avec le marché justifient une légère hausse du nul."
+     },
+     {
+      "direction": "away",
+      "points": "+1.9",
+      "data_ref": "absences",
+      "reason": "Genoa compte de nombreuses absences connues, mais Atalanta en compte encore davantage (85 contre 56), ce qui ne justifie qu'une hausse modérée de la probabilité extérieure."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le modèle statistique (H 0.603) et le modèle Elo (H 0.646) donnent Atalanta favori, avec des buts attendus de 1.69 pour l'domicile contre 1.01 pour Genoa.",
+     "Atalanta a une forme récente solide à domicile (3 victoires sur 5), mais la charge de matchs européens (4 jours de repos) limite le facteur favori.",
+     "Le marché sans marge (H 0.525) est nettement plus prudent que le modèle, ce qui justifie de réduire la probabilité de victoire domicile."
+    ],
+    "doubts": [
+     "Le risque de rotation de l'effectif d'Atalanta avant le match européen du 17 décembre pourrait réduire son niveau réel.",
+     "Le nombre très élevé d'absences connues (85 pour Atalanta) n'est pas détaillé par poste, ce qui limite l'évaluation de leur impact.",
+     "Genoa a remporté 2 de ses 5 derniers matchs en déplacement, et ses confrontations récentes avec Atalanta comptent 3 BTTS sur 6."
+    ],
+    "summary": "Atalanta (10e) reçoit Genoa (11e) dans un match de milieu de tableau, avec un favori qui sort d'une coupe d'Europe il y a 4 jours. Les buts attendus donnent 1.69 pour l'équipe à domicile contre 1.01 pour Genoa, et les confrontations récentes sont favorables à Atalanta (5 victoires sur 6). Le marché sans marge (H 0.525) est plus prudent que le modèle statistique (H 0.603), et l'écart de 8 points justifie une correction à la baisse. Verdict informatif : victoire d'Atalanta avec une probabilité d'environ 58 %, scénario le plus probable 2-1.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.68,
+     "BTTS": 0.5
+    }
+   }
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.58,
+     "D": 0.23,
+     "A": 0.19
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 2.5,
+      "data_ref": "elo.rating_home",
+      "reason": "L'écart Elo de 192 points en faveur d'Atalanta justifie une hausse significative de sa probabilité de victoire."
+     },
+     {
+      "direction": "away",
+      "points": -1.5,
+      "data_ref": "absences",
+      "reason": "Genoa compte 56 absents connus, dont plusieurs titulaires clés, ce qui réduit sa capacité offensive."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Atalanta domine largement les confrontations directes (5 victoires, 1 nul, 0 défaite) avec une moyenne de 3,17 buts par match.",
+     "L'écart Elo de 192 points et les xG attendus (1,69 contre 1,01) favorisent clairement l'Atalanta.",
+     "Genoa, en difficulté défensive et avec un effectif très réduit, a peu de moyens de contrer l'attaque bergamasque."
+    ],
+    "doubts": [
+     "Risque de turnover pour Atalanta, qui joue en Ligue des Champions 4 jours avant et 3 jours après ce match.",
+     "Absence massive de joueurs clés des deux côtés, pouvant perturber les schémas tactiques prévus.",
+     "L'enjeu limité pour Atalanta (10e du classement) pourrait influencer son intensité."
+    ],
+    "summary": "Atalanta arrive avec une forme irrégulière (2 victoires, 2 nuls, 1 défaite en 5 matchs) mais reste largement favorite grâce à son effectif et son Elo. Genoa, 11e, affiche une forme similaire mais avec des absences critiques (56 joueurs indisponibles). Les xG (1,69 vs 1,01) et les confrontations passées (5-0-1) penchent pour une victoire des locaux. Le match s'annonce ouvert en raison des absences massives, mais l'Atalanta semble avoir les ressources pour l'emporter (probabilité ajustée à 58%).",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.68,
+     "BTTS": 0.55
+    }
+   }
+  },
+  {
+   "step": "critique croisée 1",
+   "ai": "Claude",
+   "answer": {
+    "probs": {
+     "H": 0.57,
+     "D": 0.23,
+     "A": 0.2
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": "-3",
+      "data_ref": "contexte.home.warnings",
+      "reason": "Atalanta a joué en coupe d'Europe il y a 4 jours et a un match européen dans 3 jours, ce qui augmente le risque de turnover."
+     },
+     {
+      "direction": "draw",
+      "points": "+2",
+      "data_ref": "risque_surprise.elements",
+      "reason": "Le risque de surprise (score 53) et l'écart de 8 points avec le marché justifient de relever légèrement le nul."
+     },
+     {
+      "direction": "away",
+      "points": "+1",
+      "data_ref": "absences",
+      "reason": "Genoa compte de nombreuses absences connues, mais Atalanta en signale davantage, ce qui ne justifie qu'une correction minime pour l'extérieur."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Atalanta reste nettement favorite : Elo à 64,6 % contre 21,1 % de nul et 14,3 % pour Genoa, et des xG attendus de 1,69 contre 1,01.",
+     "Les confrontations directes penchent pour l'Atalanta (5 victoires, 1 nul, 0 défaite), avec une moyenne de 3,17 buts par match.",
+     "La forme récente de Genoa (N, D, V, N, V) reste irrégulière et sa défense a encaissé 4 buts face à l'Inter."
+    ],
+    "doubts": [
+     "Atalanta a joué en coupe d'Europe il y a 4 jours et jouera à nouveau dans 3 jours, ce qui peut entraîner des rotations.",
+     "Atalanta a peu d'enjeu au classement (10e), ce qui peut réduire sa motivation.",
+     "Le nombre d'absences signalé est élevé des deux côtés (85 pour Atalanta, 56 pour Genoa), et les données ne précisent pas qui est réellement absent."
+    ],
+    "summary": "Atalanta, 10e, reçoit Genoa, 11e, avec 4 jours de repos contre 8,2 pour Genoa, mais un match européen dans 3 jours. Le modèle statistique donne 60,3 % de victoire domicile, et l'Elo 64,6 %, alors que le marché sans marge donne 52,5 %. Les confrontations directes sont favorables à l'Atalanta (5 victoires, 1 nul, 0 défaite, 3,17 buts en moyenne). Mon verdict : victoire de l'Atalanta à 57 %, avec un risque de surprise noté à 53 et un écart de 8 points avec le marché.",
+    "goals": {
+     "O1.5": 0.85,
+     "U3.5": 0.62,
+     "BTTS": 0.52
+    }
+   }
+  },
+  {
+   "step": "critique croisée 1",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.54,
+     "D": 0.25,
+     "A": 0.21
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -10,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Le marché sans marge réduit significativement la probabilité de victoire à domicile par rapport au modèle statistique."
+     },
+     {
+      "direction": "away",
+      "points": 15,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise (53) et l'écart notable avec le marché (8 pts) justifient une hausse de la probabilité pour l'extérieur."
+     },
+     {
+      "direction": "draw",
+      "points": 10,
+      "data_ref": "confrontations.draws",
+      "reason": "Les confrontations directes montrent une tendance aux matchs serrés (1 nul en 6 matchs, moyenne de 3,17 buts)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Atalanta, malgré un Elo favorable (1600 vs 1468) et des buts attendus élevés (1.69), souffre d'un calendrier chargé (match européen dans 3 jours) et d'une forme récente irrégulière (4 matchs sans victoire en 5 rencontres).",
+     "Genoa, en difficulté défensive (5 buts encaissés en 5 matchs à l'extérieur) mais avec une dynamique offensive récente (2 victoires consécutives), pourrait profiter des absences massives chez l'adversaire (85 joueurs indisponibles).",
+     "Le marché sans marge (H 0.525) et le risque de surprise (53) suggèrent un match plus équilibré que ne l'indiquent les modèles statistiques."
+    ],
+    "doubts": [
+     "La masse d'absences chez Atalanta (85 joueurs) pourrait être surévaluée ou inclure des joueurs non décisifs, limitant l'impact réel sur la performance.",
+     "Genoa, malgré ses absences (56 joueurs), pourrait aligner une équipe compétitive si les titulaires clés sont disponibles.",
+     "Les déclarations des entraîneurs (Gilardino, Gasperini) pourraient refléter une stratégie médiatique plutôt qu'une réalité tactique."
+    ],
+    "summary": "Atalanta, favori selon Elo (1600 vs 1468) et buts attendus (1.69 vs 1.01), affiche une forme récente contrastée (3 victoires en 5 matchs à domicile mais 4 matchs sans victoire en 5 rencontres toutes compétitions confondues). Genoa, en difficulté défensive (5 buts encaissés en 5 matchs à l'extérieur), mise sur une dynamique offensive (2 victoires consécutives) et pourrait exploiter les absences massives chez l'adversaire (85 joueurs indisponibles). Les confrontations directes (1 nul en 6 matchs, moyenne de 3,17 buts) et le risque de surprise (53) suggèrent un match serré. Le marché sans marge (H 0.525) et l'écart avec le modèle (8 pts) justifient un pronostic prudent pour une victoire à domicile, avec une probabilité élevée de plus de 1,5 but (0.68) et des deux équipes marquantes (0.55). Verdict : match ouvert avec une légère préférence pour un match nul ou une victoire étroite de l'Atala",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Claude": {
+    "probs": {
+     "H": 0.57,
+     "D": 0.23,
+     "A": 0.2
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": "-3",
+      "data_ref": "contexte.home.warnings",
+      "reason": "Atalanta a joué en coupe d'Europe il y a 4 jours et a un match européen dans 3 jours, ce qui augmente le risque de turnover."
+     },
+     {
+      "direction": "draw",
+      "points": "+2",
+      "data_ref": "risque_surprise.elements",
+      "reason": "Le risque de surprise (score 53) et l'écart de 8 points avec le marché justifient de relever légèrement le nul."
+     },
+     {
+      "direction": "away",
+      "points": "+1",
+      "data_ref": "absences",
+      "reason": "Genoa compte de nombreuses absences connues, mais Atalanta en signale davantage, ce qui ne justifie qu'une correction minime pour l'extérieur."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Atalanta reste nettement favorite : Elo à 64,6 % contre 21,1 % de nul et 14,3 % pour Genoa, et des xG attendus de 1,69 contre 1,01.",
+     "Les confrontations directes penchent pour l'Atalanta (5 victoires, 1 nul, 0 défaite), avec une moyenne de 3,17 buts par match.",
+     "La forme récente de Genoa (N, D, V, N, V) reste irrégulière et sa défense a encaissé 4 buts face à l'Inter."
+    ],
+    "doubts": [
+     "Atalanta a joué en coupe d'Europe il y a 4 jours et jouera à nouveau dans 3 jours, ce qui peut entraîner des rotations.",
+     "Atalanta a peu d'enjeu au classement (10e), ce qui peut réduire sa motivation.",
+     "Le nombre d'absences signalé est élevé des deux côtés (85 pour Atalanta, 56 pour Genoa), et les données ne précisent pas qui est réellement absent."
+    ],
+    "summary": "Atalanta, 10e, reçoit Genoa, 11e, avec 4 jours de repos contre 8,2 pour Genoa, mais un match européen dans 3 jours. Le modèle statistique donne 60,3 % de victoire domicile, et l'Elo 64,6 %, alors que le marché sans marge donne 52,5 %. Les confrontations directes sont favorables à l'Atalanta (5 victoires, 1 nul, 0 défaite, 3,17 buts en moyenne). Mon verdict : victoire de l'Atalanta à 57 %, avec un risque de surprise noté à 53 et un écart de 8 points avec le marché.",
+    "goals": {
+     "O1.5": 0.85,
+     "U3.5": 0.62,
+     "BTTS": 0.52
+    }
+   },
+   "Mistral": {
+    "probs": {
+     "H": 0.54,
+     "D": 0.25,
+     "A": 0.21
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -10,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Le marché sans marge réduit significativement la probabilité de victoire à domicile par rapport au modèle statistique."
+     },
+     {
+      "direction": "away",
+      "points": 15,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise (53) et l'écart notable avec le marché (8 pts) justifient une hausse de la probabilité pour l'extérieur."
+     },
+     {
+      "direction": "draw",
+      "points": 10,
+      "data_ref": "confrontations.draws",
+      "reason": "Les confrontations directes montrent une tendance aux matchs serrés (1 nul en 6 matchs, moyenne de 3,17 buts)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Atalanta, malgré un Elo favorable (1600 vs 1468) et des buts attendus élevés (1.69), souffre d'un calendrier chargé (match européen dans 3 jours) et d'une forme récente irrégulière (4 matchs sans victoire en 5 rencontres).",
+     "Genoa, en difficulté défensive (5 buts encaissés en 5 matchs à l'extérieur) mais avec une dynamique offensive récente (2 victoires consécutives), pourrait profiter des absences massives chez l'adversaire (85 joueurs indisponibles).",
+     "Le marché sans marge (H 0.525) et le risque de surprise (53) suggèrent un match plus équilibré que ne l'indiquent les modèles statistiques."
+    ],
+    "doubts": [
+     "La masse d'absences chez Atalanta (85 joueurs) pourrait être surévaluée ou inclure des joueurs non décisifs, limitant l'impact réel sur la performance.",
+     "Genoa, malgré ses absences (56 joueurs), pourrait aligner une équipe compétitive si les titulaires clés sont disponibles.",
+     "Les déclarations des entraîneurs (Gilardino, Gasperini) pourraient refléter une stratégie médiatique plutôt qu'une réalité tactique."
+    ],
+    "summary": "Atalanta, favori selon Elo (1600 vs 1468) et buts attendus (1.69 vs 1.01), affiche une forme récente contrastée (3 victoires en 5 matchs à domicile mais 4 matchs sans victoire en 5 rencontres toutes compétitions confondues). Genoa, en difficulté défensive (5 buts encaissés en 5 matchs à l'extérieur), mise sur une dynamique offensive (2 victoires consécutives) et pourrait exploiter les absences massives chez l'adversaire (85 joueurs indisponibles). Les confrontations directes (1 nul en 6 matchs, moyenne de 3,17 buts) et le risque de surprise (53) suggèrent un match serré. Le marché sans marge (H 0.525) et l'écart avec le modèle (8 pts) justifient un pronostic prudent pour une victoire à domicile, avec une probabilité élevée de plus de 1,5 but (0.68) et des deux équipes marquantes (0.55). Verdict : match ouvert avec une légère préférence pour un match nul ou une victoire étroite de l'Atala",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.5549999999999999,
+   "D": 0.24,
+   "A": 0.20500000000000002
+  },
+  "raw_average": {
+   "H": 0.5549999999999999,
+   "D": 0.24,
+   "A": 0.20500000000000002
+  },
+  "spread_points": 3.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 10,
+   "away": 5
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (par Claude)",
+    "home": 10,
+    "away": 5
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [
+   "Les titres disponibles sont surtout informatifs : compositions probables, diffusion TV et déclarations des entraîneurs, sans avis tranché sur l'issue du match. Gilardino affiche une ambition de surprendre, tandis que Gasperini met en avant le travail de De Ketelaere, ce qui ne permet pas de dégager un favori. Le consensus est donc faible et aucune issue n'est privilégiée."
+  ],
+  "key_facts": [
+   "Atalanta-Genoa : compositions probables mises à jour et diffusion TV/streaming annoncées par Tuttosport (source : tuttosport.com, titre 0)",
+   "Diffusion du match sur Dazn ou Sky, horaire indiqué par Corriere dello Sport (source : corrieredellosport.it, titre 1)",
+   "Genoa : l'entraîneur Gilardino déclare « Non abbiamo fatto ancora niente, vogliamo stupire tutti » (source : gazzetta.it, titre 2)",
+   "Atalanta : Gasperini déclare « Con De Ketelaere ho sfruttato il lavoro del Milan » (source : gazzetta.it, titre 3)",
+   "Les titres ne donnent pas de détail sur les absences ni sur le contenu exact des compositions"
+  ],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Atalanta-Genoa: probabili formazioni aggiornate e diretta. Dove si vede in tv e streaming",
+    "source": "web",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/12-153235144/atalanta-genoa_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": null
+   },
+   {
+    "title": "Dove vedere Atalanta-Genoa in tv? Dazn o Sky, orario",
+    "source": "web",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/14-153291804/dove_vedere_atalanta-genoa_in_tv_dazn_o_sky_orario/",
+    "published": null
+   },
+   {
+    "title": "Genoa, Gilardino: \"Non abbiamo fatto ancora niente, vogliamo stupire tutti\"",
+    "source": "web",
+    "link": "https://www.gazzetta.it/Calcio/Serie-A/Genoa/27-01-2024/gilardino-non-abbiamo-fatto-ancora-niente-vogliamo-stupire-nonostante-le-assenze.shtml",
+    "published": null
+   },
+   {
+    "title": "Atalanta, Gasperini: \"Con De Ketelaere ho sfruttato il lavoro del Milan\"",
+    "source": "web",
+    "link": "https://www.gazzetta.it/Calcio/Serie-A/Atalanta/27-01-2024/atalanta-gasperini-con-de-ketelaere-ho-sfruttato-il-lavoro-del-milan.shtml",
+    "published": null
+   },
+   {
+    "title": "Atalanta-Udinese, le pagelle: De Ketelaere show da 7,5. Disastro Joao Ferreira: 4,5",
+    "source": "web",
+    "link": "https://www.gazzetta.it/Calcio/Serie-A/Atalanta/27-01-2024/atalanta-udinese-le-pagelle.shtml",
+    "published": null
+   }
+  ],
+  "applied_points_home": 0.1
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 10,
+   "away": 5
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.6905362268801825,
+  "A": 1.0130148576942444
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 53,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Atalanta : a joué en coupe d'Europe il y a 4.0 j"
+   },
+   {
+    "item": "rotation",
+    "points": 12,
+    "text": "Atalanta : match européen dans 3 j (risque de turnover)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Atalanta (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Atalanta : 85 absents connus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Genoa : 56 absents connus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 60%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Atalanta : a joué en coupe d'Europe il y a 4.0 j.",
+  "Atalanta : match européen dans 3 j (risque de turnover).",
+  "Atalanta : 85 absents connus."
+ ],
+ "why": [
+  "Atalanta est nettement mieux classé à l'Elo (+192 points, terrain compris).",
+  "Forme sur 5 matchs : Atalanta 11 pts, Genoa 7 pts.",
+  "Attention : Atalanta : a joué en coupe d'Europe il y a 4.0 j."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 6-1 vs Riga",
+     "N 2-2 vs Lazio",
+     "V 2-1 vs Lecce",
+     "V 3-2 vs Borac Banja Luka",
+     "N 4-4 vs Inter"
+    ]
+   },
+   "away": {
+    "serie": "NDVDV",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 2-2 vs Torino",
+     "D 0-4 vs Inter",
+     "V 2-0 vs Sassuolo",
+     "D 1-2 vs Milan",
+     "V 2-1 vs Lecce"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "H. Ahanor",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Kristensen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Ahanor",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Kristensen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Sulemana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Sulemana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Sulemana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Hien",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Hien",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Hien",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Hien",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Gaetano",
+     "motif": "Suspension"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "E. Havel",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. J. Traore",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Drameh",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Venturino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Venturino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Venturino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Venturino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Havel",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Havel",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Havel",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Venturino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Havel",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 5,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 3.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.6905362268801825,
+    "A": 1.0130148576942444
+   },
+   "saison": {
+    "home": {
+     "pour": 1.67,
+     "contre": 1.87
+    },
+    "away": {
+     "pour": 1.02,
+     "contre": 1.37
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.15,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.9,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.78,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.56,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.07,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.525461478545666,
+    "D": 0.24363502138082263,
+    "A": 0.23090350007351126
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5555,
+    "D": 0.24000000000000002,
+    "A": 0.20450000000000004
+   },
+   "plus_de_2_5": 0.5072429019908506,
+   "les_deux_marquent": 0.4818521791420698,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Atalanta",
+   "prob": 0.555
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 53,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Claude": "Atalanta, 10e, reçoit Genoa, 11e, avec 4 jours de repos contre 8,2 pour Genoa, mais un match européen dans 3 jours. Le modèle statistique donne 60,3 % de victoire domicile, et l'Elo 64,6 %, alors que le marché sans marge donne 52,5 %. Les confrontations directes sont favorables à l'Atalanta (5 victoires, 1 nul, 0 défaite, 3,17 buts en moyenne). Mon verdict : victoire de l'Atalanta à 57 %, avec un risque de surprise noté à 53 et un écart de 8 points avec le marché.",
+   "Mistral": "Atalanta, favori selon Elo (1600 vs 1468) et buts attendus (1.69 vs 1.01), affiche une forme récente contrastée (3 victoires en 5 matchs à domicile mais 4 matchs sans victoire en 5 rencontres toutes compétitions confondues). Genoa, en difficulté défensive (5 buts encaissés en 5 matchs à l'extérieur), mise sur une dynamique offensive (2 victoires consécutives) et pourrait exploiter les absences massives chez l'adversaire (85 joueurs indisponibles). Les confrontations directes (1 nul en 6 matchs, moyenne de 3,17 buts) et le risque de surprise (53) suggèrent un match serré. Le marché sans marge (H 0.525) et l'écart avec le modèle (8 pts) justifient un pronostic prudent pour une victoire à domicile, avec une probabilité élevée de plus de 1,5 but (0.68) et des deux équipes marquantes (0.55). Verdict : match ouvert avec une légère préférence pour un match nul ou une victoire étroite de l'Atala"
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5555,
+   "label": "Victoire Atalanta"
+  },
+  "N": {
+   "p": 0.24,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2045,
+   "label": "Victoire Genoa"
+  },
+  "1N": {
+   "p": 0.7955,
+   "label": "Atalanta ou nul"
+  },
+  "N2": {
+   "p": 0.4445,
+   "label": "Nul ou Genoa"
+  },
+  "12": {
+   "p": 0.76,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9356,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7494,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5072,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2867,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2506,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4928,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7133,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8624,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4819,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5181,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.839,
+   "label": "Atalanta marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5785,
+   "label": "Genoa marque"
+  }
+ },
+ "ai_markets": {
+  "Claude": {
+   "1": 0.57,
+   "N": 0.23,
+   "2": 0.2,
+   "1N": 0.8,
+   "N2": 0.43,
+   "12": 0.77,
+   "+1.5": 0.85,
+   "-1.5": 0.15,
+   "-3.5": 0.62,
+   "+3.5": 0.38,
+   "BTTS_O": 0.52,
+   "BTTS_N": 0.48
+  },
+  "Mistral": {
+   "1": 0.54,
+   "N": 0.25,
+   "2": 0.21,
+   "1N": 0.79,
+   "N2": 0.46,
+   "12": 0.75,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-14T17:12:42+00:00",
+ "sha256": "4286bbd2424025cafee03512de1abeada4a10ceecd1cd77c98bc90b8e26d174e"
+}
