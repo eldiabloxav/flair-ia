@@ -13,7 +13,7 @@ from .. import db
 from ..config import settings
 from ..services import stats
 from ..sources import clubelo_meteo
-from . import ai, intuition, market, predict, risk
+from . import ai, intuition, market, predict, report, risk
 
 SCHEMA_VERSION = "dossier-1.0"
 LICENSES = {
@@ -169,6 +169,7 @@ def build(match_id: int, *, with_ai: bool = False) -> dict | None:
     if mk.get("available"):
         missing += [f"cotes: {x}" for x in mk.get("missing_markets", [])]
 
+    compte_rendu = report.build(m, final, pred, form_h, form_a, absences, h2h, ts, mk, conf, rk, ai_res, lineups)
     sources_used = sorted({s for s in (m["sources"] or "").split(",") if s} | set(mk.get("sources", [])))
     return {
         "schema": SCHEMA_VERSION, "match_id": match_id, "fetched_at": now,
@@ -193,5 +194,6 @@ def build(match_id: int, *, with_ai: bool = False) -> dict | None:
         "unverified": unverified,
         "confidence": conf,
         "why": why,
+        "compte_rendu": compte_rendu,
         "notes": "Information, aucun résultat garanti. 18+. Joueurs Info Service : 09 74 75 13 13.",
     }

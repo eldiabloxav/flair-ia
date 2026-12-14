@@ -150,7 +150,17 @@ def test_aucun_mot_interdit_ni_lien_operateur_dans_l_app():
             if "aucun résultat garanti" in line or "Victoire garantie" in line:
                 continue
             assert not banned.search(line), f"{f.name}: {line.strip()[:80]}"
-        assert "winamax.fr" not in txt and "betclic.fr" not in txt and "unibet.fr" not in txt
+        # Liens vers des opérateurs de paris : uniquement ceux agréés par l'ANJ, et toujours avec le message jeu responsable
+        anj = {"betclic.fr", "winamax.fr", "unibet.fr", "pmu.fr", "bet365.fr", "netbet.fr", "bwin.fr", "betsson.fr",
+               "circusbet.fr", "daznbet.fr", "feelingbet.fr", "olybet.fr", "genybet.fr", "yesorno-jeu.fr", "vbet.fr",
+               "pokerstarssports.fr", "parionssport.fdj.fr"}
+        bet_words = re.compile(r"https?://[^\"' ]*(bet|pari|winamax|unibet|pmu|bwin)[^\"' ]*", re.I)
+        for url in bet_words.findall(txt) and re.findall(r"https?://[^\"' )]+", txt):
+            host = re.sub(r"^https?://", "", url).split("/")[0].lower()
+            if re.search(r"(bet|pari|winamax|unibet|pmu|bwin)", host):
+                assert any(host == d or host.endswith("." + d) for d in anj), f"{f.name}: opérateur non agréé ANJ {host}"
+        if any(d in txt for d in anj):
+            assert "09 74 75 13 13" in txt and "18 ans" in txt
 
 
 def test_mentions_permanentes():
@@ -226,6 +236,7 @@ def test_verifier_sortie(tmp_path):
     (d / "matches.json").write_text(json.dumps({"matches": [{"id": 1, "probs": {"H": .5, "D": .3, "A": .2}}]}))
     (d / "status.json").write_text("{}")
     (d / "performance.json").write_text("{}")
+    (d / "tickets.json").write_text("{}")
     ok = subprocess.run([sys.executable, str(ROOT / "outils" / "verifier_sortie.py"), str(tmp_path)])
     assert ok.returncode == 0
     (d / "matches.json").write_text("{cassé")
@@ -246,3 +257,50 @@ def test_paliers_veille_et_compos():
     assert journal.due_palier(ko, set(), now=t("2027-01-10T20:01:00+00:00")) is None
     # Robot en retard : la VEILLE est rattrapée le jour J tant qu'il reste plus de 1 h 30
     assert journal.due_palier(ko, {"J-1"}, now=t("2027-01-10T10:00:00+00:00")) == "VEILLE"
+
+
+# ---------- Compte rendu, value bets et aide aux tickets ----------
+def test_value_bets_et_tickets():
+    from moteur.flair import report
+    best = {"H": {"price": 2.40, "book": "A"}, "D": {"price": 3.2, "book": "B"}, "A": {"price": 3.0, "book": "C"},
+            "O25": {"price": 2.1, "book": "A"}}
+    vb = report.value_bets({"H": .50, "D": .25, "A": .25}, .45, None, best, "Lens", "Lille")
+    sels = [v["selection"] for v in vb]
+    assert "H" in sels                      # 0,50 × 2,40 = 1,20 → +20 %
+    assert "D" not in sels                  # 0,25 × 3,2 = 0,80
+    assert "A" not in sels and "O25" not in sels
+    now = datetime(2027, 1, 10, 12, tzinfo=timezone.utc)
+    ko = (now + timedelta(hours=8)).isoformat()
+    cards = [
+        {"id": 1, "home": "A", "away": "B", "competition": "L1", "utc_date": ko, "status": "programmé",
+         "probs": {"H": .70, "D": .18, "A": .12}, "confidence": "élevé", "risk": {"score": 10}, "value_bets": []},
+        {"id": 2, "home": "C", "away": "D", "competition": "L1", "utc_date": ko, "status": "programmé",
+         "probs": {"H": .52, "D": .26, "A": .22}, "confidence": "moyen", "risk": {"score": 20},
+         "value_bets": [dict(vb[0], selection="A", prob=.40)]},
+        {"id": 3, "home": "E", "away": "F", "competition": "L1", "utc_date": (now + timedelta(days=5)).isoformat(),
+         "status": "programmé", "probs": {"H": .80, "D": .1, "A": .1}, "confidence": "élevé", "risk": {"score": 5}},
+    ]
+    t = report.tickets(cards, now=now)
+    lv = t["levels"]
+    assert [p["match_id"] for p in lv["sur"]["picks"]] == [1]
+    assert lv["moyen"]["picks"][0]["selection"] == "HD"     # double chance 78 %
+    assert lv["risque"]["picks"][0]["match_id"] == 2
+    assert all(p["match_id"] != 3 for lvl in lv.values() for p in lvl["picks"])  # hors des 48 h
+    assert "18+" in t["warning"]
+
+
+def test_validate_garde_le_compte_rendu():
+    ans = {"p_home": .5, "p_draw": .3, "p_away": .2, "compte_rendu": "Lens en forme, Lille privé de deux titulaires."}
+    assert "Lens en forme" in ai.validate(ans, set())["summary"]
+    ans["compte_rendu"] = "Victoire sûre de Lens."
+    assert ai.validate(ans, set())["summary"] == ""
+
+
+def test_value_bet_garde_fous():
+    from moteur.flair import report
+    best = {"H": {"price": 4.0, "book": "X"}, "A": {"price": 2.3, "book": "Y"}}
+    # écart énorme (+100 %) : suspect, écarté
+    assert not report.value_bets({"H": .5, "D": .25, "A": .25}, None, None, {"H": best["H"]}, "a", "b")
+    # Flair IA ne dépasse pas le marché de 3 points : pas de value bet
+    assert not report.value_bets({"H": .3, "D": .25, "A": .46}, None, None, best, "a", "b", {"H": .3, "D": .25, "A": .45})
+    assert report.value_bets({"H": .3, "D": .2, "A": .5}, None, None, best, "a", "b", {"H": .35, "D": .2, "A": .45})

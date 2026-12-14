@@ -39,6 +39,7 @@ SCHEMA_HINT = {
                      "data_ref": "clé EXACTE d'une donnée fournie", "reason": "une phrase"}],
     "key_arguments": ["3 phrases maximum"],
     "doubts": ["ce qui pourrait faire mentir ce pronostic"],
+    "compte_rendu": "5 phrases maximum : forme, absents, confrontations, xG, cotes et ton verdict (avec sa probabilité)",
 }
 SYSTEM = (
     "Tu es {role} pour Flair IA, une application gratuite de pronostics football INFORMATIFS (aucun pari, aucun argent). "
@@ -282,7 +283,8 @@ def validate(ans: dict, data_keys: set[str]) -> dict:
     return {"probs": p, "likely_score": str(ans.get("likely_score", ""))[:7],
             "confidence": ans.get("confidence") if ans.get("confidence") in ("faible", "moyen", "élevé") else "moyen",
             "adjustments": adj_ok, "rejected_adjustments": adj_rejected, "arguments": args,
-            "doubts": [s for s in (ans.get("doubts") or [])[:3] if isinstance(s, str)]}
+            "doubts": [s for s in (ans.get("doubts") or [])[:3] if isinstance(s, str)],
+            "summary": (lambda t: "" if banned.search(t) else t[:900])(str(ans.get("compte_rendu") or ""))}
 
 
 def clamp_to_anchor(probs: dict, anchor: dict, max_points: float) -> dict:

@@ -164,5 +164,6 @@ def snapshot(dossier: dict) -> dict:
         "devils_advocate": dossier["devils_advocate"], "why": dossier["why"],
         "data_quality": dossier["data_quality"], "missing_fields": dossier["missing_fields"],
         "unverified": dossier["unverified"],
+        "compte_rendu": dossier.get("compte_rendu"),
         "lineups_official": isinstance(lineups, list) and any(lu.get("kind") == "officielle" for lu in lineups),
     }

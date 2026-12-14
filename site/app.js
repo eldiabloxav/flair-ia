@@ -46,7 +46,48 @@ function applyMode() {
 modeBtn.addEventListener("click", () => { store.set("expert", !store.get("expert", false)); applyMode(); });
 applyMode();
 
-/* ---------- Composants ---------- */
+/* ---------- Thème : automatique (téléphone), clair ou sombre ---------- */
+const themeBtn = $("#themeBtn");
+function applyTheme() {
+  const t = store.get("theme", "auto");
+  if (t === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.dataset.theme = t;
+  if (themeBtn) { themeBtn.textContent = t === "dark" ? "🌙" : t === "light" ? "☀️" : "🌓"; themeBtn.title = `Thème : ${t === "auto" ? "automatique" : t === "dark" ? "sombre" : "clair"}`; }
+}
+themeBtn?.addEventListener("click", () => { const order = ["auto", "dark", "light"]; store.set("theme", order[(order.indexOf(store.get("theme", "auto")) + 1) % 3]); applyTheme(); });
+applyTheme();
+
+/* ---------- Liens officiels (applis de résultats, opérateurs agréés ANJ) ---------- */
+const OFFICIAL_APPS = [["FlashScore", "https://www.flashscore.fr/"], ["SofaScore", "https://www.sofascore.com/fr/"], ["FotMob", "https://www.fotmob.com/fr"]];
+// Opérateurs agréés par l'ANJ pour les paris sportifs (liste officielle : anj.fr/offre-de-jeu-et-marche/operateurs-agrees)
+const ANJ_BOOKS = [["Betclic", "https://www.betclic.fr/"], ["Winamax", "https://www.winamax.fr/paris-sportifs"], ["Unibet", "https://www.unibet.fr/sport"],
+  ["PMU", "https://paris-sportifs.pmu.fr/"], ["bet365", "https://www.bet365.fr/"], ["NetBet", "https://www.netbet.fr/"], ["Bwin", "https://sports.bwin.fr/"], ["Betsson", "https://www.betsson.fr/"]];
+const RESPONSABLE = `<div class="responsable"><b>Jouer comporte des risques : endettement, isolement, dépendance.</b> Pour être aidé, appelle le <a href="tel:0974751313">09 74 75 13 13</a> (appel non surtaxé). Réservé aux 18 ans et plus. Ne mise jamais plus que ce que tu peux perdre. Flair IA ne touche aucune commission : ces liens ne sont pas des publicités.</div>`;
+function linksBlock() {
+  return `<h3>Suivre le match <a class="small" href="#/liens">· tous les liens</a></h3><div class="links">${OFFICIAL_APPS.map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener nofollow">${n} ↗</a>`).join("")}</div>
+    <details class="sec"><summary>Opérateurs agréés ANJ (18+)</summary><div class="in"><div class="links">${ANJ_BOOKS.map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener nofollow noreferrer">${n} ↗</a>`).join("")}</div>
+    <p class="small muted">Uniquement des opérateurs agréés par l'Autorité nationale des jeux. <a href="https://anj.fr/offre-de-jeu-et-marche/operateurs-agrees" target="_blank" rel="noopener">Liste officielle ANJ</a>.</p>${RESPONSABLE}</div></details>`;
+}
+
+/* ---------- Compte rendu (veille 18 h / après compos) ---------- */
+function crBlock(cr, m, title, aiSummaries) {
+  if (!cr) return "";
+  const f = cr.forme || {}, ab = cr.absents || {}, h = cr.confrontations || {}, xg = cr.xg || {}, pr = cr.probabilites || {}, co = cr.cotes || {};
+  const absList = (l) => (l && l.length ? l.map((a) => `${esc(a.joueur)} <span class="muted">(${esc(a.motif)})</span>`).join(", ") : '<span class="muted">aucun signalé</span>');
+  const xgs = xg.saison || {}, xa = xg.attendus_modele;
+  const best = co.meilleures || {};
+  const sums = Object.entries(aiSummaries || cr.avis_ia || {}).filter(([, t]) => t);
+  return `<div class="card cr"><h2>${esc(title)}</h2>
+    ${cr.favori?.label ? `<p><b>${esc(cr.favori.label)}</b> : ${pct(cr.favori.prob)} · ${confBadge(cr.confiance)} ${cr.risque_surprise?.score != null ? riskBadge({ score: cr.risque_surprise.score, level: cr.risque_surprise.niveau }) : ""}</p>` : ""}
+    <h3>Forme (5 derniers)</h3><div class="grid2"><div>${esc(m.home)}<br><span class="serie">${esc(f.home?.serie || "—")}</span> · ${f.home?.points_sur_15 ?? "?"}/15 pts</div><div>${esc(m.away)}<br><span class="serie">${esc(f.away?.serie || "—")}</span> · ${f.away?.points_sur_15 ?? "?"}/15 pts</div></div>
+    <h3>Absents ${cr.compositions_officielles ? "· compos officielles connues ✅" : ""}</h3><p class="small">${esc(m.home)} : ${absList(ab.home)}<br>${esc(m.away)} : ${absList(ab.away)}</p>
+    <h3>Confrontations</h3><p class="small">${h.n ? `${h.n} derniers : ${esc(m.home)} ${h.home_wins} V · ${h.draws} N · ${esc(m.away)} ${h.away_wins} V · ${h.goals_avg} buts/match` : NA}</p>
+    <h3>xG</h3><p class="small">Buts attendus (modèle) : ${xa ? `${nf(xa.H, 2)} – ${nf(xa.A, 2)}` : NA}<br>Saison : ${esc(m.home)} ${nf(xgs.home?.pour)} pour / ${nf(xgs.home?.contre)} contre · ${esc(m.away)} ${nf(xgs.away?.pour)} pour / ${nf(xgs.away?.contre)} contre</p>
+    <h3>Cotes</h3><p class="small">${best.H ? `Meilleures : 1 ${best.H.price} (${esc(best.H.book)}) · N ${best.D?.price ?? "—"} · 2 ${best.A?.price ?? "—"}` : "Pas de cote collectée pour ce match."}${co.marche_sans_marge ? `<br>Marché sans marge : 1 ${pct(co.marche_sans_marge.H)} · N ${pct(co.marche_sans_marge.D)} · 2 ${pct(co.marche_sans_marge.A)}` : ""}</p>
+    <h3>Probabilités</h3>${bar(pr.final)}<p class="small">Plus de 2,5 buts : ${pct(pr.plus_de_2_5)} · Les deux marquent : ${pct(pr.les_deux_marquent)} · Score probable : ${esc(pr.score_probable || "—")}</p>
+    <h3>Value bets</h3>${(cr.value_bets || []).length ? cr.value_bets.map((v) => `<div class="vb"><span>${esc(v.label)}<br><span class="small muted">proba ${pct(v.prob)} · cote juste ${v.fair_price}</span></span><span>cote <b>${v.best_price}</b><br><span class="small muted">${esc(v.bookmaker)} · +${v.edge_pct} %</span></span></div>`).join("") + '<p class="small muted">Un value bet est une cote qui paraît trop généreuse selon nos calculs. Il perd souvent : ce n\'est pas un conseil de pari.</p>' : '<p class="small muted">Aucun : les cotes ne semblent pas trop généreuses (ou pas de cotes).</p>'}
+    ${sums.length ? `<h3>L'avis des IA</h3>${sums.map(([k, t]) => `<p class="small"><b>${esc(k)}</b> : ${esc(t)}</p>`).join("")}` : ""}
+  </div>`;
+}
 function bar(p) {
   if (!p) return '<div class="note">Pas assez de données pour calculer ce match.</div>';
   const seg = (k) => `<div class="${k}" style="flex:${Math.max(p[k], 0.04)}" title="${LAB[k]} : ${pct(p[k])}">${p[k] >= 0.12 ? LAB[k] + " " + Math.round(p[k] * 100) + "%" : ""}</div>`;
@@ -100,7 +141,8 @@ function miniBar(p) {
 }
 function icons(m) {
   let s = "";
-  if (m.ai_used) s += '<span title="Analysé par Claude et Gemini">🤖</span>';
+  if ((m.value_bets || []).length) s += '<span title="Value bet repéré (estimation)">💎</span>';
+  if (m.ai_used) s += `<span title="Analysé par ${esc((m.ai_names || []).join(", ") || "les IA")}">🤖</span>`;
   if (m.risk && m.risk.score > 60) s += '<span title="Match piégeux">⚠️</span>';
   else if (m.risk && m.risk.score >= 30) s += '<span title="À surveiller">👀</span>';
   if ((store.get("votes", {}))[m.id]) s += '<span title="Tu as donné ton avis">🗳️</span>';
@@ -133,7 +175,11 @@ async function viewMatches(params) {
   const defaultKey = keys.find((k) => k >= todayKey && all.some((m) => dayKey(m.utc_date) === k && m.status !== "terminé")) || keys[keys.length - 1];
   const sel = params.get("d") || store.get("day", null) && keys.includes(store.get("day")) && store.get("day") || defaultKey;
   const q = (params.get("q") || "").toLowerCase();
-  let list = all.filter((m) => dayKey(m.utc_date) === sel);
+  const flt = store.get("filter", "all");
+  const favIds = store.get("favs", []);
+  const pass = (m) => flt === "all" ? true : flt === "fav" ? (favIds.includes(m.id) || favTeams.includes(m.home) || favTeams.includes(m.away))
+    : flt === "value" ? (m.value_bets || []).length > 0 : flt === "cr" ? (m.report_paliers || []).length > 0 : m.competition === flt;
+  let list = all.filter((m) => dayKey(m.utc_date) === sel && pass(m));
   if (q) list = all.filter((m) => (m.home + " " + m.away).toLowerCase().includes(q));
   const followed = all.filter((m) => m.status !== "terminé" && (favTeams.includes(m.home) || favTeams.includes(m.away))).slice(0, 4);
   // Match à la une : le plus net parmi les prochains (repère rapide pour le grand public)
@@ -142,6 +188,8 @@ async function viewMatches(params) {
   const changed = all.filter((m) => m.version && seen[m.id] && seen[m.id] !== m.version);
   const comps = [...new Set(list.map((m) => m.competition))];
   let html = `<div class="days" role="tablist" aria-label="Jour">${keys.map((k) => `<button role="tab" class="day${k === sel ? " on" : ""}" aria-selected="${k === sel}" data-day="${k}">${esc(dayLabel(k))}</button>`).join("")}</div>
+    <div class="filters" role="toolbar" aria-label="Filtres">${[["all", "Tous"], ["fav", "★ Favoris"], ["value", "💎 Value bets"], ["cr", "🤖 Comptes rendus"], ...[...new Set(all.map((m) => m.competition))].sort().map((c) => [c, c])]
+      .map(([k, l]) => `<button type="button" class="chip" data-flt="${esc(k)}" aria-pressed="${flt === k}">${esc(l)}</button>`).join("")}</div>
     <form class="search" role="search"><input type="search" id="q" placeholder="Rechercher une équipe…" value="${esc(q)}" aria-label="Rechercher une équipe"></form>`;
   { const a = ageMin(data.generated_at); if (a > 120) html += `<a class="note warn" href="#/robots">⏱ Données mises à jour il y a ${ageTxt(a)}. Voir l'état des robots.</a>`; }
   if (changed.length) html += `<div class="note">🔔 ${changed.length} pronostic(s) mis à jour depuis ta visite (compo, blessure, avis des IA…). Repère le point vert.</div>`;
@@ -150,13 +198,14 @@ async function viewMatches(params) {
       <span class="hl">${esc(headline(star))}</span>${bar(star.probs)}<span class="small muted">${fmtDate(star.utc_date)} · confiance ${esc(star.confidence)}</span></a>`;
   if (!q && followed.length) html += `<h2 class="gh">★ Mes équipes</h2><div class="league">${followed.map((m) => row(m, now, seen)).join("")}</div>`;
   if (q && !list.length) html += `<div class="empty">Aucun match trouvé pour « ${esc(q)} ».</div>`;
-  if (!list.length && !q) html += `<div class="empty">Pas de match ce jour-là.</div>`;
+  if (!list.length && !q) html += `<div class="empty">${flt === "all" ? "Pas de match ce jour-là." : "Aucun match ne correspond à ce filtre ce jour-là."}</div>`;
   const groups = q ? [["Résultats de recherche", list]] : comps.map((c) => [c, list.filter((m) => m.competition === c)]);
   for (const [c, ms] of groups) {
     html += `<details class="league" open><summary><span>${esc(c)}</span><span class="small muted">${ms.length} match${ms.length > 1 ? "s" : ""}</span></summary>${ms.map((m) => row(m, now, seen)).join("")}</details>`;
   }
-  html += `<p class="legend small muted">🤖 analysé par Claude et Gemini · 👀 à surveiller · ⚠️ piégeux · ● mis à jour<br>Mis à jour ${fmtDate(data.generated_at)} · ${lossPhrase(0.85)}</p>`;
+  html += `<p class="legend small muted">🤖 analysé par les IA · 💎 value bet · 👀 à surveiller · ⚠️ piégeux · ● mis à jour<br>Mis à jour ${fmtDate(data.generated_at)} · ${lossPhrase(0.85)}</p>`;
   main.innerHTML = html;
+  main.querySelectorAll("[data-flt]").forEach((b) => b.addEventListener("click", () => { store.set("filter", b.dataset.flt); viewMatches(new URLSearchParams()); }));
   main.querySelectorAll("[data-day]").forEach((b) => b.addEventListener("click", () => { store.set("day", b.dataset.day); viewMatches(new URLSearchParams()); }));
   const qi = $("#q"); let tmr;
   qi.addEventListener("input", () => { clearTimeout(tmr); tmr = setTimeout(() => { const ps = new URLSearchParams(); if (qi.value.trim()) ps.set("q", qi.value.trim()); viewMatches(ps).then(() => { const n = $("#q"); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }); }, 250); });
@@ -294,12 +343,21 @@ async function viewMatch(id) {
   const vote = m.status === "terminé" || new Date(m.utc_date) < new Date() ? "" :
     `<div class="card vote"><h2>Et toi, tu vois quoi ?</h2><div class="picks">${["H", "D", "A"].map((k) => `<button type="button" data-vote="${k}" aria-pressed="${myVote === k}"><b>${LAB[k]}</b><br><span class="small">${k === "H" ? esc(m.home) : k === "D" ? "Nul" : esc(m.away)}</span></button>`).join("")}</div>
      <p class="small muted">Ton avis reste sur ton appareil. Tu verras ensuite si tu as fait mieux que l'IA.</p></div>`;
-  const tabs = [["resume", "Résumé"], ["avis", "Avis"], ["stats", "Stats"], ["infos", "Infos"]];
+  const pals = d.history?.paliers || [];
+  const veille = pals.find((x) => x.palier === "VEILLE"), crCompos = pals.find((x) => x.palier === "COMPOS");
+  const sumOf = (x) => Object.fromEntries(Object.entries(x?.ai?.per_ai || {}).map(([k, v]) => [k, v.summary]).filter(([, t]) => t));
+  let comptes = "";
+  if (crCompos) comptes += crBlock(crCompos.compte_rendu, m, `Ajustement après les compositions · ${fmtDate(crCompos.published_at)}`, sumOf(crCompos));
+  if (veille) comptes += crBlock(veille.compte_rendu, m, `Compte rendu de la veille · ${fmtDate(veille.published_at)}`, sumOf(veille));
+  if (!comptes && d.compte_rendu) comptes = crBlock(d.compte_rendu, m, "Compte rendu (provisoire)", null) +
+    '<p class="small muted center">Le compte rendu des IA est publié la veille à 18 h, puis ajusté le jour J après l\'annonce des compositions.</p>';
+  const tabs = [["resume", "Résumé"], ["cr", "Compte rendu"], ["avis", "Avis"], ["stats", "Stats"], ["infos", "Infos"]];
   const panels = {
     resume: resume + (!isNA(after) ? `<div class="note">Score final <b>${esc(after.score)}</b> (mi-temps ${esc(after.mi_temps)})</div>` : "") + `<h2>Le duel des avis</h2>` + duel + vote + sec("Risques et avocat du diable", risques, rk.score >= 30),
+    cr: comptes + linksBlock(),
     avis: `<h2>Les IA</h2>` + ias + `<h2>Les humains</h2>` + humains,
     stats: sec("Statistiques", stats, true) + sec("Compos et absences", compos + absHtml) + sec("Contexte", contexte) + sec("Marché (information)", marche),
-    infos: sec("Journal des versions", journalHtml, true) + sec("Sources et données", sources),
+    infos: sec("Journal des versions", journalHtml, true) + sec("Sources et données", sources) + linksBlock(),
   };
   const cur = store.get("matchTab", "resume");
   main.innerHTML = `<p><a href="#/" class="small">← Matchs</a></p>
@@ -403,6 +461,10 @@ async function viewPerf() {
     html += `<div class="card"><h2>En conditions réelles (${perf.n_matches} matchs)</h2>${metricsTable(perf.metrics)}
       <h3>Comparaison équitable avec le marché (${perf.fair_comparison.n} matchs)</h3>${metricsTable({ "Flair IA": perf.fair_comparison["Flair IA"], "Marché": perf.fair_comparison["Marché"] })}</div>
       <div class="card"><h2>Calibration</h2>${calibrationSvg(perf.calibration)}</div>
+      ${(perf.ai_history || []).length ? `<div class="card"><h2>Historique de réussite de chaque IA</h2><table><thead><tr><th>Qui</th><th class="num">Matchs</th><th class="num">Favori trouvé</th><th>10 derniers</th></tr></thead><tbody>
+        ${perf.ai_history.map((h) => `<tr><td>${h.is_ai ? "🤖 " : ""}${esc(h.name)}</td><td class="num">${h.n ?? 0}</td><td class="num">${h.accuracy != null ? nf(h.accuracy, 1) + " %" : "—"}</td>
+          <td><span class="dots10">${(h.last || []).map((x) => `<i class="${x.ok ? "ok" : "ko"}" title="${esc(x.match)}"></i>`).join("")}</span></td></tr>`).join("")}</tbody></table>
+        <p class="small muted">Vert = favori trouvé, rouge = raté (du plus récent au plus ancien). Calculé uniquement sur les versions figées avant le match.</p></div>` : ""}
       <div class="card"><h2>Classement des IA</h2>${perf.leaderboard.length ? `<ol class="lb">${perf.leaderboard.map((b, i) => `<li><b>${i + 1}</b><span>${esc(b.name)} <span class="muted small">(${b.n} matchs)</span></span><span class="small">log-loss ${b.logloss}</span></li>`).join("")}</ol>` : NA}
         <p class="small muted">${esc(perf.meta_model.note)}</p></div>
       <div class="card"><h2>Le score de risque sert-il à quelque chose ?</h2><p>AUC : <b>${perf.risk_score.auc ?? "pas assez de données"}</b> · alertes « piégeux » : ${perf.risk_score.alerts} dont ${perf.risk_score.false_alerts} fausse(s) alerte(s).</p><p class="small muted">${esc(perf.risk_score.note)}</p></div>
@@ -437,15 +499,79 @@ async function viewInfos() {
     <li><b>Le risque de surprise</b> (0 à 100) signale ce que le modèle voit mal : fatigue, enjeu, derby, météo, désaccord avec le marché…</li></ul></div>
   <div class="card"><h2>Confiance</h2><p><span class="badge c-élevé">élevé</span> favori net et données complètes · <span class="badge c-moyen">moyen</span> · <span class="badge c-faible">faible</span> match ouvert, données manquantes ou contexte piégeux.</p></div>
   <div class="card"><h2>Jeu responsable</h2>
-    <p>Flair IA est <b>gratuit</b>, <b>sans publicité</b>, <b>sans argent réel</b>, sans lien vers un site de paris. Le jeu entre amis utilise uniquement des crédits virtuels.</p>
+    <p>Flair IA est <b>gratuit</b>, <b>sans publicité</b> et <b>sans argent réel</b>. Les seuls liens vers des sites de paris mènent à des opérateurs agréés par l'ANJ, sans aucune commission. Le jeu entre amis utilise uniquement des crédits virtuels.</p>
     <p>Application réservée aux <b>18 ans et plus</b>. Si le jeu devient un problème pour toi ou un proche : <b>Joueurs Info Service</b> <a href="tel:0974751313">09 74 75 13 13</a> (appel non surtaxé). Tu peux aussi demander une interdiction volontaire de jeux sur le site de l'ANJ.</p></div>
   <div class="card"><h2>Tes données</h2><p>Sans compte, rien ne quitte ton appareil : tes matchs suivis et réglages restent dans ton navigateur. Aucun cookie publicitaire, aucun suivi. Les liens partagés ne contiennent aucune donnée personnelle.</p>
     <button class="btn ghost" id="resetBtn" type="button">Effacer mes données sur cet appareil</button></div>
   <div class="card"><h2>Alertes</h2><p>Dans cette version, les changements (compositions, blessures, cotes) sont signalés par un badge « Mis à jour » à ta prochaine visite. Les notifications push ne sont pas encore disponibles.</p></div>
+  <div class="card"><h2>Liens utiles</h2><p>Presse sportive de plusieurs pays, statistiques, résultats en direct et opérateurs agréés.</p><a class="btn ghost" href="#/liens">Ouvrir les liens</a> <a class="btn ghost" href="#/robots">État des robots</a></div>
   <div class="card"><h2>Revoir la présentation</h2><button class="btn ghost" id="onbBtn" type="button">Revoir les 3 écrans d'accueil</button></div>
   <p class="small muted center">Flair IA · version 1.0 · <a href="#/perf">Performance publique</a></p>`;
   $("#resetBtn").addEventListener("click", () => { if (confirm("Effacer tes réglages, matchs suivis et paris virtuels solo sur cet appareil ?")) { try { Object.keys(localStorage).filter((k) => k.startsWith("flair.")).forEach((k) => localStorage.removeItem(k)); } catch { } location.reload(); } });
   $("#onbBtn").addEventListener("click", () => onboarding(true));
+}
+
+/* ---------- Écran : aide à mes tickets ---------- */
+async function viewTickets() {
+  const t = await api("tickets.json", { fresh: true });
+  const lvl = (k, cls) => {
+    const L = t.levels[k];
+    return `<div class="card tk ${cls}"><h2>${k === "sur" ? "🟢" : k === "moyen" ? "🟠" : "🔴"} ${esc(L.titre)}</h2><p class="small muted">${esc(L.note)}</p>
+      ${L.picks.length ? L.picks.map((p) => `<a class="pick" href="#/match/${p.match_id}"><span><b>${esc(p.label)}</b><br><span class="small muted">${esc(p.match)} · ${esc(p.competition)} · ${fmtDate(p.utc_date)}</span><br><span class="small">${esc(p.why)}</span></span>
+        <span class="p">${Math.round(p.prob * 100)} %<br><span class="small muted">cote juste ${p.fair_odds}${p.best_price ? ` · vue à ${p.best_price}` : ""}</span></span></a>`).join("") : '<p class="small">Rien dans cette catégorie pour les 48 prochaines heures.</p>'}
+      ${L.combo ? `<div class="combo">Combiné des 3 premiers : <b>${Math.round(L.combo.prob * 100)} %</b> de chances (cote juste ${L.combo.fair_odds}). ${esc(L.combo.phrase)}</div>` : ""}</div>`;
+  };
+  // Candidats du ticket « meilleure chance » : la sélection la plus probable de chaque match (une seule par match)
+  const byMatch = new Map();
+  for (const k of ["sur", "moyen", "risque"]) for (const p of t.levels[k].picks) {
+    const o = byMatch.get(p.match_id); if (!o || p.prob > o.prob) byMatch.set(p.match_id, p);
+  }
+  const cands = [...byMatch.values()].sort((a, b) => b.prob - a.prob);
+  const builder = `<div class="card tk"><h2>🎯 Ticket « meilleure chance »</h2>
+    <p class="small muted">Choisis ton montant et la cote totale visée : Flair IA assemble le combiné qui a le plus de chances de passer pour atteindre cette cote.</p>
+    <div class="row"><label>Montant (€) <input id="tkStake" type="number" min="1" step="1" value="${store.get("tkStake", 10)}" inputmode="decimal" style="width:90px"></label>
+    <label>Cote visée <input id="tkTarget" type="number" min="1.1" step="0.1" value="${store.get("tkTarget", 2)}" inputmode="decimal" style="width:90px"></label></div>
+    <div id="tkOut"></div></div>`;
+  main.innerHTML = `<h1>Aide à mes tickets</h1><p class="muted">Matchs des ${t.horizon_hours} prochaines heures, classés par niveau de risque. Mis à jour ${fmtDate(t.generated_at)}.</p>
+    ${builder}
+    ${lvl("sur", "sur")}${lvl("moyen", "moyen")}${lvl("risque", "risque")}
+    <p class="small">La « cote juste » est la cote qui correspondrait exactement à notre probabilité : si un opérateur propose moins, le pari est défavorable sur la durée.</p>
+    ${RESPONSABLE}<p class="small muted center">${esc(t.warning)}</p>`;
+  const draw = () => {
+    const stake = Math.max(0, Number($("#tkStake").value) || 0), target = Math.max(1.1, Number($("#tkTarget").value) || 2);
+    store.set("tkStake", stake); store.set("tkTarget", target);
+    const sel = []; let odds = 1, prob = 1;
+    for (const c of cands) { if (odds >= target) break; const o = c.best_price || c.fair_odds; if (o < 1.05) continue; sel.push(c); odds *= o; prob *= c.prob; }
+    const out = $("#tkOut");
+    if (!sel.length) { out.innerHTML = '<p class="small">Pas assez de matchs dans les 48 prochaines heures.</p>'; return; }
+    const reached = odds >= target;
+    out.innerHTML = `${sel.map((c) => `<a class="pick" href="#/match/${c.match_id}"><span><b>${esc(c.label)}</b><br><span class="small muted">${esc(c.match)} · ${fmtDate(c.utc_date)}</span></span>
+        <span class="p">${Math.round(c.prob * 100)} %<br><span class="small muted">cote ${c.best_price ? c.best_price + " (" + esc(c.bookmaker || "") + ")" : c.fair_odds + " (juste)"}</span></span></a>`).join("")}
+      <div class="combo">Cote totale <b>${nf(odds, 2)}</b> · chances estimées <b>${Math.round(prob * 100)} %</b> (environ ${Math.max(1, Math.round(prob * 10))} fois sur 10)<br>
+      Mise ${nf(stake, 2)} € → gain possible <b>${nf(stake * odds, 2)} €</b> (dont ${nf(stake * odds - stake, 2)} € de bénéfice) · perte de ${nf(stake, 2)} € s'il ne passe pas.
+      ${reached ? "" : "<br>⚠️ Cote visée non atteinte avec les matchs disponibles."}
+      <br><span class="small muted">Les cotes « juste » sont nos estimations : la cote réelle chez l'opérateur peut être plus basse.</span></div>`;
+  };
+  $("#tkStake").addEventListener("input", draw); $("#tkTarget").addEventListener("input", draw); draw();
+}
+
+/* ---------- Écran : liens utiles (info sportive, journalisme, stats, résultats) ---------- */
+const LINKS = [
+  ["Résultats en direct", [["FlashScore", "https://www.flashscore.fr/"], ["SofaScore", "https://www.sofascore.com/fr/"], ["FotMob", "https://www.fotmob.com/fr"], ["LiveScore", "https://www.livescore.com/fr/"]]],
+  ["France", [["L'Équipe", "https://www.lequipe.fr/Football/"], ["RMC Sport", "https://rmcsport.bfmtv.com/football/"], ["So Foot", "https://www.sofoot.com/"], ["Foot Mercato", "https://www.footmercato.net/"], ["France Football", "https://www.francefootball.fr/"]]],
+  ["Angleterre", [["BBC Sport", "https://www.bbc.com/sport/football"], ["Sky Sports", "https://www.skysports.com/football"], ["The Guardian", "https://www.theguardian.com/football"]]],
+  ["Espagne", [["Marca", "https://www.marca.com/futbol.html"], ["AS", "https://as.com/futbol/"], ["Mundo Deportivo", "https://www.mundodeportivo.com/futbol"]]],
+  ["Italie", [["La Gazzetta dello Sport", "https://www.gazzetta.it/Calcio/"], ["Corriere dello Sport", "https://www.corrieredellosport.it/calcio"]]],
+  ["Allemagne", [["Kicker", "https://www.kicker.de/"], ["Sport1", "https://www.sport1.de/fussball"]]],
+  ["Portugal", [["A Bola", "https://www.abola.pt/"], ["Record", "https://www.record.pt/"]]],
+  ["International", [["ESPN", "https://www.espn.com/soccer/"], ["Goal", "https://www.goal.com/fr"], ["UEFA", "https://fr.uefa.com/"]]],
+  ["Statistiques et données", [["Transfermarkt", "https://www.transfermarkt.fr/"], ["FBref", "https://fbref.com/fr/"], ["Understat (xG)", "https://understat.com/"], ["WhoScored", "https://www.whoscored.com/"], ["ClubElo", "http://clubelo.com/"]]],
+];
+async function viewLiens() {
+  main.innerHTML = `<h1>Liens utiles</h1><p class="muted">Pour aller plus loin : presse sportive de plusieurs pays, statistiques et résultats en direct. Liens directs, sans publicité ni commission.</p>
+    ${LINKS.map(([t, l]) => `<div class="card"><h2>${esc(t)}</h2><div class="links">${l.map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener nofollow">${esc(n)} ↗</a>`).join("")}</div></div>`).join("")}
+    <div class="card"><h2>Paris sportifs (France, 18+)</h2><div class="links">${ANJ_BOOKS.map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener nofollow noreferrer">${n} ↗</a>`).join("")}</div>
+      <p class="small muted">Uniquement des opérateurs agréés par l'ANJ (<a href="https://anj.fr/offre-de-jeu-et-marche/operateurs-agrees" target="_blank" rel="noopener">liste officielle</a>). Hors de France, ne joue que sur des sites autorisés par le régulateur de ton pays.</p>${RESPONSABLE}</div>`;
 }
 
 /* ---------- Écran : état des robots ---------- */
@@ -526,7 +652,7 @@ async function route() {
   const [path, qs] = hash.split("?");
   const params = new URLSearchParams(qs || "");
   const parts = path.split("/").filter(Boolean);
-  const tab = parts[0] === "perf" ? "perf" : parts[0] === "jeu" ? "jeu" : parts[0] === "infos" ? "infos" : "matchs";
+  const tab = parts[0] === "tickets" ? "tickets" : parts[0] === "perf" ? "perf" : parts[0] === "jeu" ? "jeu" : parts[0] === "infos" ? "infos" : "matchs";
   document.querySelectorAll(".tabs a").forEach((a) => {
     if (a.dataset.tab === tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
@@ -536,6 +662,8 @@ async function route() {
     else if (tab === "perf") await viewPerf();
     else if (tab === "infos") await viewInfos();
     else if (parts[0] === "robots") await viewRobots();
+    else if (tab === "tickets") await viewTickets();
+    else if (parts[0] === "liens") await viewLiens();
     else if (tab === "jeu") await (window.FlairGame ? window.FlairGame.render(parts.slice(1), params) : Promise.resolve());
     else await viewMatches(params);
   } catch (e) {

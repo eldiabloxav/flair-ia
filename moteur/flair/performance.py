@@ -84,6 +84,27 @@ def compute(out_dir: Path) -> dict:
     board += [{"name": "Modèle statistique", **(out["metrics"]["Modèle statistique"] or {"n": 0})},
               {"name": "Marché", **(out["metrics"]["Marché (cotes sans marge)"] or {"n": 0})}]
     out["leaderboard"] = sorted([b for b in board if b.get("n")], key=lambda b: b["logloss"])
+    # Historique de réussite par IA (et par source) : taux de favori trouvé + 10 derniers résultats
+    hist: dict = {}
+    def add(name, p, r):
+        if not p:
+            return
+        h = hist.setdefault(name, {"name": name, "rows": []})
+        h["rows"].append((p, r))
+    for r in records:
+        add("Flair IA (final)", r["p"].get("final_probs"), r)
+        add("Modèle statistique", r["p"].get("model_probs"), r)
+        add("Marché", r["p"].get("market_probs"), r)
+        for name, p in (r["p"].get("ai_probs") or {}).items():
+            add(name, p, r)
+    ai_history = []
+    for h in hist.values():
+        met = _metrics([(p, r["o"]) for p, r in h["rows"]]) or {}
+        last = [{"match_id": r["m"]["id"], "match": f"{r['m']['home']} - {r['m']['away']}",
+                 "ok": max(p, key=p.get) == r["o"]} for p, r in h["rows"][-10:]][::-1]
+        ai_history.append({"name": h["name"], **met, "last": last,
+                           "is_ai": h["name"] not in ("Flair IA (final)", "Modèle statistique", "Marché")})
+    out["ai_history"] = sorted(ai_history, key=lambda x: (-x.get("accuracy", 0), x.get("logloss", 9)))
     n_ai = min((len(v) for v in ais.values()), default=0)
     out["meta_model"] = {"weights": "égaux" if n_ai < MIN_SAMPLE_META else "à recalculer",
                          "note": f"Pondération par la performance récente seulement après {MIN_SAMPLE_META} matchs "

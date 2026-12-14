@@ -25,6 +25,7 @@ from pathlib import Path
 from . import db
 from .config import settings
 from .flair import ai, backtest, dossier, groups_backend, intuition, journal, performance, share
+from .flair import report as compte_rendu
 
 AI_PALIERS = tuple(p.strip() for p in os.environ.get("AI_PALIERS", "VEILLE,COMPOS").split(",") if p.strip())
 
@@ -74,6 +75,11 @@ def card(d: dict, items: list[dict], kickoff: str) -> dict:
         "ai_used": bool(d["ai_probs"]), "data_quality": d["data_quality"],
         "game_odds": _game_odds(d), "updated_at": d["fetched_at"],
         "version": (items[-1]["sha256"][:10] if items else None),
+        "value_bets": ((d.get("compte_rendu") or {}).get("value_bets") or [])[:3]
+        if m["status"] != "terminé" and datetime.fromisoformat(kickoff) > datetime.now(timezone.utc) else [],
+        "best_odds": {k: v for k, v in (((d.get("compte_rendu") or {}).get("cotes") or {}).get("meilleures") or {}).items() if k in ("H", "D", "A")},
+        "report_paliers": [x["palier"] for x in items if x["palier"] in journal.SPECIAL],
+        "ai_names": sorted((d.get("ai_probs") or {}).keys()),
     }
 
 
@@ -148,6 +154,7 @@ def main(argv=None) -> int:
     (root / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")  # période de test : non référencé
     _write(data / "matches.json", {"generated_at": db.utcnow(), "competitions": list(settings.competitions),
                                    "matches": cards})
+    _write(data / "tickets.json", compte_rendu.tickets(cards))
     _write(data / "performance.json", performance.compute(data))
     bt_path = data / "backtest.json"
     stale = True

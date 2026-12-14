@@ -96,6 +96,18 @@ def match_market(match_id: int) -> dict:
         derived["Double chance"] = {"1N": p["H"] + p["D"], "N2": p["D"] + p["A"], "12": p["H"] + p["A"]}
         derived["Remboursé si nul"] = {"1": p["H"] / (p["H"] + p["A"]), "2": p["A"] / (p["H"] + p["A"])}
     missing = [m for m in WANTED_MARKETS if m not in present and m not in derived]
+    # Meilleure cote observée par issue (sert au calcul des value bets)
+    best: dict = {}
+    for o in latest:
+        if o["bookmaker"] in models.SYNTHETIC_BOOKS or not o["price"] or "exchange" in o["bookmaker"].lower() \
+                or "betfair" in o["bookmaker"].lower():
+            continue  # bourses de paris exclues : cotes hors commission, non proposées en France
+        key = {("1X2", "H"): "H", ("1X2", "D"): "D", ("1X2", "A"): "A", ("BTTS", "Y"): "BTTS_Y",
+               ("BTTS", "N"): "BTTS_N"}.get((o["market"], o["selection"]))
+        if o["market"] == "OU" and abs((o["line"] or 0) - 2.5) < 1e-9:
+            key = "O25" if o["selection"] == "O" else "U25"
+        if key and (key not in best or o["price"] > best[key]["price"]):
+            best[key] = {"price": o["price"], "book": o["bookmaker"]}
     sources = sorted({r["source"] or "?" for r in rows})
     return {
         "available": True,
@@ -104,6 +116,6 @@ def match_market(match_id: int) -> dict:
         "movements": movements[-60:], "anomalies": anomalies,
         "markets": {m: {"label": MARKET_LABELS.get(m, m), "books": {b: dict(v) for b, v in bk.items()}}
                     for m, bk in table.items()},
-        "derived": derived, "missing_markets": missing, "sources": sources,
+        "derived": derived, "missing_markets": missing, "sources": sources, "best": best,
         "last_fetch": rows[-1]["fetched_at"],
     }
