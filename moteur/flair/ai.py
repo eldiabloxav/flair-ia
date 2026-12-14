@@ -72,6 +72,7 @@ def _raise_for(r: httpx.Response, who: str) -> None:
 
 _GEMINI_MODEL: dict = {}
 _DOWN: dict = {}  # IA mises de côté pour ce passage (quota épuisé…), avec la raison
+_FAILS: dict = {}  # surcharges successives par IA
 _LAST_CALL: dict = {}
 _MIN_GAP = {"gemini": 6.5, "anthropic": 1.0, "openai": 1.0}  # offre gratuite Gemini : quelques requêtes par minute
 
@@ -244,8 +245,13 @@ def _call(p: dict, system: str, user: str, role: str, match_id: int | None, sear
     except AIUnavailable:
         raise
     except Exception as exc:
-        if "429" in str(exc) or "quota" in str(exc).lower():
+        msg = str(exc).lower()
+        if "429" in msg or "quota" in msg:
             _DOWN[p["name"]] = "quota épuisé"
+        elif "503" in msg or "529" in msg or "overloaded" in msg or "high demand" in msg or "timed out" in msg:
+            _FAILS[p["name"]] = _FAILS.get(p["name"], 0) + 1
+            if _FAILS[p["name"]] >= 2:  # deux surcharges de suite : on la met de côté pour ce passage
+                _DOWN[p["name"]] = "surchargée"
         db.execute("INSERT INTO ai_calls(at,provider,model,role,match_id,input_tokens,output_tokens,cost_eur,seconds,ok,error) "
                    "VALUES (?,?,?,?,?,?,?,?,?,0,?)", (db.utcnow(), p["name"], p["model"], role, match_id, tin, tout,
                                                       _cost(tin, tout, p), round(time.time() - t0, 2), str(exc)[:300]))
