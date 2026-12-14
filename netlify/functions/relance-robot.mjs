@@ -3,6 +3,7 @@
 // des données publiées et, si elles ont plus de 25 minutes, demande à GitHub de lancer le robot.
 // Secret nécessaire (variable d'environnement Netlify) : GITHUB_DISPATCH_TOKEN
 // = jeton GitHub « fine-grained » limité au dépôt flair-ia, permission « Actions : Read and write ».
+// Clé ajoutée le 14/12/2026 (Netlify › Keys and secrets, valeur cachée).
 export const config = { schedule: "3,33 * * * *" };
 
 const REPO = "eldiabloxav/flair-ia";
