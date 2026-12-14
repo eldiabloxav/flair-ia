@@ -540,8 +540,19 @@ async function viewTickets() {
   const draw = () => {
     const stake = Math.max(0, Number($("#tkStake").value) || 0), target = Math.max(1.1, Number($("#tkTarget").value) || 2);
     store.set("tkStake", stake); store.set("tkTarget", target);
-    const sel = []; let odds = 1, prob = 1;
-    for (const c of cands) { if (odds >= target) break; const o = c.best_price || c.fair_odds; if (o < 1.05) continue; sel.push(c); odds *= o; prob *= c.prob; }
+    // Recherche exhaustive : parmi les 14 sélections les plus probables, la combinaison qui atteint la cote visée
+    // avec la plus forte probabilité (à égalité : la cote la plus proche de la cible, puis le moins de matchs)
+    const pool = cands.filter((c) => (c.best_price || c.fair_odds) >= 1.05).slice(0, 14);
+    let bestSet = null, bestP = -1, bestO = Infinity;
+    for (let mask = 1; mask < (1 << pool.length); mask++) {
+      let o = 1, p = 1;
+      for (let i = 0; i < pool.length; i++) if (mask & (1 << i)) { o *= pool[i].best_price || pool[i].fair_odds; p *= pool[i].prob; }
+      if (o < target) continue;
+      if (p > bestP + 1e-9 || (Math.abs(p - bestP) < 1e-9 && o < bestO)) { bestSet = mask; bestP = p; bestO = o; }
+    }
+    let sel = [], odds = 1, prob = 1;
+    if (bestSet === null) { sel = pool; } else sel = pool.filter((_, i) => bestSet & (1 << i));
+    for (const c of sel) { odds *= c.best_price || c.fair_odds; prob *= c.prob; }
     const out = $("#tkOut");
     if (!sel.length) { out.innerHTML = '<p class="small">Pas assez de matchs dans les 48 prochaines heures.</p>'; return; }
     const reached = odds >= target;
