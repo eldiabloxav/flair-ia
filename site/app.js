@@ -69,8 +69,11 @@ function linksBlock() {
 }
 
 /* ---------- Compte rendu (veille 18 h / après compos) ---------- */
-const MEDIA_FLAG = [[/lequipe|rmcsport|footmercato|sofoot/, "🇫🇷"], [/bbc|skysports|guardian/, "🇬🇧"], [/marca|as\.com|mundodeportivo/, "🇪🇸"],
-  [/gazzetta|corrieredellosport|tuttosport|football-italia/, "🇮🇹"], [/kicker|transfermarkt\.de/, "🇩🇪"], [/record\.pt|abola/, "🇵🇹"], [/espn/, "🌍"]];
+const MEDIA_FLAG = [[/lequipe|rmcsport|footmercato|sofoot|livefoot/, "🇫🇷"], [/bbc|skysports|guardian|football365|fourfourtwo/, "🇬🇧"],
+  [/dailyrecord/, "🏴󠁧󠁢󠁳󠁣󠁴󠁿"], [/marca|as\.com|mundodeportivo/, "🇪🇸"], [/gazzetta\.gr/, "🇬🇷"], [/gazzetta|corrieredellosport|tuttosport|football-italia|tuttomercatoweb/, "🇮🇹"],
+  [/kicker|transfermarkt\.de/, "🇩🇪"], [/record\.pt|abola|maisfutebol/, "🇵🇹"], [/ad\.nl|vi\.nl/, "🇳🇱"], [/hln\.be|walfoot/, "🇧🇪"],
+  [/sabah/, "🇹🇷"], [/globo/, "🇧🇷"], [/ole\.com\.ar/, "🇦🇷"], [/cbssports|nytimes/, "🇺🇸"], [/espn\.com\.au/, "🇦🇺"],
+  [/africatopsports/, "🌍"], [/kingfut/, "🇪🇬"], [/espn|90min/, "🌐"]];
 const mediaFlag = (src) => (MEDIA_FLAG.find(([re]) => re.test(String(src || ""))) || [null, "📰"])[1];
 function crBlock(cr, m, title, aiSummaries) {
   if (!cr) return "";

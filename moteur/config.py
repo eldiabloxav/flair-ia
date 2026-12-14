@@ -70,9 +70,36 @@ DEFAULT_RSS = ",".join([
     # Allemagne
     "https://newsfeed.kicker.de/news/fussball",
     "https://www.transfermarkt.de/rss/news",
-    # Portugal et international
+    # Portugal
     "https://www.record.pt/rss",
+    "https://maisfutebol.iol.pt/rss",
+    # Compléments France / Espagne / Italie
+    "https://www.livefoot.fr/feed",
+    "https://www.marca.com/rss/futbol/champions-league.xml",
+    "https://www.tuttomercatoweb.com/rss",
+    # Pays-Bas et Belgique
+    "https://www.ad.nl/sport/rss.xml",
+    "https://www.vi.nl/rss",
+    "https://www.hln.be/sport/rss.xml",
+    "https://www.walfoot.be/rss",
+    # Écosse, Turquie, Grèce
+    "https://www.dailyrecord.co.uk/sport/football/?service=rss",
+    "https://www.sabah.com.tr/rss/spor.xml",
+    "https://www.gazzetta.gr/rss",
+    # Amériques
+    "https://ge.globo.com/rss/ge/futebol/",
+    "https://www.ole.com.ar/rss/ultimas-noticias/",
+    "https://www.cbssports.com/rss/headlines/soccer/",
+    "https://www.nytimes.com/athletic/rss/football/",
+    # Afrique
+    "https://www.africatopsports.com/feed/",
+    "https://www.kingfut.com/feed/",
+    # International
     "https://www.espn.com/espn/rss/soccer/news",
+    "https://www.espn.com.au/espn/rss/football/news",
+    "https://www.fourfourtwo.com/feeds/all",
+    "https://www.90min.com/posts.rss",
+    "https://www.football365.com/feed",
 ])
 
 

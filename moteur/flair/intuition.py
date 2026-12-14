@@ -74,10 +74,10 @@ def team_keys(team_id: int | None, name: str) -> list[str]:
 
 
 def headlines_for(team_names: list[str], since_days: int = 4, team_ids: list[int] | None = None,
-                  per_source: int = 4, limit: int = 25) -> list[dict]:
+                  per_source: int = 3, limit: int = 30) -> list[dict]:
     """Titres des médias de tous les pays qui citent l'une des équipes (mot entier), variés par source."""
     since = (datetime.now(timezone.utc) - timedelta(days=since_days)).isoformat()
-    rows = db.query("SELECT source, title, link, published FROM news_items WHERE fetched_at >= ? ORDER BY id DESC LIMIT 5000",
+    rows = db.query("SELECT source, title, link, published FROM news_items WHERE fetched_at >= ? ORDER BY id DESC LIMIT 30000",
                     (since,))
     ids = team_ids or [None] * len(team_names)
     keys = [k for n, i in zip(team_names, ids) for k in team_keys(i, n)]

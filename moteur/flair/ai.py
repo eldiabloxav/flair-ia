@@ -400,12 +400,12 @@ def extract_intuition(match_id: int, home: str, away: str, headlines: list[dict]
                 "ambiance. Résume ce que pensent les HUMAINS (pas ton propre avis), cite les sources, et ne donne aucun "
                 "conseil de pari. Réponds en JSON.")
         attempts.append((gem, system, user, True))
-    if headlines:  # 2) Repli : une autre IA lit les titres collectés dans la presse de 6 pays (flux RSS)
+    if headlines:  # 2) Repli : une autre IA lit les titres collectés dans la presse du monde entier (flux RSS)
         system = SYSTEM.format(role="lecteur de la presse sportive internationale", schema=json.dumps(schema, ensure_ascii=False))
         user = json.dumps({"match": f"{home} - {away}", "competition": competition, "coup_envoi_utc": kickoff,
                            "consigne": "Ces titres viennent de médias de plusieurs pays et langues. Résume ce que pensent les "
                                        "journalistes et supporters (pas ton avis). Ne retiens que ce qui concerne ce match.",
-                           "actualite": [{"i": i, "titre": h["title"], "media": h["source"]} for i, h in enumerate(headlines[:25])]},
+                           "actualite": [{"i": i, "titre": h["title"], "media": h["source"]} for i, h in enumerate(headlines[:30])]},
                           ensure_ascii=False)
         for p in [x for x in provs if x["kind"] != "gemini" and x["name"] not in _DOWN][:1] or \
                  [x for x in provs if x["name"] not in _DOWN][:1]:
