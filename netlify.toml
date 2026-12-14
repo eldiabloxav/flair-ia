@@ -1,4 +1,5 @@
-# Netlify héberge seulement l'app (dossier site/). Aucune fonction serveur, aucun build payant.
+# Netlify héberge l'app (dossier site/) et une seule petite fonction programmée (netlify/functions/relance-robot.mjs)
+# qui relance le robot GitHub si les données ont plus de 25 min (le planificateur de GitHub saute des créneaux).
 # Les données sont produites par le robot GitHub et publiées sur GitHub Pages.
 # Configuré pour le compte GitHub eldiabloxav (dépôt flair-ia).
 
@@ -6,7 +7,7 @@
   publish = "site"
   command = "node outils/verif_site.mjs"   # contrôle avant mise en ligne (aucune compilation)
   # Ne pas republier le site quand seuls le robot, la doc ou les tests changent (chaque publication coûte 15 crédits)
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ netlify.toml outils/verif_site.mjs"
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ netlify.toml outils/verif_site.mjs netlify/"
 
 # Données du robot (GitHub Pages) servies sous /data/ (même adresse que l'app : pas de souci de sécurité navigateur)
 [[redirects]]
