@@ -667,7 +667,8 @@ async function viewTickets() {
 }
 /* ---------- 10 tickets du jour ---------- */
 async function viewDix(body) {
-  const [x, b] = await Promise.all([api("dix_tickets.json", { fresh: true }).catch(() => null), api("bilan.json").catch(() => null)]);
+  const [x, b, retro] = await Promise.all([api("dix_tickets.json", { fresh: true }).catch(() => null), api("bilan.json").catch(() => null), api("retro.json").catch(() => null)]);
+  const past = Object.fromEntries(((retro && retro.formules) || []).map((f) => [f.nom, f]));
   if (!x) { body.innerHTML = '<div class="empty">Les 10 tickets apparaîtront au prochain passage du robot.</div>'; return; }
   const formStats = Object.fromEntries((b?.formules || []).map((f) => [f.nom, f]));
   const lastDay = (b?.jours || []).find((d) => d.combos.some((c) => c.nom));
@@ -682,7 +683,7 @@ async function viewDix(body) {
       <div class="card row"><label>Mise par ticket (€) <input id="dixStake" type="number" min="1" step="1" value="${st}" inputmode="decimal" style="width:80px"></label>
         <span class="small muted">Total pour 10 tickets : ${nf(st * 10, 2)} €</span></div>
       ${x.days.map((d) => `<h2 class="dayh">${esc(dayLabel(d.day))} · ${d.tickets.length} tickets</h2>
-        ${d.tickets.length ? d.tickets.map((t, i) => `<div class="card dix"><div class="dh"><div><h3>${esc(t.nom)}</h3><p class="small muted">${esc(t.idee)}</p>${formStats[t.nom] ? `<span class="fbadge ${formStats[t.nom].gain_pour_1_euro >= 0 ? "pos" : "neg"}">Cette formule : ${formStats[t.nom].ok}/${formStats[t.nom].n} gagnés (${formStats[t.nom].rate} %)</span>` : ""}</div>
+        ${d.tickets.length ? d.tickets.map((t, i) => `<div class="card dix"><div class="dh"><div><h3>${esc(t.nom)}</h3><p class="small muted">${esc(t.idee)}</p>${past[t.nom] && !t.nom.startsWith("10.") ? `<span class="fbadge">Sur le passé : ${past[t.nom].rate} % gagnés (${past[t.nom].n} jours)</span> ` : ""}${formStats[t.nom] ? `<span class="fbadge ${formStats[t.nom].gain_pour_1_euro >= 0 ? "pos" : "neg"}">Cette formule : ${formStats[t.nom].ok}/${formStats[t.nom].n} gagnés (${formStats[t.nom].rate} %)</span>` : ""}</div>
             <div class="dp"><b>${Math.round(t.prob * 100)} %</b><small>cote juste ${t.fair_odds}</small></div></div>
           <ul class="legs">${t.legs.map(legRow).join("")}</ul>
           <p class="small">${esc(t.phrase)} Mise ${nf(st, 2)} € → gain possible <b>${nf(st * t.fair_odds, 2)} €</b> (à la cote juste).</p>
@@ -697,11 +698,30 @@ async function viewDix(body) {
   draw();
 }
 /* ---------- Bilan : tout ce qui a été proposé, vérifié le lendemain ---------- */
+function retroBlock(r) {
+  if (!r || !r.available) return "";
+  const sel = r.selection || {};
+  const fmt = (n) => n.replace(/^\d+\.\s*/, "");
+  return `<div class="card retro"><h2>🔁 Rétro-analyse : et si l'app avait joué avant ?</h2>
+    <p class="small muted">${r.days} journées rejouées (${new Date(r.period[0]).toLocaleDateString("fr-FR", { month: "long", year: "numeric" })} → ${new Date(r.period[1]).toLocaleDateString("fr-FR", { month: "long", year: "numeric" })}), ${r.matches} matchs. ${esc(r.method)}</p>
+    ${sel.n ? `<h3>Sélection du jour (paris à 80 % et plus)</h3>
+      <div class="cmp"><div class="ct"><b>Paris un par un</b><span class="small muted">${sel.ok}/${sel.n} gagnés</span></div>
+      <div class="cb"><span class="lab">Réel</span><span class="t"><i class="real" style="width:${sel.rate}%"></i></span><b>${sel.rate} %</b></div>
+      <div class="cb"><span class="lab">Annoncé</span><span class="t"><i class="ann" style="width:${sel.announced}%"></i></span><span>${sel.announced} %</span></div></div>
+      <p class="small">Journées où <b>tous</b> les paris de la sélection passaient : <b>${sel.days_all_ok}/${sel.days}</b> (${Math.round(100 * sel.days_all_ok / sel.days)} %).</p>` : ""}
+    <h3>Les 10 formules sur le passé</h3>
+    <div class="scroll"><table class="ftab"><thead><tr><th>Formule</th><th class="num">Réussite</th><th class="num">Gain / 1 €</th></tr></thead><tbody>
+    ${r.formules.map((f, i) => `<tr><td>${i === 0 && f.gain_pour_1_euro > 0 ? "🏆 " : ""}${esc(fmt(f.nom))}${f.nom.startsWith("10.") ? ' <small class="muted">(sans IA dans le passé)</small>' : ""}<br><small class="muted">${f.ok}/${f.n} · annoncé ${f.announced} %</small></td>
+      <td class="num"><b>${f.rate} %</b></td><td class="num ${f.gain_pour_1_euro >= 0 ? "pos" : "neg"}">${f.gain_pour_1_euro >= 0 ? "+" : ""}${nf(f.gain_pour_1_euro, 2)} €</td></tr>`).join("")}</tbody></table></div>
+    <p class="small muted">Gain simulé : 1 € par ticket, cote juste moins ${r.margin_pct} % de marge. Un gain négatif veut dire qu'à long terme, la formule fait perdre un peu d'argent même si elle passe souvent : les cotes des opérateurs sont calculées pour ça.</p>
+    ${Object.keys(r.par_type || {}).length ? `<h3>Par type de pari (sélection)</h3>${Object.entries(r.par_type).filter(([, a]) => a.n >= 20).sort((x, y) => y[1].rate - x[1].rate).map(([k, a]) => `<div class="hb"><span class="l">${esc(k)} <small class="muted">(${a.n})</small></span><span class="t"><i style="width:${a.rate}%"></i></span><span class="v">${a.rate} %</span></div>`).join("")}` : ""}
+  </div>`;
+}
 async function viewBilan(body) {
-  const b = await api("bilan.json", { fresh: true }).catch(() => null);
+  const [b, retro] = await Promise.all([api("bilan.json", { fresh: true }).catch(() => null), api("retro.json").catch(() => null)]);
   const target = body || main;
   if (!body) main.innerHTML = "<h1>Bilan des paris</h1>";
-  if (!b || !b.total) { target.insertAdjacentHTML("beforeend", '<div class="empty">Le bilan démarre : chaque pari proposé est noté avant le match puis vérifié le lendemain.</div>'); return; }
+  if (!b || !b.total) { target.insertAdjacentHTML("beforeend", '<div class="empty">Le bilan démarre : chaque pari proposé est noté avant le match puis vérifié le lendemain.</div>' + retroBlock(retro)); return; }
   const rate = (a) => (a && a.n ? `${a.rate} %` : "—");
   const done = (b.jours || []).filter((d) => d.n || d.combos?.length);
   const last = done[0];
@@ -727,6 +747,7 @@ async function viewBilan(body) {
         <ul class="dlist">${d.details.map((x) => `<li><span>${x.won ? "✅" : "❌"}</span><span><b>${esc(x.label)}</b> · ${esc(x.match)} <span class="muted">${esc(x.score)}</span><br>
           <small class="muted">${esc(x.rubrique)} · ${esc(x.famille)} · annoncé ${Math.round(x.prob * 100)} %${x.price ? ` · cote ${x.price}` : ""}</small></span></li>`).join("")}</ul></details>`).join("")
         : '<p class="small muted">Pas encore de match terminé parmi les paris notés.</p>'}</div>
+    ${retroBlock(retro)}
     <p class="small muted">${esc(b.note)} Un pari peut toujours perdre. 18+ · 09 74 75 13 13.</p>`);
 }
 async function viewSelection(body) {
@@ -965,9 +986,9 @@ async function route() {
     else if (tab === "perf") await viewPerf();
     else if (tab === "infos") await viewInfos();
     else if (parts[0] === "robots") await viewRobots();
+    else if (parts[0] === "bilan") await viewBilan(null);
     else if (tab === "tickets") await viewTickets();
     else if (parts[0] === "liens") await viewLiens();
-    else if (parts[0] === "bilan") await viewBilan(null);
     else if (tab === "jeu") await (window.FlairGame ? window.FlairGame.render(parts.slice(1), params) : Promise.resolve());
     else await viewMatches(params);
   } catch (e) {

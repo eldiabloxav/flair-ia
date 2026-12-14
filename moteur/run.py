@@ -188,10 +188,16 @@ def main(argv=None) -> int:
             stale = datetime.now(timezone.utc) - datetime.fromisoformat(old.get("generated_at", "2000-01-01T00:00:00+00:00")) > timedelta(days=7)
         except Exception:
             stale = True
-    if stale:
+    rt_path = data / "retro.json"
+    if stale or not rt_path.exists():
         from .services.sync import seasons_to_load
         seasons = sorted(seasons_to_load())[1:]  # la plus ancienne sert seulement d'historique
-        _write(bt_path, backtest.run(settings.competitions, seasons, db.get_setting_float("model_weight_dc")))
+        if stale:
+            _write(bt_path, backtest.run(settings.competitions, seasons, db.get_setting_float("model_weight_dc")))
+        try:
+            _write(rt_path, backtest.retro(settings.competitions, seasons, db.get_setting_float("model_weight_dc")))
+        except Exception as exc:  # la rétro-analyse ne doit jamais bloquer la publication
+            print("Rétro-analyse impossible :", exc)
     try:
         gb = groups_backend.push(cards)
     except Exception as exc:

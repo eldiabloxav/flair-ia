@@ -414,3 +414,9 @@ def test_dix_tickets_et_bilan(tmp_path):
     assert b["dix_tickets"]["n"] == 10 and len([c for c in b["jours"][0]["combos"] if c["nom"]]) == 10
     assert len(b["formules"]) == 10 and all(f["n"] == 1 for f in b["formules"])
     assert b["formules"][0]["gain_pour_1_euro"] >= b["formules"][-1]["gain_pour_1_euro"]
+
+
+def test_retro_sans_donnees():
+    from moteur.flair import backtest
+    r = backtest.retro(("XX",), ["2025-26"])
+    assert r["available"] is False and r["formules"] == []

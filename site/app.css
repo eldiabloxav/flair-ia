@@ -369,3 +369,4 @@ ol.bt { padding-left: 20px; } ol.bt li { margin: 8px 0; }
 .serie2 { display: inline-flex; gap: 3px; } .serie2 i { width: 10px; height: 10px; border-radius: 3px; } .serie2 .w { background: var(--ok); } .serie2 .l { background: var(--bad); }
 .fbadge { display: inline-block; margin-top: 4px; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--soft); }
 .fbadge.pos { color: var(--ok); } .fbadge.neg { color: var(--bad); }
+.retro .hb .t i { background: var(--ok); } .retro h3 { margin-top: 16px; }
