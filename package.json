@@ -1,0 +1,8 @@
+{
+  "name": "flair-ia",
+  "private": true,
+  "description": "Dépendances des fonctions Netlify (archive des pronostics : Netlify Blobs)",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}

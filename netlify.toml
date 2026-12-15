@@ -7,7 +7,7 @@
   publish = "site"
   command = "node outils/verif_site.mjs"   # contrôle avant mise en ligne (aucune compilation)
   # Ne pas republier le site quand seuls le robot, la doc ou les tests changent (chaque publication coûte 15 crédits)
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ netlify.toml outils/verif_site.mjs netlify/"
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ netlify.toml outils/verif_site.mjs netlify/ package.json"
 
 # Données du robot (GitHub Pages) servies sous /data/ (même adresse que l'app : pas de souci de sécurité navigateur)
 [[redirects]]

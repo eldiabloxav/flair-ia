@@ -207,11 +207,25 @@ function probChips(m) {
 }
 /* ---------- Cotes cliquables (façon appli de paris) : 1 / N / 2 ajoutés au ticket d'un geste ---------- */
 const inTicket = (id, key) => myTicket.get().some((x) => x.match_id === Number(id) && x.selection === key);
+/* Cotes réelles (opérateurs agréés en France) ou cotes justes Flair, au choix */
+const oddsMode = () => store.get("oddsMode", "reel");
+const freshOdds = new Map();   // id du match -> { real, table, at } relus à la demande (/api/cotes)
+function priceOf(m, key, markets) {
+  const mk = (markets || m.markets || {})[key]; const fair = mk && mk.p ? Math.max(1.01, 1 / mk.p) : null;
+  const real = (freshOdds.get(Number(m.id))?.real || m.real_odds || {})[key];
+  if (oddsMode() === "reel" && real && real.price) return { price: real.price, book: real.book, real: true, fair, value: fair && real.price > fair * 1.05 };
+  return { price: fair, real: false, fair, book: null, value: false };
+}
+function oddsToggle(cls = "") {
+  return `<div class="otog ${cls}" role="group" aria-label="Type de cotes"><span>Cotes</span>${[["reel", "Réelles"], ["flair", "Flair"]].map(([k, l]) =>
+    `<button type="button" data-omode="${k}" class="${oddsMode() === k ? "on" : ""}" aria-pressed="${oddsMode() === k}">${l}</button>`).join("")}</div>`;
+}
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-omode]"); if (!b) return; store.set("oddsMode", b.dataset.omode); const y = scrollY; route().then(() => scrollTo(0, y)); });
 function oddBtn(m, key, markets) {
   const mk = (markets || m.markets || {})[key]; if (!mk || !mk.p) return `<span class="odd off">${key === "1" || key === "N" || key === "2" ? key : ""}<b>—</b></span>`;
-  const on = inTicket(m.id, key);
-  return `<button type="button" class="odd${on ? " on" : ""}${mk.p >= 0.8 ? " hot" : ""}" data-odd="${m.id}|${key}" aria-pressed="${on}" aria-label="${esc(mk.label)}, cote ${nf(1 / mk.p, 2)}, ${Math.round(mk.p * 100)} %">
-    <small>${esc(key)}</small><b>${nf(Math.max(1.01, 1 / mk.p), 2)}</b><i>${Math.round(mk.p * 100)}%</i></button>`;
+  const on = inTicket(m.id, key), pr = priceOf(m, key, markets);
+  return `<button type="button" class="odd${on ? " on" : ""}${mk.p >= 0.8 ? " hot" : ""}${pr.real ? " real" : ""}${pr.value ? " val" : ""}" data-odd="${m.id}|${key}" aria-pressed="${on}" aria-label="${esc(mk.label)}, cote ${nf(pr.price, 2)}${pr.book ? " chez " + esc(pr.book) : ""}, Flair ${Math.round(mk.p * 100)} %">
+    <small>${esc(key)}</small><b>${nf(pr.price, 2)}</b><i>${pr.value ? "💎" : ""}${Math.round(mk.p * 100)}%</i></button>`;
 }
 function nMarkets(m) { return Object.keys(m.markets || {}).length; }
 function row(m, now, seen) {
@@ -284,7 +298,7 @@ async function viewMatches(params) {
   promos.push(`<a class="promo p4" href="#/jeu"><span class="lab">🏆 Jeu entre amis</span><span class="hl">Combinés virtuels</span><span class="small">3 000 crédits, zéro argent réel</span><span class="cta">Parier ›</span></a>`);
   if (!q) html += `<div class="promos">${promos.join("")}</div>`;
   html += `<div class="days" role="tablist" aria-label="Jour">${keys.map((k) => `<button role="tab" class="day${k === sel ? " on" : ""}" aria-selected="${k === sel}" data-day="${k}">${esc(dayLabel(k))}</button>`).join("")}</div>
-    <form class="search" role="search"><input type="search" id="q" placeholder="Rechercher une équipe…" value="${esc(q)}" aria-label="Rechercher une équipe"></form>`;
+    <div class="row spread"><form class="search grow" role="search"><input type="search" id="q" placeholder="Rechercher une équipe…" value="${esc(q)}" aria-label="Rechercher une équipe"></form>${oddsToggle()}</div>`;
   if (changed.length) html += `<div class="note">🔔 ${changed.length} pronostic(s) mis à jour depuis ta visite (compo, blessure, avis des IA…). Repère le point vert.</div>`;
   if (!q && followed.length) html += `<h2 class="gh">★ Mes équipes</h2><div class="league">${followed.map((m) => row(m, now, seen)).join("")}</div>`;
   if (q && !list.length) html += `<div class="empty">Aucun match trouvé pour « ${esc(q)} ».</div>`;
@@ -467,22 +481,41 @@ async function viewMatch(id) {
   if (!comptes && d.compte_rendu) comptes = crBlock(d.compte_rendu, m, "Compte rendu (provisoire)", null) +
     '<p class="small muted center">Le compte rendu des IA est publié la veille à 18 h, puis ajusté le jour J après l\'annonce des compositions.</p>';
   const allMk = d.markets_all || {};
-  oddCtx.set(Number(id), { m: { ...m, id: Number(id) }, markets: allMk, aiMk: d.ai_markets || {} });
+  const card0 = ((cache.get("matches.json") || {}).matches || []).find((x) => x.id === Number(id)) || {};
+  const mm = { ...m, id: Number(id), real_odds: (d.odds || {}).real || card0.real_odds || {} };
+  oddCtx.set(Number(id), { m: mm, markets: allMk, aiMk: d.ai_markets || {} });
+  const fo = freshOdds.get(Number(id));
+  const table = fo?.table || (d.odds || {}).fr_table || {};
+  const oddsAt = fo?.at || (d.odds || {}).last_fetch;
+  if (card0.apif_id && (!fo || Date.now() - fo.t > 120e3) && m.status !== "terminé" && new Date(m.utc_date) > new Date()) {
+    fetch(`/api/cotes?fixture=${card0.apif_id}`).then((r) => r.json()).then((j) => {
+      if (!j.ok || !j.books) { freshOdds.set(Number(id), { ...(fo || {}), t: Date.now() }); return; }
+      freshOdds.set(Number(id), { real: j.real, table: j.table, at: j.at, t: Date.now() });
+      if (location.hash === `#/match/${id}` && !dlg.open) { const y = scrollY; viewMatch(id).then(() => scrollTo(0, y)); }
+    }).catch(() => {});
+  }
   const MK_GROUPS = [["Résultat du match", ["1", "N", "2"], 3], ["Double chance", ["1N", "12", "N2"], 3], ["Nombre total de buts", ["+0.5", "-1.5", "+1.5", "-2.5", "+2.5", "-3.5", "+3.5", "-4.5"], 2],
     ["Les deux équipes marquent", ["BTTS_O", "BTTS_N"], 2], ["Équipe qui marque", ["DOM_MARQUE", "EXT_MARQUE"], 2]];
   const open = m.status !== "terminé" && new Date(m.utc_date) > new Date();
-  const bestMk = ((d.compte_rendu || {}).cotes || {}).meilleures || {};
-  const mkLine = (k, p) => { const b = bestMk[{ 1: "H", N: "D", 2: "A" }[k]]; if (!b || !b.price) return "";
-    const val = b.price > (1 / p) * 1.05; return `<i class="mkp${val ? " val" : ""}">${val ? "💎 " : ""}marché ${nf(b.price, 2)}</i>`; };
-  const parisHtml = !Object.keys(allMk).length ? '<div class="empty">Pas encore de probabilités pour ce match.</div>' : MK_GROUPS.map(([t, ks, cols]) => {
+  const mkLine = (k, p) => { const pr = priceOf(mm, k, allMk);
+    if (pr.real) return `<i class="mkp${pr.value ? " val" : ""}">${pr.value ? "💎 " : ""}${esc(pr.book)} · Flair ${nf(pr.fair, 2)}</i>`;
+    const r = (freshOdds.get(Number(id))?.real || mm.real_odds || {})[k]; if (!r) return oddsMode() === "reel" ? '<i class="mkp">cote Flair (pas de cote réelle)</i>' : "";
+    const val = r.price > (1 / p) * 1.05; return `<i class="mkp${val ? " val" : ""}">${val ? "💎 " : ""}${esc(r.book)} ${nf(r.price, 2)}</i>`; };
+  const books = Object.keys(table).sort();
+  const cmpKeys = ["1", "N", "2", "+1.5", "+2.5", "-2.5", "-3.5", "BTTS_O", "BTTS_N"].filter((k) => books.some((b) => table[b][k]));
+  const comparateur = books.length ? `<details class="mkt" open><summary>Comparateur des opérateurs agréés (${books.length})</summary><div class="scroll"><table class="std cmp"><thead><tr><th class="tl">Opérateur</th>${cmpKeys.map((k) => `<th>${esc(k.replace("BTTS_O", "2 marq.").replace("BTTS_N", "pas 2"))}</th>`).join("")}</tr></thead><tbody>
+      ${books.map((b) => `<tr><td class="tl"><b>${esc(b)}</b></td>${cmpKeys.map((k) => { const v = table[b][k]; const best = v && Math.max(...books.map((x) => table[x][k] || 0)) === v; return `<td class="${best ? "best" : ""}">${v ? nf(v, 2) : "—"}</td>`; }).join("")}</tr>`).join("")}
+      <tr class="flairrow"><td class="tl">Flair (juste)</td>${cmpKeys.map((k) => `<td>${allMk[k] ? nf(1 / allMk[k].p, 2) : "—"}</td>`).join("")}</tr></tbody></table></div>
+      <p class="small muted" style="padding:0 12px 10px">En vert : la meilleure cote. Mise à jour ${oddsAt ? fmtDate(oddsAt) : "—"}${fo?.at ? " (relue à l'ouverture du match)" : ""}. Vérifie toujours la cote chez l'opérateur avant de jouer.</p></details>` : "";
+  const parisHtml = (open ? oddsToggle("big") : "") + (!Object.keys(allMk).length ? '<div class="empty">Pas encore de probabilités pour ce match.</div>' : MK_GROUPS.map(([t, ks, cols]) => {
     const kk = ks.filter((k) => allMk[k]); if (!kk.length) return "";
     return `<details class="mkt" open><summary>${t}</summary><div class="mkt-grid c${cols}">${kk.map((k) => {
       const mk = allMk[k]; const ai = Object.entries(d.ai_markets || {}).filter(([, v]) => k in v).map(([n, v]) => `${n} ${Math.round(v[k] * 100)}%`).join(" · ");
       const lab = mk.label.replace(m.home, "Dom.").replace(m.away, "Ext.");
       return open ? `<button type="button" class="odd wide${inTicket(id, k) ? " on" : ""}${mk.p >= 0.8 ? " hot" : ""}" data-odd="${Number(id)}|${k}" aria-pressed="${inTicket(id, k)}" title="${esc(mk.label)}${ai ? " — IA : " + esc(ai) : ""}">
-        <small>${esc(k.length <= 2 ? k + " · " + lab : lab)}</small><b>${nf(Math.max(1.01, 1 / mk.p), 2)}</b><i>Flair ${Math.round(mk.p * 100)}%${ai ? " · 🤖" : ""}</i>${mkLine(k, mk.p)}</button>`
+        <small>${esc(k.length <= 2 ? k + " · " + lab : lab)}</small><b>${nf(priceOf(mm, k, allMk).price, 2)}</b><i>Flair ${Math.round(mk.p * 100)}%${ai ? " · 🤖" : ""}</i>${mkLine(k, mk.p)}</button>`
         : `<span class="odd wide off"><small>${esc(lab)}</small><b>${Math.round(mk.p * 100)}%</b></span>`; }).join("")}</div></details>`; }).join("")
-    + `<p class="small muted">Cote juste = 1 ÷ probabilité estimée par Flair (sans marge). « Marché » = meilleure cote vue chez un opérateur agréé ; 💎 quand elle dépasse nettement la cote juste. Touche une cote pour l'ajouter à ton ticket ; un seul pari par match dans un combiné. 🤖 = avis des IA disponible (survole ou ouvre l'onglet Avis).</p>`;
+    ) + comparateur + `<p class="small muted">Cotes réelles = meilleure cote chez un opérateur agréé en France. Cote Flair (juste) = 1 ÷ probabilité estimée par Flair, sans marge. 💎 quand la cote réelle dépasse nettement la cote Flair. Touche une cote pour l'ajouter à ton ticket ; un seul pari par match dans un combiné. 🤖 = avis des IA disponible (survole ou ouvre l'onglet Avis).</p>`;
   const tabs = [["paris", "Paris"], ["resume", "Aperçu"], ["cr", "Analyse"], ["avis", "Avis"], ["stats", "Stats"], ["presse", "Presse"], ["infos", "Infos"]];
   const panels = {
     paris: parisHtml,
@@ -498,7 +531,7 @@ async function viewMatch(id) {
     <div class="mhead"><div class="meta"><a href="#/ligue/${esc(m.competition_id)}">${esc(m.competition)} ›</a><span>${fmtDate(m.utc_date)}</span></div>
     ${teamsLine(m, m.score)}<div id="liveBox" data-id="${Number(id)}">${window.FlairLive ? window.FlairLive.box({ id }) : ""}</div><p class="hl center">${esc(headline({ ...m, probs: p }))}</p>
     ${m.status === "terminé" && !d.history?.official ? '<div class="note warn">Aucun pronostic n\'avait été figé avant ce match : chiffres recalculés après coup, non comptés dans la Performance.</div>' : ""}
-    ${open && Object.keys(allMk).length ? `<div class="odds3 big">${["1", "N", "2"].map((k) => oddBtn({ ...m, id: Number(id) }, k, allMk)).join("")}</div>` : ""}
+    ${open && Object.keys(allMk).length ? `<div class="odds3 big">${["1", "N", "2"].map((k) => oddBtn(mm, k, allMk)).join("")}</div>` : ""}
     <div class="iconrow"><button class="ib" id="favBtn" type="button" aria-pressed="${isFav}"><span>${isFav ? "★" : "☆"}</span>${isFav ? "Suivi" : "Suivre"}</button>
       <button class="ib" id="teamBtn" type="button"><span>♥</span>Mes équipes</button>
       <a class="ib" href="#/jeu/parier/${m.id}"><span>🎯</span>Pari virtuel</a>
@@ -683,7 +716,8 @@ function pickFrom(m, key, markets, aiMk) {
   const mk = (markets || m.markets || {})[key];
   const ai = Object.fromEntries(Object.entries(aiMk || m.ai_markets || {}).filter(([, v]) => key in v).map(([n, v]) => [n, v[key]]));
   return { match_id: Number(m.id), match: `${m.home} - ${m.away}`, competition: m.competition, utc_date: m.utc_date, selection: key,
-    label: mk.label, prob: mk.p, fair_odds: Math.round(100 / mk.p) / 100, ai };
+    label: mk.label, prob: mk.p, fair_odds: Math.round(priceOf(m, key, markets).price * 100) / 100, book: priceOf(m, key, markets).book || null,
+    flair_odds: Math.round(100 / mk.p) / 100, ai };
 }
 /** Touche une cote : ajoutée au ticket, ou retirée si elle y était (un seul pari par match dans le combiné). */
 function toggleOdd(m, key, markets, aiMk) {
@@ -960,7 +994,8 @@ async function viewMyTicket(body) {
   const byId = Object.fromEntries((data.matches || []).map((m) => [m.id, m]));
   // mise à jour des probabilités et des avis IA, et retrait des matchs commencés
   let t = myTicket.get().map((p) => { const c = byId[p.match_id]; const mk = c?.markets?.[p.selection];
-    return mk ? { ...p, prob: mk.p, fair_odds: Math.round(100 / mk.p) / 100, ai: Object.fromEntries(Object.entries(c.ai_markets || {}).filter(([, v]) => p.selection in v).map(([n, v]) => [n, v[p.selection]])) } : p; });
+    const pr = mk ? priceOf(c, p.selection) : null;
+    return mk ? { ...p, prob: mk.p, fair_odds: Math.round(pr.price * 100) / 100, book: pr.book || null, flair_odds: Math.round(100 / mk.p) / 100, ai: Object.fromEntries(Object.entries(c.ai_markets || {}).filter(([, v]) => p.selection in v).map(([n, v]) => [n, v[p.selection]])) } : p; });
   const started = t.filter((p) => new Date(p.utc_date) <= new Date());
   t = t.filter((p) => new Date(p.utc_date) > new Date());
   { const a = tks.all(); for (const x of a) if (x.id !== tks.activeId()) x.picks = (x.picks || []).filter((p) => new Date(p.utc_date) > new Date()); tks.save(a); }
@@ -980,7 +1015,7 @@ async function viewMyTicket(body) {
       ${started.length ? `<p class="small muted">${started.length} match(s) commencé(s) retiré(s) automatiquement.</p>` : ""}
       ${cur.length ? cur.map((p) => `<div class="bs-leg"><button class="bs-x" type="button" data-rm="${p.match_id}" aria-label="Retirer ${esc(p.match)}">✕</button>
           <a class="bs-l" href="#/match/${p.match_id}"><b>${esc(p.label)}</b><span class="small muted">${esc(p.match)} · ${fmtDate(p.utc_date)}</span>${aiTxt(p.ai)}</a>
-          <span class="bs-o"><b>${nf(p.fair_odds, 2)}</b><small>${Math.round(p.prob * 100)} %</small></span></div>`).join("")
+          <span class="bs-o"><b>${nf(p.fair_odds, 2)}</b><small>${p.book ? esc(p.book) + " · " : ""}${Math.round(p.prob * 100)} %</small></span></div>`).join("")
         : '<div class="empty">Ton ticket est vide.<br><span class="small">Touche une cote dans la liste des matchs ou dans une fiche match : elle s\'ajoute ici.</span><br><a class="btn" href="#/">Voir les matchs</a></div>'}
       ${cur.length ? `<div class="seg segmini tkmode" role="tablist" aria-label="Type de pari">${[["simple", `Simple${cur.length > 1 ? "s" : ""}`], ["combi", "Combiné"], ["multi", "Multi"]].map(([k2, l]) =>
           `<button type="button" role="tab" data-mode="${k2}" class="${k2 === tm.mode ? "on" : ""}" aria-selected="${k2 === tm.mode}" ${(k2 === "combi" && cur.length < 2) || (k2 === "multi" && cur.length < 3) ? 'disabled title="' + (k2 === "multi" ? "3 paris minimum" : "2 paris minimum") + '"' : ""}>${l}</button>`).join("")}</div>
@@ -1249,6 +1284,8 @@ function onboarding(force = false) {
 /* ---------- Routeur ---------- */
 const SKELETON = `<div class="sk"><div class="sk-row w60"></div><div class="sk-card">${'<div class="sk-line"><span></span><span class="o"></span><span class="o"></span><span class="o"></span></div>'.repeat(6)}</div></div>`;
 let lastRoute = Date.now();
+const jeuTabs = (cur) => `<div class="jeutabs">${[["duel", "🏆 Concurrence IA"], ["jeu", "🎮 Jeu virtuel"]].map(([k, l]) => `<button type="button" data-jt="${k}" class="${k === cur ? "on" : ""}">${l}</button>`).join("")}</div>`;
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-jt]"); if (!b) return; store.set("jeuTab", b.dataset.jt); route(); });
 async function route() {
   lastRoute = Date.now();
   const hash = location.hash.replace(/^#/, "") || "/";
@@ -1275,7 +1312,12 @@ async function route() {
     else if (parts[0] === "bilan") await viewBilan(null);
     else if (tab === "tickets") await viewTickets();
     else if (parts[0] === "liens") await viewLiens();
-    else if (tab === "jeu") await (window.FlairGame ? window.FlairGame.render(parts.slice(1), params) : Promise.resolve());
+    else if (tab === "jeu") {
+      const jt = parts[1] ? "jeu" : store.get("jeuTab", "duel");
+      if (jt === "duel" && window.FlairDuel) await window.FlairDuel.render();
+      else if (window.FlairGame) await window.FlairGame.render(parts.slice(1), params);
+      if (!parts[1] && jt === "jeu") main.insertAdjacentHTML("afterbegin", jeuTabs("jeu"));
+    }
     else await viewMatches(params);
   } catch (e) {
     main.innerHTML = `<div class="empty"><p>Impossible de charger les données.</p><p class="small">${esc(e.message)}</p>
@@ -1294,7 +1336,7 @@ document.addEventListener("visibilitychange", () => { if (document.visibilitySta
 setInterval(() => { if (document.visibilityState === "visible" && refreshable() && !typing() && Date.now() - lastRoute > 10 * 60e3) { const y = scrollY; route().then(() => scrollTo(0, y)); } }, 60e3);
 updateTicketBadge();
 window.Flair = { api, esc, pct, store, bar, confBadge, riskBadge, teamsLine, fmtDate, fmtDay, fmtTime, openDialog, shareDialog, qrSvg, lossPhrase, NA, route, main, dlg, LAB,
-  row, dayKey, dayLabel, crest, toast, nf, RESPONSABLE };
+  row, dayKey, dayLabel, crest, toast, nf, RESPONSABLE, jeuTabs };
 /* ---------- Verrou de la période de test (accès privé) ---------- */
 async function sha256(text) {
   const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));

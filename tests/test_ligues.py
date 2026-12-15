@@ -101,3 +101,37 @@ def test_doublons_deux_noms_differents():
     assert len(dedupe.auto_merge()) == 2
     assert db.query("SELECT id FROM matches WHERE competition_id='ECL' AND utc_date=?", (when.isoformat(),)) == [{"id": m1}] or \
         len(db.query("SELECT id FROM matches WHERE competition_id='ECL' AND utc_date=?", (when.isoformat(),))) == 1
+
+
+def test_cles_de_cotes_reelles():
+    from moteur.flair import market
+    assert market.app_key("1X2", "D", 0) == "N" and market.app_key("OU", "O", 2.5) == "+2.5" and market.app_key("OU", "U", 1.5) == "-1.5"
+    assert market.app_key("OU", "O", 2.25) is None and market.app_key("BTTS", "Y", 0) == "BTTS_O"
+    assert market.is_fr_book("Betclic (FR)") and not market.is_fr_book("Winamax (DE)")
+
+
+def test_concurrence_archive():
+    from moteur.flair import concurrence, journal
+    out = Path(tempfile.mkdtemp())
+    a = teams.resolve_team("Club Conc A", "France", source="t"); b = teams.resolve_team("Club Conc B", "France", source="t")
+    ko = datetime.now(timezone.utc) - timedelta(days=1)
+    mid = store.upsert_match("FL1", a, b, ko.isoformat(), "t", status="FINISHED", fthg=2, ftag=0)
+    snap = {"match_id": mid, "final_probs": {"H": 0.6, "D": 0.25, "A": 0.15}, "model_probs": {"H": 0.5, "D": 0.3, "A": 0.2},
+            "market_probs": None, "ai_probs": {"Claude": {"H": 0.3, "D": 0.4, "A": 0.3}}, "likely_score": "1-0"}
+    journal.freeze(out, mid, "H-3", snap, now=ko - timedelta(hours=3)) if "now" in journal.freeze.__code__.co_varnames else journal.freeze(out, mid, "H-3", snap)
+    items = journal.load_all(out, mid)
+    for it in items:
+        it["published_at"] = (ko - timedelta(hours=3)).isoformat()
+    import moteur.flair.journal as J
+    orig = J.load_all
+    J.load_all = lambda d, i: items if i == mid else orig(d, i)
+    J_verify = J.verify
+    J.verify = lambda x: True
+    try:
+        res = concurrence.build(out)
+    finally:
+        J.load_all = orig; J.verify = J_verify
+    r = next(x for x in res["matchs"] if x["id"] == mid)
+    assert r["resultat"] == "H" and r["pronos"]["Flair"]["pick"] == "H" and r["pronos"]["Claude"]["pick"] == "D"
+    cl = {c["nom"]: c for c in res["classement"]}
+    assert cl["Flair"]["justes"] >= 1 and cl["Claude"]["n"] >= 1

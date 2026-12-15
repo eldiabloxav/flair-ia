@@ -1,6 +1,6 @@
 /* Service worker : l'app s'ouvre hors ligne avec les dernières données consultées. */
-const VERSION = "flair-v20261215f";
-const SHELL = ["/", "/index.html", "/app.css", "/app.js", "/ligues.js", "/game.js", "/live.js", "/config.js", "/vendor/qrcode.js", "/icon.svg", "/icon-192.png", "/manifest.webmanifest"];
+const VERSION = "flair-v20261215g";
+const SHELL = ["/", "/index.html", "/app.css", "/app.js", "/ligues.js", "/game.js", "/live.js", "/duel.js", "/config.js", "/vendor/qrcode.js", "/icon.svg", "/icon-192.png", "/manifest.webmanifest"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim()));

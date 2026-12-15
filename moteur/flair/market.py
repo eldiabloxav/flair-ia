@@ -40,6 +40,17 @@ def is_fr_book(name: str) -> bool:
     return any(b in n for b in FR_BOOKS)  # un mouvement de plus de 5 points de % est signalé (indice de contexte, pas une preuve)
 
 
+def app_key(market: str, sel: str, line) -> str | None:
+    """Clé de marché de l'app : 1/N/2, +x.5/-x.5 (total de buts), BTTS_O/BTTS_N."""
+    if market == "1X2":
+        return {"H": "1", "D": "N", "A": "2"}.get(sel)
+    if market == "BTTS":
+        return {"Y": "BTTS_O", "N": "BTTS_N"}.get(sel)
+    if market == "OU" and line is not None and abs(line * 2 - round(line * 2)) < 1e-9 and round(line * 2) % 2 == 1:
+        return ("+" if sel == "O" else "-") + f"{line:g}"
+    return None
+
+
 def _fair(prices: dict, sels: tuple) -> dict | None:
     if not all(prices.get(s) for s in sels):
         return None
@@ -123,6 +134,18 @@ def match_market(match_id: int) -> dict:
             key = "O25" if o["selection"] == "O" else "U25"
         if key and (key not in best or o["price"] > best[key]["price"]):
             best[key] = {"price": o["price"], "book": o["bookmaker"]}
+    # Cotes réelles des opérateurs agréés en France, dans les clés de l'app (1, N, 2, +2.5, BTTS_O…)
+    real, fr_table = {}, defaultdict(dict)
+    for o in latest:
+        if o["bookmaker"] in models.SYNTHETIC_BOOKS or not o["price"] or not is_fr_book(o["bookmaker"]):
+            continue
+        k = app_key(o["market"], o["selection"], o["line"])
+        if not k:
+            continue
+        book = re.sub(r"\s*\(fr\)\s*$", "", o["bookmaker"], flags=re.I).strip()
+        fr_table[book][k] = o["price"]
+        if k not in real or o["price"] > real[k]["price"]:
+            real[k] = {"price": o["price"], "book": book, "at": o["fetched_at"]}
     sources = sorted({r["source"] or "?" for r in rows})
     return {
         "available": True,
@@ -132,5 +155,6 @@ def match_market(match_id: int) -> dict:
         "markets": {m: {"label": MARKET_LABELS.get(m, m), "books": {b: dict(v) for b, v in bk.items()}}
                     for m, bk in table.items()},
         "derived": derived, "missing_markets": missing, "sources": sources, "best": best,
+        "real": real, "fr_table": {b: dict(v) for b, v in fr_table.items()},
         "last_fetch": rows[-1]["fetched_at"],
     }

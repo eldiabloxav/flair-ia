@@ -82,6 +82,8 @@ def card(d: dict, items: list[dict], kickoff: str) -> dict:
         "ai_names": sorted((d.get("ai_probs") or {}).keys()),
         "markets": d.get("markets_all") or {}, "ai_markets": d.get("ai_markets") or {},
         "apif_id": row["apif_id"],   # pour les scores en direct (/api/live)
+        "real_odds": ((d.get("odds") or {}).get("real") or {}) if m["status"] != "terminé" else {},
+        "odds_at": (d.get("odds") or {}).get("last_fetch"),
     }
 
 
@@ -194,6 +196,11 @@ def main(argv=None) -> int:
     _write(data / "selection.json", {"generated_at": db.utcnow(), "days": sels,
                                      "track_record": compte_rendu.evaluate_selections(data, by_id)})
     _write(data / "performance.json", performance.compute(data))
+    try:  # rubrique Concurrence IA : archive complète des pronostics de chaque concurrent
+        from .flair import concurrence
+        _write(data / "concurrence.json", concurrence.build(data))
+    except Exception as exc:
+        errors.append({"match_id": "concurrence", "error": str(exc)[:300]})
     bt_path = data / "backtest.json"
     stale = True
     if bt_path.exists():
