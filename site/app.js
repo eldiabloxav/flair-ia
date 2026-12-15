@@ -652,7 +652,21 @@ async function viewInfos() {
 
 /* ---------- Écran : aide à mes tickets ---------- */
 /* ---------- Mon ticket : n'importe quel match, n'importe quel pari ---------- */
-const myTicket = { get: () => store.get("myTicket", []), set: (v) => { store.set("myTicket", v); updateTicketBadge(); } };
+/* Plusieurs tickets : chacun a un nom et ses paris ; les cotes touchées vont dans le ticket actif. */
+const tks = {
+  all() { let a = store.get("tickets", null);
+    if (!Array.isArray(a) || !a.length) { a = [{ id: 1, name: "Ticket 1", picks: store.get("myTicket", []) }]; store.set("tickets", a); store.set("tkActive", 1); }
+    return a; },
+  save(a) { store.set("tickets", a); },
+  activeId() { const a = this.all(); const id = store.get("tkActive", a[0].id); return a.some((t) => t.id === id) ? id : a[0].id; },
+  active() { return this.all().find((t) => t.id === this.activeId()); },
+  select(id) { store.set("tkActive", id); updateTicketBadge(); },
+  create(name, picks = []) { const a = this.all(); const id = Math.max(0, ...a.map((t) => t.id)) + 1;
+    a.push({ id, name: name || `Ticket ${id}`, picks }); this.save(a); this.select(id); return id; },
+  remove(id) { let a = this.all().filter((t) => t.id !== id); if (!a.length) a = [{ id: 1, name: "Ticket 1", picks: [] }]; this.save(a); this.select(a[0].id); },
+  rename(id, name) { const a = this.all(); const t = a.find((x) => x.id === id); if (t) { t.name = name.slice(0, 30); this.save(a); } },
+};
+const myTicket = { get: () => tks.active()?.picks || [], set: (v) => { const a = tks.all(); const t = a.find((x) => x.id === tks.activeId()); t.picks = v; if (t.analysis) t.analysis = null; tks.save(a); updateTicketBadge(); } };
 function updateTicketBadge() {
   const a = document.querySelector('.tabs a[data-tab="tickets"]'); if (!a) return;
   let b = a.querySelector(".tbadge"); const n = myTicket.get().length;
@@ -697,7 +711,7 @@ function slipBar() {
   bar.hidden = hide;
   if (hide) return;
   const o = t.reduce((x, p) => x * p.fair_odds, 1), pr = t.reduce((x, p) => x * p.prob, 1), stake = store.get("tkStake", 10);
-  bar.innerHTML = `<span class="sb-n">${t.length}</span><span class="sb-t"><b>Mon ticket</b><small>${t.length > 1 ? "Combiné" : "Simple"} · chances ${Math.max(1, Math.round(pr * 100))} %</small></span>
+  bar.innerHTML = `<span class="sb-n">${t.length}</span><span class="sb-t"><b>${esc(tks.active().name)}</b><small>${t.length > 1 ? "Combiné" : "Simple"} · chances ${Math.max(1, Math.round(pr * 100))} %</small></span>
     <span class="sb-o"><small>Cote</small><b>${nf(o, 2)}</b></span><span class="sb-g"><small>${nf(stake, 0)} € →</small><b>${nf(stake * o, 2)} €</b></span>`;
 }
 window.addEventListener("hashchange", () => setTimeout(slipBar, 0));
@@ -743,7 +757,7 @@ function comboBox(picks, stake) {
 }
 async function viewTickets() {
   const seg = store.get("tkSeg", "dix");
-  const segs = [["dix", "🔟 10 tickets"], ["jour", "🎯 Sélection"], ["mon", `🧾 Ticket${myTicket.get().length ? ` (${myTicket.get().length})` : ""}`], ["joues", `📒 Joués${store.get("played", []).length ? ` (${store.get("played", []).length})` : ""}`], ["niveaux", "📊 Niveaux"], ["bilan", "📋 Bilan"]];
+  const segs = [["dix", "🔟 10 tickets"], ["jour", "🎯 Sélection"], ["mon", `🧾 Mes tickets${tks.all().length > 1 ? ` (${tks.all().length})` : ""}`], ["joues", `📒 Joués${store.get("played", []).length ? ` (${store.get("played", []).length})` : ""}`], ["niveaux", "📊 Niveaux"], ["bilan", "📋 Bilan"]];
   const head = `<h1>Tickets</h1><div class="seg" role="tablist">${segs.map(([k, l]) => `<button role="tab" type="button" data-seg="${k}" aria-selected="${k === seg}" class="${k === seg ? "on" : ""}">${l}</button>`).join("")}</div><div id="segBody"></div>`;
   main.innerHTML = head;
   main.querySelectorAll("[data-seg]").forEach((b) => b.addEventListener("click", () => { store.set("tkSeg", b.dataset.seg); viewTickets(); }));
@@ -861,6 +875,57 @@ async function viewSelection(body) {
   };
   draw();
 }
+/* ---------- Analyse d'un ticket : tout de suite par Flair, puis sur demande par Claude et Mistral ---------- */
+const SAFER = { "1": ["1N", "12"], "2": ["N2", "12"], "N": ["1N", "N2"], "+3.5": ["+2.5", "+1.5"], "+2.5": ["+1.5", "+0.5"], "+1.5": ["+0.5"],
+  "-1.5": ["-2.5", "-3.5"], "-2.5": ["-3.5", "-4.5"], "-3.5": ["-4.5"], "BTTS_O": ["+1.5"], "BTTS_N": ["-3.5"], "DOM_MARQUE": ["+0.5"], "EXT_MARQUE": ["+0.5"] };
+const legsKey = (cur) => cur.map((p) => `${p.match_id}:${p.selection}`).sort().join("|");
+function analysisBlock(cur, byId, act) {
+  if (!cur.length) return "";
+  const pr = cur.reduce((x, p) => x * p.prob, 1);
+  const weak = [...cur].sort((a, b) => a.prob - b.prob)[0];
+  const verdict = pr >= 0.5 ? ["solide", "🟢"] : pr >= 0.25 ? ["correct", "🟠"] : ["risqué", "🔴"];
+  const aiNames = [...new Set(cur.flatMap((p) => Object.keys(p.ai || {})))];
+  const perAi = aiNames.map((n) => { const ok = cur.every((p) => p.ai && p.ai[n] != null); return ok ? [n, cur.reduce((x, p) => x * p.ai[n], 1)] : null; }).filter(Boolean);
+  const alts = cur.flatMap((p) => { const mk = byId[p.match_id]?.markets || {};
+    return (SAFER[p.selection] || []).filter((k) => mk[k] && mk[k].p > p.prob + 0.05).slice(0, 1).map((k) => ({ p, k, mk: mk[k] })); })
+    .sort((a, b) => a.p.prob - b.p.prob).slice(0, 3);
+  const a = act.analysis && act.analysis.key === legsKey(cur) ? act.analysis.data : null;
+  const vb = (v) => (/solide/i.test(v) ? "🟢" : /risq/i.test(v) ? "🔴" : "🟠");
+  const avisIc = (v) => (/ok/i.test(v) ? "✅" : /vit/i.test(v) ? "⛔" : "⚠️");
+  const altBtn = (mid, key, why) => { const m = byId[mid]; const mk = m?.markets?.[key]; if (!mk) return "";
+    return `<button type="button" class="altb" data-alt="${mid}|${key}"><span><b>${esc(mk.label)}</b><br><span class="small muted">${esc(m.home)} - ${esc(m.away)}${why ? " · " + esc(why) : ""}</span></span><span class="p">${Math.round(mk.p * 100)} %<br><small>Remplacer</small></span></button>`; };
+  const aiCard = ([name, r]) => r.error ? `<div class="aicard ko"><b>${esc(name)}</b><p class="small muted">${esc(r.error)}</p></div>` :
+    `<div class="aicard"><div class="row spread"><b>${name === "Claude" ? "🟠" : "🔵"} ${esc(name)}</b><span class="verd">${vb(r.verdict)} ${esc(r.verdict || "")}${r.proba_ticket != null ? ` · ${Math.round(r.proba_ticket * 100)} %` : ""}</span></div>
+      ${r.resume ? `<p>${esc(r.resume)}</p>` : ""}
+      <ul class="aileg">${(r.legs || []).map((l) => { const p = cur.find((x) => x.match_id === Number(l.match_id)); return `<li>${avisIc(l.avis)} <b>${esc(p ? p.label : l.selection)}</b>${l.proba != null ? ` · ${Math.round(l.proba * 100)} %` : ""}<br><span class="small muted">${esc(l.raison || "")}</span></li>`; }).join("")}</ul>
+      ${r.conseil ? `<p class="small"><b>Conseil :</b> ${esc(r.conseil)}</p>` : ""}
+      ${(r.alternatives || []).length ? `<div class="alts">${r.alternatives.map((x) => altBtn(Number(x.match_id), x.selection, x.pourquoi)).join("")}</div>` : ""}</div>`;
+  return `<div class="card ana"><h2>🤖 Analyse du ticket</h2>
+    <div class="ana-top"><span class="verd big">${verdict[1]} ${verdict[0]}</span><span>Flair : <b>${Math.max(1, Math.round(pr * 100))} %</b> de chances que tout passe</span></div>
+    ${perAi.length ? `<p class="small">Selon les IA (avis rendus la veille et après les compos) : ${perAi.map(([n, v]) => `<b>${esc(n)} ${Math.max(1, Math.round(v * 100))} %</b>`).join(" · ")}</p>` : ""}
+    ${cur.length > 1 ? `<p class="small">Maillon faible : <b>${esc(weak.label)}</b> (${esc(weak.match)}, ${Math.round(weak.prob * 100)} %).</p>` : ""}
+    ${alts.length ? `<h3>Pour sécuriser</h3><div class="alts">${alts.map((x) => altBtn(x.p.match_id, x.k, `au lieu de « ${x.p.label} »`)).join("")}</div>` : ""}
+    <div id="aiAna">${a ? `<div class="aigrid">${Object.entries(a.ia || {}).map(aiCard).join("")}</div><p class="small muted">Analyse du ${fmtDate(a.at)}${a.cache ? " (déjà demandée il y a peu)" : ""}.</p>`
+      : `<button class="btn wide" type="button" id="askAi">🤖 Demander l'avis de Claude et Mistral</button><p class="small muted">Les IA relisent chaque match (probabilités, risque, absents, forme, météo) et jugent ton ticket. Environ 10 secondes.</p>`}</div></div>`;
+}
+function bindAnalysis(body, cur, byId, redraw) {
+  body.querySelectorAll("[data-alt]").forEach((b) => b.addEventListener("click", () => {
+    const [mid, key] = b.dataset.alt.split("|"); const m = byId[Number(mid)]; if (!m?.markets?.[key]) return;
+    const t = myTicket.get().filter((x) => x.match_id !== Number(mid)); t.push(pickFrom(m, key)); myTicket.set(t);
+    toast(`Remplacé par : ${m.markets[key].label}`); redraw(); slipBar();
+  }));
+  $("#askAi", body)?.addEventListener("click", async (e) => {
+    const btn = e.currentTarget; btn.disabled = true; btn.textContent = "⏳ Les IA analysent ton ticket…";
+    try {
+      const r = await fetch("/api/analyse", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ legs: cur.map((p) => ({ match_id: p.match_id, selection: p.selection, label: p.label, match: p.match, prob: p.prob })) }) });
+      const j = await r.json();
+      if (!j.ok && !j.ia) throw new Error(j.error || "analyse impossible");
+      const a = tks.all(); const t = a.find((x) => x.id === tks.activeId()); t.analysis = { key: legsKey(cur), data: j }; tks.save(a);
+      redraw();
+    } catch (err) { btn.disabled = false; btn.textContent = "🤖 Réessayer"; toast("Analyse impossible : " + err.message); }
+  });
+}
 async function viewMyTicket(body) {
   const data = await api("matches.json", { fresh: true });
   const byId = Object.fromEntries((data.matches || []).map((m) => [m.id, m]));
@@ -868,12 +933,20 @@ async function viewMyTicket(body) {
   let t = myTicket.get().map((p) => { const c = byId[p.match_id]; const mk = c?.markets?.[p.selection];
     return mk ? { ...p, prob: mk.p, fair_odds: Math.round(100 / mk.p) / 100, ai: Object.fromEntries(Object.entries(c.ai_markets || {}).filter(([, v]) => p.selection in v).map(([n, v]) => [n, v[p.selection]])) } : p; });
   const started = t.filter((p) => new Date(p.utc_date) <= new Date());
-  t = t.filter((p) => new Date(p.utc_date) > new Date()); myTicket.set(t);
+  t = t.filter((p) => new Date(p.utc_date) > new Date());
+  { const a = tks.all(); for (const x of a) if (x.id !== tks.activeId()) x.picks = (x.picks || []).filter((p) => new Date(p.utc_date) > new Date()); tks.save(a); }
+  if (t.length !== myTicket.get().length) myTicket.set(t);
+  const keepAnalysis = tks.active().analysis; { const a = tks.all(); a.find((x) => x.id === tks.activeId()).picks = t; a.find((x) => x.id === tks.activeId()).analysis = keepAnalysis; tks.save(a); }
   const draw = () => {
     const cur = myTicket.get(), stake = store.get("tkStake", 10);
     const o = cur.reduce((x, p) => x * p.fair_odds, 1), pr = cur.reduce((x, p) => x * p.prob, 1);
     const aiTxt = (ai) => { const e = Object.entries(ai || {}); return e.length ? `<span class="aiv">${e.map(([k, v]) => `<span class="aitag ${v >= 0.75 ? "ok" : v >= 0.6 ? "mid" : "ko"}">${esc(k)} ${Math.round(v * 100)}%</span>`).join("")}</span>` : ""; };
-    body.innerHTML = `<div class="card bslip"><div class="bs-head"><h2>🧾 Mon ticket</h2>${cur.length ? `<span class="bs-type">${cur.length > 1 ? `Combiné · ${cur.length} sélections` : "Simple"}</span>` : ""}</div>
+    const all = tks.all(), act = tks.active();
+    const ana = analysisBlock(cur, byId, act);
+    body.innerHTML = `<div class="tkchips" role="tablist" aria-label="Mes tickets">${all.map((x) => `<button type="button" role="tab" class="tkc${x.id === act.id ? " on" : ""}" data-tk="${x.id}" aria-selected="${x.id === act.id}">${esc(x.name)} <em>${(x.picks || []).length}</em></button>`).join("")}
+        <button type="button" class="tkc add" id="tkNew">＋ Nouveau ticket</button></div>
+      <div class="card bslip"><div class="bs-head"><h2>🧾 ${esc(act.name)}</h2><span class="row">${cur.length ? `<span class="bs-type">${cur.length > 1 ? `Combiné · ${cur.length}` : "Simple"}</span>` : ""}
+        <button class="bs-menu" type="button" id="tkMenu" aria-label="Options du ticket">⋯</button></span></div>
       ${started.length ? `<p class="small muted">${started.length} match(s) commencé(s) retiré(s) automatiquement.</p>` : ""}
       ${cur.length ? cur.map((p) => `<div class="bs-leg"><button class="bs-x" type="button" data-rm="${p.match_id}" aria-label="Retirer ${esc(p.match)}">✕</button>
           <a class="bs-l" href="#/match/${p.match_id}"><b>${esc(p.label)}</b><span class="small muted">${esc(p.match)} · ${fmtDate(p.utc_date)}</span>${aiTxt(p.ai)}</a>
@@ -888,8 +961,26 @@ async function viewMyTicket(body) {
         <button class="btn wide ghost" type="button" id="mtPlayed">✅ J'ai joué ce ticket : suivre ses résultats</button>
         <div class="row spread"><button class="btn ghost" type="button" id="mtClear">Vider le ticket</button><a class="small" href="#/liens">Opérateurs agréés ›</a></div>
         <p class="small muted">${lossPhrase(Math.min(0.99, pr))} Information seulement : Flair ne prend aucun pari.</p>` : ""}</div>
-      <div class="card"><h2>Ajouter un match</h2><input type="search" id="mtQ" placeholder="Équipe…" aria-label="Chercher un match à ajouter"><div id="mtRes"></div></div>${RESPONSABLE}`;
+      ${ana}
+      <div class="card"><h2>Ajouter un match à « ${esc(act.name)} »</h2><input type="search" id="mtQ" placeholder="Équipe…" aria-label="Chercher un match à ajouter"><div id="mtRes"></div></div>${RESPONSABLE}`;
     body.querySelectorAll("[data-st]").forEach((b) => b.addEventListener("click", () => { store.set("tkStake", Number(b.dataset.st)); draw(); }));
+    body.querySelectorAll("[data-tk]").forEach((b) => b.addEventListener("click", () => { tks.select(Number(b.dataset.tk)); draw(); slipBar(); }));
+    $("#tkNew")?.addEventListener("click", () => { tks.create(); draw(); slipBar(); toast("Nouveau ticket : touche des cotes pour le remplir"); });
+    $("#tkMenu")?.addEventListener("click", () => {
+      openDialog(`<div class="dlg"><h2 id="dlgTitle">${esc(act.name)}</h2><div class="mklist">
+        <button type="button" class="mkrow" data-op="ren"><span>✏️ Renommer</span></button>
+        <button type="button" class="mkrow" data-op="dup"><span>📄 Dupliquer (pour tester une variante)</span></button>
+        <button type="button" class="mkrow" data-op="del"><span>🗑️ Supprimer ce ticket</span></button></div>
+        <div class="row"><button class="btn ghost" type="button" data-close>Fermer</button></div></div>`);
+      dlg.querySelectorAll("[data-op]").forEach((b) => b.addEventListener("click", () => {
+        const op = b.dataset.op; dlg.close();
+        if (op === "ren") { const n = prompt("Nom du ticket", act.name); if (n && n.trim()) tks.rename(act.id, n.trim()); }
+        if (op === "dup") tks.create(`${act.name} (copie)`, JSON.parse(JSON.stringify(myTicket.get())));
+        if (op === "del" && confirm(`Supprimer « ${act.name} » ?`)) tks.remove(act.id);
+        draw(); slipBar();
+      }));
+    });
+    bindAnalysis(body, cur, byId, draw);
     bindPickButtons(body, draw);
     $("#mtStake")?.addEventListener("input", (e) => { const v = Number(e.target.value) || 0; store.set("tkStake", v); $("#mtCombo b").textContent = nf(v * myTicket.get().reduce((x, p) => x * p.fair_odds, 1), 2) + " €";
       body.querySelectorAll("[data-st]").forEach((x) => x.classList.toggle("on", Number(x.dataset.st) === v)); slipBar(); });
