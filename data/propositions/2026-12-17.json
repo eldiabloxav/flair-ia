@@ -240,6 +240,78 @@
    "prob": 0.33,
    "price": 3.93,
    "noted_at": "2026-12-15T21:41:30+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7023,
+   "match": "CSKA Sofia - FC Thun",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8629,
+   "price": null,
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7019,
+   "match": "FC Lugano - St. Truiden",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8629,
+   "price": null,
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7020,
+   "match": "Panathinaikos - Brighton",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8629,
+   "price": null,
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7022,
+   "match": "Universitatea Craiova - FC Copenhagen",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8629,
+   "price": null,
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7026,
+   "match": "Borac Banja Luka - Riga",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8629,
+   "price": null,
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7021,
+   "match": "Gent - Brann",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8629,
+   "price": null,
+   "noted_at": "2026-12-15T23:41:29+00:00"
   }
  ],
  "combos": [
@@ -276,6 +348,271 @@
    ],
    "prob": 0.607,
    "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     7023,
+     "-4.5"
+    ],
+    [
+     7019,
+     "-4.5"
+    ],
+    [
+     7020,
+     "-4.5"
+    ],
+    [
+     7022,
+     "-4.5"
+    ],
+    [
+     7026,
+     "-4.5"
+    ],
+    [
+     7021,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.413,
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "1. Le plus sûr",
+   "legs": [
+    [
+     7017,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.933,
+   "labels": [
+    "Plus de 0,5 buts (Atalanta - Mjallby AIF)"
+   ],
+   "dates": [
+    "2026-12-17T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "2. Doublé sûr",
+   "legs": [
+    [
+     7017,
+     "+0.5"
+    ],
+    [
+     7011,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.87,
+   "labels": [
+    "Plus de 0,5 buts (Atalanta - Mjallby AIF)",
+    "Plus de 0,5 buts (Monaco - Lincoln Red Imps FC)"
+   ],
+   "dates": [
+    "2026-12-17T20:00:00+00:00",
+    "2026-12-17T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "3. Triplé",
+   "legs": [
+    [
+     7017,
+     "+0.5"
+    ],
+    [
+     7011,
+     "+0.5"
+    ],
+    [
+     7028,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.812,
+   "labels": [
+    "Plus de 0,5 buts (Atalanta - Mjallby AIF)",
+    "Plus de 0,5 buts (Monaco - Lincoln Red Imps FC)",
+    "Plus de 0,5 buts (Kauno Žalgiris - Freiburg)"
+   ],
+   "dates": [
+    "2026-12-17T20:00:00+00:00",
+    "2026-12-17T20:00:00+00:00",
+    "2026-12-17T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "4. Spécial buts",
+   "legs": [
+    [
+     7017,
+     "+0.5"
+    ],
+    [
+     7011,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.87,
+   "labels": [
+    "Plus de 0,5 buts (Atalanta - Mjallby AIF)",
+    "Plus de 0,5 buts (Monaco - Lincoln Red Imps FC)"
+   ],
+   "dates": [
+    "2026-12-17T20:00:00+00:00",
+    "2026-12-17T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "5. Double chance x3",
+   "legs": [
+    [
+     7011,
+     "1N"
+    ],
+    [
+     7012,
+     "1N"
+    ],
+    [
+     7017,
+     "1N"
+    ]
+   ],
+   "prob": 0.686,
+   "labels": [
+    "Monaco ou nul (Monaco - Lincoln Red Imps FC)",
+    "Ajax ou nul (Ajax - Getafe)",
+    "Atalanta ou nul (Atalanta - Mjallby AIF)"
+   ],
+   "dates": [
+    "2026-12-17T20:00:00+00:00",
+    "2026-12-17T20:00:00+00:00",
+    "2026-12-17T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "6. Les deux marquent",
+   "legs": [
+    [
+     7399,
+     "BTTS_O"
+    ],
+    [
+     7020,
+     "BTTS_O"
+    ]
+   ],
+   "prob": 0.3,
+   "labels": [
+    "Les deux équipes marquent (Inter Club d'Escaldes - Aarhus GF)",
+    "Les deux équipes marquent (Panathinaikos - Brighton)"
+   ],
+   "dates": [
+    "2026-12-17T20:00:00+00:00",
+    "2026-12-17T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "7. Favori du jour",
+   "legs": [
+    [
+     7011,
+     "1"
+    ]
+   ],
+   "prob": 0.701,
+   "labels": [
+    "Victoire Monaco (Monaco - Lincoln Red Imps FC)"
+   ],
+   "dates": [
+    "2026-12-17T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "8. Combiné favoris",
+   "legs": [
+    [
+     7011,
+     "1"
+    ],
+    [
+     7012,
+     "1"
+    ]
+   ],
+   "prob": 0.485,
+   "labels": [
+    "Victoire Monaco (Monaco - Lincoln Red Imps FC)",
+    "Victoire Ajax (Ajax - Getafe)"
+   ],
+   "dates": [
+    "2026-12-17T20:00:00+00:00",
+    "2026-12-17T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "9. Value bet",
+   "legs": [
+    [
+     7027,
+     "H"
+    ]
+   ],
+   "prob": 0.507,
+   "labels": [
+    "Victoire Pafos (Pafos - Heart Of Midlothian)"
+   ],
+   "dates": [
+    "2026-12-17T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "10. Accord des IA",
+   "legs": [
+    [
+     7023,
+     "+0.5"
+    ],
+    [
+     7019,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.87,
+   "labels": [
+    "Plus de 0,5 buts (CSKA Sofia - FC Thun)",
+    "Plus de 0,5 buts (FC Lugano - St. Truiden)"
+   ],
+   "dates": [
+    "2026-12-17T20:00:00+00:00",
+    "2026-12-17T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-15T23:41:29+00:00"
   }
  ]
 }
