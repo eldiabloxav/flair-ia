@@ -89,3 +89,15 @@ def test_doublons_fusionnes():
     assert dedupe.find_pairs() == []
     # la prochaine fois, l'autre nom est reconnu directement
     assert teams.resolve_team("KF Egnatia Test", "Albania", source="c") == teams.resolve_team("Egnatia Rrogozhine Test", "Albania", source="c")
+
+
+def test_doublons_deux_noms_differents():
+    from moteur.services import dedupe
+    when = (datetime.now(timezone.utc) + timedelta(days=2)).replace(hour=21, minute=0, second=0, microsecond=0)
+    a1 = teams.resolve_team("Twentex", "Netherlands", source="a"); b1 = teams.resolve_team("Kairatx Almaty", "Kazakhstan", source="a")
+    a2 = teams.resolve_team("FC Twentex Enschede", "Netherlands", source="b"); b2 = teams.resolve_team("FC Kairatx", "Kazakhstan", source="b")
+    m1 = store.upsert_match("ECL", a1, b1, when.isoformat(), "a", status="SCHEDULED")
+    store.upsert_match("ECL", a2, b2, when.isoformat(), "b", status="SCHEDULED")
+    assert len(dedupe.auto_merge()) == 2
+    assert db.query("SELECT id FROM matches WHERE competition_id='ECL' AND utc_date=?", (when.isoformat(),)) == [{"id": m1}] or \
+        len(db.query("SELECT id FROM matches WHERE competition_id='ECL' AND utc_date=?", (when.isoformat(),))) == 1

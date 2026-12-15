@@ -13,7 +13,7 @@ from datetime import datetime
 from pathlib import Path
 
 from .. import db
-from .teams import merge_teams
+from .teams import _similarity, merge_teams, normalize
 
 PLACEHOLDER = re.compile(r"\b(tbd|tba|winner|vainqueur|loser|perdant|qualifi)", re.I)
 
@@ -44,7 +44,15 @@ def find_pairs(days_back: int = 30) -> list[tuple[dict, dict, str]]:
                 side = "away"
             elif x["away_id"] == y["away_id"] and x["home_id"] != y["home_id"]:
                 side = "home"
+            elif x["home_id"] != y["home_id"] and x["away_id"] != y["away_id"] and abs((_dt(y["utc_date"]) - _dt(x["utc_date"])).total_seconds()) <= 3600 \
+                    and _alike(x["hn"], y["hn"]) and _alike(x["an"], y["an"]):
+                side = "both"   # les deux clubs ont un autre nom : on exige des noms proches
             else:
+                continue
+            if side == "both":
+                pairs.append((x, y, "home"))
+                pairs.append((x, y, "away"))
+                used |= {x["id"], y["id"]}
                 continue
             names = (x[side[0] + "n"], y[side[0] + "n"])
             countries = {x[side[0] + "c"] or "", y[side[0] + "c"] or ""} - {""}
@@ -53,6 +61,14 @@ def find_pairs(days_back: int = 30) -> list[tuple[dict, dict, str]]:
             pairs.append((x, y, side))
             used |= {x["id"], y["id"]}
     return pairs
+
+
+def _alike(a: str, b: str) -> bool:
+    na, nb = normalize(a or ""), normalize(b or "")
+    if not na or not nb:
+        return False
+    short, long_ = sorted((na, nb), key=len)
+    return (len(short) >= 4 and short in long_) or _similarity(na, nb) >= 0.75
 
 
 def auto_merge(data: Path | None = None, rounds: int = 5) -> list[str]:
