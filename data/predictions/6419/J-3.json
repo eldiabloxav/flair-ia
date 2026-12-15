@@ -1,0 +1,403 @@
+{
+ "match_id": 6419,
+ "match": {
+  "id": 6419,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Lecce",
+  "away": "Inter",
+  "home_crest": "https://media.api-sports.io/football/teams/867.png",
+  "away_crest": "https://media.api-sports.io/football/teams/505.png",
+  "utc_date": "2026-12-18T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.08456925016037002,
+  "D": 0.1360534647354632,
+  "A": 0.7793772851041668
+ },
+ "final_probs": {
+  "H": 0.09331925016037002,
+  "D": 0.1360534647354632,
+  "A": 0.7706272851041668
+ },
+ "market_probs": {
+  "H": 0.10909411039026504,
+  "D": 0.1596162250157495,
+  "A": 0.7312896645939854
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "L’Inter veut déjà se débarrasser de John Stones",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a1962378557218444385-linter-veut-deja-se-debarrasser-de-john-stones",
+    "published": "2026-12-15T06:33:02+00:00"
+   },
+   {
+    "title": "Pec revela encontro com zagueiro do Inter após grave lesão e desabafa: \"Tive crise de ansiedade\"",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/15/pec-revela-encontro-com-zagueiro-do-inter-apos-grave-lesao-e-desabafa-tive-crise-de-ansiedade.ghtml",
+    "published": "2026-12-15T06:00:00+00:00"
+   },
+   {
+    "title": "Inter, lo spogliatoio è in subbuglio. Oltre a Lautaro Martinez c'è un altro problema",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/inter-spogliatoio-subbuglio-lautaro-martinez-problema-2303754",
+    "published": "2026-12-15T06:08:01+00:00"
+   },
+   {
+    "title": "Galliani vicino al calcio, Malagò isolato dal contesto romano. Under 17, segnali di speranza. Lazio, puoi sognare. Inter, tanto da lavorare. Fiorentina smarrita",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/l-occhio-del-ds/galliani-calcio-malago-isolato-contesto-romano-under-17-segnali-speranza-lazio-puoi-sognare-inter-la-2303905",
+    "published": "2026-12-15T06:10:00+00:00"
+   },
+   {
+    "title": "La strana mossa del Milan in Figc: con un colpo solo, Scaroni ha fatto fuori Inter e Juventus",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/strana-mossa-milan-figc-colpo-solo-scaroni-inter-juventus-2303835",
+    "published": "2026-12-15T06:12:01+00:00"
+   },
+   {
+    "title": "Paura per Ionut Radu: l'ex Inter legato e rinchiuso in casa durante una rapina a Vigo",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/2026/12/14-153303815/paura_per_ionut_radu_l_ex_inter_legato_e_rinchiuso_in_casa_durante_una_rapina_a_vigo/",
+    "published": "2026-12-14T16:37:59+00:00"
+   },
+   {
+    "title": "adidas, David Beckham unveil stunning Inter Miami-inspired Predator Elite boots",
+    "source": "90min.com",
+    "link": "https://www.90min.com/adidas-david-beckham-unveil-stunning-inter-miami-inspired-predator-elite-boots?utm_source=RSS",
+    "published": "2025-08-21T09:00:00+00:00"
+   },
+   {
+    "title": "Inter’s 2025/26 third kit released - and it’s another Total 90-style banger",
+    "source": "90min.com",
+    "link": "https://www.90min.com/inter-2025-26-third-kit-released-total-90-style?utm_source=RSS",
+    "published": "2025-09-13T23:30:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "0-2",
+ "expected_goals": {
+  "H": 0.8493224978318741,
+  "A": 2.6197750025369113
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 21,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Lecce joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Lecce : 5 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Inter : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 78%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Inter : 3 blessés ou suspendus.",
+  "Lecce joue le maintien (motivation forte).",
+  "Lecce : 5 blessés ou suspendus."
+ ],
+ "why": [
+  "Inter est nettement mieux classé à l'Elo (+317 points, terrain compris).",
+  "Forme sur 5 matchs : Lecce 4 pts, Inter 8 pts.",
+  "Buts attendus par le modèle : 0.8 – 2.6.",
+  "Blessés ou suspendus : Lecce 5, Inter 3.",
+  "Météo au coup d'envoi : Partiellement nuageux, 13 °C, pluie 0 mm, vent 13 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVDDN",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-1 vs Sassuolo",
+     "V 1-0 vs Napoli",
+     "D 1-2 vs Atalanta",
+     "D 0-3 vs Lazio",
+     "N 1-1 vs Torino"
+    ]
+   },
+   "away": {
+    "serie": "NDNVV",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 3-3 vs Torino",
+     "D 1-2 vs Dortmund",
+     "N 4-4 vs Frosinone",
+     "V 4-0 vs Genoa",
+     "V 2-0 vs Stuttgart"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Berisha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Gandelman",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Gaspar",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "I. Ilic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Pierotti",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Augusto",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Bastoni",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Calhanoglu",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 12.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 12.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 6,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.8493224978318741,
+    "A": 2.6197750025369113
+   },
+   "saison": {
+    "home": {
+     "pour": 1.23,
+     "contre": 1.83
+    },
+    "away": {
+     "pour": 2.66,
+     "contre": 1.21
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.25,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 6.25,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 8.0,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.10909411039026504,
+    "D": 0.1596162250157495,
+    "A": 0.7312896645939854
+   },
+   "reference": "moyenne des bookmakers"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.09331925016037002,
+    "D": 0.1360534647354632,
+    "A": 0.7706272851041668
+   },
+   "plus_de_2_5": 0.6733602377505161,
+   "les_deux_marquent": 0.5005807635354266,
+   "score_probable": "0-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Inter",
+   "prob": 0.771
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 21,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.0933,
+   "label": "Victoire Lecce"
+  },
+  "N": {
+   "p": 0.1361,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.7706,
+   "label": "Victoire Inter"
+  },
+  "1N": {
+   "p": 0.2294,
+   "label": "Lecce ou nul"
+  },
+  "N2": {
+   "p": 0.9067,
+   "label": "Nul ou Inter"
+  },
+  "12": {
+   "p": 0.8639,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9704,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8593,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6734,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4566,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1407,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3266,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5434,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7314,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5006,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4994,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.5387,
+   "label": "Lecce marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.9322,
+   "label": "Inter marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-15T07:52:41+00:00",
+ "sha256": "de20543cc0bf4b4751a375581f51e7298185c34102f1fe66a528c25df8d68f93"
+}
