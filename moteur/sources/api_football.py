@@ -214,15 +214,85 @@ def sync_lineups(force: bool = False) -> int:
     return n
 
 
+# ------------------------------------------------------------------ classements et transferts
+LEAGUE_COMPS = ("PL", "PD", "SA", "BL1", "FL1")
+
+
+def sync_standings(comp: str, season_year: int, season: str, force: bool = False) -> int:
+    """Classement officiel (toutes les 6 h) : rang, points, forme, domicile/extérieur, qualification."""
+    items = _get("/standings", {"league": LEAGUE_IDS[comp], "season": season_year}, ttl=360, force=force)
+    groups = ((items[0] if items else {}).get("league") or {}).get("standings") or []
+    tables = []
+    for grp in groups:
+        rows = []
+        for r in grp:
+            t = r.get("team") or {}
+            side = lambda k: {"j": (r.get(k) or {}).get("played"), "g": (r.get(k) or {}).get("win"), "n": (r.get(k) or {}).get("draw"),  # noqa: E731
+                              "p": (r.get(k) or {}).get("lose"), "bp": ((r.get(k) or {}).get("goals") or {}).get("for"),
+                              "bc": ((r.get(k) or {}).get("goals") or {}).get("against")}
+            rows.append({"rang": r.get("rank"), "equipe": t.get("name"), "logo": t.get("logo"), "apif": t.get("id"),
+                         "pts": r.get("points"), "diff": r.get("goalsDiff"), "forme": r.get("form") or "",
+                         "info": r.get("description") or "", "groupe": r.get("group") or "",
+                         **side("all"), "dom": side("home"), "ext": side("away")})
+            if comp in LEAGUE_COMPS and t.get("id"):
+                db.execute("INSERT INTO transfer_sync(team_apif, team_name, competition_id) VALUES (?,?,?) "
+                           "ON CONFLICT(team_apif) DO UPDATE SET team_name=excluded.team_name, competition_id=excluded.competition_id",
+                           (t["id"], t.get("name"), comp))
+        if rows:
+            tables.append({"nom": rows[0]["groupe"], "lignes": rows})
+    if not tables:
+        return 0
+    db.execute("INSERT INTO league_tables(competition_id, season, data, source, updated_at) VALUES (?,?,?,?,?) "
+               "ON CONFLICT(competition_id, season) DO UPDATE SET data=excluded.data, source=excluded.source, updated_at=excluded.updated_at",
+               (comp, season, json.dumps(tables, ensure_ascii=False), SOURCE, db.utcnow()))
+    return sum(len(t["lignes"]) for t in tables)
+
+
+def sync_transfers(max_teams: int = 25, force: bool = False) -> int:
+    """Transferts des clubs des 5 grands championnats : chaque club est relu une fois par jour,
+    par petits lots pour ménager le quota. Seuls les transferts des 12 derniers mois sont gardés."""
+    cutoff_sync = (datetime.now(timezone.utc) - timedelta(hours=22)).isoformat()
+    teams = db.query("SELECT team_apif, team_name FROM transfer_sync WHERE fetched_at IS NULL OR fetched_at < ? "
+                     "ORDER BY COALESCE(fetched_at, '') LIMIT ?", (cutoff_sync, max_teams))
+    keep_from = (datetime.now(timezone.utc) - timedelta(days=365)).date().isoformat()
+    now, n = db.utcnow(), 0
+    for t in teams:
+        items = _get("/transfers", {"team": t["team_apif"]}, ttl=1320, force=force)
+        for it in items:
+            p = it.get("player") or {}
+            for tr in it.get("transfers") or []:
+                day = (tr.get("date") or "")[:10]
+                tin, tout = ((tr.get("teams") or {}).get("in") or {}), ((tr.get("teams") or {}).get("out") or {})
+                if not p.get("name") or day < keep_from or day > now[:10]:
+                    continue
+                db.execute(
+                    "INSERT INTO transfers(player_apif, player_name, date, type, in_apif, in_name, in_logo, out_apif, out_name, out_logo, updated_at) "
+                    "VALUES (?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(player_name, date, in_name, out_name) DO UPDATE SET type=excluded.type, "
+                    "in_logo=excluded.in_logo, out_logo=excluded.out_logo, updated_at=excluded.updated_at",
+                    (p.get("id"), p["name"], day, tr.get("type"), tin.get("id"), tin.get("name"), tin.get("logo"),
+                     tout.get("id"), tout.get("name"), tout.get("logo"), now))
+                n += 1
+        db.execute("UPDATE transfer_sync SET fetched_at=? WHERE team_apif=?", (now, t["team_apif"]))
+    db.execute("DELETE FROM transfers WHERE date < ?", (keep_from,))
+    return n
+
+
 def sync_all(progress=None, force: bool = False) -> dict:
     if not enabled():
         return {"ignoré": "pas de clé API_FOOTBALL_KEY"}
     season = store.current_season()
     year = int(season[:4])
-    total = {"absences": 0, "joueurs": 0, "matchs liés": 0, "cotes": 0, "compos": 0}
+    total = {"absences": 0, "joueurs": 0, "matchs liés": 0, "cotes": 0, "compos": 0, "classements": 0, "transferts": 0}
     for i, comp in enumerate(LEAGUE_IDS, 1):
         if progress:
             progress(f"API-Football : {comp}", i / (len(LEAGUE_IDS) + 1))
+        try:
+            total["classements"] += sync_standings(comp, year, season, force)
+        except PlanRestricted as exc:
+            db.log_sync(SOURCE, "erreur", str(exc))
+            return {"erreur": str(exc)}
+        except Exception as exc:
+            db.log_sync(SOURCE, "erreur", f"classement {comp} : {exc}")
         try:
             total["absences"] += sync_injuries(comp, year, force)
             for ep in ("topscorers", "topassists", "topyellowcards"):
@@ -234,6 +304,10 @@ def sync_all(progress=None, force: bool = False) -> dict:
             return {"erreur": str(exc)}
         except Exception as exc:
             db.log_sync(SOURCE, "erreur", f"{comp} : {exc}")
+    try:
+        total["transferts"] = sync_transfers(force=force)
+    except Exception as exc:
+        db.log_sync(SOURCE, "erreur", f"transferts : {exc}")
     try:
         total["compos"] = sync_lineups(force)
     except Exception as exc:

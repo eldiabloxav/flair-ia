@@ -222,6 +222,34 @@ CREATE TABLE IF NOT EXISTS news_items (
     fetched_at  TEXT NOT NULL,
     team_ids    TEXT DEFAULT ''
 );
+-- Classements officiels (API-Football) : un instantané JSON par compétition et saison
+CREATE TABLE IF NOT EXISTS league_tables (
+    competition_id  TEXT NOT NULL,
+    season          TEXT NOT NULL,
+    data            TEXT NOT NULL,
+    source          TEXT,
+    updated_at      TEXT NOT NULL,
+    PRIMARY KEY (competition_id, season)
+);
+-- Transferts officiels (API-Football)
+CREATE TABLE IF NOT EXISTS transfers (
+    id              INTEGER PRIMARY KEY AUTOINCREMENT,
+    player_apif     INTEGER,
+    player_name     TEXT NOT NULL,
+    date            TEXT NOT NULL,
+    type            TEXT,
+    in_apif INTEGER, in_name TEXT, in_logo TEXT,
+    out_apif INTEGER, out_name TEXT, out_logo TEXT,
+    updated_at      TEXT NOT NULL,
+    UNIQUE(player_name, date, in_name, out_name)
+);
+CREATE INDEX IF NOT EXISTS ix_transfers_date ON transfers(date);
+CREATE TABLE IF NOT EXISTS transfer_sync (
+    team_apif       INTEGER PRIMARY KEY,
+    team_name       TEXT,
+    competition_id  TEXT,
+    fetched_at      TEXT
+);
 CREATE TABLE IF NOT EXISTS sync_log (
     id          INTEGER PRIMARY KEY AUTOINCREMENT,
     started_at  TEXT NOT NULL,

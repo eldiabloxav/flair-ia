@@ -154,10 +154,10 @@ def test_aucun_mot_interdit_ni_lien_operateur_dans_l_app():
         anj = {"betclic.fr", "winamax.fr", "unibet.fr", "pmu.fr", "bet365.fr", "netbet.fr", "bwin.fr", "betsson.fr",
                "circusbet.fr", "daznbet.fr", "feelingbet.fr", "olybet.fr", "genybet.fr", "yesorno-jeu.fr", "vbet.fr",
                "pokerstarssports.fr", "parionssport.fdj.fr"}
-        bet_words = re.compile(r"https?://[^\"' ]*(bet|pari|winamax|unibet|pmu|bwin)[^\"' ]*", re.I)
+        bet_words = re.compile(r"https?://[^\"' ]*(bet|pari(?!sien)|winamax|unibet|pmu|bwin)[^\"' ]*", re.I)
         for url in bet_words.findall(txt) and re.findall(r"https?://[^\"' )]+", txt):
             host = re.sub(r"^https?://", "", url).split("/")[0].lower()
-            if re.search(r"(bet|pari|winamax|unibet|pmu|bwin)", host):
+            if re.search(r"(bet|pari(?!sien)|winamax|unibet|pmu|bwin)", host):
                 assert any(host == d or host.endswith("." + d) for d in anj), f"{f.name}: opérateur non agréé ANJ {host}"
         if any(d in txt for d in anj):
             assert "09 74 75 13 13" in txt and "18 ans" in txt

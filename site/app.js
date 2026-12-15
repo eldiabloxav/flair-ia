@@ -262,7 +262,7 @@ async function viewMatches(params) {
   const groups = q ? [["Résultats de recherche", list]] : comps.map((c) => [c, list.filter((m) => m.competition === c)]);
   for (const [c, ms] of groups) {
     const cid = (ms[0] || {}).competition_id;
-    html += `<details class="league" open><summary><span><span class="flag" aria-hidden="true">${FLAGS[cid] || "⚽"}</span>${esc(c)}</span><span class="small muted">${ms.length} match${ms.length > 1 ? "s" : ""}</span></summary>${ms.map((m) => row(m, now, seen)).join("")}</details>`;
+    html += `<details class="league" open><summary><span><span class="flag" aria-hidden="true">${FLAGS[cid] || "⚽"}</span>${esc(c)}</span><span class="small muted">${ms.length} match${ms.length > 1 ? "s" : ""}${q ? "" : ` · <a class="lglink" href="#/ligue/${esc(cid)}" onclick="event.stopPropagation()">Classement, buteurs… ›</a>`}</span></summary>${ms.map((m) => row(m, now, seen)).join("")}</details>`;
   }
   html += `<p class="legend small muted">🤖 analysé par les IA · 💎 value bet · 👀 à surveiller · ⚠️ piégeux · ● mis à jour<br>Mis à jour ${fmtDate(data.generated_at)} · ${lossPhrase(0.85)}</p>`;
   main.innerHTML = html;
@@ -435,23 +435,25 @@ async function viewMatch(id) {
   if (veille) comptes += crBlock(veille.compte_rendu, m, `Compte rendu de la veille · ${fmtDate(veille.published_at)}`, sumOf(veille));
   if (!comptes && d.compte_rendu) comptes = crBlock(d.compte_rendu, m, "Compte rendu (provisoire)", null) +
     '<p class="small muted center">Le compte rendu des IA est publié la veille à 18 h, puis ajusté le jour J après l\'annonce des compositions.</p>';
-  const tabs = [["resume", "Aperçu"], ["cr", "Analyse"], ["avis", "Avis"], ["stats", "Stats"], ["infos", "Infos"]];
+  const tabs = [["resume", "Aperçu"], ["cr", "Analyse"], ["avis", "Avis"], ["stats", "Stats"], ["presse", "Presse"], ["infos", "Infos"]];
   const panels = {
     resume: resume + (!isNA(after) ? `<div class="note">Score final <b>${esc(after.score)}</b> (mi-temps ${esc(after.mi_temps)})</div>` : "") + `<h2>Le duel des avis</h2>` + duel + vote + sec("Risques et avocat du diable", risques, rk.score >= 30),
     cr: comptes + linksBlock(),
     avis: `<h2>Les IA</h2>` + ias + `<h2>Les humains</h2>` + humains,
     stats: sec("Statistiques", stats, true) + sec("Compos et absences", compos + absHtml) + sec("Contexte", contexte) + sec("Marché (information)", marche),
+    presse: window.FlairLigues ? window.FlairLigues.pressPanel(m, m.competition_id, it?.headlines || []) : "",
     infos: sec("Journal des versions", journalHtml, true) + sec("Sources et données", sources) + linksBlock(),
   };
   const cur = store.get("matchTab", "resume");
   main.innerHTML = `<p><a href="#/" class="small">← Matchs</a></p>
-    <div class="mhead"><div class="meta"><span>${esc(m.competition)}</span><span>${fmtDate(m.utc_date)}</span></div>
+    <div class="mhead"><div class="meta"><a href="#/ligue/${esc(m.competition_id)}">${esc(m.competition)} ›</a><span>${fmtDate(m.utc_date)}</span></div>
     ${teamsLine(m, m.score)}<p class="hl center">${esc(headline({ ...m, probs: p }))}</p>
     ${m.status === "terminé" && !d.history?.official ? '<div class="note warn">Aucun pronostic n\'avait été figé avant ce match : chiffres recalculés après coup, non comptés dans la Performance.</div>' : ""}
     <button class="btn wide" id="addTkBtn" type="button">➕ Ajouter à mon ticket</button>
     <div class="iconrow"><button class="ib" id="favBtn" type="button" aria-pressed="${isFav}"><span>${isFav ? "★" : "☆"}</span>${isFav ? "Suivi" : "Suivre"}</button>
       <button class="ib" id="teamBtn" type="button"><span>♥</span>Mes équipes</button>
       <a class="ib" href="#/jeu/parier/${m.id}"><span>🎯</span>Pari virtuel</a>
+      <button class="ib" id="pressBtn" type="button"><span>📰</span>Presse</button>
       <button class="ib" id="shareBtn" type="button"><span>↗</span>Partager</button></div></div>
     <div class="mtabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${k === cur}" class="${k === cur ? "on" : ""}">${l}</button>`).join("")}</div>
     ${tabs.map(([k]) => `<section class="panel" data-panel="${k}" ${k === cur ? "" : "hidden"}>${panels[k]}</section>`).join("")}
@@ -466,6 +468,7 @@ async function viewMatch(id) {
     main.querySelectorAll("[data-vote]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
   }));
   $("#shareBtn").addEventListener("click", () => share(m, p, d.confidence));
+  $("#pressBtn")?.addEventListener("click", () => main.querySelector('[data-tab="presse"]')?.click());
   $("#addTkBtn")?.addEventListener("click", () => marketDialog(m, d.markets_all || {}, d.ai_markets || {}, id));
   $("#favBtn").addEventListener("click", (e) => {
     const f = store.get("favs", []); const i = f.indexOf(Number(id));
@@ -976,15 +979,22 @@ async function route() {
   const [path, qs] = hash.split("?");
   const params = new URLSearchParams(qs || "");
   const parts = path.split("/").filter(Boolean);
-  const tab = parts[0] === "tickets" || parts[0] === "bilan" ? "tickets" : parts[0] === "perf" ? "perf" : parts[0] === "jeu" ? "jeu" : parts[0] === "infos" ? "infos" : "matchs";
+  const tab = parts[0] === "tickets" ? "tickets" : ["perf", "infos", "liens", "robots", "plus", "bilan"].includes(parts[0]) ? "plus"
+    : parts[0] === "jeu" ? "jeu" : ["ligues", "ligue", "equipe"].includes(parts[0]) ? "ligues" : parts[0] === "mercato" ? "mercato" : "matchs";
   document.querySelectorAll(".tabs a").forEach((a) => {
     if (a.dataset.tab === tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
   main.innerHTML = '<p class="loading">Chargement…</p>';
   try {
+    const FL = window.FlairLigues;
     if (parts[0] === "match" && parts[1]) await viewMatch(parts[1]);
-    else if (tab === "perf") await viewPerf();
-    else if (tab === "infos") await viewInfos();
+    else if (parts[0] === "perf") await viewPerf();
+    else if (parts[0] === "infos") await viewInfos();
+    else if (parts[0] === "plus") FL.viewPlus();
+    else if (parts[0] === "ligues") await FL.viewLigues();
+    else if (parts[0] === "ligue" && parts[1]) await FL.viewLigue(parts[1], parts[2]);
+    else if (parts[0] === "equipe" && parts[2]) await FL.viewEquipe(parts[1], decodeURIComponent(parts.slice(2).join("/")));
+    else if (parts[0] === "mercato") await FL.viewMercato(params);
     else if (parts[0] === "robots") await viewRobots();
     else if (parts[0] === "bilan") await viewBilan(null);
     else if (tab === "tickets") await viewTickets();
@@ -1002,7 +1012,8 @@ async function route() {
 }
 updateBotDot(); setInterval(updateBotDot, 10 * 60 * 1000);
 updateTicketBadge();
-window.Flair = { api, esc, pct, store, bar, confBadge, riskBadge, teamsLine, fmtDate, fmtDay, fmtTime, openDialog, shareDialog, qrSvg, lossPhrase, NA, route, main, dlg, LAB };
+window.Flair = { api, esc, pct, store, bar, confBadge, riskBadge, teamsLine, fmtDate, fmtDay, fmtTime, openDialog, shareDialog, qrSvg, lossPhrase, NA, route, main, dlg, LAB,
+  row, dayKey, dayLabel, crest, toast, nf, RESPONSABLE };
 /* ---------- Verrou de la période de test (accès privé) ---------- */
 async function sha256(text) {
   const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));

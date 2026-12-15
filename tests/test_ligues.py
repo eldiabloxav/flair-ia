@@ -1,0 +1,73 @@
+"""Tests : classements, transferts et pages Championnats / Mercato."""
+import json
+import os
+import tempfile
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+os.environ.setdefault("FLAIR_DATA_DIR", tempfile.mkdtemp())
+os.environ["AUTO_UPDATE_HOURS"] = "0"
+
+from moteur import db  # noqa: E402
+from moteur.flair import ligues  # noqa: E402
+from moteur.services import store, teams  # noqa: E402
+from moteur.sources import api_football  # noqa: E402
+
+db.init_db()
+
+
+def _row(rank, tid, name, pts):
+    side = {"played": 15, "win": 10, "draw": 3, "lose": 2, "goals": {"for": 30, "against": 12}}
+    return {"rank": rank, "team": {"id": tid, "name": name, "logo": f"https://logo/{tid}.png"}, "points": pts, "goalsDiff": 18,
+            "group": "Ligue 1", "form": "WWDLW", "description": "Ligue des champions" if rank == 1 else None,
+            "all": side, "home": side, "away": side}
+
+
+def test_classement_et_transferts(monkeypatch):
+    season = store.current_season()
+    today = datetime.now(timezone.utc).date()
+
+    def fake(path, params, ttl=180, force=False):
+        if path == "/standings":
+            return [{"league": {"standings": [[_row(1, 85, "Paris Saint Germain", 36), _row(2, 81, "Marseille", 31)]]}}]
+        if path == "/transfers":
+            return [{"player": {"id": 1, "name": "Joueur Test"}, "transfers": [
+                {"date": (today - timedelta(days=20)).isoformat(), "type": "€ 25M",
+                 "teams": {"in": {"id": 85, "name": "Paris Saint Germain", "logo": "x"}, "out": {"id": 50, "name": "Benfica", "logo": "y"}}},
+                {"date": "2015-07-01", "type": "Loan", "teams": {"in": {"id": 81, "name": "Marseille"}, "out": {"id": 9, "name": "Vieux club"}}}]}]
+        return []
+    monkeypatch.setattr(api_football, "_get", fake)
+    assert api_football.sync_standings("FL1", int(season[:4]), season) == 2
+    assert api_football.sync_transfers(max_teams=10) == 2       # 1 transfert récent × 2 clubs lus (même ligne mise à jour)
+    rows = db.query("SELECT * FROM transfers")
+    assert len(rows) == 1 and rows[0]["player_name"] == "Joueur Test"   # le vieux transfert est ignoré
+    assert api_football.sync_transfers(max_teams=10) == 0       # chaque club n'est relu qu'une fois par jour
+
+    out = Path(tempfile.mkdtemp())
+    card = {"id": 1, "competition_id": "FL1", "status": "terminé", "utc_date": "2026-12-01T20:00:00+00:00", "official_palier": "H-1",
+            "probs": {"H": 0.6, "D": 0.25, "A": 0.15}, "fthg": 2, "ftag": 1}
+    res = ligues.build([card], out)
+    assert res["ligues"] >= 1
+    page = json.loads((out / "ligue" / "FL1.json").read_text(encoding="utf-8"))
+    assert page["classement"]["source"] == "officiel"
+    assert page["classement"]["groupes"][0]["lignes"][0]["equipe"] == "Paris Saint Germain"
+    assert page["flair"] == {"n": 1, "justes": 1, "taux": 1.0}
+    assert page["transferts"] and page["transferts"][0]["genre"] == "transfert payant"
+    tr = json.loads((out / "transferts.json").read_text(encoding="utf-8"))
+    assert tr["transferts"][0]["ligues"] == ["FL1"]
+
+
+def test_classement_calcule_en_secours():
+    season = store.current_season()
+    a = teams.resolve_team("Equipe Alpha", "Spain", source="t")
+    b = teams.resolve_team("Equipe Beta", "Spain", source="t")
+    store.upsert_match("PD", a, b, (datetime.now(timezone.utc) - timedelta(days=2)).isoformat(), "t", status="FINISHED", fthg=0, ftag=2)
+    t = ligues.table("PD", season)
+    assert t["source"] == "calculé"
+    top = t["groupes"][0]["lignes"][0]
+    assert top["equipe"] == "Equipe Beta" and top["pts"] == 3 and top["ext"]["g"] == 1
+
+
+def test_genre_et_montant():
+    assert ligues.kind_of("Loan") == "prêt" and ligues.kind_of("Back from Loan") == "retour de prêt"
+    assert ligues.kind_of("Free") == "libre" and ligues.amount("€ 25M") == "€ 25 M"

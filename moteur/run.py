@@ -24,7 +24,7 @@ from pathlib import Path
 
 from . import db
 from .config import settings
-from .flair import ai, backtest, dossier, groups_backend, intuition, journal, performance, share
+from .flair import ai, backtest, dossier, groups_backend, intuition, journal, ligues, performance, share
 from .flair import report as compte_rendu
 
 AI_PALIERS = tuple(p.strip() for p in os.environ.get("AI_PALIERS", "VEILLE,COMPOS").split(",") if p.strip())
@@ -156,6 +156,11 @@ def main(argv=None) -> int:
     (root / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")  # période de test : non référencé
     _write(data / "matches.json", {"generated_at": db.utcnow(), "competitions": list(settings.competitions),
                                    "matches": cards})
+    try:  # pages Championnats et Mercato : ne bloquent jamais la publication des pronostics
+        print("Championnats / mercato :", ligues.build(cards, data))
+    except Exception as exc:
+        errors.append({"match_id": "ligues", "error": str(exc)[:300]})
+        print("[erreur] championnats :", exc, file=sys.stderr)
     tk = compte_rendu.tickets(cards)
     _write(data / "tickets.json", tk)
     # Sélection du jour (≥ 80 % estimés) : aujourd'hui et demain, puis figée une fois pour mesurer sa réussite réelle

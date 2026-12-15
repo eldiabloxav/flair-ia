@@ -24,21 +24,85 @@
     return g;
   }
   function saveSolo(g) { store.set("game", g); }
+  /* ---------- Marchés et coupon (plusieurs matchs, tous les paris) ---------- */
+  const LEGACY = { H: "1", D: "N", A: "2" };
+  const ORDER = [["Résultat", ["1", "N", "2"]], ["Double chance", ["1N", "N2", "12"]], ["Nombre de buts", ["+0.5", "+1.5", "+2.5", "+3.5", "-1.5", "-2.5", "-3.5", "-4.5"]],
+    ["Les deux équipes marquent", ["BTTS_O", "BTTS_N"]], ["Équipe qui marque", ["DOM_MARQUE", "EXT_MARQUE"]]];
+  function legWins(key, h, a) {
+    const t = h + a;
+    switch (key) {
+      case "1": return h > a; case "N": return h === a; case "2": return h < a;
+      case "1N": return h >= a; case "N2": return h <= a; case "12": return h !== a;
+      case "BTTS_O": return h > 0 && a > 0; case "BTTS_N": return h === 0 || a === 0;
+      case "DOM_MARQUE": return h > 0; case "EXT_MARQUE": return a > 0;
+      default: { const m = /^([+-])(\d+(?:\.\d+)?)$/.exec(key); if (m) return m[1] === "+" ? t > +m[2] : t < +m[2]; return false; }
+    }
+  }
+  function labelOf(c, key) {
+    const mk = c.markets?.[key]; if (mk?.label) return mk.label;
+    return key === "1" ? `Victoire ${c.home}` : key === "N" ? "Match nul" : key === "2" ? `Victoire ${c.away}` : key;
+  }
+  function oddsOf(c, key) {
+    const go = c.game_odds || {};
+    if (key === "1" && go.H) return go.H; if (key === "N" && go.D) return go.D; if (key === "2" && go.A) return go.A;
+    const p = c.markets?.[key]?.p; if (!p) return null;
+    return Math.min(50, Math.max(1.03, Math.round(100 / p) / 100));
+  }
+  function normBet(b) {  // anciens paris (un seul match, 1/N/2) → format coupon
+    if (b.legs) return b;
+    const key = LEGACY[b.sel || b.selection] || b.sel;
+    return { ...b, type: "simple", legs: [{ match_id: b.match_id, match: b.label, key, pick: key, odds: b.odds, status: b.status === "en cours" ? "en cours" : b.status }],
+             ai_legs: b.ai_pick ? [{ match_id: b.match_id, key: LEGACY[b.ai_pick], odds: b.ai_odds || b.odds }] : [] };
+  }
+  async function resultOf(id, byId) {
+    let m = byId.get(id);
+    if (!m || (m.status !== "terminé" && m.status !== "annulé" && m.status !== "reporté")) {
+      try { const d = await F.api(`match/${id}.json`); const sc = d.official_data?.apres_match?.score;
+        if (sc || ["annulé", "reporté"].includes(d.match.status)) m = { status: d.match.status, fthg: sc ? +sc.split("-")[0] : null, ftag: sc ? +sc.split("-")[1] : null }; } catch { /* plus publié */ }
+    }
+    return m;
+  }
   async function settleSolo(g, cards) {
     const byId = new Map(cards.map((c) => [c.id, c]));
     let changed = false;
+    g.bets = g.bets.map(normBet);
     for (const b of g.bets.filter((x) => x.status === "en cours")) {
-      let m = byId.get(b.match_id);
-      if (!m) { try { const d = await F.api(`match/${b.match_id}.json`); m = { status: d.match.status, fthg: d.official_data.apres_match?.score ? +d.official_data.apres_match.score.split("-")[0] : null, ftag: d.official_data.apres_match?.score ? +d.official_data.apres_match.score.split("-")[1] : null }; } catch { continue; } }
-      if (m.status === "annulé" || m.status === "reporté") { b.status = "remboursé"; b.payout = b.stake; g.balance += b.stake; changed = true; }
-      else if (m.status === "terminé" && m.fthg != null) {
-        const out = OUT(m); const win = out === b.sel;
-        b.status = win ? "gagné" : "perdu"; b.payout = win ? Math.round(b.stake * b.odds) : 0; g.balance += b.payout;
-        b.ai_win = out === b.ai_pick; b.settled_at = new Date().toISOString(); changed = true;
+      for (const l of b.legs.filter((x) => x.status === "en cours")) {
+        const m = await resultOf(l.match_id, byId);
+        if (!m) continue;
+        if (m.status === "annulé" || m.status === "reporté") { l.status = "annulé"; changed = true; }
+        else if (m.status === "terminé" && m.fthg != null) { l.status = legWins(l.key, m.fthg, m.ftag) ? "gagné" : "perdu"; l.score = `${m.fthg}-${m.ftag}`; l.res = [m.fthg, m.ftag]; changed = true; }
+      }
+      const st = b.legs.map((l) => l.status);
+      if (st.includes("perdu") || !st.includes("en cours")) {
+        const alive = b.legs.filter((l) => l.status === "gagné");
+        if (st.includes("perdu")) { b.status = "perdu"; b.payout = 0; }
+        else if (!alive.length) { b.status = "remboursé"; b.payout = b.stake; }
+        else { b.status = "gagné"; b.payout = Math.round(b.stake * alive.reduce((x, l) => x * l.odds, 1)); }
+        g.balance += b.payout;
+        const done = b.legs.filter((l) => l.res);
+        b.ai_win = (b.ai_legs || []).length > 0 && (b.ai_legs || []).every((al) => { const l = done.find((x) => x.match_id === al.match_id); return l && legWins(al.key, l.res[0], l.res[1]); });
+        b.ai_odds = (b.ai_legs || []).filter((al) => !b.legs.some((l) => l.match_id === al.match_id && l.status === "annulé")).reduce((x, l) => x * l.odds, 1);
+        b.settled_at = new Date().toISOString(); changed = true;
       }
     }
     if (changed) { awardTrophies(g); saveSolo(g); }
     return changed;
+  }
+  const slip = { get: () => store.get("slip", []), set: (v) => store.set("slip", v) };
+  function toggleLeg(c, key) {
+    let s = slip.get(); const i = s.findIndex((l) => l.match_id === c.id && l.key === key);
+    if (i >= 0) { s.splice(i, 1); slip.set(s); return false; }
+    const odds = oddsOf(c, key); if (!odds) return false;
+    s = s.filter((l) => !(l.match_id === c.id && conflict(l.key, key)));
+    s.push({ match_id: c.id, match: `${c.home} - ${c.away}`, competition: c.competition, utc_date: c.utc_date, key, pick: labelOf(c, key), odds,
+             p: c.markets?.[key]?.p ?? null, ai_key: c.pick ? LEGACY[c.pick] : null, ai_odds: c.pick ? oddsOf(c, LEGACY[c.pick]) : null });
+    slip.set(s); return true;
+  }
+  /** Deux paris contradictoires sur le même match (1 et 2, plus et moins de 2,5…) : le nouveau remplace l'ancien. */
+  function conflict(a, b) {
+    const grp = (k) => (["1", "N", "2", "1N", "N2", "12"].includes(k) ? "res" : k.startsWith("BTTS") ? "btts" : /^[+-]/.test(k) ? "ou" + k.slice(1) : k);
+    return grp(a) === grp(b);
   }
   function stats(bets) {
     const settled = bets.filter((b) => b.status === "gagné" || b.status === "perdu");
@@ -98,9 +162,10 @@
       catch (e) { main.innerHTML = `<div class="empty">${esc(e.message)}<br><span class="small">Le mode solo reste disponible si le serveur est indisponible.</span></div>`; return; }
       st = { balance: me.balance, pauseUntil: me.pause_until, bets: me.bets || [], pseudo: me.pseudo, trophies: me.trophies || [], dailyLimit: me.daily_limit || 10 };
     } else { st = loadSolo(); await settleSolo(st, cards); }
-    const s = stats(st.bets.map((b) => ({ ...b, sel: b.sel || b.selection })));
+    const s = stats(st.bets);
     const paused = st.pauseUntil && new Date(st.pauseUntil) > new Date();
-    const open = cards.filter((c) => new Date(c.utc_date) > new Date() && c.game_odds);
+    const open = cards.filter((c) => new Date(c.utc_date) > new Date() && c.game_odds).sort((a, b) => a.utc_date.localeCompare(b.utc_date));
+    st.bets = (st.bets || []).map(normBet);
     const pending = st.bets.filter((b) => b.status === "en cours");
     main.innerHTML = `<h1>Jeu entre amis</h1>
       <p class="muted small">100 % virtuel : ${START} crédits par saison, aucun argent réel, aucun lot. Juste pour le plaisir de comparer.</p>
@@ -115,11 +180,14 @@
         <p class="small muted">L'IA « mise » la même somme que toi, sur son favori, à la même cote. Précision affichée à partir de 10 paris réglés. Semaine : ${s.week >= 0 ? "+" : ""}${s.week} · mois : ${s.month >= 0 ? "+" : ""}${s.month}.</p>
         ${st.trophies?.length ? `<p>${st.trophies.map((t) => `<span class="badge">🏆 ${esc(t)}</span>`).join(" ")}</p>` : ""}</div>
       ${ONLINE ? groupsHtml(groups) : `<div class="card"><h2>Groupes d'amis</h2><p class="small">Les groupes ne sont pas encore activés sur cette installation (il faut un petit serveur gratuit, voir le guide). En attendant, tu joues en solo contre l'IA.</p></div>`}
-      <h2>Parier (virtuel) sur un match</h2>
-      ${paused ? "" : open.length ? open.slice(0, 15).map((c) => `<a class="card" href="#/jeu/parier/${c.id}"><div class="meta"><span>${esc(c.competition)}</span><span>${F.fmtDate(c.utc_date)}</span></div>
-        ${F.teamsLine(c)}<div class="row small"><span class="badge">1 @ ${c.game_odds.H}</span><span class="badge">N @ ${c.game_odds.D}</span><span class="badge">2 @ ${c.game_odds.A}</span></div></a>`).join("") : '<p class="empty">Aucun match ouvert pour l\'instant.</p>'}
-      ${pending.length ? `<h2>Paris en cours</h2>${betsTable(pending)}` : ""}
+      <div id="slipBox"></div>
+      ${pending.length ? `<h2>Paris en cours (${pending.length})</h2>${betsTable(pending)}` : ""}
       ${st.bets.length > pending.length ? `<details class="sec"><summary>Historique</summary><div class="in">${betsTable(st.bets.filter((b) => b.status !== "en cours").slice(-30).reverse())}</div></details>` : ""}
+      <h2>Parier (virtuel)</h2>
+      ${paused ? "" : `<p class="small muted">Touche 1, N ou 2 pour l'ajouter à ton coupon, ou « + paris » pour les buts, la double chance, les deux marquent… Tu peux mélanger autant de matchs que tu veux.</p>
+        <form class="search" role="search" id="gForm"><input type="search" id="gQ" placeholder="Rechercher une équipe…" aria-label="Rechercher un match"></form>
+        <div class="filters" id="gComp">${["Tous", ...new Set(open.map((c) => c.competition))].map((c, i) => `<button class="chip" type="button" data-gc="${esc(c)}" aria-pressed="${i === 0}">${esc(c)}</button>`).join("")}</div>
+        <div id="gList"></div>`}
       <div class="card"><h2>Jeu responsable</h2>
         <div class="row"><button class="btn ghost" id="pause" type="button" ${paused ? "disabled" : ""}>Faire une pause de 24 h</button>
         <label class="small">Paris max par jour <input type="number" id="dlimit" min="1" max="50" value="${st.dailyLimit || 10}" style="width:80px"></label></div>
@@ -145,52 +213,119 @@
       try { await sb.rpc("delete_me"); store.set("sb.session", null); alert("Compte supprimé."); render([], params); } catch (e) { alert(e.message); }
     });
     q("#newGroup")?.addEventListener("click", createGroup);
+    if (!paused) { drawList(open, ""); bindList(open); }
+    drawSlip(st, () => render([], params));
     main.querySelectorAll("[data-group]").forEach((b) => b.addEventListener("click", () => leaderboard(b.dataset.group, b.dataset.name, b.dataset.code)));
   }
   function betsTable(list) {
-    return `<div class="scroll"><table><thead><tr><th>Match</th><th>Choix</th><th class="num">Mise</th><th class="num">Cote</th><th>État</th></tr></thead><tbody>
-      ${list.map((b) => `<tr><td>${esc(b.label)}<br><span class="small muted">cote figée le ${F.fmtDate(b.odds_at || b.placed_at)}</span></td><td>${F.LAB[b.sel || b.selection]}</td>
-        <td class="num">${b.stake}</td><td class="num">${b.odds}</td><td>${esc(b.status)}${b.payout ? ` (+${b.payout})` : ""}</td></tr>`).join("")}</tbody></table></div>`;
+    const ic = (st) => (st === "gagné" ? "✅" : st === "perdu" ? "❌" : st === "annulé" || st === "remboursé" ? "↩️" : "⏳");
+    return `<div class="bets">${list.map((b) => { const tot = b.legs.reduce((x, l) => x * l.odds, 1);
+      return `<div class="bet st-${esc(b.status)}"><div class="row spread"><b>${b.legs.length > 1 ? `Combiné ${b.legs.length} matchs` : "Simple"}</b><span>${ic(b.status)} ${esc(b.status)}${b.payout ? ` · +${b.payout}` : ""}</span></div>
+        ${b.legs.map((l) => `<div class="leg"><span>${ic(l.status)} <b>${esc(l.pick || l.key)}</b><br><span class="small muted">${esc(l.match)}${l.score ? " · " + esc(l.score) : ""}</span></span><span class="num">${F.nf(l.odds, 2)}</span></div>`).join("")}
+        <div class="small muted">Mise ${b.stake} · cote ${F.nf(tot, 2)} · gain possible ${Math.round(b.stake * tot)} · ${F.fmtDate(b.placed_at)}</div></div>`; }).join("")}</div>`;
+  }
+  function drawList(open, filter, comp) {
+    const box = q("#gList"); if (!box) return;
+    const s = slip.get(); const inSlip = (id, k) => s.some((l) => l.match_id === id && l.key === k);
+    const list = open.filter((c) => (!comp || comp === "Tous" || c.competition === comp) && (!filter || `${c.home} ${c.away}`.toLowerCase().includes(filter.toLowerCase())));
+    const groups = {}; list.forEach((c) => (groups[c.competition] ||= []).push(c));
+    box.innerHTML = Object.entries(groups).map(([comp2, cs]) => `<details class="league" open><summary><span>${esc(comp2)}</span><span class="small muted">${cs.length}</span></summary>
+      ${cs.map((c) => `<div class="gm"><a href="#/match/${c.id}" class="gmt"><span class="small muted">${F.fmtDate(c.utc_date)}</span><b>${esc(c.home)}</b><b>${esc(c.away)}</b></a>
+        <span class="gpk">${["1", "N", "2"].map((k) => `<button type="button" class="ob${inSlip(c.id, k) ? " on" : ""}" data-leg="${c.id}|${k}" aria-pressed="${inSlip(c.id, k)}"><small>${k}</small>${F.nf(oddsOf(c, k), 2)}</button>`).join("")}
+        <a class="ob more" href="#/jeu/parier/${c.id}">+ paris</a></span></div>`).join("")}</details>`).join("") || '<p class="empty">Aucun match ouvert ne correspond.</p>';
+  }
+  function bindList(open) {
+    let filter = "", comp = "Tous";
+    const box = q("#gList"); if (!box) return;
+    box.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-leg]"); if (!b) return;
+      const [id, k] = b.dataset.leg.split("|"); const c = open.find((x) => x.id === Number(id));
+      const added = toggleLeg(c, k); F.toast(added ? `Ajouté au coupon : ${labelOf(c, k)}` : "Retiré du coupon");
+      drawList(open, filter, comp); drawSlip();
+    });
+    q("#gQ")?.addEventListener("input", (e) => { filter = e.target.value; drawList(open, filter, comp); });
+    q("#gForm")?.addEventListener("submit", (e) => e.preventDefault());
+    document.querySelectorAll("[data-gc]").forEach((b) => b.addEventListener("click", () => {
+      comp = b.dataset.gc; document.querySelectorAll("[data-gc]").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); drawList(open, filter, comp);
+    }));
+  }
+  let slipCtx = null;
+  function drawSlip(st, done) {
+    if (st) slipCtx = { st, done };
+    const box = q("#slipBox"); if (!box || !slipCtx) return;
+    const g = slipCtx.st;
+    let legs = slip.get().filter((l) => new Date(l.utc_date) > new Date());
+    slip.set(legs);
+    if (!legs.length) { box.innerHTML = `<div class="card slip empty-slip"><h2>🧾 Mon coupon virtuel</h2><p class="small muted">Vide. Ajoute autant de matchs que tu veux ci-dessous : un combiné (tout doit passer) ou plusieurs paris simples.</p></div>`; return; }
+    const mode = store.get("slipMode", legs.length > 1 ? "combine" : "simple");
+    const matches = new Set(legs.map((l) => l.match_id)).size;
+    const canCombine = matches === legs.length;   // pas deux paris sur le même match dans un combiné
+    const m = canCombine ? mode : "simple";
+    const mx = maxStake(g.balance), stake = Math.min(store.get("slipStake", 50), mx);
+    const tot = legs.reduce((x, l) => x * l.odds, 1), pAll = legs.every((l) => l.p) ? legs.reduce((x, l) => x * l.p, 1) : null;
+    box.innerHTML = `<div class="card slip"><div class="row spread"><h2>🧾 Mon coupon virtuel (${legs.length})</h2><button class="btn ghost small" type="button" id="slipClear">Vider</button></div>
+      ${legs.map((l, i) => `<div class="leg"><span><b>${esc(l.pick)}</b><br><span class="small muted">${esc(l.match)} · ${F.fmtDate(l.utc_date)}${l.p ? ` · Flair ${Math.round(l.p * 100)} %` : ""}</span></span>
+        <span class="num">${F.nf(l.odds, 2)} <button class="x" type="button" data-rmleg="${i}" aria-label="Retirer">✕</button></span></div>`).join("")}
+      <div class="seg segmini">${[["combine", `Combiné (cote ${F.nf(tot, 2)})`], ["simple", `${legs.length} simple(s)`]].map(([k, lab]) => `<button type="button" data-smode="${k}" class="${k === m ? "on" : ""}" ${k === "combine" && !canCombine ? "disabled title=\"Deux paris sur le même match : joue-les en simples\"" : ""}>${lab}</button>`).join("")}</div>
+      ${!canCombine ? '<p class="small muted">Plusieurs paris sur un même match : ils se jouent en simples.</p>' : ""}
+      <label>Mise ${m === "simple" && legs.length > 1 ? "par pari " : ""}(crédits) <input type="number" id="slipStake" min="${MIN}" max="${mx}" step="10" value="${stake}" style="width:110px"></label>
+      <p id="slipGain" class="small"></p>
+      <button class="btn wide" id="slipGo" type="button">Valider ${m === "combine" ? "le combiné" : legs.length > 1 ? `les ${legs.length} paris` : "le pari"}</button>
+      <p class="small muted">Entre ${MIN} et ${mx} crédits par pari (${MAXPCT} % de ton solde). Cotes virtuelles figées à la validation. Match annulé = pari remboursé (ou retiré du combiné).</p></div>`;
+    const upd = () => {
+      const v = Math.floor(Number(q("#slipStake").value) || 0); store.set("slipStake", v);
+      const total = m === "combine" ? v : v * legs.length;
+      const ok = v >= MIN && v <= mx && total <= g.balance;
+      q("#slipGo").disabled = !ok;
+      q("#slipGain").innerHTML = !ok ? `<span class="warn">Mise hors limites (solde ${g.balance}).</span>` : m === "combine"
+        ? `Si tout passe : <b>${Math.round(v * tot)}</b> crédits${pAll ? ` · chances estimées par Flair <b>${Math.max(1, Math.round(pAll * 100))} %</b>` : ""}.`
+        : `Mise totale ${total} crédits · gain max <b>${legs.reduce((x, l) => x + Math.round(v * l.odds), 0)}</b> si tout passe.`;
+    };
+    q("#slipStake").addEventListener("input", upd); upd();
+    box.querySelectorAll("[data-rmleg]").forEach((b) => b.addEventListener("click", () => { const s = slip.get(); s.splice(Number(b.dataset.rmleg), 1); slip.set(s); slipCtx.done(); }));
+    box.querySelectorAll("[data-smode]").forEach((b) => b.addEventListener("click", () => { store.set("slipMode", b.dataset.smode); drawSlip(); }));
+    q("#slipClear").addEventListener("click", () => { slip.set([]); slipCtx.done(); });
+    q("#slipGo").addEventListener("click", () => placeSlip(legs, m, Math.floor(Number(q("#slipStake").value))));
+  }
+  async function placeSlip(legs, mode, stake) {
+    const today = new Date().toISOString().slice(0, 10);
+    if (ONLINE) {
+      if (mode === "combine" || legs.some((l) => !["1", "N", "2"].includes(l.key))) { alert("En mode groupes, seuls les paris simples 1/N/2 sont possibles pour l'instant."); return; }
+      try { for (const l of legs) await sb.rpc("place_bet", { p_match_id: l.match_id, p_selection: { 1: "H", N: "D", 2: "A" }[l.key], p_stake: stake }); } catch (e) { alert(e.message); return; }
+      slip.set([]); slipCtx.done(); return;
+    }
+    const g = loadSolo();
+    const nToday = g.bets.filter((b) => (b.placed_at || "").slice(0, 10) === today).length;
+    const nNew = mode === "combine" ? 1 : legs.length;
+    if (nToday + nNew > (g.dailyLimit || 10)) { alert(`Limite de ${g.dailyLimit || 10} paris par jour atteinte (tu peux la changer plus bas).`); return; }
+    if (g.pauseUntil && new Date(g.pauseUntil) > new Date()) { alert("Pause active."); return; }
+    const total = mode === "combine" ? stake : stake * legs.length;
+    if (stake < MIN || stake > maxStake(g.balance) || total > g.balance) { alert("Mise hors limites."); return; }
+    const now = new Date().toISOString();
+    const mk = (ls) => ({ id: Date.now() + Math.random(), type: ls.length > 1 ? "combine" : "simple", stake, placed_at: now, odds_at: now, status: "en cours",
+      odds: Math.round(ls.reduce((x, l) => x * l.odds, 1) * 100) / 100,
+      legs: ls.map((l) => ({ match_id: l.match_id, match: l.match, key: l.key, pick: l.pick, odds: l.odds, status: "en cours" })),
+      ai_legs: ls.filter((l) => l.ai_key).map((l) => ({ match_id: l.match_id, key: l.ai_key, odds: l.ai_odds || l.odds })) });
+    const nb = mode === "combine" ? [mk(legs)] : legs.map((l) => mk([l]));
+    g.balance -= total; g.bets.push(...nb); saveSolo(g);
+    slip.set([]); F.toast(mode === "combine" ? `Combiné de ${legs.length} matchs validé` : `${nb.length} pari(s) validé(s)`);
+    slipCtx.done();
   }
 
   async function betFlow(c) {
     const main = F.main;
     if (!c || !c.game_odds || new Date(c.utc_date) <= new Date()) { main.innerHTML = `<div class="empty">Ce match n'est plus ouvert aux paris virtuels.<br><a href="#/jeu">Retour au jeu</a></div>`; return; }
-    const st = ONLINE ? await sb.rpc("my_state").then((m) => ({ balance: m.balance, pauseUntil: m.pause_until, bets: m.bets || [], dailyLimit: m.daily_limit || 10 })) : loadSolo();
-    if (st.pauseUntil && new Date(st.pauseUntil) > new Date()) { main.innerHTML = `<div class="empty">Pause active : les paris reprendront le ${F.fmtDate(st.pauseUntil)}.<br><a href="#/jeu">Retour</a></div>`; return; }
-    const today = st.bets.filter((b) => (b.placed_at || "").slice(0, 10) === new Date().toISOString().slice(0, 10)).length;
-    const mx = maxStake(st.balance);
-    let sel = null;
-    main.innerHTML = `<p><a href="#/jeu" class="small">← Jeu</a></p><h1>Pari virtuel</h1>
-      <div class="card">${F.teamsLine(c)}${F.bar(c.probs)}<p class="small muted">Pronostic Flair : ${F.LAB[c.pick]} · confiance ${esc(c.confidence)}. ${F.lossPhrase(Math.max(...Object.values(c.probs)))}</p></div>
-      <div class="card"><h2>Ton choix</h2><div class="picks">${["H", "D", "A"].map((k) => `<button type="button" data-sel="${k}" aria-pressed="false"><b>${F.LAB[k]}</b><br><span class="small">${k === "H" ? esc(c.home) : k === "D" ? "Nul" : esc(c.away)}</span><br>@ ${c.game_odds[k]}</button>`).join("")}</div>
-        <label>Mise (crédits virtuels) <input type="number" id="stake" min="${MIN}" max="${mx}" step="10" value="${Math.min(50, mx)}"></label>
-        <p class="small muted">Entre ${MIN} et ${mx} crédits (${MAXPCT} % de ton solde). Cote virtuelle figée au moment du pari (calculée le ${F.fmtDate(c.game_odds.at)} depuis le ${esc(c.game_odds.from)}). Match annulé = remboursé.</p>
-        <p id="gain" class="small"></p>
-        <button class="btn" id="go" type="button" disabled>Valider le pari virtuel</button>
-        ${today >= (st.dailyLimit || 10) ? `<div class="note">Tu as atteint ta limite de ${st.dailyLimit || 10} paris aujourd'hui.</div>` : ""}</div>`;
-    const upd = () => {
-      const v = Number(q("#stake").value);
-      const ok = sel && v >= MIN && v <= mx && today < (st.dailyLimit || 10);
-      q("#go").disabled = !ok;
-      q("#gain").textContent = sel ? `Si c'est juste : ${Math.round(v * c.game_odds[sel])} crédits virtuels rendus.` : "";
+    const draw = () => {
+      const s = slip.get(); const inSlip = (k) => s.some((l) => l.match_id === c.id && l.key === k);
+      main.innerHTML = `<p><a href="#/jeu" class="small">← Jeu</a></p><h1>Pari virtuel</h1>
+        <div class="card">${F.teamsLine(c)}${F.bar(c.probs)}<p class="small muted">Pronostic Flair : ${c.pick ? F.LAB[c.pick] : "—"} · confiance ${esc(c.confidence || "—")}. ${c.probs ? F.lossPhrase(Math.max(...Object.values(c.probs))) : ""}</p></div>
+        ${ORDER.map(([title, keys]) => { const ks = keys.filter((k) => oddsOf(c, k)); return ks.length ? `<div class="card"><h2>${title}</h2><div class="mkgrid">${ks.map((k) =>
+          `<button type="button" class="mkb${inSlip(k) ? " on" : ""}" data-k="${k}" aria-pressed="${inSlip(k)}"><span>${esc(labelOf(c, k))}</span><b>${F.nf(oddsOf(c, k), 2)}</b>${c.markets?.[k]?.p ? `<small>Flair ${Math.round(c.markets[k].p * 100)} %</small>` : ""}</button>`).join("")}</div></div>` : ""; }).join("")}
+        <div class="stickybar"><a class="btn wide" href="#/jeu">🧾 Voir mon coupon (${s.length})</a></div>
+        <p class="small muted">Cotes virtuelles calculées le ${F.fmtDate(c.game_odds.at)} (${esc(c.game_odds.from)}), sans marge. Un pari contradictoire sur le même match remplace le précédent.</p>`;
+      main.querySelectorAll("[data-k]").forEach((b) => b.addEventListener("click", () => { const add = toggleLeg(c, b.dataset.k); F.toast(add ? "Ajouté au coupon" : "Retiré du coupon"); draw(); }));
     };
-    main.querySelectorAll("[data-sel]").forEach((b) => b.addEventListener("click", () => { sel = b.dataset.sel; main.querySelectorAll("[data-sel]").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); upd(); }));
-    q("#stake").addEventListener("input", upd);
-    q("#go").addEventListener("click", async () => {
-      const stake = Math.floor(Number(q("#stake").value));
-      if (ONLINE) {
-        try { await sb.rpc("place_bet", { p_match_id: c.id, p_selection: sel, p_stake: stake }); } catch (e) { alert(e.message); return; }
-      } else {
-        const g = loadSolo();
-        if (stake < MIN || stake > maxStake(g.balance)) { alert("Mise hors limites."); return; }
-        g.balance -= stake;
-        g.bets.push({ id: Date.now(), match_id: c.id, label: `${c.home} - ${c.away}`, sel, stake, odds: c.game_odds[sel], odds_at: c.game_odds.at,
-                      placed_at: new Date().toISOString(), status: "en cours", ai_pick: c.pick, ai_odds: c.game_odds[c.pick] });
-        saveSolo(g);
-      }
-      location.hash = "#/jeu";
-    });
+    draw();
   }
 
   function groupsHtml(groups) {
@@ -227,5 +362,5 @@
     try { await draw("season"); } catch (e) { alert(e.message); }
   }
 
-  window.FlairGame = { render, _test: { stats, maxStake, seasonOf } };
+  window.FlairGame = { render, _test: { stats, maxStake, seasonOf, legWins, normBet } };
 })();
