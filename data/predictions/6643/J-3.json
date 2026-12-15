@@ -1,0 +1,405 @@
+{
+ "match_id": 6643,
+ "match": {
+  "id": 6643,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Bayern Munich",
+  "away": "Werder Bremen",
+  "home_crest": "https://media.api-sports.io/football/teams/157.png",
+  "away_crest": "https://media.api-sports.io/football/teams/162.png",
+  "utc_date": "2026-12-18T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.8352777635991104,
+  "D": 0.10332437745109734,
+  "A": 0.06139785894979209
+ },
+ "final_probs": {
+  "H": 0.8352777635991105,
+  "D": 0.10332437745109735,
+  "A": 0.0613978589497921
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Nach Spieltag 13: FC Bayern so schlecht wie zuletzt unter Kovac und Flick",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/bayern-so-schlecht-wie-zuletzt-unter-kovac-und-flick-kompany-geniesst-trotz-krise-ruckhalt/view/news/492324",
+    "published": "2026-12-14T11:16:06+00:00"
+   },
+   {
+    "title": "Le pire début de saison du club en Bundesliga depuis 2020 : c'est quoi le problème au Bayern Munich ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/Le-pire-debut-de-saison-du-club-en-bundesliga-depuis-2020-c-est-quoi-le-probleme-au-bayern-munich/1750954#at_medium=RSS_feeds",
+    "published": "2026-12-14T18:55:00+00:00"
+   },
+   {
+    "title": "Liverpool: Huge Rio Ngumoha contract update amid claim he ‘could go’ to Bayern Munich",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-rio-ngumoha-contract-update-bayern-munich-transfer",
+    "published": "2026-12-14T08:23:54+00:00"
+   },
+   {
+    "title": "Nicolas Jackson sticking it to Chelsea, Sherwood and Bayern Munich after their ‘no chance’ dig",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/nicolas-jackson-chelsea-sherwood-bayern-munich-no-chance",
+    "published": "2026-12-14T12:50:48+00:00"
+   },
+   {
+    "title": "Tottenham hit panic mode as Bayern Munich line up spectacular swoop – report",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/tottenham-hit-panic-mode-bayern-munich-target-mikey-moore-swoop-report",
+    "published": "2026-12-14T13:53:47+00:00"
+   },
+   {
+    "title": "Bayern Munich unveil stunning 2025 Oktoberfest kit",
+    "source": "90min.com",
+    "link": "https://www.90min.com/bayern-munich-unveil-stunning-2025-oktoberfest-kit?utm_source=RSS",
+    "published": "2025-09-17T00:00:00+00:00"
+   },
+   {
+    "title": "Bayern Munich 2026 retro kit leaks - and it’s another classy adidas stunner",
+    "source": "90min.com",
+    "link": "https://www.90min.com/bayern-munich-2026-retro-kit-leaks-classy-adidas-stunner?utm_source=RSS",
+    "published": "2025-09-24T23:00:00+00:00"
+   },
+   {
+    "title": "Victor Osimhen : le Bayern Munich et Manchester United à l’affût",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football/victor-osimhen-le-bayern-munich-et-manchester-united-a-laffut/",
+    "published": "2026-12-14T12:38:53+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "3-0",
+ "expected_goals": {
+  "H": 3.343020263670633,
+  "A": 0.9109988229799063
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 26,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Bayern Munich (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Bayern Munich : 6 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Werder Bremen : 8 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 84%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Bayern Munich : 6 blessés ou suspendus.",
+  "Bayern Munich (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Werder Bremen : 8 blessés ou suspendus."
+ ],
+ "why": [
+  "Bayern Munich est nettement mieux classé à l'Elo (+362 points, terrain compris).",
+  "Forme sur 5 matchs : Bayern Munich 4 pts, Werder Bremen 4 pts.",
+  "Buts attendus par le modèle : 3.3 – 0.9.",
+  "Blessés ou suspendus : Bayern Munich 6, Werder Bremen 8.",
+  "Météo au coup d'envoi : Couvert, 3 °C, pluie 0 mm, vent 3 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "cotes",
+  "compositions",
+  "entraineurs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVND",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 1-3 vs Hoffenheim",
+     "D 3-5 vs Slavia Praha",
+     "V 1-0 vs Paderborn",
+     "N 0-0 vs Hamburg",
+     "D 1-2 vs Lille"
+    ]
+   },
+   "away": {
+    "serie": "DDNVD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-3 vs Leverkusen",
+     "D 1-2 vs Ein Frankfurt",
+     "N 3-3 vs M'gladbach",
+     "V 4-0 vs Hamburg",
+     "D 0-1 vs Stuttgart"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Gnabry",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Kane",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Laimer",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Musiala",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Neuer",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Saibari",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Upamecano",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "J. Urbig",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "F. Agu",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Alvero",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Deman",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Musah",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. N'Diaye",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Stage",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Topp",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Weiser",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 3.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 2.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 5,
+   "draws": 0,
+   "away_wins": 1,
+   "goals_avg": 3.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 3.343020263670633,
+    "A": 0.9109988229799063
+   },
+   "saison": {
+    "home": {
+     "pour": 2.82,
+     "contre": 1.31
+    },
+    "away": {
+     "pour": 1.54,
+     "contre": 1.71
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.8352777635991105,
+    "D": 0.10332437745109735,
+    "A": 0.0613978589497921
+   },
+   "plus_de_2_5": 0.7966556027180598,
+   "les_deux_marquent": 0.5705968964615138,
+   "score_probable": "3-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Bayern Munich",
+   "prob": 0.835
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 26,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.8353,
+   "label": "Victoire Bayern Munich"
+  },
+  "N": {
+   "p": 0.1033,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0614,
+   "label": "Victoire Werder Bremen"
+  },
+  "1N": {
+   "p": 0.9386,
+   "label": "Bayern Munich ou nul"
+  },
+  "N2": {
+   "p": 0.1647,
+   "label": "Nul ou Werder Bremen"
+  },
+  "12": {
+   "p": 0.8967,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.985,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.9261,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7967,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.6142,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.0739,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2033,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.3858,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.5798,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5706,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4294,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9653,
+   "label": "Bayern Munich marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5903,
+   "label": "Werder Bremen marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-15T07:40:52+00:00",
+ "sha256": "72844868ac604ae43139bb69fb58cab74c075c128c8d7e97d97841c865ddd9f3"
+}
