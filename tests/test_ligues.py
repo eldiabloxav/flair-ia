@@ -71,3 +71,21 @@ def test_classement_calcule_en_secours():
 def test_genre_et_montant():
     assert ligues.kind_of("Loan") == "prêt" and ligues.kind_of("Back from Loan") == ligues.kind_of("Return from loan") == "retour de prêt"
     assert ligues.kind_of("Free") == "libre" and ligues.amount("€ 25M") == "€ 25 M"
+
+
+def test_doublons_fusionnes():
+    from moteur.services import dedupe
+    when = (datetime.now(timezone.utc) + timedelta(days=2)).replace(hour=20, minute=0, second=0, microsecond=0)
+    braga = teams.resolve_team("SC Braga Test", "Portugal", source="t")
+    eg1 = teams.resolve_team("Egnatia Rrogozhine Test", "Albania", source="a")
+    eg2 = teams.resolve_team("KF Egnatia Test", "Albania", source="b")
+    m1 = store.upsert_match("ECL", braga, eg1, when.isoformat(), "a", status="SCHEDULED")
+    m2 = store.upsert_match("ECL", braga, eg2, when.isoformat(), "b", status="SCHEDULED", apif_id=987654)
+    assert m1 != m2
+    res = dedupe.auto_merge()
+    assert len(res) == 1 and "→" in res[0]
+    left = db.query("SELECT id, away_id, apif_id FROM matches WHERE id IN (?,?)", (m1, m2))
+    assert len(left) == 1 and left[0]["apif_id"] == 987654
+    assert dedupe.find_pairs() == []
+    # la prochaine fois, l'autre nom est reconnu directement
+    assert teams.resolve_team("KF Egnatia Test", "Albania", source="c") == teams.resolve_team("Egnatia Rrogozhine Test", "Albania", source="c")

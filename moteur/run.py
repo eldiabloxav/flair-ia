@@ -113,6 +113,14 @@ def main(argv=None) -> int:
         from .services import models
         models.compute_local_elo(store=False)
 
+    try:  # matchs en double (même rencontre, clubs nommés différemment selon les sources)
+        from .services import dedupe
+        merges = dedupe.auto_merge(data)
+        if merges:
+            print("Doublons fusionnés :", "; ".join(merges))
+            report.append({"source": "Doublons", "status": "ok", "message": f"{len(merges)} fusion(s) : " + "; ".join(merges)[:250]})
+    except Exception as exc:
+        report.append({"source": "Doublons", "status": "erreur", "message": str(exc)[:200]})
     now = datetime.fromisoformat(args.now) if args.now else datetime.now(timezone.utc)
     cards, errors = [], []
     for row in _matches(now, args.days, 14):

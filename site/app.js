@@ -181,7 +181,7 @@ function headline(m) {
   return `${team} favori : il gagne dans ${v} % des cas selon Flair.`;
 }
 function favPill(m) {
-  const p = m.probs; if (!p) return '<span class="pill muted">—</span>';
+  const p = m.probs; if (!p) return '<span class="pill muted soon">Cotes bientôt</span>';
   const fav = Object.keys(p).reduce((a, b) => (p[a] > p[b] ? a : b));
   return `<span class="pill p-${fav}" title="Issue la plus probable">${LAB[fav]} · ${Math.round(p[fav] * 100)}%</span>`;
 }
@@ -468,15 +468,18 @@ async function viewMatch(id) {
   const MK_GROUPS = [["Résultat du match", ["1", "N", "2"], 3], ["Double chance", ["1N", "12", "N2"], 3], ["Nombre total de buts", ["+0.5", "-1.5", "+1.5", "-2.5", "+2.5", "-3.5", "+3.5", "-4.5"], 2],
     ["Les deux équipes marquent", ["BTTS_O", "BTTS_N"], 2], ["Équipe qui marque", ["DOM_MARQUE", "EXT_MARQUE"], 2]];
   const open = m.status !== "terminé" && new Date(m.utc_date) > new Date();
+  const bestMk = ((d.compte_rendu || {}).cotes || {}).meilleures || {};
+  const mkLine = (k, p) => { const b = bestMk[{ 1: "H", N: "D", 2: "A" }[k]]; if (!b || !b.price) return "";
+    const val = b.price > (1 / p) * 1.05; return `<i class="mkp${val ? " val" : ""}">${val ? "💎 " : ""}marché ${nf(b.price, 2)}</i>`; };
   const parisHtml = !Object.keys(allMk).length ? '<div class="empty">Pas encore de probabilités pour ce match.</div>' : MK_GROUPS.map(([t, ks, cols]) => {
     const kk = ks.filter((k) => allMk[k]); if (!kk.length) return "";
     return `<details class="mkt" open><summary>${t}</summary><div class="mkt-grid c${cols}">${kk.map((k) => {
       const mk = allMk[k]; const ai = Object.entries(d.ai_markets || {}).filter(([, v]) => k in v).map(([n, v]) => `${n} ${Math.round(v[k] * 100)}%`).join(" · ");
       const lab = mk.label.replace(m.home, "Dom.").replace(m.away, "Ext.");
       return open ? `<button type="button" class="odd wide${inTicket(id, k) ? " on" : ""}${mk.p >= 0.8 ? " hot" : ""}" data-odd="${Number(id)}|${k}" aria-pressed="${inTicket(id, k)}" title="${esc(mk.label)}${ai ? " — IA : " + esc(ai) : ""}">
-        <small>${esc(k.length <= 2 ? k + " · " + lab : lab)}</small><b>${nf(Math.max(1.01, 1 / mk.p), 2)}</b><i>Flair ${Math.round(mk.p * 100)}%${ai ? " · 🤖" : ""}</i></button>`
+        <small>${esc(k.length <= 2 ? k + " · " + lab : lab)}</small><b>${nf(Math.max(1.01, 1 / mk.p), 2)}</b><i>Flair ${Math.round(mk.p * 100)}%${ai ? " · 🤖" : ""}</i>${mkLine(k, mk.p)}</button>`
         : `<span class="odd wide off"><small>${esc(lab)}</small><b>${Math.round(mk.p * 100)}%</b></span>`; }).join("")}</div></details>`; }).join("")
-    + `<p class="small muted">Cote juste = 1 ÷ probabilité estimée par Flair (sans marge). Touche une cote pour l'ajouter à ton ticket ; un seul pari par match dans un combiné. 🤖 = avis des IA disponible (survole ou ouvre l'onglet Avis).</p>`;
+    + `<p class="small muted">Cote juste = 1 ÷ probabilité estimée par Flair (sans marge). « Marché » = meilleure cote vue chez un opérateur agréé ; 💎 quand elle dépasse nettement la cote juste. Touche une cote pour l'ajouter à ton ticket ; un seul pari par match dans un combiné. 🤖 = avis des IA disponible (survole ou ouvre l'onglet Avis).</p>`;
   const tabs = [["paris", "Paris"], ["resume", "Aperçu"], ["cr", "Analyse"], ["avis", "Avis"], ["stats", "Stats"], ["presse", "Presse"], ["infos", "Infos"]];
   const panels = {
     paris: parisHtml,
@@ -639,7 +642,7 @@ async function viewInfos() {
   <div class="card"><h2>Alertes</h2><p>Dans cette version, les changements (compositions, blessures, cotes) sont signalés par un badge « Mis à jour » à ta prochaine visite. Les notifications push ne sont pas encore disponibles.</p></div>
   <div class="card"><h2>Liens utiles</h2><p>Presse sportive de plusieurs pays, statistiques, résultats en direct et opérateurs agréés.</p><a class="btn ghost" href="#/liens">Ouvrir les liens</a> <a class="btn ghost" href="#/robots">État des robots</a></div>
   <div class="card"><h2>Revoir la présentation</h2><button class="btn ghost" id="onbBtn" type="button">Revoir les 3 écrans d'accueil</button></div>
-  <p class="small muted center">Flair IA · version 1.0 · <a href="#/perf">Performance publique</a></p>`;
+  <p class="small muted center">Flair IA · version 2.0 (décembre 2026) · <a href="#/perf">Performance publique</a></p>`;
   $("#resetBtn").addEventListener("click", () => { if (confirm("Effacer tes réglages, matchs suivis et paris virtuels solo sur cet appareil ?")) { try { Object.keys(localStorage).filter((k) => k.startsWith("flair.")).forEach((k) => localStorage.removeItem(k)); } catch { } location.reload(); } });
   $("#onbBtn").addEventListener("click", () => onboarding(true));
 }
@@ -737,7 +740,7 @@ function comboBox(picks, stake) {
 }
 async function viewTickets() {
   const seg = store.get("tkSeg", "dix");
-  const segs = [["dix", "🔟 10 tickets"], ["jour", "🎯 Sélection"], ["mon", `🧾 Ticket${myTicket.get().length ? ` (${myTicket.get().length})` : ""}`], ["niveaux", "📊 Niveaux"], ["bilan", "📋 Bilan"]];
+  const segs = [["dix", "🔟 10 tickets"], ["jour", "🎯 Sélection"], ["mon", `🧾 Ticket${myTicket.get().length ? ` (${myTicket.get().length})` : ""}`], ["joues", `📒 Joués${store.get("played", []).length ? ` (${store.get("played", []).length})` : ""}`], ["niveaux", "📊 Niveaux"], ["bilan", "📋 Bilan"]];
   const head = `<h1>Tickets</h1><div class="seg" role="tablist">${segs.map(([k, l]) => `<button role="tab" type="button" data-seg="${k}" aria-selected="${k === seg}" class="${k === seg ? "on" : ""}">${l}</button>`).join("")}</div><div id="segBody"></div>`;
   main.innerHTML = head;
   main.querySelectorAll("[data-seg]").forEach((b) => b.addEventListener("click", () => { store.set("tkSeg", b.dataset.seg); viewTickets(); }));
@@ -745,6 +748,7 @@ async function viewTickets() {
   if (seg === "jour") return viewSelection(body);
   if (seg === "mon") return viewMyTicket(body);
   if (seg === "bilan") return viewBilan(body);
+  if (seg === "joues") return viewPlayed(body);
   if (seg === "dix") return viewDix(body);
   return viewLevels(body);
 }
@@ -878,6 +882,7 @@ async function viewMyTicket(body) {
           <label class="bs-in">Autre <input id="mtStake" type="number" min="1" step="1" value="${stake}" inputmode="decimal"> €</label></div>
         <div id="mtCombo" class="bs-gain"><span>Gain potentiel</span><b>${nf(stake * o, 2)} €</b></div>
         <button class="btn wide big" type="button" id="mtBar">🏪 Préparer pour le bar-tabac</button>
+        <button class="btn wide ghost" type="button" id="mtPlayed">✅ J'ai joué ce ticket : suivre ses résultats</button>
         <div class="row spread"><button class="btn ghost" type="button" id="mtClear">Vider le ticket</button><a class="small" href="#/liens">Opérateurs agréés ›</a></div>
         <p class="small muted">${lossPhrase(Math.min(0.99, pr))} Information seulement : Flair ne prend aucun pari.</p>` : ""}</div>
       <div class="card"><h2>Ajouter un match</h2><input type="search" id="mtQ" placeholder="Équipe…" aria-label="Chercher un match à ajouter"><div id="mtRes"></div></div>${RESPONSABLE}`;
@@ -887,6 +892,15 @@ async function viewMyTicket(body) {
       body.querySelectorAll("[data-st]").forEach((x) => x.classList.toggle("on", Number(x.dataset.st) === v)); slipBar(); });
     $("#mtBar")?.addEventListener("click", () => barTabac(myTicket.get(), store.get("tkStake", 10)));
     $("#mtClear")?.addEventListener("click", () => { myTicket.set([]); draw(); slipBar(); });
+    $("#mtPlayed")?.addEventListener("click", () => {
+      const t = myTicket.get(); if (!t.length) return;
+      const v = Number(prompt("Mise jouée (€) ?", String(store.get("tkStake", 10))));
+      if (!v || v <= 0) return;
+      const pl = store.get("played", []);
+      pl.unshift({ id: Date.now(), at: new Date().toISOString(), stake: v, odds: Math.round(t.reduce((x, p) => x * p.fair_odds, 1) * 100) / 100,
+        legs: t.map((p) => ({ match_id: p.match_id, match: p.match, utc_date: p.utc_date, selection: p.selection, label: p.label, fair_odds: p.fair_odds, prob: p.prob })) });
+      store.set("played", pl.slice(0, 200)); myTicket.set([]); store.set("tkSeg", "joues"); toast("Ticket enregistré : ses résultats s'afficheront tout seuls"); viewTickets();
+    });
     const up = (data.matches || []).filter((m) => m.status !== "terminé" && new Date(m.utc_date) > new Date() && m.markets && Object.keys(m.markets).length);
     const list = (q) => { const r = up.filter((m) => !q || (m.home + " " + m.away).toLowerCase().includes(q.toLowerCase())).slice(0, 12);
       $("#mtRes").innerHTML = r.map((m) => `<button type="button" class="mkrow" data-pickm="${m.id}"><span><b>${esc(m.home)} - ${esc(m.away)}</b><br><span class="small muted">${esc(m.competition)} · ${fmtDate(m.utc_date)}</span></span><span class="p">＋</span></button>`).join("") || '<p class="small muted">Aucun match à venir trouvé.</p>';
@@ -894,6 +908,35 @@ async function viewMyTicket(body) {
     $("#mtQ").addEventListener("input", (e) => list(e.target.value)); list("");
   };
   draw();
+}
+/* ---------- Mes tickets joués : suivi automatique des résultats ---------- */
+async function viewPlayed(body) {
+  const legWins = window.FlairGame?._test?.legWins;
+  const data = await api("matches.json", { fresh: true }).catch(() => ({ matches: [] }));
+  const byId = new Map((data.matches || []).map((m) => [m.id, m]));
+  const pl = store.get("played", []);
+  for (const t of pl) for (const l of t.legs) {
+    if (l.res || l.void) continue;
+    let m = byId.get(l.match_id);
+    if (!m || m.status !== "terminé") { try { const d = await api(`match/${l.match_id}.json`); const sc = d.official_data?.apres_match?.score;
+      if (sc) m = { status: "terminé", fthg: +sc.split("-")[0], ftag: +sc.split("-")[1] }; else if (["annulé", "reporté"].includes(d.match.status)) l.void = true; } catch { /* plus publié */ } }
+    if (m && m.status === "terminé" && m.fthg != null && legWins) { l.res = [m.fthg, m.ftag]; l.ok = legWins(l.selection, m.fthg, m.ftag); }
+  }
+  store.set("played", pl);
+  const stOf = (t) => t.legs.some((l) => l.res && !l.ok) ? "perdu" : t.legs.every((l) => (l.res && l.ok) || l.void) ? "gagné" : "en cours";
+  const gainOf = (t) => (stOf(t) === "gagné" ? t.stake * t.legs.filter((l) => !l.void).reduce((x, l) => x * l.fair_odds, 1) : 0);
+  const done = pl.filter((t) => stOf(t) !== "en cours"), mise = done.reduce((x, t) => x + t.stake, 0), gains = done.reduce((x, t) => x + gainOf(t), 0);
+  const ic = (l) => (l.void ? "↩️" : !l.res ? "⏳" : l.ok ? "✅" : "❌");
+  body.innerHTML = `<div class="card"><h2>📒 Mes tickets joués</h2>
+    ${pl.length ? `<div class="big3"><div><span class="lab">Tickets réglés</span><b>${done.length}</b><span class="lab">${done.filter((t) => stOf(t) === "gagné").length} gagné(s)</span></div>
+      <div><span class="lab">Misé</span><b>${nf(mise, 0)} €</b></div><div><span class="lab">Bilan</span><b class="${gains - mise >= 0 ? "pos" : "neg"}">${gains - mise >= 0 ? "+" : ""}${nf(gains - mise, 0)} €</b><span class="lab">aux cotes justes</span></div></div>`
+      : '<p>Aucun ticket enregistré. Après avoir joué un ticket, touche « ✅ J\'ai joué ce ticket » dans <b>Mon ticket</b> : ses résultats s\'afficheront ici tout seuls.</p>'}
+    <p class="small muted">Gains calculés aux cotes justes Flair : ceux de ton opérateur peuvent être un peu différents. Tout reste sur ton appareil.</p></div>
+    ${pl.map((t) => `<div class="bet st-${stOf(t)}"><div class="row spread"><b>${t.legs.length > 1 ? `Combiné ${t.legs.length}` : "Simple"} · ${nf(t.stake, 2)} €</b><span>${stOf(t) === "gagné" ? "✅ +" + nf(gainOf(t), 2) + " €" : stOf(t) === "perdu" ? "❌ perdu" : "⏳ en cours"}</span></div>
+      ${t.legs.map((l) => `<div class="leg"><span>${ic(l)} <b>${esc(l.label)}</b><br><span class="small muted">${esc(l.match)}${l.res ? " · " + l.res.join("-") : " · " + fmtDate(l.utc_date)}</span></span><span class="num">${nf(l.fair_odds, 2)}</span></div>`).join("")}
+      <div class="row spread small muted"><span>Joué le ${fmtDate(t.at)} · cote ${nf(t.odds, 2)}</span><button class="btn ghost small" type="button" data-delp="${t.id}">Supprimer</button></div></div>`).join("")}
+    ${RESPONSABLE}`;
+  body.querySelectorAll("[data-delp]").forEach((b) => b.addEventListener("click", () => { if (confirm("Supprimer ce ticket de ton suivi ?")) { store.set("played", store.get("played", []).filter((t) => t.id !== Number(b.dataset.delp))); viewTickets(); } }));
 }
 async function viewLevels(body) {
   const t = await api("tickets.json", { fresh: true });
@@ -1046,6 +1089,7 @@ function onboarding(force = false) {
   const slides = [
     ["Bienvenue sur Flair IA", "Des pronostics football calculés par un modèle statistique et, en option, par plusieurs IA. Gratuit, sans pub, sans argent réel."],
     ["Des probabilités, pas des promesses", `Chaque match affiche 1 / N / 2 en pourcentage, un niveau de confiance et un risque de surprise. ${lossPhrase(0.85)}`],
+    ["Comme une appli de paris, sans argent", "Touche une cote (1, N, 2, buts…) pour l'ajouter à ton ticket : cote totale, chances estimées et gain s'affichent en bas. Tu peux ensuite le préparer pour le bar-tabac. Flair ne prend aucun pari."],
     ["Transparent, même quand on se trompe", "Chaque pronostic est figé avant le match. La page Performance montre tous les résultats, échecs compris."],
   ];
   let i = 0;
@@ -1066,7 +1110,10 @@ function onboarding(force = false) {
 }
 
 /* ---------- Routeur ---------- */
+const SKELETON = `<div class="sk"><div class="sk-row w60"></div><div class="sk-card">${'<div class="sk-line"><span></span><span class="o"></span><span class="o"></span><span class="o"></span></div>'.repeat(6)}</div></div>`;
+let lastRoute = Date.now();
 async function route() {
+  lastRoute = Date.now();
   const hash = location.hash.replace(/^#/, "") || "/";
   const [path, qs] = hash.split("?");
   const params = new URLSearchParams(qs || "");
@@ -1076,7 +1123,7 @@ async function route() {
   document.querySelectorAll(".tabs a").forEach((a) => {
     if (a.dataset.tab === tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
-  main.innerHTML = '<p class="loading">Chargement…</p>';
+  main.innerHTML = SKELETON;
   try {
     const FL = window.FlairLigues;
     if (parts[0] === "match" && parts[1]) await viewMatch(parts[1]);
@@ -1103,6 +1150,11 @@ async function route() {
   main.focus({ preventScroll: true });
 }
 updateBotDot(); setInterval(updateBotDot, 10 * 60 * 1000);
+/* Données toujours fraîches : au retour sur l'appli (après 5 min) et toutes les 10 min sur la liste des matchs */
+const refreshable = () => { const h = location.hash.replace(/^#/, "") || "/"; return h === "/" || h.startsWith("/?") || h.startsWith("/ligue") || h.startsWith("/match/"); };
+const typing = () => ["INPUT", "TEXTAREA"].includes(document.activeElement?.tagName) || dlg.open;
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && Date.now() - lastRoute > 5 * 60e3 && refreshable() && !typing()) { const y = scrollY; route().then(() => scrollTo(0, y)); } });
+setInterval(() => { if (document.visibilityState === "visible" && refreshable() && !typing() && Date.now() - lastRoute > 10 * 60e3) { const y = scrollY; route().then(() => scrollTo(0, y)); } }, 60e3);
 updateTicketBadge();
 window.Flair = { api, esc, pct, store, bar, confBadge, riskBadge, teamsLine, fmtDate, fmtDay, fmtTime, openDialog, shareDialog, qrSvg, lossPhrase, NA, route, main, dlg, LAB,
   row, dayKey, dayLabel, crest, toast, nf, RESPONSABLE };

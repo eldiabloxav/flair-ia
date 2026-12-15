@@ -1,5 +1,5 @@
 /* Service worker : l'app s'ouvre hors ligne avec les dernières données consultées. */
-const VERSION = "flair-v20261215b";
+const VERSION = "flair-v20261215c";
 const SHELL = ["/", "/index.html", "/app.css", "/app.js", "/ligues.js", "/game.js", "/config.js", "/vendor/qrcode.js", "/icon.svg", "/icon-192.png", "/manifest.webmanifest"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => {

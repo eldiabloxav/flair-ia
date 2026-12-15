@@ -572,3 +572,14 @@ details.league > summary { gap: 8px; } details.league > summary > span:first-chi
 .bs-gain { display: flex; justify-content: space-between; align-items: center; background: var(--head); color: #fff; border-radius: 12px; padding: 12px 14px; margin: 8px 0; }
 .bs-gain b { font-size: 24px; color: #7fe3b9; }
 .btn.big { min-height: 52px; font-size: 16px; }
+/* Squelette de chargement */
+.sk { padding-top: 8px; } .sk-row, .sk-line span { background: linear-gradient(90deg, var(--soft) 25%, var(--line) 50%, var(--soft) 75%); background-size: 200% 100%; animation: sk 1.2s infinite linear; border-radius: 8px; }
+.sk-row { height: 54px; margin: 6px 0 12px; } .sk-row.w60 { width: 100%; }
+.sk-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 6px 12px; }
+.sk-line { display: grid; grid-template-columns: 1fr 54px 54px 54px; gap: 5px; padding: 9px 0; border-top: 1px solid var(--line); } .sk-line:first-child { border-top: 0; }
+.sk-line span { height: 46px; } .sk-line span:first-child { height: 40px; margin-right: 20px; }
+@keyframes sk { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .sk-row, .sk-line span { animation: none; } }
+.pill.soon { font-size: 11px; white-space: nowrap; }
+.odd .mkp { font-size: 9.5px; } .odd .mkp.val { color: #0a7d4f; font-weight: 800; } .odd.on .mkp.val { color: #fff; }
+b.pos { color: var(--ok); } b.neg { color: var(--bad); }
