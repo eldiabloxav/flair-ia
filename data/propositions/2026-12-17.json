@@ -216,6 +216,30 @@
    "prob": 0.256,
    "price": 4.2,
    "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 7020,
+   "match": "Panathinaikos - Brighton",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "H",
+   "label": "Panathinaikos gagne",
+   "prob": 0.33,
+   "price": 3.93,
+   "noted_at": "2026-12-15T21:41:30+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 7020,
+   "match": "Panathinaikos - Brighton",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "H",
+   "label": "Victoire Panathinaikos",
+   "prob": 0.33,
+   "price": 3.93,
+   "noted_at": "2026-12-15T21:41:30+00:00"
   }
  ],
  "combos": [
