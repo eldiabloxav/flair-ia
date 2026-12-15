@@ -1,7 +1,7 @@
 // Analyse d'un ticket par les IA (fonction Netlify, POST /api/analyse).
 // L'app envoie les paris du ticket ; la fonction relit les dossiers des matchs publiés par le robot
 // (probabilités Flair, risque, absents, météo, forme…) et demande l'avis de Claude et de Mistral en parallèle.
-// Secrets nécessaires (variables d'environnement Netlify) : ANTHROPIC_API_KEY et/ou MISTRAL_API_KEY.
+// Secrets nécessaires (variables d'environnement Netlify) : ANTHROPIC_API_KEY et/ou MISTRAL_API_KEY (ajoutées le 15/12/2026).
 // Coût : quelques dixièmes de centime par analyse. Garde-fous : même ticket = même réponse pendant 20 min,
 // et un plafond d'analyses par jour (ANALYSE_MAX_PAR_JOUR, 150 par défaut).
 export const config = { path: "/api/analyse" };
