@@ -35,9 +35,12 @@ export default async (req) => {
     const data = await r.json();
     if (!r.ok || (data.errors && Object.keys(data.errors).length)) return json({ ok: false, error: `API-Football ${r.status}` }, 60);
     const it = (data.response || [])[0];
-    const real = {}, table = {};
+    const real = {}, table = {}, intl = {};
     for (const bk of it?.bookmakers || []) {
-      if (!isFr(bk.name)) continue;
+      if (!isFr(bk.name)) {   // opérateurs étrangers : affichés à titre d'information seulement (non jouables en France)
+        for (const bet of bk.bets || []) for (const v of bet.values || []) { const kk = key(bet.id, v.value); if (kk && Number(v.odd)) (intl[bk.name] ||= {})[kk] = Number(v.odd); }
+        continue;
+      }
       const book = clean(bk.name);
       for (const bet of bk.bets || []) for (const v of bet.values || []) {
         const kk = key(bet.id, v.value); const price = Number(v.odd);
@@ -47,7 +50,7 @@ export default async (req) => {
       }
     }
     const body = { ok: true, at: new Date().toISOString(), update: it?.update || null, real, table, books: Object.keys(table).length,
-                   autres: (it?.bookmakers || []).map((b) => b.name).filter((n) => !isFr(n)),
+                   intl,
                    remaining: r.headers.get("x-ratelimit-requests-remaining") };
     memo.set(fx, { at: Date.now(), body });
     if (memo.size > 300) memo.delete(memo.keys().next().value);

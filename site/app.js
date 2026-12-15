@@ -489,8 +489,9 @@ async function viewMatch(id) {
   const oddsAt = fo?.at || (d.odds || {}).last_fetch;
   if (card0.apif_id && (!fo || Date.now() - fo.t > 120e3) && m.status !== "terminé" && new Date(m.utc_date) > new Date()) {
     fetch(`/api/cotes?fixture=${card0.apif_id}`).then((r) => r.json()).then((j) => {
-      if (!j.ok || !j.books) { freshOdds.set(Number(id), { ...(fo || {}), t: Date.now() }); return; }
-      freshOdds.set(Number(id), { real: j.real, table: j.table, at: j.at, t: Date.now() });
+      if (!j.ok) { freshOdds.set(Number(id), { ...(fo || {}), t: Date.now() }); return; }
+      freshOdds.set(Number(id), j.books ? { real: j.real, table: j.table, at: j.at, intl: j.intl, intlAt: j.update, t: Date.now() }
+        : { ...(fo || {}), intl: j.intl, intlAt: j.update, t: Date.now() });
       if (location.hash === `#/match/${id}` && !dlg.open) { const y = scrollY; viewMatch(id).then(() => scrollTo(0, y)); }
     }).catch(() => {});
   }
@@ -503,10 +504,15 @@ async function viewMatch(id) {
     const val = r.price > (1 / p) * 1.05; return `<i class="mkp${val ? " val" : ""}">${val ? "💎 " : ""}${esc(r.book)} ${nf(r.price, 2)}</i>`; };
   const books = Object.keys(table).sort();
   const cmpKeys = ["1", "N", "2", "+1.5", "+2.5", "-2.5", "-3.5", "BTTS_O", "BTTS_N"].filter((k) => books.some((b) => table[b][k]));
-  const comparateur = books.length ? `<details class="mkt" open><summary>Comparateur des opérateurs agréés (${books.length})</summary><div class="scroll"><table class="std cmp"><thead><tr><th class="tl">Opérateur</th>${cmpKeys.map((k) => `<th>${esc(k.replace("BTTS_O", "2 marq.").replace("BTTS_N", "pas 2"))}</th>`).join("")}</tr></thead><tbody>
+  const intl = fo?.intl || {}, ib = Object.keys(intl).sort();
+  const intlKeys = ["1", "N", "2", "+2.5", "-2.5", "BTTS_O"].filter((k) => ib.some((b) => intl[b][k]));
+  const international = ib.length ? `<details class="mkt"><summary>Marché international (${ib.length} opérateurs, information)</summary><div class="scroll"><table class="std cmp"><thead><tr><th class="tl">Opérateur</th>${intlKeys.map((k) => `<th>${esc(k.replace("BTTS_O", "2 marq."))}</th>`).join("")}</tr></thead><tbody>
+      ${ib.map((b) => `<tr><td class="tl">${esc(b)}</td>${intlKeys.map((k) => `<td>${intl[b][k] ? nf(intl[b][k], 2) : "—"}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+      <p class="small muted" style="padding:0 12px 10px">Cotes d'opérateurs étrangers, relues en direct (mise à jour du fournisseur : ${fo?.intlAt ? fmtDate(fo.intlAt) : "—"}). Elles ne sont pas jouables depuis la France : elles servent seulement à voir dans quel sens le marché bouge.</p></details>` : "";
+  const comparateur = (books.length ? `<details class="mkt" open><summary>Comparateur des opérateurs agréés (${books.length})</summary><div class="scroll"><table class="std cmp"><thead><tr><th class="tl">Opérateur</th>${cmpKeys.map((k) => `<th>${esc(k.replace("BTTS_O", "2 marq.").replace("BTTS_N", "pas 2"))}</th>`).join("")}</tr></thead><tbody>
       ${books.map((b) => `<tr><td class="tl"><b>${esc(b)}</b></td>${cmpKeys.map((k) => { const v = table[b][k]; const best = v && Math.max(...books.map((x) => table[x][k] || 0)) === v; return `<td class="${best ? "best" : ""}">${v ? nf(v, 2) : "—"}</td>`; }).join("")}</tr>`).join("")}
       <tr class="flairrow"><td class="tl">Flair (juste)</td>${cmpKeys.map((k) => `<td>${allMk[k] ? nf(1 / allMk[k].p, 2) : "—"}</td>`).join("")}</tr></tbody></table></div>
-      <p class="small muted" style="padding:0 12px 10px">En vert : la meilleure cote. Mise à jour ${oddsAt ? fmtDate(oddsAt) : "—"}${fo?.at ? " (relue à l'ouverture du match)" : ""}. Vérifie toujours la cote chez l'opérateur avant de jouer.</p></details>` : "";
+      <p class="small muted" style="padding:0 12px 10px">En vert : la meilleure cote. Mise à jour ${oddsAt ? fmtDate(oddsAt) : "—"}${fo?.at ? " (relue à l'ouverture du match)" : ""}. Vérifie toujours la cote chez l'opérateur avant de jouer.</p></details>` : "") + international;
   const parisHtml = (open ? oddsToggle("big") : "") + (!Object.keys(allMk).length ? '<div class="empty">Pas encore de probabilités pour ce match.</div>' : MK_GROUPS.map(([t, ks, cols]) => {
     const kk = ks.filter((k) => allMk[k]); if (!kk.length) return "";
     return `<details class="mkt" open><summary>${t}</summary><div class="mkt-grid c${cols}">${kk.map((k) => {
