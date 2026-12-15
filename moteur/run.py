@@ -62,7 +62,7 @@ def card(d: dict, items: list[dict], kickoff: str) -> dict:
     # Match terminé sans version figée avant le coup d'envoi : pas de pronostic affiché (il serait recalculé après coup)
     shown = (off or {}).get("final_probs") if m["status"] == "terminé" else probs
     fav = max(shown, key=shown.get) if shown else None
-    row = db.query_one("SELECT fthg, ftag FROM matches WHERE id=?", (d["match_id"],))
+    row = db.query_one("SELECT fthg, ftag, apif_id FROM matches WHERE id=?", (d["match_id"],))
     return {
         "id": d["match_id"], "competition": m["competition"], "competition_id": m["competition_id"],
         "home": m["home"], "away": m["away"], "home_crest": m["home_crest"], "away_crest": m["away_crest"],
@@ -81,6 +81,7 @@ def card(d: dict, items: list[dict], kickoff: str) -> dict:
         "report_paliers": [x["palier"] for x in items if x["palier"] in journal.SPECIAL],
         "ai_names": sorted((d.get("ai_probs") or {}).keys()),
         "markets": d.get("markets_all") or {}, "ai_markets": d.get("ai_markets") or {},
+        "apif_id": row["apif_id"],   # pour les scores en direct (/api/live)
     }
 
 

@@ -217,17 +217,20 @@ function nMarkets(m) { return Object.keys(m.markets || {}).length; }
 function row(m, now, seen) {
   const started = new Date(m.utc_date).getTime() < now;
   const isNew = m.version && seen[m.id] && seen[m.id] !== m.version;
+  const L = window.FlairLive?.get(m.id);
+  const liveOn = L && (L.state === "live" || (L.state === "fini" && m.status !== "terminé"));
   const done = m.status === "terminé";
-  const when = done ? `<span class="live end">Terminé</span>` : started ? `<span class="live">En cours</span>` : `<span>${fmtTime(m.utc_date)}</span>`;
+  const when = liveOn ? window.FlairLive.badge(L) : done ? `<span class="live end">Terminé</span>` : started ? `<span class="live">En cours</span>` : `<span>${fmtTime(m.utc_date)}</span>`;
   let right;
-  if (done) {
+  if (liveOn) right = `<span class="evt-score live${L.state === "fini" ? " end" : ""}"><b>${L.home ?? 0}</b><b>${L.away ?? 0}</b></span>`;
+  else if (done) {
     let res = "";
     if (m.official_palier && m.probs) res = m.pick === (m.fthg > m.ftag ? "H" : m.fthg === m.ftag ? "D" : "A") ? '<span class="pill ok">✓ Flair</span>' : '<span class="pill ko">✗ Flair</span>';
     right = `<span class="evt-score"><b>${m.fthg}</b><b>${m.ftag}</b></span>${res}`;
   } else if (started || !m.markets || !m.markets["1"]) right = probChips(m);
   else right = `<span class="odds3">${["1", "N", "2"].map((k) => oddBtn(m, k)).join("")}</span>`;
-  const more = !done && !started && nMarkets(m) > 3 ? `<a class="evt-more" href="#/match/${m.id}" aria-label="Tous les paris">+${nMarkets(m) - 3}</a>` : "";
-  return `<div class="evt${isNew ? " new" : ""}${done ? " done" : ""}">
+  const more = !liveOn && !done && !started && nMarkets(m) > 3 ? `<a class="evt-more" href="#/match/${m.id}" aria-label="Tous les paris">+${nMarkets(m) - 3}</a>` : "";
+  return `<div class="evt${isNew ? " new" : ""}${done ? " done" : ""}${liveOn && L.state === "live" ? " islive" : ""}" data-mid="${m.id}">
     <a class="evt-info" href="#/match/${m.id}" aria-label="${esc(m.home)} contre ${esc(m.away)}">
       <span class="evt-meta">${when}<span class="ic">${isNew ? '<span class="dot" title="Mis à jour"></span>' : ""}${icons(m)}</span></span>
       <span class="evt-t">${crest(m.home_crest)}<span>${esc(m.home)}</span></span><span class="evt-t">${crest(m.away_crest)}<span>${esc(m.away)}</span></span></a>
@@ -493,7 +496,7 @@ async function viewMatch(id) {
   const cur = store.get("matchTab", "paris");
   main.innerHTML = `<p><a href="#/" class="small">← Matchs</a></p>
     <div class="mhead"><div class="meta"><a href="#/ligue/${esc(m.competition_id)}">${esc(m.competition)} ›</a><span>${fmtDate(m.utc_date)}</span></div>
-    ${teamsLine(m, m.score)}<p class="hl center">${esc(headline({ ...m, probs: p }))}</p>
+    ${teamsLine(m, m.score)}<div id="liveBox" data-id="${Number(id)}">${window.FlairLive ? window.FlairLive.box({ id }) : ""}</div><p class="hl center">${esc(headline({ ...m, probs: p }))}</p>
     ${m.status === "terminé" && !d.history?.official ? '<div class="note warn">Aucun pronostic n\'avait été figé avant ce match : chiffres recalculés après coup, non comptés dans la Performance.</div>' : ""}
     ${open && Object.keys(allMk).length ? `<div class="odds3 big">${["1", "N", "2"].map((k) => oddBtn({ ...m, id: Number(id) }, k, allMk)).join("")}</div>` : ""}
     <div class="iconrow"><button class="ib" id="favBtn" type="button" aria-pressed="${isFav}"><span>${isFav ? "★" : "☆"}</span>${isFav ? "Suivi" : "Suivre"}</button>
@@ -917,6 +920,8 @@ async function viewPlayed(body) {
   const pl = store.get("played", []);
   for (const t of pl) for (const l of t.legs) {
     if (l.res || l.void) continue;
+    const LS = window.FlairLive?.legState(l.match_id, l.selection);
+    if (LS && LS.final) { const [h, a] = LS.score.split("-").map(Number); l.res = [h, a]; l.ok = LS.ok; continue; }
     let m = byId.get(l.match_id);
     if (!m || m.status !== "terminé") { try { const d = await api(`match/${l.match_id}.json`); const sc = d.official_data?.apres_match?.score;
       if (sc) m = { status: "terminé", fthg: +sc.split("-")[0], ftag: +sc.split("-")[1] }; else if (["annulé", "reporté"].includes(d.match.status)) l.void = true; } catch { /* plus publié */ } }
@@ -933,7 +938,7 @@ async function viewPlayed(body) {
       : '<p>Aucun ticket enregistré. Après avoir joué un ticket, touche « ✅ J\'ai joué ce ticket » dans <b>Mon ticket</b> : ses résultats s\'afficheront ici tout seuls.</p>'}
     <p class="small muted">Gains calculés aux cotes justes Flair : ceux de ton opérateur peuvent être un peu différents. Tout reste sur ton appareil.</p></div>
     ${pl.map((t) => `<div class="bet st-${stOf(t)}"><div class="row spread"><b>${t.legs.length > 1 ? `Combiné ${t.legs.length}` : "Simple"} · ${nf(t.stake, 2)} €</b><span>${stOf(t) === "gagné" ? "✅ +" + nf(gainOf(t), 2) + " €" : stOf(t) === "perdu" ? "❌ perdu" : "⏳ en cours"}</span></div>
-      ${t.legs.map((l) => `<div class="leg"><span>${ic(l)} <b>${esc(l.label)}</b><br><span class="small muted">${esc(l.match)}${l.res ? " · " + l.res.join("-") : " · " + fmtDate(l.utc_date)}</span></span><span class="num">${nf(l.fair_odds, 2)}</span></div>`).join("")}
+      ${t.legs.map((l) => `<div class="leg"><span>${ic(l)} <b>${esc(l.label)}</b><br><span class="small muted">${esc(l.match)}${l.res ? " · " + l.res.join("-") : " · " + fmtDate(l.utc_date)}</span>${!l.res && window.FlairLive ? window.FlairLive.legBadge(l.match_id, l.selection) : ""}</span><span class="num">${nf(l.fair_odds, 2)}</span></div>`).join("")}
       <div class="row spread small muted"><span>Joué le ${fmtDate(t.at)} · cote ${nf(t.odds, 2)}</span><button class="btn ghost small" type="button" data-delp="${t.id}">Supprimer</button></div></div>`).join("")}
     ${RESPONSABLE}`;
   body.querySelectorAll("[data-delp]").forEach((b) => b.addEventListener("click", () => { if (confirm("Supprimer ce ticket de ton suivi ?")) { store.set("played", store.get("played", []).filter((t) => t.id !== Number(b.dataset.delp))); viewTickets(); } }));

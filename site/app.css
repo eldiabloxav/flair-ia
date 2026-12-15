@@ -583,3 +583,17 @@ details.league > summary { gap: 8px; } details.league > summary > span:first-chi
 .pill.soon { font-size: 11px; white-space: nowrap; }
 .odd .mkp { font-size: 9.5px; } .odd .mkp.val { color: #0a7d4f; font-weight: 800; } .odd.on .mkp.val { color: #fff; }
 b.pos { color: var(--ok); } b.neg { color: var(--bad); }
+/* Scores en direct */
+.livebadge { color: #fff; background: var(--bad); border-radius: 6px; padding: 1px 6px; font-weight: 800; font-size: 11px; animation: lp 2s infinite; }
+.livebadge.end { background: var(--muted); animation: none; }
+@keyframes lp { 50% { opacity: .65; } } @media (prefers-reduced-motion: reduce) { .livebadge { animation: none; } }
+.evt.islive { box-shadow: inset 3px 0 0 var(--bad); }
+.evt-score.live b { color: var(--bad); font-size: 17px; } .evt-score.live.end b { color: var(--ink); }
+.livebox { margin: 8px 0; padding: 10px 12px; border-radius: 12px; background: rgba(255,255,255,.08); }
+.livebox.on { box-shadow: inset 0 0 0 2px rgba(208,59,59,.7); }
+.lb-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.lb-score { font-size: 28px; font-weight: 900; letter-spacing: .04em; }
+.lb-ev { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 3px; font-size: 13px; }
+.lb-ev li.away { text-align: right; }
+.legst { display: inline-block; margin-top: 3px; font-size: 12px; font-weight: 700; border-radius: 6px; padding: 1px 6px; }
+.legst.ok { background: #dcfce7; color: #065f46; } .legst.ko { background: #fee2e2; color: #991b1b; }
