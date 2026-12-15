@@ -13,9 +13,25 @@ export default async (req) => {
   if (req.headers.get("x-flair-code") !== CODE) return json({ ok: false, error: "accès refusé" }, 403);
   const store = getStore({ name: "flair-concurrence", consistency: "strong" });
   const all = (await store.get("pronos", { type: "json" })) || {};
-  if (req.method === "GET") return json({ ok: true, pronos: all });
+  if (req.method === "GET") return json({ ok: true, pronos: all, defis: (await store.get("defis", { type: "json" })) || {} });
   if (req.method !== "POST") return json({ ok: false, error: "méthode non prise en charge" }, 405);
   let b; try { b = await req.json(); } catch { return json({ ok: false, error: "données illisibles" }, 400); }
+  if (b.type === "defi") {   // défis « Intuition contre IA » : liste de matchs, adversaire, joker
+    const d = b.defi || {}, defis = (await store.get("defis", { type: "json" })) || {};
+    const id = String(d.id || "").replace(/[^\w-]/g, "").slice(0, 40);
+    if (!id) return json({ ok: false, error: "défi invalide" }, 400);
+    if (b.supprimer) { delete defis[id]; await store.setJSON("defis", defis); return json({ ok: true }); }
+    const old = defis[id];
+    const matchs = (Array.isArray(d.matchs) ? d.matchs : []).map(Number).filter(Number.isInteger).slice(0, 40);
+    if (!matchs.length) return json({ ok: false, error: "aucun match" }, 400);
+    // Le joker ne peut plus bouger une fois son match commencé
+    if (old && old.joker && old.joker !== d.joker && old.jokerKo && new Date(old.jokerKo) <= new Date()) d.joker = old.joker;
+    defis[id] = { id, nom: String(d.nom || "Défi").slice(0, 60), format: String(d.format || "").slice(0, 20), adversaire: String(d.adversaire || "Flair").slice(0, 20),
+                  matchs: old ? old.matchs : matchs, joker: d.joker ? Number(d.joker) : null, jokerKo: d.jokerKo || null,
+                  cree: old?.cree || new Date().toISOString(), maj: new Date().toISOString() };
+    await store.setJSON("defis", defis);
+    return json({ ok: true, defi: defis[id] });
+  }
   const id = Number(b.match_id), pick = String(b.pick || "");
   const score = b.score && /^\d{1,2}-\d{1,2}$/.test(String(b.score)) ? String(b.score) : null;
   if (!Number.isInteger(id) || !["H", "D", "A"].includes(pick)) return json({ ok: false, error: "pronostic invalide" }, 400);

@@ -647,3 +647,33 @@ table.cmp tr.flairrow td { color: var(--muted); font-style: italic; }
 .cpk small { font-weight: 600; color: var(--muted); } .cpk.ok { background: #dcfce7; border-color: #86efac; color: #065f46; } .cpk.ko { background: #fee2e2; border-color: #fca5a5; color: #991b1b; }
 .cpk.none { opacity: .5; }
 table.lb2 tr.me td { background: rgba(0,168,107,.12); font-weight: 700; }
+/* IA contre Intuition */
+.vsbanner { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; background: linear-gradient(135deg, #0d1b2e 0%, #1d3a8a 50%, #6d28d9 100%); color: #fff; border-radius: 18px; padding: 14px; margin: 6px 0 10px; text-align: center; }
+.vsbanner span { display: flex; flex-direction: column; align-items: center; font-size: 30px; line-height: 1.1; }
+.vsbanner b { font-size: 15px; margin-top: 4px; } .vsbanner small { font-size: 11px; opacity: .8; }
+.vsbanner em { font-style: normal; font-size: 34px; font-weight: 900; }
+.vs-x { font-size: 22px !important; font-weight: 900; color: var(--gold); text-shadow: 0 0 12px rgba(245,183,0,.6); }
+.vsbanner.big span { font-size: 36px; }
+.big3.rec b { font-size: 28px; }
+.badges2 { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; } .bdg { background: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; font-size: 12.5px; font-weight: 700; }
+.newdefi { border-top: 4px solid var(--gold); }
+.fmt { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.fmt button, .rivals button { border: 2px solid var(--line); background: var(--bg); border-radius: 12px; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer; font-weight: 700; font-size: 12.5px; min-height: 64px; }
+.fmt button span { font-size: 22px; } .fmt button.on, .rivals button.on { border-color: var(--accent); background: var(--soft); box-shadow: 0 0 0 3px rgba(0,168,107,.15); }
+.rivals { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; } .rivals .ri { font-size: 24px; } .rivals small { font-size: 9.5px; color: var(--muted); font-weight: 600; text-align: center; line-height: 1.15; }
+@media (max-width: 420px) { .rivals { grid-template-columns: repeat(3, 1fr); } }
+.pickl { max-height: 320px; overflow: auto; border: 1px solid var(--line); border-radius: 12px; margin: 6px 0 10px; }
+.pk { display: flex; gap: 10px; align-items: center; padding: 9px 12px; border-top: 1px solid var(--line); cursor: pointer; } .pk:first-child { border-top: 0; }
+.pk input { width: 20px; height: 20px; flex: none; }
+.taunt { background: var(--soft); border-radius: 14px; padding: 10px 14px; font-style: italic; margin: 8px 0; position: relative; }
+.defic { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 10px; text-align: left; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px; margin: 6px 0; cursor: pointer; }
+.defic.gagné { border-left: 5px solid var(--ok); } .defic.perdu { border-left: 5px solid var(--bad); } .defic.nul { border-left: 5px solid var(--draw); } .defic.live { border-left: 5px solid var(--bad); }
+.dc-l { display: flex; flex-direction: column; min-width: 0; } .dc-s { display: flex; flex-direction: column; align-items: flex-end; } .dc-s b { font-size: 20px; }
+.win, .lose, .draw { position: relative; overflow: hidden; text-align: center; font-weight: 900; font-size: 20px; border-radius: 14px; padding: 16px; margin: 8px 0; }
+.win { background: linear-gradient(135deg, #f5b700, #ffdd55); color: #3a2a00; } .lose { background: #fee2e2; color: #991b1b; } .draw { background: var(--soft); }
+.confetti i { position: absolute; top: -20px; font-style: normal; animation: fall 2.6s ease-in forwards; }
+@keyframes fall { to { transform: translateY(120px) rotate(300deg); opacity: 0; } } @media (prefers-reduced-motion: reduce) { .confetti { display: none; } }
+.lead2 { font-weight: 800; font-size: 17px; }
+.duelm.joker { border: 2px solid var(--gold); box-shadow: 0 0 0 3px rgba(245,183,0,.2); }
+.jk { border: 1px dashed var(--gold); background: transparent; border-radius: 999px; padding: 3px 10px; font-weight: 800; cursor: pointer; font-size: 12px; } .jk.on { background: var(--gold); color: #3a2a00; border-style: solid; }
+.livec { color: var(--bad); }

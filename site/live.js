@@ -82,6 +82,7 @@
     const h = location.hash;
     const typing = ["INPUT", "TEXTAREA"].includes(document.activeElement?.tagName) || F.dlg.open;
     if (/^#\/tickets/.test(h) && !typing && ["mon", "joues"].includes(F.store.get("tkSeg"))) F.route();
+    if (/^#\/jeu\/?$/.test(h) && !typing && F.store.get("jeuTab", "duel") === "duel" && window.FlairDuel) window.FlairDuel.render();
   });
 
   window.FlairLive = { get: (id) => live.get(Number(id)), badge, box, legBadge, legState, poll, status: () => ({ lastOk, error, n: live.size }) };
