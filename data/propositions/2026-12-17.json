@@ -60,7 +60,198 @@
    "prob": 0.507,
    "price": 2.27,
    "noted_at": "2026-12-15T07:40:36+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 7011,
+   "match": "Monaco - Lincoln Red Imps FC",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "H",
+   "label": "Monaco gagne",
+   "prob": 0.701,
+   "price": 1.02,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 7012,
+   "match": "Ajax - Getafe",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "H",
+   "label": "Ajax gagne",
+   "prob": 0.692,
+   "price": 1.37,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 7017,
+   "match": "Atalanta - Mjallby AIF",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "HD",
+   "label": "Atalanta ou nul (1N)",
+   "prob": 0.866,
+   "price": null,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 7015,
+   "match": "FC Nordsjaelland - KuPS",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "HD",
+   "label": "FC Nordsjaelland ou nul (1N)",
+   "prob": 0.854,
+   "price": null,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 7016,
+   "match": "Twente - Kairat Almaty",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "HD",
+   "label": "Twente ou nul (1N)",
+   "prob": 0.821,
+   "price": null,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 7398,
+   "match": "FK Jablonec - Saburtalo",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "HD",
+   "label": "FK Jablonec ou nul (1N)",
+   "prob": 0.783,
+   "price": null,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 7013,
+   "match": "SC Braga - Egnatia Rrogozhinë",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "HD",
+   "label": "SC Braga ou nul (1N)",
+   "prob": 0.763,
+   "price": null,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 7028,
+   "match": "Kauno Žalgiris - Freiburg",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Freiburg (N2)",
+   "prob": 0.758,
+   "price": null,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 7027,
+   "match": "Pafos - Heart Of Midlothian",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "HD",
+   "label": "Pafos ou nul (1N)",
+   "prob": 0.753,
+   "price": null,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 7014,
+   "match": "FC Midtjylland - HNK Hajduk Split",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "H",
+   "label": "FC Midtjylland gagne",
+   "prob": 0.496,
+   "price": 1.55,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 7023,
+   "match": "CSKA Sofia - FC Thun",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "A",
+   "label": "FC Thun gagne",
+   "prob": 0.267,
+   "price": 4.45,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 7399,
+   "match": "Inter Club d'Escaldes - Aarhus GF",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.258,
+   "price": 4.4,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 7021,
+   "match": "Gent - Brann",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.256,
+   "price": 4.2,
+   "noted_at": "2026-12-15T20:40:41+00:00"
   }
  ],
- "combos": []
+ "combos": [
+  {
+   "source": "sur",
+   "legs": [
+    [
+     7011,
+     "H"
+    ],
+    [
+     7012,
+     "H"
+    ]
+   ],
+   "prob": 0.485,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     7017,
+     "HD"
+    ],
+    [
+     7015,
+     "HD"
+    ],
+    [
+     7016,
+     "HD"
+    ]
+   ],
+   "prob": 0.607,
+   "noted_at": "2026-12-15T20:40:41+00:00"
+  }
+ ]
 }

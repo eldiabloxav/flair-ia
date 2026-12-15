@@ -1,0 +1,308 @@
+{
+ "match_id": 7023,
+ "match": {
+  "id": 7023,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "CSKA Sofia",
+  "away": "FC Thun",
+  "home_crest": "https://media.api-sports.io/football/teams/853.png",
+  "away_crest": "https://media.api-sports.io/football/teams/1012.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4829538625618843,
+  "D": 0.24988854294589274,
+  "A": 0.2671575944922231
+ },
+ "final_probs": {
+  "H": 0.4829538625618843,
+  "D": 0.24988854294589274,
+  "A": 0.2671575944922231
+ },
+ "market_probs": {
+  "H": 0.5692692840102495,
+  "D": 0.22881041439637143,
+  "A": 0.20192030159337906
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.5862977555242197,
+  "A": 1.1137022444757805
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 32,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "CSKA Sofia (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (9 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "CSKA Sofia (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Écart notable avec le marché (9 pts)."
+ ],
+ "why": [
+  "CSKA Sofia est nettement mieux classé à l'Elo (+76 points, terrain compris).",
+  "Forme sur 5 matchs : CSKA Sofia 4 pts, FC Thun 3 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.1."
+ ],
+ "data_quality": 0.5,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDDND",
+    "points_sur_15": 4,
+    "matchs": [
+     "V 1-0 vs KuPS",
+     "D 1-2 vs Trabzonspor",
+     "D 1-2 vs Panathinaikos",
+     "N 2-2 vs FC Nordsjaelland",
+     "D 1-2 vs Monaco"
+    ]
+   },
+   "away": {
+    "serie": "DDVDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 2-3 vs Gent",
+     "D 0-4 vs Ajax",
+     "V 3-1 vs Heart Of Midlothian",
+     "D 0-1 vs HNK Hajduk Split",
+     "D 0-1 vs Twente"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.5862977555242197,
+    "A": 1.1137022444757805
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.45,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.05,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.64,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5692692840102495,
+    "D": 0.22881041439637143,
+    "A": 0.20192030159337906
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4829538625618843,
+    "D": 0.24988854294589274,
+    "A": 0.2671575944922231
+   },
+   "plus_de_2_5": 0.5063750283028083,
+   "les_deux_marquent": 0.534182272710148,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire CSKA Sofia",
+   "prob": 0.483
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 32,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire FC Thun",
+    "prob": 0.267,
+    "best_price": 4.45,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 3.74,
+    "edge_pct": 18.9
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.483,
+   "label": "Victoire CSKA Sofia"
+  },
+  "N": {
+   "p": 0.2499,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2672,
+   "label": "Victoire FC Thun"
+  },
+  "1N": {
+   "p": 0.7328,
+   "label": "CSKA Sofia ou nul"
+  },
+  "N2": {
+   "p": 0.517,
+   "label": "Nul ou FC Thun"
+  },
+  "12": {
+   "p": 0.7501,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5342,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4658,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7953,
+   "label": "CSKA Sofia marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6717,
+   "label": "FC Thun marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-15T20:40:55+00:00",
+ "sha256": "244b77169907b77fab75d8ed567105d26c3ff28879976ec345819fc24d4d7697"
+}

@@ -1,0 +1,387 @@
+{
+ "match_id": 7017,
+ "match": {
+  "id": 7017,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Atalanta",
+  "away": "Mjallby AIF",
+  "home_crest": "https://media.api-sports.io/football/teams/499.png",
+  "away_crest": "https://media.api-sports.io/football/teams/2240.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6399867821970584,
+  "D": 0.21332167970021507,
+  "A": 0.14669153810272645
+ },
+ "final_probs": {
+  "H": 0.6531117821970585,
+  "D": 0.21332167970021507,
+  "A": 0.13356653810272645
+ },
+ "market_probs": {
+  "H": 0.7916527944418967,
+  "D": 0.13231275637441814,
+  "A": 0.076034449183685
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 75,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Pagelle Atalanta-Genoa: Pasalic ovunque, sigillo Scamacca, Elmas show. Sarri e De Rossi...",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/15-153321855/pagelle_atalanta-genoa_pasalic_ovunque_sigillo_scamacca_elmas_show_sarri_e_de_rossi_/",
+    "published": "2026-12-15T11:32:42+00:00"
+   },
+   {
+    "title": "Colpo Monza, Juve addio Champions. Segnali di Atalanta",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/il-due-di-piccari/colpo-monza-juve-addio-champions-segnali-atalanta-2303953",
+    "published": "2026-12-15T07:45:52+00:00"
+   },
+   {
+    "title": "Crescenzo Cecere: \"Under 17, ok il Mondiale ma il talento va accompagnato. Olivieri, Atalanta progetto ideale. Per Lupo parleremo con il Lecce. Da Fofana a Nagy, il punto sul mercato\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/a-tu-per-tu/crescenzo-cecere-under-17-ok-mondiale-talento-coltivato-olivieri-atalanta-progetto-ideale-lupo-parle-2303941",
+    "published": "2026-12-14T23:00:00+00:00"
+   },
+   {
+    "title": "Atalanta-Genoa 3-0, la moviola: perché è stato convalidato il gol di Krstovic",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/atalanta-genoa-3-0-moviola-convalidato-gol-krstovic-2303857",
+    "published": "2026-12-14T19:49:59+00:00"
+   },
+   {
+    "title": "Itália: Vitinha salta do banco na derrota do Génova com a Atalanta",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/made-in/vitinha/italia-vitinha-salta-do-banco-na-derrota-do-genova-com-a-atalanta",
+    "published": "2026-12-14T19:26:44+00:00"
+   },
+   {
+    "title": "Atalanta - Genoa: Tor zum 2:0 durch Krstovic in der 56. Minute",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/atalanta-genoa-tor-zum-2-0-durch-krstovic-in-der-56-minute-1281195/video#omrss",
+    "published": "2026-12-14T18:49:14+00:00"
+   },
+   {
+    "title": "Atalanta - Genoa: Tor zum 3:0 durch Scamacca in der 90.+1 Minute",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/atalanta-genoa-tor-zum-3-0-durch-scamacca-in-der-90-1-minute-1281202/video#omrss",
+    "published": "2026-12-14T19:25:56+00:00"
+   },
+   {
+    "title": "Serie A | Atalanta 3-0 Genoa: Krstovic can’t stop and Dea leapfrog Napoli",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/serie-a-atalanta-3-0-genoa-krstovic-cant-stop/",
+    "published": "2026-12-14T19:22:54+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.914040204291132,
+  "A": 0.7859597957088682
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 40,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Atalanta : seulement 3.1 jours de repos"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Atalanta : 3 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 15 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 64%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Le marché voit le match autrement (écart de 15 pts).",
+  "Atalanta : seulement 3.1 jours de repos.",
+  "Atalanta : 3 blessés ou suspendus."
+ ],
+ "why": [
+  "Atalanta est nettement mieux classé à l'Elo (+188 points, terrain compris).",
+  "Forme sur 5 matchs : Atalanta 13 pts, Mjallby AIF 7 pts.",
+  "Attention : Atalanta : seulement 3.1 jours de repos.",
+  "Blessés ou suspendus : Atalanta 3, Mjallby AIF 0.",
+  "Météo au coup d'envoi : Pluie faible, 5 °C, pluie 1.6 mm, vent 2 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVNVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 3-0 vs Genoa",
+     "V 6-1 vs Riga",
+     "N 2-2 vs Lazio",
+     "V 2-1 vs Lecce",
+     "V 3-2 vs Borac Banja Luka"
+    ]
+   },
+   "away": {
+    "serie": "DDVNV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-1 vs Pafos",
+     "D 0-1 vs Kairat Almaty",
+     "V 2-0 vs Borac Banja Luka",
+     "N 1-1 vs Saburtalo",
+     "V 2-0 vs Inter Club d'Escaldes"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Carnesecchi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Hien",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Raspadori",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 5.0,
+   "pluie_mm": 1.6,
+   "vent_kmh": 1.9,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.914040204291132,
+    "A": 0.7859597957088682
+   },
+   "saison": {
+    "home": {
+     "pour": 1.75,
+     "contre": 1.81
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 11.5,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 7.25,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.17,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7916527944418967,
+    "D": 0.13231275637441814,
+    "A": 0.076034449183685
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6531117821970585,
+    "D": 0.21332167970021507,
+    "A": 0.13356653810272645
+   },
+   "plus_de_2_5": 0.5063727746459524,
+   "les_deux_marquent": 0.46403961919033243,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Atalanta",
+   "prob": 0.653
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 40,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6531,
+   "label": "Victoire Atalanta"
+  },
+  "N": {
+   "p": 0.2133,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1336,
+   "label": "Victoire Mjallby AIF"
+  },
+  "1N": {
+   "p": 0.8664,
+   "label": "Atalanta ou nul"
+  },
+  "N2": {
+   "p": 0.3469,
+   "label": "Nul ou Mjallby AIF"
+  },
+  "12": {
+   "p": 0.7867,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.464,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.536,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8525,
+   "label": "Atalanta marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5443,
+   "label": "Mjallby AIF marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-15T20:40:55+00:00",
+ "sha256": "6cf64a38292deb60095f3ade7c8d7b9437d397746679b273788c8e96f0ed96c2"
+}

@@ -1,0 +1,308 @@
+{
+ "match_id": 7399,
+ "match": {
+  "id": 7399,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Inter Club d'Escaldes",
+  "away": "Aarhus GF",
+  "home_crest": "https://media.api-sports.io/football/teams/3342.png",
+  "away_crest": "https://highlightly.net/soccer/images/teams/346290.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.36688223398996156,
+  "D": 0.2581687263762158,
+  "A": 0.37494903963382265
+ },
+ "final_probs": {
+  "H": 0.36688223398996156,
+  "D": 0.2581687263762158,
+  "A": 0.37494903963382265
+ },
+ "market_probs": {
+  "H": 0.19910223519986153,
+  "D": 0.21348433796824884,
+  "A": 0.5874134268318896
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3412483242212603,
+  "A": 1.35875167577874
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 35,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 21 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 37%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Le marché voit le match autrement (écart de 21 pts).",
+  "Pas de favori net : résultat très ouvert."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Inter Club d'Escaldes 3 pts, Aarhus GF 8 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.4."
+ ],
+ "data_quality": 0.5,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVDDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-4 vs Getafe",
+     "V 2-0 vs FC Copenhagen",
+     "D 1-2 vs FK Crvena Zvezda",
+     "D 1-3 vs Universitatea Craiova",
+     "D 0-2 vs Mjallby AIF"
+    ]
+   },
+   "away": {
+    "serie": "VVNND",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 1-0 vs Twente",
+     "V 4-1 vs Brann",
+     "N 0-0 vs SC Braga",
+     "N 1-1 vs Egnatia Rrogozhinë",
+     "D 0-1 vs Gent"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3412483242212603,
+    "A": 1.35875167577874
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.54,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.4,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 4.9,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.19910223519986153,
+    "D": 0.21348433796824884,
+    "A": 0.5874134268318896
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.36688223398996156,
+    "D": 0.2581687263762158,
+    "A": 0.37494903963382265
+   },
+   "plus_de_2_5": 0.5063753127122644,
+   "les_deux_marquent": 0.5487050593554262,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Aarhus GF",
+   "prob": 0.375
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 35,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "D",
+    "label": "Match nul",
+    "prob": 0.258,
+    "best_price": 4.4,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 3.87,
+    "edge_pct": 13.6
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3669,
+   "label": "Victoire Inter Club d'Escaldes"
+  },
+  "N": {
+   "p": 0.2582,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3749,
+   "label": "Victoire Aarhus GF"
+  },
+  "1N": {
+   "p": 0.6251,
+   "label": "Inter Club d'Escaldes ou nul"
+  },
+  "N2": {
+   "p": 0.6331,
+   "label": "Nul ou Aarhus GF"
+  },
+  "12": {
+   "p": 0.7418,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5487,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4513,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7385,
+   "label": "Inter Club d'Escaldes marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.743,
+   "label": "Aarhus GF marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-15T20:40:56+00:00",
+ "sha256": "a89f0b1f3efff81c3c508bda096ca648b39bd5fd56df3c3c15002a24a4f173a9"
+}
