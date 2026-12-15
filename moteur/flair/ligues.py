@@ -108,7 +108,7 @@ def _transfer_rows(since_days: int = 200) -> list[dict]:
 
 def kind_of(t: str | None) -> str:
     s = (t or "").lower()
-    if "back from loan" in s or "retour" in s:
+    if "back from loan" in s or "return from loan" in s or "retour" in s:
         return "retour de prêt"
     if "loan" in s or "prêt" in s:
         return "prêt"

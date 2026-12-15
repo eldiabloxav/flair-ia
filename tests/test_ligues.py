@@ -69,5 +69,5 @@ def test_classement_calcule_en_secours():
 
 
 def test_genre_et_montant():
-    assert ligues.kind_of("Loan") == "prêt" and ligues.kind_of("Back from Loan") == "retour de prêt"
+    assert ligues.kind_of("Loan") == "prêt" and ligues.kind_of("Back from Loan") == ligues.kind_of("Return from loan") == "retour de prêt"
     assert ligues.kind_of("Free") == "libre" and ligues.amount("€ 25M") == "€ 25 M"
