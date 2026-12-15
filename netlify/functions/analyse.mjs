@@ -79,20 +79,23 @@ export default async (req) => {
     .filter((l) => Number.isInteger(Number(l.match_id)) && /^[\w+.\-]{1,12}$/.test(String(l.selection || "")))
     .map((l) => ({ match_id: Number(l.match_id), selection: String(l.selection), label: String(l.label || "").slice(0, 80), match: String(l.match || "").slice(0, 80), prob: Number(l.prob) || null }));
   if (!legs.length) return json({ ok: false, error: "ticket vide" }, 400);
-  const k = legs.map((l) => `${l.match_id}:${l.selection}`).sort().join("|");
-  const hit = memo.get(k);
+  const k0 = legs.map((l) => `${l.match_id}:${l.selection}`).sort().join("|") + `#${body.mode || ""}${body.k || ""}`;
+  const hit = memo.get(k0);
   if (hit && Date.now() - hit.at < 20 * 60e3) return json({ ...hit.body, cache: true });
   const today = new Date().toISOString().slice(0, 10);
   if (today !== day) { day = today; count = 0; }
   if (++count > MAX_DAY) return json({ ok: false, error: "Plafond d'analyses du jour atteint. Réessaie demain." }, 429);
   const dossiers = await Promise.all(legs.map((l) => dossier(l.match_id)));
-  const user = `Ticket de ${legs.length} pari(s)${legs.length > 1 ? " en combiné (tout doit passer)" : ""}. Probabilité Flair du ticket : ${pc(legs.reduce((x, l, i) => x * (dossiers[i]?.markets_all?.[l.selection]?.p ?? l.prob ?? 0.5), 1))}.\n\n`
+  const mode = ["simple", "combi", "multi"].includes(body.mode) ? body.mode : "combi", k = Math.max(2, Math.min(legs.length - 1, Number(body.k) || 2));
+  const typeTxt = legs.length < 2 ? "" : mode === "simple" ? " joués en paris simples séparés (chacun rapporte s'il passe)" : mode === "multi" && legs.length >= 3
+    ? ` joués en multi (système ${k} sur ${legs.length} : gagnant dès que ${k} paris passent)` : " en combiné (tout doit passer)";
+  const user = `Ticket de ${legs.length} pari(s)${typeTxt}. Probabilité Flair que TOUS passent : ${pc(legs.reduce((x, l, i) => x * (dossiers[i]?.markets_all?.[l.selection]?.p ?? l.prob ?? 0.5), 1))}.\n\n`
     + legs.map((l, i) => contexte(l, dossiers[i])).join("\n\n");
   const [c, m] = await Promise.allSettled([claude(user), mistral(user)]);
   const val = (x) => (x.status === "fulfilled" ? x.value : { error: String(x.reason).slice(0, 160) });
   const out = { ok: true, at: new Date().toISOString(), ia: { Claude: val(c), Mistral: val(m) } };
   if (Object.values(out.ia).every((v) => v.error)) out.ok = false;
-  else memo.set(k, { at: Date.now(), body: out });
+  else memo.set(k0, { at: Date.now(), body: out });
   if (memo.size > 300) memo.delete(memo.keys().next().value);
   return json(out);
 };

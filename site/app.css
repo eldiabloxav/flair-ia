@@ -615,3 +615,7 @@ b.pos { color: var(--ok); } b.neg { color: var(--bad); }
 .alts { display: grid; gap: 6px; margin: 6px 0; }
 .altb { display: flex; justify-content: space-between; align-items: center; gap: 8px; text-align: left; border: 1px dashed var(--accent); background: var(--card); border-radius: 10px; padding: 8px 10px; cursor: pointer; }
 .altb .p { text-align: right; font-weight: 800; color: var(--accent); } .altb small { font-weight: 600; color: var(--muted); }
+.tkmode button { flex: 1; }
+.sysk { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin: 4px 0; font-size: 14px; }
+.sysk button { border: 1px solid var(--odd-line); background: var(--odd); color: var(--odd-ink); border-radius: 10px; min-height: 38px; padding: 4px 12px; font-weight: 800; cursor: pointer; }
+.sysk button.on { background: var(--head); color: #fff; border-color: var(--head); }

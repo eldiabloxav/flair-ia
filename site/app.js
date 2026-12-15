@@ -710,9 +710,10 @@ function slipBar() {
     bar.addEventListener("click", () => store.set("tkSeg", "mon")); document.body.appendChild(bar); }
   bar.hidden = hide;
   if (hide) return;
-  const o = t.reduce((x, p) => x * p.fair_odds, 1), pr = t.reduce((x, p) => x * p.prob, 1), stake = store.get("tkStake", 10);
-  bar.innerHTML = `<span class="sb-n">${t.length}</span><span class="sb-t"><b>${esc(tks.active().name)}</b><small>${t.length > 1 ? "Combiné" : "Simple"} · chances ${Math.max(1, Math.round(pr * 100))} %</small></span>
-    <span class="sb-o"><small>Cote</small><b>${nf(o, 2)}</b></span><span class="sb-g"><small>${nf(stake, 0)} € →</small><b>${nf(stake * o, 2)} €</b></span>`;
+  const stake = store.get("tkStake", 10), tm = ticketMode(t, tks.active()), bm = betMath(t, tm.mode, tm.k, stake);
+  const o = t.reduce((x, p) => x * p.fair_odds, 1), pr = bm.chance;
+  bar.innerHTML = `<span class="sb-n">${t.length}</span><span class="sb-t"><b>${esc(tks.active().name)}</b><small>${tm.mode === "multi" ? `Multi ${tm.k}/${t.length}` : tm.mode === "simple" ? (t.length > 1 ? `${t.length} simples` : "Simple") : "Combiné"} · chances ${Math.max(1, Math.round(pr * 100))} %</small></span>
+    <span class="sb-o"><small>${tm.mode === "combi" ? "Cote" : "Paris"}</small><b>${tm.mode === "combi" ? nf(o, 2) : bm.nBets}</b></span><span class="sb-g"><small>${nf(bm.total, 0)} € →</small><b>${nf(bm.gainMax, 2)} €</b></span>`;
 }
 window.addEventListener("hashchange", () => setTimeout(slipBar, 0));
 function addToTicket(pick) {
@@ -875,10 +876,38 @@ async function viewSelection(body) {
   };
   draw();
 }
+/* ---------- Type de ticket : simples, combiné ou multi (système « k sur n ») ---------- */
+function kSubsets(n, k) { const out = []; const rec = (st, acc) => { if (acc.length === k) { out.push(acc.slice()); return; } for (let i = st; i < n; i++) { acc.push(i); rec(i + 1, acc); acc.pop(); } }; rec(0, []); return out; }
+/** Probabilité qu'au moins k paris sur n passent (paris indépendants). */
+function atLeast(probs, k) { let dp = [1]; for (const p of probs) { const nx = new Array(dp.length + 1).fill(0); dp.forEach((v, j) => { nx[j] += v * (1 - p); nx[j + 1] += v * p; }); dp = nx; } return dp.slice(k).reduce((a, b) => a + b, 0); }
+function ticketMode(cur, t) { const n = cur.length; let mode = (t && t.mode) || (n > 1 ? "combi" : "simple"); if (n < 2 && mode !== "simple") mode = "simple"; if (mode === "multi" && n < 3) mode = "combi";
+  let k = (t && t.k) || Math.max(2, n - 1); if (k >= n) k = n - 1; if (k < 2) k = 2; return { mode, k }; }
+function betMath(cur, mode, k, stake) {
+  const o = cur.map((p) => p.fair_odds), pr = cur.map((p) => p.prob), n = cur.length;
+  if (mode === "simple") return { nBets: n, total: stake * n, gainMax: o.reduce((a, x) => a + stake * x, 0), gainMin: stake * Math.min(...o), chance: 1 - pr.reduce((a, p) => a * (1 - p), 1), chanceTxt: "au moins un pari gagnant" };
+  if (mode === "multi") { const sets = kSubsets(n, k); const so = [...o].sort((a, b) => a - b);
+    return { nBets: sets.length, total: stake * sets.length, gainMax: sets.reduce((a, c) => a + stake * c.reduce((x, i) => x * o[i], 1), 0),
+      gainMin: stake * so.slice(0, k).reduce((x, v) => x * v, 1), chance: atLeast(pr, k), chanceTxt: `au moins ${k} paris gagnants sur ${n}` }; }
+  return { nBets: 1, total: stake, gainMax: stake * o.reduce((a, x) => a * x, 1), gainMin: null, chance: pr.reduce((a, p) => a * p, 1), chanceTxt: "tous les paris gagnants" };
+}
+/** Gain réel d'un ticket joué, une fois les résultats connus (paris annulés comptés à cote 1). */
+function settledGain(t) {
+  const legs = t.legs, mode = t.mode || "combi", odd = (l) => (l.void ? 1 : l.fair_odds), win = (l) => l.void || (l.res && l.ok);
+  if (mode === "simple") return legs.reduce((a, l) => a + (win(l) ? t.stake * odd(l) : 0), 0);
+  if (mode === "multi") return kSubsets(legs.length, t.k).reduce((a, c) => a + (c.every((i) => win(legs[i])) ? t.stake * c.reduce((x, i) => x * odd(legs[i]), 1) : 0), 0);
+  return legs.every(win) ? t.stake * legs.reduce((x, l) => x * odd(l), 1) : 0;
+}
+function playedState(t) {
+  const legs = t.legs, mode = t.mode || "combi", lost = legs.filter((l) => l.res && !l.ok).length, open = legs.filter((l) => !l.res && !l.void).length;
+  if (mode === "simple") return open ? "en cours" : settledGain(t) > 0 ? "gagné" : "perdu";
+  if (mode === "multi") { const need = t.k; const won = legs.length - lost - open; if (legs.length - lost < need) return "perdu"; if (!open) return won >= need ? "gagné" : "perdu"; return "en cours"; }
+  return lost ? "perdu" : open ? "en cours" : "gagné";
+}
+
 /* ---------- Analyse d'un ticket : tout de suite par Flair, puis sur demande par Claude et Mistral ---------- */
 const SAFER = { "1": ["1N", "12"], "2": ["N2", "12"], "N": ["1N", "N2"], "+3.5": ["+2.5", "+1.5"], "+2.5": ["+1.5", "+0.5"], "+1.5": ["+0.5"],
   "-1.5": ["-2.5", "-3.5"], "-2.5": ["-3.5", "-4.5"], "-3.5": ["-4.5"], "BTTS_O": ["+1.5"], "BTTS_N": ["-3.5"], "DOM_MARQUE": ["+0.5"], "EXT_MARQUE": ["+0.5"] };
-const legsKey = (cur) => cur.map((p) => `${p.match_id}:${p.selection}`).sort().join("|");
+const legsKey = (cur) => { const m2 = ticketMode(cur, tks.active()); return cur.map((p) => `${p.match_id}:${p.selection}`).sort().join("|") + `#${m2.mode}${m2.k}`; };
 function analysisBlock(cur, byId, act) {
   if (!cur.length) return "";
   const pr = cur.reduce((x, p) => x * p.prob, 1);
@@ -918,7 +947,7 @@ function bindAnalysis(body, cur, byId, redraw) {
     const btn = e.currentTarget; btn.disabled = true; btn.textContent = "⏳ Les IA analysent ton ticket…";
     try {
       const r = await fetch("/api/analyse", { method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ legs: cur.map((p) => ({ match_id: p.match_id, selection: p.selection, label: p.label, match: p.match, prob: p.prob })) }) });
+        body: JSON.stringify({ ...(() => { const m2 = ticketMode(cur, tks.active()); return { mode: m2.mode, k: m2.k }; })(), legs: cur.map((p) => ({ match_id: p.match_id, selection: p.selection, label: p.label, match: p.match, prob: p.prob })) }) });
       const j = await r.json();
       if (!j.ok && !j.ia) throw new Error(j.error || "analyse impossible");
       const a = tks.all(); const t = a.find((x) => x.id === tks.activeId()); t.analysis = { key: legsKey(cur), data: j }; tks.save(a);
@@ -943,24 +972,32 @@ async function viewMyTicket(body) {
     const aiTxt = (ai) => { const e = Object.entries(ai || {}); return e.length ? `<span class="aiv">${e.map(([k, v]) => `<span class="aitag ${v >= 0.75 ? "ok" : v >= 0.6 ? "mid" : "ko"}">${esc(k)} ${Math.round(v * 100)}%</span>`).join("")}</span>` : ""; };
     const all = tks.all(), act = tks.active();
     const ana = analysisBlock(cur, byId, act);
+    const tm = ticketMode(cur, act), bm = betMath(cur, tm.mode, tm.k, stake);
     body.innerHTML = `<div class="tkchips" role="tablist" aria-label="Mes tickets">${all.map((x) => `<button type="button" role="tab" class="tkc${x.id === act.id ? " on" : ""}" data-tk="${x.id}" aria-selected="${x.id === act.id}">${esc(x.name)} <em>${(x.picks || []).length}</em></button>`).join("")}
         <button type="button" class="tkc add" id="tkNew">＋ Nouveau ticket</button></div>
-      <div class="card bslip"><div class="bs-head"><h2>🧾 ${esc(act.name)}</h2><span class="row">${cur.length ? `<span class="bs-type">${cur.length > 1 ? `Combiné · ${cur.length}` : "Simple"}</span>` : ""}
+      <div class="card bslip"><div class="bs-head"><h2>🧾 ${esc(act.name)}</h2><span class="row">${cur.length ? `<span class="bs-type">${(() => { const m2 = ticketMode(cur, act); return m2.mode === "multi" ? `Multi ${m2.k}/${cur.length}` : m2.mode === "simple" ? (cur.length > 1 ? `${cur.length} simples` : "Simple") : `Combiné · ${cur.length}`; })()}</span>` : ""}
         <button class="bs-menu" type="button" id="tkMenu" aria-label="Options du ticket">⋯</button></span></div>
       ${started.length ? `<p class="small muted">${started.length} match(s) commencé(s) retiré(s) automatiquement.</p>` : ""}
       ${cur.length ? cur.map((p) => `<div class="bs-leg"><button class="bs-x" type="button" data-rm="${p.match_id}" aria-label="Retirer ${esc(p.match)}">✕</button>
           <a class="bs-l" href="#/match/${p.match_id}"><b>${esc(p.label)}</b><span class="small muted">${esc(p.match)} · ${fmtDate(p.utc_date)}</span>${aiTxt(p.ai)}</a>
           <span class="bs-o"><b>${nf(p.fair_odds, 2)}</b><small>${Math.round(p.prob * 100)} %</small></span></div>`).join("")
         : '<div class="empty">Ton ticket est vide.<br><span class="small">Touche une cote dans la liste des matchs ou dans une fiche match : elle s\'ajoute ici.</span><br><a class="btn" href="#/">Voir les matchs</a></div>'}
-      ${cur.length ? `<div class="bs-sum"><span>Cote totale</span><b>${nf(o, 2)}</b></div>
-        <div class="bs-sum"><span>Chances estimées par Flair</span><b>${Math.max(1, Math.round(pr * 100))} %</b></div>
+      ${cur.length ? `<div class="seg segmini tkmode" role="tablist" aria-label="Type de pari">${[["simple", `Simple${cur.length > 1 ? "s" : ""}`], ["combi", "Combiné"], ["multi", "Multi"]].map(([k2, l]) =>
+          `<button type="button" role="tab" data-mode="${k2}" class="${k2 === tm.mode ? "on" : ""}" aria-selected="${k2 === tm.mode}" ${(k2 === "combi" && cur.length < 2) || (k2 === "multi" && cur.length < 3) ? 'disabled title="' + (k2 === "multi" ? "3 paris minimum" : "2 paris minimum") + '"' : ""}>${l}</button>`).join("")}</div>
+        ${tm.mode === "multi" ? `<div class="sysk"><span>Gagner si au moins</span>${Array.from({ length: cur.length - 2 }, (_, i) => i + 2).map((k2) => `<button type="button" data-k="${k2}" class="${k2 === tm.k ? "on" : ""}">${k2} sur ${cur.length}</button>`).join("")}</div>
+          <p class="small muted">Multi ${tm.k}/${cur.length} = ${bm.nBets} combinés de ${tm.k} paris joués en même temps : tu gagnes dès que ${tm.k} paris passent, même si les autres ratent.</p>` : ""}
+        ${tm.mode === "simple" && cur.length > 1 ? `<p class="small muted">${cur.length} paris séparés : chacun rapporte s'il passe, indépendamment des autres.</p>` : ""}
+        ${tm.mode === "combi" ? `<div class="bs-sum"><span>Cote totale</span><b>${nf(o, 2)}</b></div>` : ""}
+        <div class="bs-sum"><span>Chances (${bm.chanceTxt})</span><b>${Math.max(1, Math.round(bm.chance * 100))} %</b></div>
         <div class="stakes" role="group" aria-label="Mise">${[2, 5, 10, 20, 50].map((v) => `<button type="button" data-st="${v}" class="${v === stake ? "on" : ""}">${v} €</button>`).join("")}
           <label class="bs-in">Autre <input id="mtStake" type="number" min="1" step="1" value="${stake}" inputmode="decimal"> €</label></div>
-        <div id="mtCombo" class="bs-gain"><span>Gain potentiel</span><b>${nf(stake * o, 2)} €</b></div>
+        ${bm.nBets > 1 ? `<div class="bs-sum"><span>Mise totale (${bm.nBets} paris × ${nf(stake, 2)} €)</span><b>${nf(bm.total, 2)} €</b></div>` : ""}
+        <div id="mtCombo" class="bs-gain"><span>${bm.nBets > 1 ? "Gain si tout passe" : "Gain potentiel"}</span><b>${nf(bm.gainMax, 2)} €</b></div>
+        ${bm.gainMin != null && bm.nBets > 1 ? `<p class="small center">Gain minimum ${tm.mode === "multi" ? `si seulement ${tm.k} passent` : "si un seul passe"} : <b>${nf(bm.gainMin, 2)} €</b></p>` : ""}
         <button class="btn wide big" type="button" id="mtBar">🏪 Préparer pour le bar-tabac</button>
         <button class="btn wide ghost" type="button" id="mtPlayed">✅ J'ai joué ce ticket : suivre ses résultats</button>
         <div class="row spread"><button class="btn ghost" type="button" id="mtClear">Vider le ticket</button><a class="small" href="#/liens">Opérateurs agréés ›</a></div>
-        <p class="small muted">${lossPhrase(Math.min(0.99, pr))} Information seulement : Flair ne prend aucun pari.</p>` : ""}</div>
+        <p class="small muted">Sur 10 tickets comme celui-ci, environ ${Math.round(bm.chance * 10)} seraient gagnants selon Flair${bm.chance < 0.05 ? " (moins de 1 sur 20)" : ""}. Information seulement : Flair ne prend aucun pari.</p>` : ""}</div>
       ${ana}
       <div class="card"><h2>Ajouter un match à « ${esc(act.name)} »</h2><input type="search" id="mtQ" placeholder="Équipe…" aria-label="Chercher un match à ajouter"><div id="mtRes"></div></div>${RESPONSABLE}`;
     body.querySelectorAll("[data-st]").forEach((b) => b.addEventListener("click", () => { store.set("tkStake", Number(b.dataset.st)); draw(); }));
@@ -981,17 +1018,20 @@ async function viewMyTicket(body) {
       }));
     });
     bindAnalysis(body, cur, byId, draw);
+    const setT = (patch) => { const a = tks.all(); Object.assign(a.find((x) => x.id === tks.activeId()), patch); tks.save(a); draw(); slipBar(); };
+    body.querySelectorAll("[data-mode]").forEach((b) => b.addEventListener("click", () => setT({ mode: b.dataset.mode })));
+    body.querySelectorAll("[data-k]").forEach((b) => b.addEventListener("click", () => setT({ k: Number(b.dataset.k) })));
     bindPickButtons(body, draw);
-    $("#mtStake")?.addEventListener("input", (e) => { const v = Number(e.target.value) || 0; store.set("tkStake", v); $("#mtCombo b").textContent = nf(v * myTicket.get().reduce((x, p) => x * p.fair_odds, 1), 2) + " €";
+    $("#mtStake")?.addEventListener("input", (e) => { const v = Number(e.target.value) || 0; store.set("tkStake", v); $("#mtCombo b").textContent = nf(betMath(myTicket.get(), tm.mode, tm.k, v).gainMax, 2) + " €";
       body.querySelectorAll("[data-st]").forEach((x) => x.classList.toggle("on", Number(x.dataset.st) === v)); slipBar(); });
     $("#mtBar")?.addEventListener("click", () => barTabac(myTicket.get(), store.get("tkStake", 10)));
     $("#mtClear")?.addEventListener("click", () => { myTicket.set([]); draw(); slipBar(); });
     $("#mtPlayed")?.addEventListener("click", () => {
       const t = myTicket.get(); if (!t.length) return;
-      const v = Number(prompt("Mise jouée (€) ?", String(store.get("tkStake", 10))));
+      const v = Number(prompt(tm.mode === "combi" ? "Mise jouée (€) ?" : `Mise par pari (€) ? (${betMath(t, tm.mode, tm.k, 1).nBets} paris)`, String(store.get("tkStake", 10))));
       if (!v || v <= 0) return;
       const pl = store.get("played", []);
-      pl.unshift({ id: Date.now(), at: new Date().toISOString(), stake: v, odds: Math.round(t.reduce((x, p) => x * p.fair_odds, 1) * 100) / 100,
+      pl.unshift({ id: Date.now(), at: new Date().toISOString(), stake: v, odds: Math.round(t.reduce((x, p) => x * p.fair_odds, 1) * 100) / 100, mode: tm.mode, k: tm.k,
         legs: t.map((p) => ({ match_id: p.match_id, match: p.match, utc_date: p.utc_date, selection: p.selection, label: p.label, fair_odds: p.fair_odds, prob: p.prob })) });
       store.set("played", pl.slice(0, 200)); myTicket.set([]); store.set("tkSeg", "joues"); toast("Ticket enregistré : ses résultats s'afficheront tout seuls"); viewTickets();
     });
@@ -1019,16 +1059,17 @@ async function viewPlayed(body) {
     if (m && m.status === "terminé" && m.fthg != null && legWins) { l.res = [m.fthg, m.ftag]; l.ok = legWins(l.selection, m.fthg, m.ftag); }
   }
   store.set("played", pl);
-  const stOf = (t) => t.legs.some((l) => l.res && !l.ok) ? "perdu" : t.legs.every((l) => (l.res && l.ok) || l.void) ? "gagné" : "en cours";
-  const gainOf = (t) => (stOf(t) === "gagné" ? t.stake * t.legs.filter((l) => !l.void).reduce((x, l) => x * l.fair_odds, 1) : 0);
-  const done = pl.filter((t) => stOf(t) !== "en cours"), mise = done.reduce((x, t) => x + t.stake, 0), gains = done.reduce((x, t) => x + gainOf(t), 0);
+  const stOf = (t) => playedState(t);
+  const gainOf = (t) => (stOf(t) === "en cours" ? 0 : settledGain(t));
+  const totalOf = (t) => t.stake * betMath(t.legs.map((l) => ({ fair_odds: l.fair_odds, prob: l.prob || 0.5 })), t.mode || "combi", t.k, 1).nBets;
+  const done = pl.filter((t) => stOf(t) !== "en cours"), mise = done.reduce((x, t) => x + totalOf(t), 0), gains = done.reduce((x, t) => x + gainOf(t), 0);
   const ic = (l) => (l.void ? "↩️" : !l.res ? "⏳" : l.ok ? "✅" : "❌");
   body.innerHTML = `<div class="card"><h2>📒 Mes tickets joués</h2>
     ${pl.length ? `<div class="big3"><div><span class="lab">Tickets réglés</span><b>${done.length}</b><span class="lab">${done.filter((t) => stOf(t) === "gagné").length} gagné(s)</span></div>
       <div><span class="lab">Misé</span><b>${nf(mise, 0)} €</b></div><div><span class="lab">Bilan</span><b class="${gains - mise >= 0 ? "pos" : "neg"}">${gains - mise >= 0 ? "+" : ""}${nf(gains - mise, 0)} €</b><span class="lab">aux cotes justes</span></div></div>`
       : '<p>Aucun ticket enregistré. Après avoir joué un ticket, touche « ✅ J\'ai joué ce ticket » dans <b>Mon ticket</b> : ses résultats s\'afficheront ici tout seuls.</p>'}
     <p class="small muted">Gains calculés aux cotes justes Flair : ceux de ton opérateur peuvent être un peu différents. Tout reste sur ton appareil.</p></div>
-    ${pl.map((t) => `<div class="bet st-${stOf(t)}"><div class="row spread"><b>${t.legs.length > 1 ? `Combiné ${t.legs.length}` : "Simple"} · ${nf(t.stake, 2)} €</b><span>${stOf(t) === "gagné" ? "✅ +" + nf(gainOf(t), 2) + " €" : stOf(t) === "perdu" ? "❌ perdu" : "⏳ en cours"}</span></div>
+    ${pl.map((t) => `<div class="bet st-${stOf(t)}"><div class="row spread"><b>${t.mode === "multi" ? `Multi ${t.k}/${t.legs.length}` : t.mode === "simple" ? `${t.legs.length} simple(s)` : t.legs.length > 1 ? `Combiné ${t.legs.length}` : "Simple"} · ${nf(totalOf(t), 2)} €</b><span>${stOf(t) === "gagné" ? "✅ +" + nf(gainOf(t), 2) + " €" : stOf(t) === "perdu" ? "❌ perdu" : "⏳ en cours"}</span></div>
       ${t.legs.map((l) => `<div class="leg"><span>${ic(l)} <b>${esc(l.label)}</b><br><span class="small muted">${esc(l.match)}${l.res ? " · " + l.res.join("-") : " · " + fmtDate(l.utc_date)}</span>${!l.res && window.FlairLive ? window.FlairLive.legBadge(l.match_id, l.selection) : ""}</span><span class="num">${nf(l.fair_odds, 2)}</span></div>`).join("")}
       <div class="row spread small muted"><span>Joué le ${fmtDate(t.at)} · cote ${nf(t.odds, 2)}</span><button class="btn ghost small" type="button" data-delp="${t.id}">Supprimer</button></div></div>`).join("")}
     ${RESPONSABLE}`;
