@@ -12,6 +12,18 @@
    "prob": 0.501,
    "price": 2.1,
    "noted_at": "2026-12-14T18:54:41+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6643,
+   "match": "Bayern Munich - Werder Bremen",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-18T19:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Bayern Munich",
+   "prob": 0.827,
+   "price": 1.28,
+   "noted_at": "2026-12-15T19:42:24+00:00"
   }
  ],
  "combos": []
