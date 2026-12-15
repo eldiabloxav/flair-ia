@@ -1,7 +1,7 @@
 // Scores en direct de Flair IA (fonction Netlify, adresse /api/live?ids=123-456).
 // L'app envoie les identifiants API-Football des matchs en cours ; la fonction renvoie score, minute,
 // état et faits marquants (buts, cartons rouges, penalties manqués). La clé reste ici, jamais dans l'app.
-// Secret nécessaire (variable d'environnement Netlify) : API_FOOTBALL_KEY (la même que dans GitHub).
+// Secret nécessaire (variable d'environnement Netlify) : API_FOOTBALL_KEY (la même que dans GitHub). Ajoutée le 15/12/2026.
 // Quota : la réponse est gardée 60 s (en mémoire et dans le cache Netlify) et partagée entre tous les visiteurs.
 export const config = { path: "/api/live" };
 
