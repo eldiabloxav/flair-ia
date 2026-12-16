@@ -1,0 +1,428 @@
+{
+ "match_id": 6414,
+ "match": {
+  "id": 6414,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Roma",
+  "away": "Juventus",
+  "home_crest": "https://media.api-sports.io/football/teams/497.png",
+  "away_crest": "https://media.api-sports.io/football/teams/496.png",
+  "utc_date": "2026-12-19T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.521511012260646,
+  "D": 0.23931040278779456,
+  "A": 0.23917858495155953
+ },
+ "final_probs": {
+  "H": 0.499636012260646,
+  "D": 0.23931040278779456,
+  "A": 0.2610535849515595
+ },
+ "market_probs": {
+  "H": 0.507787878886231,
+  "D": 0.26718315390432545,
+  "A": 0.2250289672094435
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 100
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 100
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Juventus, senza Champions in tanti possono partire: anche Bremer e Yildiz in bilico",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/juventus-champions-tanti-possono-partire-bremer-yildiz-bilico-2304275",
+    "published": "2026-12-16T07:00:05+00:00"
+   },
+   {
+    "title": "Juve, confronti costanti. La società con Spalletti, ma se cade male a Roma...I nomi dell'emergenza",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/16-153331218/juve_confronti_costanti_la_societ_con_spalletti_ma_se_cade_male_a_roma_i_nomi_dell_emergenza/",
+    "published": "2026-12-16T06:33:59+00:00"
+   },
+   {
+    "title": "Yildiz corre verso la Roma: come sta e quanti minuti può giocare all'Olimpico",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/16-153335168/yildiz_corre_verso_la_roma_come_sta_e_quanti_minuti_pu_giocare_all_olimpico/",
+    "published": "2026-12-16T07:22:23+00:00"
+   },
+   {
+    "title": "Il progressivo declino della Juventus: Signoricidio",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/16-153334230/il_progressivo_declino_della_juventus_signoricidio/",
+    "published": "2026-12-16T06:44:12+00:00"
+   },
+   {
+    "title": "La Roma allo specchio: Gasperini riflette, dai nodi alle soluzioni",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/16-153334233/la_roma_allo_specchio_gasperini_riflette_dai_nodi_alle_soluzioni/",
+    "published": "2026-12-16T06:53:49+00:00"
+   },
+   {
+    "title": "Spalletti a Roma per non crollare, la Juve per ora lo protegge",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/16-153334242/spalletti_a_roma_per_non_crollare_la_juve_per_ora_lo_protegge/",
+    "published": "2026-12-16T07:17:47+00:00"
+   },
+   {
+    "title": "El Real Madrid busca en Roma el pase directo a cuartos de la Champions",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263494/real-madrid-busca-roma-pase-directo-cuartos.html",
+    "published": "2026-12-16T06:00:00+00:00"
+   },
+   {
+    "title": "La sfuriata nel derby costa cara a Gasperini: due turni di stop, salta la Juve. Roma, Molina ko",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/sfuriata-derby-costa-cara-gasperini-turni-stop-salta-juve-roma-molina-ko-2304252",
+    "published": "2026-12-15T23:49:01+00:00"
+   }
+  ],
+  "applied_points_home": -2.2
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 100
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.6222067484742484,
+  "A": 1.0644963332142203
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 26,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Roma (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Roma : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Juventus : 8 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Roma : 4 blessés ou suspendus.",
+  "Roma (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Juventus : 8 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Roma est nettement mieux classé à l'Elo (+108 points, terrain compris).",
+  "Forme sur 5 matchs : Roma 5 pts, Juventus 9 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.1.",
+  "Blessés ou suspendus : Roma 4, Juventus 8.",
+  "Météo au coup d'envoi : Couvert, 14 °C, pluie 0.2 mm, vent 9 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDVN",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 1-2 vs Lazio",
+     "N 0-0 vs Sporting CP",
+     "D 0-1 vs Bologna",
+     "V 4-0 vs Monza",
+     "N 2-2 vs Paris SG"
+    ]
+   },
+   "away": {
+    "serie": "DVVDV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 1-2 vs Monza",
+     "V 5-1 vs Hapoel Beer Sheva",
+     "V 4-0 vs Udinese",
+     "D 0-3 vs Como",
+     "V 4-1 vs Omonia Nicosia"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "L. Pellegrini",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Rensch",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. S. Vasquez Llach",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Wesley Franca",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "J. Cabal",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Grabara",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Locatelli",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Milik",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Rugani",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Thuram",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Yildiz",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Zhegrova",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 13.5,
+   "pluie_mm": 0.2,
+   "vent_kmh": 8.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 4,
+   "away_wins": 2,
+   "goals_avg": 2.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.6222067484742484,
+    "A": 1.0644963332142203
+   },
+   "saison": {
+    "home": {
+     "pour": 2.47,
+     "contre": 1.33
+    },
+    "away": {
+     "pour": 1.43,
+     "contre": 0.73
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.9,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.85,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.63,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.95,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.507787878886231,
+    "D": 0.26718315390432545,
+    "A": 0.2250289672094435
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.499636012260646,
+    "D": 0.23931040278779456,
+    "A": 0.2610535849515595
+   },
+   "plus_de_2_5": 0.503111934241621,
+   "les_deux_marquent": 0.517980804671016,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Roma",
+   "prob": 0.5
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 26,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4996,
+   "label": "Victoire Roma"
+  },
+  "N": {
+   "p": 0.2393,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2611,
+   "label": "Victoire Juventus"
+  },
+  "1N": {
+   "p": 0.7389,
+   "label": "Roma ou nul"
+  },
+  "N2": {
+   "p": 0.5004,
+   "label": "Nul ou Juventus"
+  },
+  "12": {
+   "p": 0.7607,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9345,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7463,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5031,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.283,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2537,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4969,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.717,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8649,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.518,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.482,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8087,
+   "label": "Roma marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6438,
+   "label": "Juventus marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-16T08:43:35+00:00",
+ "sha256": "35acb8e2adfe3a709fd78058895b00c18affdf32aa8e08e83a2ba1737ce20692"
+}
