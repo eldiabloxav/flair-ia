@@ -1,0 +1,386 @@
+{
+ "match_id": 6413,
+ "match": {
+  "id": 6413,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Sassuolo",
+  "away": "Parma",
+  "home_crest": "https://media.api-sports.io/football/teams/488.png",
+  "away_crest": "https://media.api-sports.io/football/teams/523.png",
+  "utc_date": "2026-12-19T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.45056795340116496,
+  "D": 0.27034551905598,
+  "A": 0.2790865275428551
+ },
+ "final_probs": {
+  "H": 0.45056795340116496,
+  "D": 0.27034551905598,
+  "A": 0.2790865275428551
+ },
+ "market_probs": {
+  "H": 0.5154670278528466,
+  "D": 0.25704987065340895,
+  "A": 0.2274831014937445
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Parma, Cremaschi: \"Il mio obiettivo è l'Olimpiade 2028. Esterno? Sono a disposizione del mister\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/parma-cremaschi-il-obiettivo-olimpiade-2028-esterno-disposizione-mister-2304200",
+    "published": "2026-12-15T21:08:56+00:00"
+   },
+   {
+    "title": "Daffara show, l'ex Juve decisivo col Parma: gli occhi dell'Italia sugli spalti, il retroscena",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/13-153283488/daffara_show_l_ex_juve_decisivo_col_parma_gli_occhi_dell_italia_sugli_spalti_il_retroscena/",
+    "published": "2026-12-13T19:45:47+00:00"
+   },
+   {
+    "title": "Parma, che crollo a Modena! Cremonese e Venezia ridono. Impresa Ascoli, ok il Cosenza",
+    "source": "gazzetta.it",
+    "link": "https://www.gazzetta.it/Calcio/Serie-B/27-01-2024/serie-b-giornata-numero-22.shtml",
+    "published": "2024-01-27T15:38:20+00:00"
+   },
+   {
+    "title": "FINALE Monza-Sassuolo 1-0, decide il gol di Colpani",
+    "source": "gazzetta.it",
+    "link": "https://www.gazzetta.it/calcio/squadre/monza/notizie/28-01-2024/tappo-live-monza-sassuolo.shtml",
+    "published": "2024-01-28T13:21:15+00:00"
+   },
+   {
+    "title": "Colpani rialza il Monza. Allarme Sassuolo, ora sei in zona retrocessione",
+    "source": "gazzetta.it",
+    "link": "https://www.gazzetta.it/calcio/squadre/monza/notizie/28-01-2024/monza-sassuolo-1-0-gol-di-colpani.shtml",
+    "published": "2024-01-28T16:03:26+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.3628540088625116,
+  "A": 0.9659399918413569
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 12,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Parma joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Parma : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 45%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Parma joue le maintien (motivation forte).",
+  "Parma : 3 blessés ou suspendus."
+ ],
+ "why": [
+  "Sassuolo est nettement mieux classé à l'Elo (+55 points, terrain compris).",
+  "Forme sur 5 matchs : Sassuolo 4 pts, Parma 3 pts.",
+  "Buts attendus par le modèle : 1.4 – 1.0.",
+  "Blessés ou suspendus : Sassuolo 1, Parma 3."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "meteo",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDNDD",
+    "points_sur_15": 4,
+    "matchs": [
+     "V 1-0 vs Lecce",
+     "D 1-2 vs Venezia",
+     "N 0-0 vs Napoli",
+     "D 0-2 vs Genoa",
+     "D 0-3 vs Roma"
+    ]
+   },
+   "away": {
+    "serie": "VDDDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "V 1-0 vs Fiorentina",
+     "D 0-1 vs Milan",
+     "D 0-3 vs Frosinone",
+     "D 1-5 vs Roma",
+     "D 1-2 vs Bologna"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "E. Pieragnolo",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "Diego Carlos",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Fabbian",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "L. Valenti",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 0,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3628540088625116,
+    "A": 0.9659399918413569
+   },
+   "saison": {
+    "home": {
+     "pour": 1.24,
+     "contre": 1.99
+    },
+    "away": {
+     "pour": 0.86,
+     "contre": 2.01
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.0,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.55,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.78,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.68,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.89,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5154670278528466,
+    "D": 0.25704987065340895,
+    "A": 0.2274831014937445
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.45056795340116496,
+    "D": 0.27034551905598,
+    "A": 0.2790865275428551
+   },
+   "plus_de_2_5": 0.4115820698138142,
+   "les_deux_marquent": 0.46060160062058775,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Sassuolo",
+   "prob": 0.451
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 12,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Parma",
+    "prob": 0.279,
+    "best_price": 4.0,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 3.58,
+    "edge_pct": 11.6
+   },
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.588,
+    "best_price": 1.89,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.7,
+    "edge_pct": 11.2
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4506,
+   "label": "Victoire Sassuolo"
+  },
+  "N": {
+   "p": 0.2703,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2791,
+   "label": "Victoire Parma"
+  },
+  "1N": {
+   "p": 0.7209,
+   "label": "Sassuolo ou nul"
+  },
+  "N2": {
+   "p": 0.5494,
+   "label": "Nul ou Parma"
+  },
+  "12": {
+   "p": 0.7297,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9054,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6729,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4116,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2065,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3271,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5884,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7935,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9128,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4606,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5394,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7381,
+   "label": "Sassuolo marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.628,
+   "label": "Parma marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-16T02:40:15+00:00",
+ "sha256": "c1dca84fc71d858c20079d307c1de17b59f55d9b83744b4810fff50a82a8c0c1"
+}

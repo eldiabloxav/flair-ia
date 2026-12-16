@@ -1,0 +1,391 @@
+{
+ "match_id": 6648,
+ "match": {
+  "id": 6648,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Mainz",
+  "away": "FC Koln",
+  "home_crest": "https://media.api-sports.io/football/teams/164.png",
+  "away_crest": "https://media.api-sports.io/football/teams/192.png",
+  "utc_date": "2026-12-19T14:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5110982757768696,
+  "D": 0.22821470336096356,
+  "A": 0.26068702086216666
+ },
+ "final_probs": {
+  "H": 0.5110982757768697,
+  "D": 0.2282147033609636,
+  "A": 0.2606870208621667
+ },
+ "market_probs": {
+  "H": 0.5101163831692032,
+  "D": 0.2381378692927484,
+  "A": 0.25174574753804835
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "1. FC Köln und Trainer Kwasniok einigen sich außergerichtlich",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/1-fc-koln-und-trainer-kwasniok-einigen-sich-aussergerichtlich-erneute-ksc-geruchte/view/news/492468",
+    "published": "2026-12-15T20:36:11+00:00"
+   },
+   {
+    "title": "Kwasniok und Köln legen Rechtsstreit vorzeitig bei",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/kwasniok-und-koeln-legen-rechtsstreit-vorzeitig-bei-1281499/artikel#omrss",
+    "published": "2026-12-15T20:11:16+00:00"
+   },
+   {
+    "title": "LIVE! Andrade-Solo bringt Köln in Führung - Bayer im doppelten Alupech",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/leverkusen-gegen-koeln-2026-frauen-bundesliga-5243513/spielbericht#omrss",
+    "published": "2026-12-14T16:38:35+00:00"
+   },
+   {
+    "title": "Vorsichtsmaßnahme nach Rückenproblemen: Schwäbe fehlt Köln auch gegen Mainz",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/vorsichtsmassnahme-nach-rueckenproblemen-schwaebe-fehlt-koeln-auch-gegen-mainz-1281179/artikel#omrss",
+    "published": "2026-12-14T18:05:17+00:00"
+   },
+   {
+    "title": "FC Koln head coach turning heads for unusual touchline antics",
+    "source": "90min.com",
+    "link": "https://www.90min.com/fc-koln-head-coach-turning-heads-unusual-touchline-antics?utm_source=RSS",
+    "published": "2025-09-04T02:00:00+00:00"
+   },
+   {
+    "title": "Elf des 13. Spieltages: 3-mal 1. FC Köln und 2-mal BVB vertreten",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/elf-des-13-spieltages-3-mal-koln-und-borussia-meiste-stimmen-fur-veerman-und-moore/view/news/492320",
+    "published": "2026-12-14T10:36:23+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.748542530286536,
+  "A": 1.4040809843464475
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 10,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Mainz (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "FC Koln : 7 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 51%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Mainz (favori) a peu d'enjeu au classement.",
+  "FC Koln : 7 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 2 des 4 derniers duels.",
+  "2 nuls sur les 4 dernières confrontations."
+ ],
+ "why": [
+  "Mainz est nettement mieux classé à l'Elo (+115 points, terrain compris).",
+  "Forme sur 5 matchs : Mainz 6 pts, FC Koln 7 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.4.",
+  "Blessés ou suspendus : Mainz 2, FC Koln 7.",
+  "Météo au coup d'envoi : Couvert, 10 °C, pluie 0 mm, vent 14 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVDD",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 1-4 vs Freiburg",
+     "V 3-1 vs RB Leipzig",
+     "V 2-1 vs Union Berlin",
+     "D 1-3 vs Augsburg",
+     "D 1-2 vs Bayern Munich"
+    ]
+   },
+   "away": {
+    "serie": "VDVND",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 4-1 vs RB Leipzig",
+     "D 0-2 vs Augsburg",
+     "V 5-0 vs Elversberg",
+     "N 1-1 vs Bayern Munich",
+     "D 1-2 vs Leverkusen"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "K. Potulski",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Silas",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Castro-Montes",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Dallinga",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Hubers",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Rondic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Schmied",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Skhiri",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. van den Berg",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 9.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 14.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 0,
+   "draws": 2,
+   "away_wins": 2,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.748542530286536,
+    "A": 1.4040809843464475
+   },
+   "saison": {
+    "home": {
+     "pour": 1.78,
+     "contre": 1.75
+    },
+    "away": {
+     "pour": 1.89,
+     "contre": 1.63
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.5,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.8,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.82,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5101163831692032,
+    "D": 0.2381378692927484,
+    "A": 0.25174574753804835
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5110982757768697,
+    "D": 0.2282147033609636,
+    "A": 0.2606870208621667
+   },
+   "plus_de_2_5": 0.6101190430299488,
+   "les_deux_marquent": 0.6106486111804017,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Mainz",
+   "prob": 0.511
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 10,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5111,
+   "label": "Victoire Mainz"
+  },
+  "N": {
+   "p": 0.2282,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2607,
+   "label": "Victoire FC Koln"
+  },
+  "1N": {
+   "p": 0.7393,
+   "label": "Mainz ou nul"
+  },
+  "N2": {
+   "p": 0.4889,
+   "label": "Nul ou FC Koln"
+  },
+  "12": {
+   "p": 0.7718,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9554,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8244,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6101,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3869,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1756,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3899,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6131,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.789,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6106,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3894,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8455,
+   "label": "Mainz marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7206,
+   "label": "FC Koln marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-16T02:40:16+00:00",
+ "sha256": "dcd3ae62a71581eac6829ea74a78cd5794bebf7d650a07f210984440f98f7885"
+}
