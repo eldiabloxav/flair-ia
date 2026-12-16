@@ -72,7 +72,273 @@
    "prob": 0.771,
    "price": 1.25,
    "noted_at": "2026-12-16T20:40:38+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6419,
+   "match": "Lecce - Inter",
+   "competition": "Serie A",
+   "utc_date": "2026-12-18T19:45:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8594,
+   "price": null,
+   "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6643,
+   "match": "Bayern Munich - Werder Bremen",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-18T19:30:00+00:00",
+   "selection": "1",
+   "label": "Victoire Bayern Munich",
+   "prob": 0.8308,
+   "price": null,
+   "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6415,
+   "match": "Frosinone - Lazio",
+   "competition": "Serie A",
+   "utc_date": "2026-12-18T17:30:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.8,
+   "price": null,
+   "noted_at": "2026-12-16T23:05:07+00:00"
   }
  ],
- "combos": []
+ "combos": [
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6419,
+     "+1.5"
+    ],
+    [
+     6643,
+     "1"
+    ],
+    [
+     6415,
+     "12"
+    ]
+   ],
+   "prob": 0.571,
+   "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "1. Le plus sûr",
+   "legs": [
+    [
+     6643,
+     "1N"
+    ]
+   ],
+   "prob": 0.934,
+   "labels": [
+    "Bayern Munich ou nul (Bayern Munich - Werder Bremen)"
+   ],
+   "dates": [
+    "2026-12-18T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "2. Doublé sûr",
+   "legs": [
+    [
+     6643,
+     "1N"
+    ],
+    [
+     6419,
+     "EXT_MARQUE"
+    ]
+   ],
+   "prob": 0.87,
+   "labels": [
+    "Bayern Munich ou nul (Bayern Munich - Werder Bremen)",
+    "Inter marque (Lecce - Inter)"
+   ],
+   "dates": [
+    "2026-12-18T19:30:00+00:00",
+    "2026-12-18T19:45:00+00:00"
+   ],
+   "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "3. Triplé",
+   "legs": [
+    [
+     6643,
+     "1N"
+    ],
+    [
+     6419,
+     "EXT_MARQUE"
+    ],
+    [
+     6415,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.785,
+   "labels": [
+    "Bayern Munich ou nul (Bayern Munich - Werder Bremen)",
+    "Inter marque (Lecce - Inter)",
+    "Plus de 1,5 buts (Frosinone - Lazio)"
+   ],
+   "dates": [
+    "2026-12-18T19:30:00+00:00",
+    "2026-12-18T19:45:00+00:00",
+    "2026-12-18T17:30:00+00:00"
+   ],
+   "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "4. Spécial buts",
+   "legs": [
+    [
+     6643,
+     "+1.5"
+    ],
+    [
+     6415,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.835,
+   "labels": [
+    "Plus de 1,5 buts (Bayern Munich - Werder Bremen)",
+    "Plus de 1,5 buts (Frosinone - Lazio)"
+   ],
+   "dates": [
+    "2026-12-18T19:30:00+00:00",
+    "2026-12-18T17:30:00+00:00"
+   ],
+   "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "5. Double chance x3",
+   "legs": [
+    [
+     6643,
+     "1N"
+    ],
+    [
+     6419,
+     "N2"
+    ],
+    [
+     6415,
+     "12"
+    ]
+   ],
+   "prob": 0.678,
+   "labels": [
+    "Bayern Munich ou nul (Bayern Munich - Werder Bremen)",
+    "Nul ou Inter (Lecce - Inter)",
+    "Pas de match nul (Frosinone - Lazio)"
+   ],
+   "dates": [
+    "2026-12-18T19:30:00+00:00",
+    "2026-12-18T19:45:00+00:00",
+    "2026-12-18T17:30:00+00:00"
+   ],
+   "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "6. Les deux marquent",
+   "legs": [
+    [
+     6415,
+     "BTTS_O"
+    ],
+    [
+     6643,
+     "BTTS_O"
+    ]
+   ],
+   "prob": 0.416,
+   "labels": [
+    "Les deux équipes marquent (Frosinone - Lazio)",
+    "Les deux équipes marquent (Bayern Munich - Werder Bremen)"
+   ],
+   "dates": [
+    "2026-12-18T17:30:00+00:00",
+    "2026-12-18T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "7. Favori du jour",
+   "legs": [
+    [
+     6643,
+     "1"
+    ]
+   ],
+   "prob": 0.831,
+   "labels": [
+    "Victoire Bayern Munich (Bayern Munich - Werder Bremen)"
+   ],
+   "dates": [
+    "2026-12-18T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "8. Combiné favoris",
+   "legs": [
+    [
+     6643,
+     "1"
+    ],
+    [
+     6419,
+     "2"
+    ]
+   ],
+   "prob": 0.641,
+   "labels": [
+    "Victoire Bayern Munich (Bayern Munich - Werder Bremen)",
+    "Victoire Inter (Lecce - Inter)"
+   ],
+   "dates": [
+    "2026-12-18T19:30:00+00:00",
+    "2026-12-18T19:45:00+00:00"
+   ],
+   "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "9. Value bet",
+   "legs": [
+    [
+     6643,
+     "H"
+    ]
+   ],
+   "prob": 0.831,
+   "labels": [
+    "Victoire Bayern Munich (Bayern Munich - Werder Bremen)"
+   ],
+   "dates": [
+    "2026-12-18T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-16T23:05:07+00:00"
+  }
+ ]
 }
