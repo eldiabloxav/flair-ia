@@ -1,0 +1,493 @@
+{
+ "match_id": 7016,
+ "match": {
+  "id": 7016,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Twente",
+  "away": "Kairat Almaty",
+  "home_crest": "https://media.api-sports.io/football/teams/415.png",
+  "away_crest": "https://media.api-sports.io/football/teams/664.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5940123506799021,
+  "D": 0.22686301871195716,
+  "A": 0.17912463060814066
+ },
+ "final_probs": {
+  "H": 0.55,
+  "D": 0.24,
+  "A": 0.21
+ },
+ "market_probs": {
+  "H": 0.814267729752413,
+  "D": 0.11926143516575746,
+  "A": 0.06647083508182962
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.55,
+   "D": 0.24,
+   "A": 0.21
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.55,
+     "D": 0.24,
+     "A": 0.21
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -6,
+      "data_ref": "risque_surprise.elements[0]",
+      "reason": "Twente a perdu 2 de ses 3 derniers matchs malgré un statut de favori."
+     },
+     {
+      "direction": "home",
+      "points": -4,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise est évalué à 40%, indiquant une incertitude accrue."
+     },
+     {
+      "direction": "draw",
+      "points": 1,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Le marché sans marge donne une probabilité de 11.9% au match nul, légèrement supérieure au modèle."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Twente affiche une forme irrégulière avec 2 défaites en 3 matchs, mais reste favori grâce à son Elo supérieur (1544 vs 1451).",
+     "Les confrontations directes sont inexistantes, limitant l'analyse historique.",
+     "Le contexte de la Conference League et la pression pour une qualification en 8e de finale pourraient influencer la motivation des deux équipes."
+    ],
+    "doubts": [
+     "L'absence de données sur les absences ou les compositions pourrait masquer des facteurs tactiques majeurs.",
+     "La forme récente mitigée de Twente et les matchs nuls de Kairat Almaty en déplacement laissent planer un doute sur la solidité défensive des deux équipes."
+    ],
+    "summary": "Twente, malgré une forme en dents de scie (2V-2D sur 5 matchs), part favori grâce à son avantage Elo et son statut à domicile. Kairat Almaty, en difficulté à l'extérieur (1V-2D-2N), pourrait adopter une posture défensive. Les xG (1.82 vs 0.88) et le marché (81.4% pour la victoire à domicile) confirment cette tendance. Verdict : victoire probable de Twente (probabilité ajustée ~55%), avec un score plausible de 2-1, mais le risque de surprise et l'irrégularité récente invitent à la prudence.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.55,
+     "D": 0.24,
+     "A": 0.21
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -6,
+      "data_ref": "risque_surprise.elements[0]",
+      "reason": "Twente a perdu 2 de ses 3 derniers matchs malgré un statut de favori."
+     },
+     {
+      "direction": "home",
+      "points": -4,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise est évalué à 40%, indiquant une incertitude accrue."
+     },
+     {
+      "direction": "draw",
+      "points": 1,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Le marché sans marge donne une probabilité de 11.9% au match nul, légèrement supérieure au modèle."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Twente affiche une forme irrégulière avec 2 défaites en 3 matchs, mais reste favori grâce à son Elo supérieur (1544 vs 1451).",
+     "Les confrontations directes sont inexistantes, limitant l'analyse historique.",
+     "Le contexte de la Conference League et la pression pour une qualification en 8e de finale pourraient influencer la motivation des deux équipes."
+    ],
+    "doubts": [
+     "L'absence de données sur les absences ou les compositions pourrait masquer des facteurs tactiques majeurs.",
+     "La forme récente mitigée de Twente et les matchs nuls de Kairat Almaty en déplacement laissent planer un doute sur la solidité défensive des deux équipes."
+    ],
+    "summary": "Twente, malgré une forme en dents de scie (2V-2D sur 5 matchs), part favori grâce à son avantage Elo et son statut à domicile. Kairat Almaty, en difficulté à l'extérieur (1V-2D-2N), pourrait adopter une posture défensive. Les xG (1.82 vs 0.88) et le marché (81.4% pour la victoire à domicile) confirment cette tendance. Verdict : victoire probable de Twente (probabilité ajustée ~55%), avec un score plausible de 2-1, mais le risque de surprise et l'irrégularité récente invitent à la prudence.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.55,
+   "D": 0.24,
+   "A": 0.21
+  },
+  "raw_average": {
+   "H": 0.55,
+   "D": 0.24,
+   "A": 0.21
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Twente richt pijlen vol op topacht in Conference League: 'Dat is geen geheim'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/twente-richt-pijlen-vol-op-topacht-in-conference-league-dat-is-geen-geheim",
+    "published": "2026-12-16T16:10:00+00:00"
+   },
+   {
+    "title": "ADO krijgt Taylor Booth op proef: FC Twente werkt mee aan afbreken MLS-avontuur",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/ado-krijgt-taylor-booth-op-proef-fc-twente-werkt-mee-aan-afbreken-mls-avontuur",
+    "published": "2026-12-16T14:40:00+00:00"
+   },
+   {
+    "title": "Gaan Ajax en FC Twente rechtstreeks naar achtste finale Conference League? Dit is de stand van zaken",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/gaan-ajax-en-fc-twente-rechtstreeks-naar-achtste-finale-conference-league-dit-is-de-stand-van-zaken~afe62e37/",
+    "published": "2026-12-16T11:37:12+00:00"
+   },
+   {
+    "title": "Dit kan FC Twente verwachten van Kairat Almaty",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/pro/tactische-voorbeschouwing-twente-kairat",
+    "published": "2026-12-15T18:00:00+00:00"
+   },
+   {
+    "title": "Zo kunnen Ajax en FC Twente zich op de laatste speeldag plaatsen voor de achtste finales",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/zo-kunnen-ajax-en-fc-twente-zich-op-de-laatste-speeldag-plaatsen-voor-de-achtste-finales~abee3993/",
+    "published": "2026-12-14T18:28:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.816630104357364,
+  "A": 0.8833698956426361
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 40,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Twente (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 22 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 59%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Le marché voit le match autrement (écart de 22 pts).",
+  "Twente (favori) a perdu 2 de ses 3 derniers matchs."
+ ],
+ "why": [
+  "Twente est nettement mieux classé à l'Elo (+153 points, terrain compris).",
+  "Forme sur 5 matchs : Twente 9 pts, Kairat Almaty 5 pts.",
+  "Buts attendus par le modèle : 1.8 – 0.9."
+ ],
+ "data_quality": 0.5,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVVV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 0-1 vs Aarhus GF",
+     "D 1-2 vs Freiburg",
+     "V 3-1 vs Pafos",
+     "V 4-1 vs Lincoln Red Imps FC",
+     "V 1-0 vs FC Thun"
+    ]
+   },
+   "away": {
+    "serie": "DVNDN",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 0-3 vs Universitatea Craiova",
+     "V 1-0 vs Mjallby AIF",
+     "N 1-1 vs Atalanta",
+     "D 1-5 vs Panathinaikos",
+     "N 1-1 vs Riga"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.816630104357364,
+    "A": 0.8833698956426361
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 11.75,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 7.0,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.17,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.814267729752413,
+    "D": 0.11926143516575746,
+    "A": 0.06647083508182962
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.55,
+    "D": 0.24,
+    "A": 0.21
+   },
+   "plus_de_2_5": 0.5063738267653566,
+   "les_deux_marquent": 0.491245016105475,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Twente",
+   "prob": 0.55
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 40,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Twente, malgré une forme en dents de scie (2V-2D sur 5 matchs), part favori grâce à son avantage Elo et son statut à domicile. Kairat Almaty, en difficulté à l'extérieur (1V-2D-2N), pourrait adopter une posture défensive. Les xG (1.82 vs 0.88) et le marché (81.4% pour la victoire à domicile) confirment cette tendance. Verdict : victoire probable de Twente (probabilité ajustée ~55%), avec un score plausible de 2-1, mais le risque de surprise et l'irrégularité récente invitent à la prudence."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.55,
+   "label": "Victoire Twente"
+  },
+  "N": {
+   "p": 0.24,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.21,
+   "label": "Victoire Kairat Almaty"
+  },
+  "1N": {
+   "p": 0.79,
+   "label": "Twente ou nul"
+  },
+  "N2": {
+   "p": 0.45,
+   "label": "Nul ou Kairat Almaty"
+  },
+  "12": {
+   "p": 0.76,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4912,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5088,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8374,
+   "label": "Twente marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5866,
+   "label": "Kairat Almaty marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.55,
+   "N": 0.24,
+   "2": 0.21,
+   "1N": 0.79,
+   "N2": 0.45,
+   "12": 0.76,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-16T17:44:51+00:00",
+ "sha256": "cf994caa2a9bf1dcd36f5f9514ac670d2e584e6ca4d23352492d583aed95d6dc"
+}

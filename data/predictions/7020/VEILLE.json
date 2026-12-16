@@ -1,0 +1,497 @@
+{
+ "match_id": 7020,
+ "match": {
+  "id": 7020,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Panathinaikos",
+  "away": "Brighton",
+  "home_crest": "https://media.api-sports.io/football/teams/617.png",
+  "away_crest": "https://media.api-sports.io/football/teams/51.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3303083944961079,
+  "D": 0.2569789288112322,
+  "A": 0.41271267669266004
+ },
+ "final_probs": {
+  "H": 0.28,
+  "D": 0.26,
+  "A": 0.46
+ },
+ "market_probs": {
+  "H": 0.2197830975864451,
+  "D": 0.25395848541490035,
+  "A": 0.5262584169986546
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.28,
+   "D": 0.26,
+   "A": 0.46
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.28,
+     "D": 0.26,
+     "A": 0.46
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 12,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Le marché sans marge accorde une probabilité bien supérieure à la victoire de Brighton."
+     },
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "elo.rating_home",
+      "reason": "L'écart Elo défavorable à Panathinaikos réduit sa probabilité de victoire."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Brighton sort d'une série de résultats mitigés en Premier League mais a brisé une série de matchs sans victoire contre Everton.",
+     "Panathinaikos montre une forme irrégulière en Conference League avec des victoires contre des équipes modestes mais des défaites face à des adversaires plus solides.",
+     "Les confrontations directes sont inexistantes, ce qui limite l'analyse historique."
+    ],
+    "doubts": [
+     "L'absence de données sur les compositions et la météo pourrait influencer le rythme du match.",
+     "Brighton a un calendrier chargé avec un match en PL 3 jours après, ce qui pourrait peser sur sa motivation.",
+     "Panathinaikos pourrait sous-estimer Brighton en raison de son statut de favori."
+    ],
+    "summary": "Panathinaikos affiche une forme contrastée en ECL avec des victoires contre des équipes modestes mais des défaites face à des adversaires plus solides. Brighton, malgré une fin de décembre difficile, a su briser une série de matchs sans victoire contre Everton. L'écart Elo et le marché sans marge favorisent Brighton, mais l'absence de données sur les compositions et la fatigue post-match en PL pourraient jouer en faveur d'un match ouvert. Le score le plus probable semble être un match serré, avec une légère préférence pour Brighton. Probabilité estimée : 46 % pour une victoire à l'extérieur.",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.78,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.28,
+     "D": 0.26,
+     "A": 0.46
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 12,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Le marché sans marge accorde une probabilité bien supérieure à la victoire de Brighton."
+     },
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "elo.rating_home",
+      "reason": "L'écart Elo défavorable à Panathinaikos réduit sa probabilité de victoire."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Brighton sort d'une série de résultats mitigés en Premier League mais a brisé une série de matchs sans victoire contre Everton.",
+     "Panathinaikos montre une forme irrégulière en Conference League avec des victoires contre des équipes modestes mais des défaites face à des adversaires plus solides.",
+     "Les confrontations directes sont inexistantes, ce qui limite l'analyse historique."
+    ],
+    "doubts": [
+     "L'absence de données sur les compositions et la météo pourrait influencer le rythme du match.",
+     "Brighton a un calendrier chargé avec un match en PL 3 jours après, ce qui pourrait peser sur sa motivation.",
+     "Panathinaikos pourrait sous-estimer Brighton en raison de son statut de favori."
+    ],
+    "summary": "Panathinaikos affiche une forme contrastée en ECL avec des victoires contre des équipes modestes mais des défaites face à des adversaires plus solides. Brighton, malgré une fin de décembre difficile, a su briser une série de matchs sans victoire contre Everton. L'écart Elo et le marché sans marge favorisent Brighton, mais l'absence de données sur les compositions et la fatigue post-match en PL pourraient jouer en faveur d'un match ouvert. Le score le plus probable semble être un match serré, avec une légère préférence pour Brighton. Probabilité estimée : 46 % pour une victoire à l'extérieur.",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.78,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.28,
+   "D": 0.26,
+   "A": 0.46
+  },
+  "raw_average": {
+   "H": 0.28,
+   "D": 0.26,
+   "A": 0.46
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Everton are facing another existential crisis after slipping to defeat at Brighton",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/brighton-everton-reaction-david-moyes-defeat-relatable",
+    "published": "2026-12-13T16:23:47+00:00"
+   },
+   {
+    "title": "Watch Brighton vs Everton for FREE: Live streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-brighton-everton-premier-league-2026-27-free",
+    "published": "2026-12-13T11:15:00+00:00"
+   },
+   {
+    "title": "Brighton breekt decembervloek, Verbruggen troeft Raya en Oblak af",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/brighton-breekt-decembervloek-verbruggen-troeft-raya-en-oblak-af",
+    "published": "2026-12-14T11:51:14+00:00"
+   },
+   {
+    "title": "Le Tissier scores at both ends as Man Utd held by Brighton",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-13T18:04:34+00:00"
+   },
+   {
+    "title": "Brighton end winless run with victory against Everton",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-13T21:28:04+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2604814256440933,
+  "A": 1.439518574355907
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 18,
+  "level": "normal",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 6,
+    "text": "Quelques données manquantes"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (11 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 41%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Écart notable avec le marché (11 pts).",
+  "Quelques données manquantes.",
+  "Pas de favori net : résultat très ouvert."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Panathinaikos 9 pts, Brighton 6 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.4.",
+  "Blessés ou suspendus : Panathinaikos 0, Brighton 1."
+ ],
+ "data_quality": 0.62,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVVV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 1-2 vs Freiburg",
+     "D 2-3 vs FC Nordsjaelland",
+     "V 2-1 vs CSKA Sofia",
+     "V 5-1 vs Kairat Almaty",
+     "V 2-1 vs Borac Banja Luka"
+    ]
+   },
+   "away": {
+    "serie": "VNNND",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 2-1 vs Everton",
+     "N 2-2 vs Monaco",
+     "N 0-0 vs Nott'm Forest",
+     "N 0-0 vs Bournemouth",
+     "D 0-1 vs Newcastle"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "S. Tzimas",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2604814256440933,
+    "A": 1.439518574355907
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": 1.87,
+     "contre": 1.35
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.83,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 3.93,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.2197830975864451,
+    "D": 0.25395848541490035,
+    "A": 0.5262584169986546
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.28,
+    "D": 0.26,
+    "A": 0.46
+   },
+   "plus_de_2_5": 0.506375276023032,
+   "les_deux_marquent": 0.5466460776195791,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Brighton",
+   "prob": 0.46
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 18,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Panathinaikos",
+    "prob": 0.28,
+    "best_price": 3.93,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 3.57,
+    "edge_pct": 10.0
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Panathinaikos affiche une forme contrastée en ECL avec des victoires contre des équipes modestes mais des défaites face à des adversaires plus solides. Brighton, malgré une fin de décembre difficile, a su briser une série de matchs sans victoire contre Everton. L'écart Elo et le marché sans marge favorisent Brighton, mais l'absence de données sur les compositions et la fatigue post-match en PL pourraient jouer en faveur d'un match ouvert. Le score le plus probable semble être un match serré, avec une légère préférence pour Brighton. Probabilité estimée : 46 % pour une victoire à l'extérieur."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.28,
+   "label": "Victoire Panathinaikos"
+  },
+  "N": {
+   "p": 0.26,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.46,
+   "label": "Victoire Brighton"
+  },
+  "1N": {
+   "p": 0.54,
+   "label": "Panathinaikos ou nul"
+  },
+  "N2": {
+   "p": 0.72,
+   "label": "Nul ou Brighton"
+  },
+  "12": {
+   "p": 0.74,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5466,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4534,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7165,
+   "label": "Panathinaikos marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.763,
+   "label": "Brighton marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.28,
+   "N": 0.26,
+   "2": 0.46,
+   "1N": 0.54,
+   "N2": 0.72,
+   "12": 0.74,
+   "+1.5": 0.62,
+   "-1.5": 0.38,
+   "-3.5": 0.78,
+   "+3.5": 0.22,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-16T17:44:44+00:00",
+ "sha256": "0d3b96e432ebacfe3f3ee100a20244b5f7b9da55aa5ff9baa9d5cded57444e70"
+}

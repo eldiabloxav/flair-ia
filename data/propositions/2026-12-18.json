@@ -24,6 +24,18 @@
    "prob": 0.827,
    "price": 1.28,
    "noted_at": "2026-12-15T19:42:24+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6415,
+   "match": "Frosinone - Lazio",
+   "competition": "Serie A",
+   "utc_date": "2026-12-18T17:30:00+00:00",
+   "selection": "A",
+   "label": "Lazio gagne",
+   "prob": 0.495,
+   "price": 2.12,
+   "noted_at": "2026-12-16T17:42:15+00:00"
   }
  ],
  "combos": []

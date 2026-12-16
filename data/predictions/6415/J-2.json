@@ -1,0 +1,374 @@
+{
+ "match_id": 6415,
+ "match": {
+  "id": 6415,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Frosinone",
+  "away": "Lazio",
+  "home_crest": "https://media.api-sports.io/football/teams/512.png",
+  "away_crest": "https://media.api-sports.io/football/teams/487.png",
+  "utc_date": "2026-12-18T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.31849798231681187,
+  "D": 0.1999853659159132,
+  "A": 0.4815166517672749
+ },
+ "final_probs": {
+  "H": 0.30537298231681187,
+  "D": 0.1999853659159132,
+  "A": 0.49464165176727487
+ },
+ "market_probs": {
+  "H": 0.32962206557305046,
+  "D": 0.24533895513538437,
+  "A": 0.42503897929156514
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 100
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 100
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Capua: \"Lazio, questo il maggior merito di Gattuso in questo momento\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/altre-notizie/capua-lazio-merito-gattuso-momento-2304405",
+    "published": "2026-12-16T15:19:00+00:00"
+   },
+   {
+    "title": "Lazio, Nuno Tavares e Zaccagni da valutare",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/16-153344841/lazio_nuno_tavares_e_zaccagni_da_valutare/",
+    "published": "2026-12-16T14:15:18+00:00"
+   },
+   {
+    "title": "Da 'Los Huevos' di Frattesi a Gasp fuori controllo: “Porca p…”: Lazio-Roma, quello che non hai visto",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/lazio/2026/12/16-153341309/da_los_huevos_di_frattesi_a_gasp_fuori_controllo_porca_p_lazio-roma_quello_che_non_hai_visto/",
+    "published": "2026-12-16T11:51:14+00:00"
+   },
+   {
+    "title": "Gli arbitri della Serie A: Sozza per Frosinone-Lazio, Colombo dirige Roma-Juve",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/16-153342060/gli_arbitri_della_serie_a_sozza_per_frosinone-lazio_colombo_dirige_roma-juve/",
+    "published": "2026-12-16T12:00:53+00:00"
+   },
+   {
+    "title": "Chivu’s warning on Pio Esposito: ‘We have to be careful’, Lazio ‘dominating’ Serie A",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/chivu-pio-esposito-careful-lazio-serie-a/",
+    "published": "2026-12-16T09:56:46+00:00"
+   },
+   {
+    "title": "Lazio verrast vriend en vijand: 'Dit had ik totaal niet zien aankomen'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/lazio-verrast-vriend-en-vijand-dit-had-ik-totaal-niet-zien-aankomen",
+    "published": "2026-12-16T08:05:00+00:00"
+   },
+   {
+    "title": "Patric: \"Lazio, non me la sono sentita di rinnovare. Gattuso? Se si incazza diventa una belva\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/patric-lazio-sentita-rinnovare-gattuso-incazza-belva-2304300",
+    "published": "2026-12-16T08:45:05+00:00"
+   },
+   {
+    "title": "Cheddira: \"L'Avellino mi voleva a tutti i costi. Il Frosinone? Siamo stati molto vicini\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-b/cheddira-l-avellino-voleva-costi-frosinone-vicini-2304298",
+    "published": "2026-12-16T08:49:00+00:00"
+   }
+  ],
+  "applied_points_home": -1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 100
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-2",
+ "expected_goals": {
+  "H": 1.9163483881457923,
+  "A": 2.014586988013326
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 4,
+  "level": "normal",
+  "items": [
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Averses) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Météo (Averses) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Lazio est nettement mieux classé à l'Elo (+87 points, terrain compris).",
+  "Forme sur 5 matchs : Frosinone 7 pts, Lazio 11 pts.",
+  "Buts attendus par le modèle : 1.9 – 2.0.",
+  "Blessés ou suspendus : Frosinone 2, Lazio 2.",
+  "Météo au coup d'envoi : Averses, 11 °C, pluie 0.3 mm, vent 6 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVDD",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 3-2 vs Udinese",
+     "N 4-4 vs Inter",
+     "V 3-0 vs Parma",
+     "D 1-5 vs Milan",
+     "D 0-1 vs Cagliari"
+    ]
+   },
+   "away": {
+    "serie": "VNVVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-1 vs Roma",
+     "N 2-2 vs Atalanta",
+     "V 2-1 vs Torino",
+     "V 3-0 vs Lecce",
+     "N 1-1 vs Napoli"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "D. Birligea",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Monterisi",
+     "motif": "Suspension"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Furlanetto",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Sutalo",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Averses",
+   "temp_c": 11.0,
+   "pluie_mm": 0.3,
+   "vent_kmh": 6.2,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 2,
+   "goals_avg": 4.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.9163483881457923,
+    "A": 2.014586988013326
+   },
+   "saison": {
+    "home": {
+     "pour": 1.8,
+     "contre": 1.95
+    },
+    "away": {
+     "pour": 1.61,
+     "contre": 1.28
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.12,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.78,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.78,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.32962206557305046,
+    "D": 0.24533895513538437,
+    "A": 0.42503897929156514
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.30537298231681187,
+    "D": 0.1999853659159132,
+    "A": 0.49464165176727487
+   },
+   "plus_de_2_5": 0.7515954720279578,
+   "les_deux_marquent": 0.7289012804154795,
+   "score_probable": "1-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Lazio",
+   "prob": 0.495
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 4,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3054,
+   "label": "Victoire Frosinone"
+  },
+  "N": {
+   "p": 0.2,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4946,
+   "label": "Victoire Lazio"
+  },
+  "1N": {
+   "p": 0.5054,
+   "label": "Frosinone ou nul"
+  },
+  "N2": {
+   "p": 0.6946,
+   "label": "Nul ou Lazio"
+  },
+  "12": {
+   "p": 0.8,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9821,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.9015,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7516,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.5529,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.0985,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2484,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.4471,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6423,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.7289,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.2711,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8253,
+   "label": "Frosinone marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8857,
+   "label": "Lazio marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-16T17:46:34+00:00",
+ "sha256": "c89af2acb1e48829b4232dccbd9b602ba22fab5e6304fad5528c80d747019867"
+}

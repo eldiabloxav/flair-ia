@@ -312,6 +312,66 @@
    "prob": 0.8629,
    "price": null,
    "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7011,
+   "match": "Monaco - Lincoln Red Imps FC",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.82,
+   "price": null,
+   "noted_at": "2026-12-16T17:42:15+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7012,
+   "match": "Ajax - Getafe",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8629,
+   "price": null,
+   "noted_at": "2026-12-16T17:42:15+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 7027,
+   "match": "Pafos - Heart Of Midlothian",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "H",
+   "label": "Pafos gagne",
+   "prob": 0.48,
+   "price": 2.27,
+   "noted_at": "2026-12-16T17:42:15+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 7021,
+   "match": "Gent - Brann",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "A",
+   "label": "Brann gagne",
+   "prob": 0.28,
+   "price": 4.4,
+   "noted_at": "2026-12-16T17:42:15+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 7021,
+   "match": "Gent - Brann",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "A",
+   "label": "Victoire Brann",
+   "prob": 0.28,
+   "price": 4.4,
+   "noted_at": "2026-12-16T17:42:15+00:00"
   }
  ],
  "combos": [
@@ -613,6 +673,37 @@
     "2026-12-17T20:00:00+00:00"
    ],
    "noted_at": "2026-12-15T23:41:29+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     7011,
+     "12"
+    ],
+    [
+     7023,
+     "-4.5"
+    ],
+    [
+     7019,
+     "-4.5"
+    ],
+    [
+     7012,
+     "-4.5"
+    ],
+    [
+     7020,
+     "-4.5"
+    ],
+    [
+     7022,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.392,
+   "noted_at": "2026-12-16T17:42:15+00:00"
   }
  ]
 }

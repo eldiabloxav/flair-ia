@@ -1,0 +1,495 @@
+{
+ "match_id": 7013,
+ "match": {
+  "id": 7013,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "SC Braga",
+  "away": "Egnatia Rrogozhinë",
+  "home_crest": "https://media.api-sports.io/football/teams/217.png",
+  "away_crest": "https://media.api-sports.io/football/teams/3327.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5249600787902305,
+  "D": 0.2428214953970624,
+  "A": 0.23221842581270705
+ },
+ "final_probs": {
+  "H": 0.545625,
+  "D": 0.22,
+  "A": 0.234375
+ },
+ "market_probs": {
+  "H": 0.7586791122998519,
+  "D": 0.1578459898073517,
+  "A": 0.08347489789279647
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.55,
+   "D": 0.22,
+   "A": 0.23
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.55,
+     "D": 0.22,
+     "A": 0.23
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (104.8) et les probabilités Elo (0.525) suggèrent un léger avantage pour Braga."
+     },
+     {
+      "direction": "draw",
+      "points": -3,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Le marché sans marge réduit fortement la probabilité de match nul (0.158)."
+     },
+     {
+      "direction": "away",
+      "points": 0,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Le risque de surprise (30) et l'écart marché (23 pts) limitent l'ajustement pour Egnatia."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Braga montre une forme irrégulière en championnat (1V, 2D, 1N, 1D) mais domine en Conference League (4V, 1N).",
+     "Egnatia, en Conference League, a une forme mitigée (2V, 2N, 1D) mais reste compétitif à l'extérieur.",
+     "Les confrontations directes sont inexistantes, mais Braga a un Elo supérieur (1548 vs 1503)."
+    ],
+    "doubts": [
+     "Absence de données sur les absences ou compositions, ce qui peut fausser l'évaluation.",
+     "L'actualité récente (Braga battu par Benfica en fin de match) pourrait impacter la motivation.",
+     "Le contexte de fatigue (7 jours de repos pour les deux équipes) est à surveiller."
+    ],
+    "summary": "Braga, en Conference League, alterne victoires larges (4-0 vs KuPS) et défaites (0-3 vs FC Copenhagen), tandis qu'Egnatia affiche une forme équilibrée (2V, 2N). Les xG (1.67 vs 1.03) favorisent Braga, mais le marché et le risque de surprise réduisent la confiance. Verdict : match serré avec une légère préférence pour Braga à domicile, mais sans certitude sur le score final.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.55,
+     "D": 0.22,
+     "A": 0.23
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (104.8) et les probabilités Elo (0.525) suggèrent un léger avantage pour Braga."
+     },
+     {
+      "direction": "draw",
+      "points": -3,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Le marché sans marge réduit fortement la probabilité de match nul (0.158)."
+     },
+     {
+      "direction": "away",
+      "points": 0,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Le risque de surprise (30) et l'écart marché (23 pts) limitent l'ajustement pour Egnatia."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Braga montre une forme irrégulière en championnat (1V, 2D, 1N, 1D) mais domine en Conference League (4V, 1N).",
+     "Egnatia, en Conference League, a une forme mitigée (2V, 2N, 1D) mais reste compétitif à l'extérieur.",
+     "Les confrontations directes sont inexistantes, mais Braga a un Elo supérieur (1548 vs 1503)."
+    ],
+    "doubts": [
+     "Absence de données sur les absences ou compositions, ce qui peut fausser l'évaluation.",
+     "L'actualité récente (Braga battu par Benfica en fin de match) pourrait impacter la motivation.",
+     "Le contexte de fatigue (7 jours de repos pour les deux équipes) est à surveiller."
+    ],
+    "summary": "Braga, en Conference League, alterne victoires larges (4-0 vs KuPS) et défaites (0-3 vs FC Copenhagen), tandis qu'Egnatia affiche une forme équilibrée (2V, 2N). Les xG (1.67 vs 1.03) favorisent Braga, mais le marché et le risque de surprise réduisent la confiance. Verdict : match serré avec une légère préférence pour Braga à domicile, mais sans certitude sur le score final.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.55,
+   "D": 0.22,
+   "A": 0.23
+  },
+  "raw_average": {
+   "H": 0.55,
+   "D": 0.22,
+   "A": 0.23
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Benfica multado pelos festejos no golo de Palhinha contra o Sp. Braga",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/benfica/liga/benfica-multado-pelos-festejos-no-golo-de-palhinha-contra-o-sp-braga",
+    "published": "2026-12-16T16:15:01+00:00"
+   },
+   {
+    "title": "Árbitro do Benfica-Lech Poznan dirige a receção do Sp. Braga ao Egnatia",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/sp-braga/liga-conferencia/arbitro-do-benfica-lech-poznan-dirige-a-rececao-do-sp-braga-ao-egnatia",
+    "published": "2026-12-15T15:57:28+00:00"
+   },
+   {
+    "title": "Benfica bate recorde contra o Sp. Braga, mas a ineficácia quase voltou a atraiçoar",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/benfica/liga/benfica-bate-recorde-contra-o-sp-braga-mas-a-ineficacia-quase-voltou-a-atraicoar",
+    "published": "2026-12-15T12:11:00+00:00"
+   },
+   {
+    "title": "Benfica vient à bout de Braga au buzzer dans un choc spectaculaire et reste au contact de Porto",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Benfica-vient-a-bout-de-braga-au-buzzer-dans-un-choc-spectaculaire-et-reste-au-contact-de-porto/1751027#at_medium=RSS_feeds",
+    "published": "2026-12-14T23:26:52+00:00"
+   },
+   {
+    "title": "Benfica, Braga’yı 90+5’te yıktı!",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/14/benfica-bragayi-905te-yikti",
+    "published": "2026-12-14T22:16:03+00:00"
+   },
+   {
+    "title": "Palhinha fa impazzire il Da Luz al 95': Benfica-Braga 3-2, le Aquile restano a 3 punti dal Porto",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/palhinha-impazzire-luz-95-benfica-braga-3-2-aquile-restano-3-punti-porto-2303925",
+    "published": "2026-12-14T22:26:53+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.673146322274397,
+  "A": 1.0268536777256032
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 30,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 23 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Le marché voit le match autrement (écart de 23 pts)."
+ ],
+ "why": [
+  "SC Braga est nettement mieux classé à l'Elo (+105 points, terrain compris).",
+  "Forme sur 5 matchs : SC Braga 7 pts, Egnatia Rrogozhinë 8 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.0."
+ ],
+ "data_quality": 0.5,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVNVD",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-1 vs Brann",
+     "V 4-0 vs KuPS",
+     "N 0-0 vs Aarhus GF",
+     "V 2-0 vs Gent",
+     "D 0-3 vs FC Copenhagen"
+    ]
+   },
+   "away": {
+    "serie": "VVDNN",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 3-1 vs Kauno Žalgiris",
+     "V 2-1 vs Lincoln Red Imps FC",
+     "D 0-2 vs Universitatea Craiova",
+     "N 1-1 vs Aarhus GF",
+     "N 1-1 vs FC Midtjylland"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.673146322274397,
+    "A": 1.0268536777256032
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 11.25,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 6.25,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.2,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7586791122998519,
+    "D": 0.1578459898073517,
+    "A": 0.08347489789279647
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.545625,
+    "D": 0.22,
+    "A": 0.234375
+   },
+   "plus_de_2_5": 0.5063747282465686,
+   "les_deux_marquent": 0.5214176210762423,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire SC Braga",
+   "prob": 0.546
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 30,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Braga, en Conference League, alterne victoires larges (4-0 vs KuPS) et défaites (0-3 vs FC Copenhagen), tandis qu'Egnatia affiche une forme équilibrée (2V, 2N). Les xG (1.67 vs 1.03) favorisent Braga, mais le marché et le risque de surprise réduisent la confiance. Verdict : match serré avec une légère préférence pour Braga à domicile, mais sans certitude sur le score final."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5456,
+   "label": "Victoire SC Braga"
+  },
+  "N": {
+   "p": 0.22,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2344,
+   "label": "Victoire Egnatia Rrogozhinë"
+  },
+  "1N": {
+   "p": 0.7656,
+   "label": "SC Braga ou nul"
+  },
+  "N2": {
+   "p": 0.4544,
+   "label": "Nul ou Egnatia Rrogozhinë"
+  },
+  "12": {
+   "p": 0.78,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5214,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4786,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8123,
+   "label": "SC Braga marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6419,
+   "label": "Egnatia Rrogozhinë marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.55,
+   "N": 0.22,
+   "2": 0.23,
+   "1N": 0.77,
+   "N2": 0.45,
+   "12": 0.78,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-16T17:45:00+00:00",
+ "sha256": "350909597edb85f3283714faefd632651bdf84d968809a0cf6927950ad40585a"
+}
