@@ -1,0 +1,427 @@
+{
+ "match_id": 6195,
+ "match": {
+  "id": 6195,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Valencia",
+  "away": "Espanol",
+  "home_crest": "https://media.api-sports.io/football/teams/532.png",
+  "away_crest": "https://media.api-sports.io/football/teams/540.png",
+  "utc_date": "2026-12-19T15:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4771541901025683,
+  "D": 0.29615425223142305,
+  "A": 0.22669155766600885
+ },
+ "final_probs": {
+  "H": 0.4771541901025682,
+  "D": 0.296154252231423,
+  "A": 0.2266915576660088
+ },
+ "market_probs": {
+  "H": 0.430795924889411,
+  "D": 0.2868614903838545,
+  "A": 0.2823425847267345
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Valencia y el deseo de jugar con Plata en Boca: \"Ojalá que se dé\"",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-primera/enner-valencia-deseo-jugar-gonzalo-plata-boca-declaraciones_0_QvpO7YQ7E3.html",
+    "published": "2026-12-15T21:16:28+00:00"
+   },
+   {
+    "title": "Un Museo del fútbol español, en Madrid",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/un-museo-del-futbol-espanol-en-madrid-f202612-n/",
+    "published": "2026-12-15T18:26:29+00:00"
+   },
+   {
+    "title": "Piqué, Busquets y Javi Martínez aprenden del Espanyol",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/pique-busquets-y-javi-martinez-aprenden-del-espanyol-f202612-n/",
+    "published": "2026-12-15T14:22:22+00:00"
+   },
+   {
+    "title": "Doppelter Elfer-Fehlschuss in der Nachspielzeit: Espanyol verpasst Sieg",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/doppelter-elfer-fehlschuss-in-der-nachspielzeit-espanyol-verpasst-sieg-1281398/video#omrss",
+    "published": "2026-12-15T11:39:12+00:00"
+   },
+   {
+    "title": "Puado encarna la ansiedad del Espanyol",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/puado-encarna-la-ansiedad-del-espanyol-f202612-n/",
+    "published": "2026-12-15T10:14:49+00:00"
+   },
+   {
+    "title": "Espanyol-aanvoerder na dubbele penaltymisser: 'Had er twaalf op rij gemaakt'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/espanyol-aanvoerder-na-dubbele-penaltymisser-had-er-twaalf-op-rij-gemaakt",
+    "published": "2026-12-15T07:18:05+00:00"
+   },
+   {
+    "title": "El Espanyol B amplía su ventaja sobre el Barça At.",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/futbol-catala/20261215/1004263161/espanyol-b-amplia-ventaja-sobre-barca-at.html",
+    "published": "2026-12-15T06:00:00+00:00"
+   },
+   {
+    "title": "De juntarse a ver los partidos a competir en el fútbol español: la increíble historia de San Lorenzo de Catalunya",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-pena-barcelona-catalunya-equipo-ascenso-puntero-penya_0_gsF1yKN5O4.html",
+    "published": "2026-12-15T00:36:41+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1920663553096382,
+  "A": 0.8945503122432741
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 30,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Espanol est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Valencia : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Espanol : 4 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Valencia : 4 blessés ou suspendus.",
+  "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer.",
+  "Espanol est invaincu sur ses 4 derniers matchs.",
+  "3 nuls sur les 4 dernières confrontations."
+ ],
+ "why": [
+  "Valencia est nettement mieux classé à l'Elo (+114 points, terrain compris).",
+  "Forme sur 5 matchs : Valencia 8 pts, Espanol 7 pts.",
+  "Buts attendus par le modèle : 1.2 – 0.9.",
+  "Blessés ou suspendus : Valencia 4, Espanol 4.",
+  "Météo au coup d'envoi : Ciel dégagé, 20 °C, pluie 0 mm, vent 21 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVNVD",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 2-2 vs Ath Madrid",
+     "V 3-0 vs Getafe",
+     "N 1-1 vs Osasuna",
+     "V 1-0 vs Vallecano",
+     "D 0-3 vs Real Madrid"
+    ]
+   },
+   "away": {
+    "serie": "NNNVN",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 1-1 vs Celta",
+     "N 2-2 vs Alaves",
+     "N 0-0 vs Getafe",
+     "V 1-0 vs Ath Bilbao",
+     "N 0-0 vs La Coruna"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Canos",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Dieng",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Lopez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Vazquez",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Calatrava",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. El Hilali",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "K. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Moscardo",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 20.1,
+   "pluie_mm": 0.0,
+   "vent_kmh": 21.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 1,
+   "draws": 3,
+   "away_wins": 0,
+   "goals_avg": 3.25
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1920663553096382,
+    "A": 0.8945503122432741
+   },
+   "saison": {
+    "home": {
+     "pour": 0.99,
+     "contre": 1.38
+    },
+    "away": {
+     "pour": 1.1,
+     "contre": 1.29
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.17,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.23,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.1,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.96,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.63,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.430795924889411,
+    "D": 0.2868614903838545,
+    "A": 0.2823425847267345
+   },
+   "reference": "moyenne des bookmakers"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4771541901025682,
+    "D": 0.296154252231423,
+    "A": 0.2266915576660088
+   },
+   "plus_de_2_5": 0.3467537285123695,
+   "les_deux_marquent": 0.40009430338665525,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Valencia",
+   "prob": 0.477
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 30,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.653,
+    "best_price": 1.63,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.53,
+    "edge_pct": 6.5
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4772,
+   "label": "Victoire Valencia"
+  },
+  "N": {
+   "p": 0.2962,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2267,
+   "label": "Victoire Espanol"
+  },
+  "1N": {
+   "p": 0.7733,
+   "label": "Valencia ou nul"
+  },
+  "N2": {
+   "p": 0.5228,
+   "label": "Nul ou Espanol"
+  },
+  "12": {
+   "p": 0.7038,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8714,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6214,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3468,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1588,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3786,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6532,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8412,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9392,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4001,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5999,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7239,
+   "label": "Valencia marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5475,
+   "label": "Espanol marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-16T03:41:52+00:00",
+ "sha256": "1ad6aca68a2e4a3fcbec9500694adf636d48b9c79f9fbac9357567ee2b38cc8a"
+}

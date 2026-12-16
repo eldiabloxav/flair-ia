@@ -1,0 +1,379 @@
+{
+ "match_id": 5966,
+ "match": {
+  "id": 5966,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Man City",
+  "away": "Hull",
+  "home_crest": "https://media.api-sports.io/football/teams/50.png",
+  "away_crest": "https://media.api-sports.io/football/teams/64.png",
+  "utc_date": "2026-12-19T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6465526370018996,
+  "D": 0.21894135531366743,
+  "A": 0.13450600768443277
+ },
+ "final_probs": {
+  "H": 0.6465526370018997,
+  "D": 0.21894135531366749,
+  "A": 0.1345060076844328
+ },
+ "market_probs": {
+  "H": 0.788071464370254,
+  "D": 0.13232091027505377,
+  "A": 0.07960762535469215
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Manchester City e Barcellona avanzano facile: il tabellone di Carabao Cup e Coppa del Re",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/manchester-city-barcellona-avanzano-facile-tabellone-carabao-cup-coppa-re-2304235",
+    "published": "2026-12-15T23:38:00+00:00"
+   },
+   {
+    "title": "Manchester City, sans Jeremy Doku, écrase Bradford en Coupe de la Ligue",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-15/manchester-city-sans-jeremy-doku-ecrase-bradford-en-coupe-de-la-ligue",
+    "published": "2026-12-15T10:20:00+00:00"
+   },
+   {
+    "title": "Terwijl Jeremy Doku en stijlvolle Erling Haaland dollen op de bank: Manchester City boekt ruime overwinning tegen derdeklasser",
+    "source": "hln.be",
+    "link": "https://www.hln.be/buitenlands-voetbal/terwijl-jeremy-doku-en-stijlvolle-erling-haaland-dollen-op-de-bank-manchester-city-boekt-ruime-overwinning-tegen-derdeklasser~aa68e922/",
+    "published": "2026-12-15T21:55:00+00:00"
+   },
+   {
+    "title": "Derdeklasser als medicijn voor Man City: Cherki maakt feestavond van bekerpot",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/derdeklasser-als-medicijn-voor-man-city-cherki-maakt-feestavond-van-bekerpot",
+    "published": "2026-12-15T21:54:00+00:00"
+   },
+   {
+    "title": "Voetbalhumor in optima forma bij Hull: 'Ik ben nog nooit zo beroemd geweest'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/voetbalhumor-in-optima-forma-bij-hull-ik-ben-nog-nooit-zo-beroemd-geweest",
+    "published": "2026-12-15T22:21:33+00:00"
+   },
+   {
+    "title": "VÍDEO: Manchester City goleia Bradford e está nas meias-finais da Taça da Liga",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/inglaterra/internacional/video-manchester-city-goleia-bradford-e-esta-nas-meias-finais-da-taca-da-liga",
+    "published": "2026-12-15T22:04:00+00:00"
+   },
+   {
+    "title": "Il Barcellona cala il tris contro il Real Saragozza. Il Manchester City ne fa cinque al Bradford",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calcio-estero/2026/12/15-153332274/il_barcellona_cala_il_tris_contro_il_real_saragozza_il_manchester_city_ne_fa_cinque_al_bradford/",
+    "published": "2026-12-15T22:01:53+00:00"
+   },
+   {
+    "title": "Il Manchester City travolge il Brentford e vola in semifinale di Efl Cup: decisivo Cherki",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-estero/2026/12/15-153332556/il_manchester_city_travolge_il_brentford_e_vola_in_semifinale_di_efl_cup_decisivo_cherki/",
+    "published": "2026-12-15T22:04:04+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.738005154958694,
+  "A": 0.9142001979948952
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 29,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Hull est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "qualité des données",
+    "points": 8,
+    "text": "Les deux modèles internes divergent (15.2 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 14 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 65%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Le marché voit le match autrement (écart de 14 pts).",
+  "Les deux modèles internes divergent (15.2 pts).",
+  "Hull est invaincu sur ses 4 derniers matchs."
+ ],
+ "why": [
+  "Man City est nettement mieux classé à l'Elo (+244 points, terrain compris).",
+  "Forme sur 5 matchs : Man City 6 pts, Hull 13 pts.",
+  "Buts attendus par le modèle : 1.7 – 0.9.",
+  "Blessés ou suspendus : Man City 0, Hull 1.",
+  "Météo au coup d'envoi : Bruine légère, 7 °C, pluie 0.1 mm, vent 3 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDNVN",
+    "points_sur_15": 6,
+    "matchs": [
+     "N 3-3 vs Chelsea",
+     "D 1-2 vs Barcelona",
+     "N 1-1 vs Brentford",
+     "V 2-0 vs Leeds",
+     "N 2-2 vs Arsenal"
+    ]
+   },
+   "away": {
+    "serie": "VVNVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 2-0 vs Tottenham",
+     "V 2-0 vs Bournemouth",
+     "N 1-1 vs Nott'm Forest",
+     "V 3-2 vs Crystal Palace",
+     "V 2-0 vs Brighton"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "R. Cherki",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Hughes",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 6.6,
+   "pluie_mm": 0.1,
+   "vent_kmh": 3.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.738005154958694,
+    "A": 0.9142001979948952
+   },
+   "saison": {
+    "home": {
+     "pour": 1.99,
+     "contre": 1.29
+    },
+    "away": {
+     "pour": 1.11,
+     "contre": 1.48
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 11.0,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 7.5,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.17,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.788071464370254,
+    "D": 0.13232091027505377,
+    "A": 0.07960762535469215
+   },
+   "reference": "moyenne des bookmakers"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6465526370018997,
+    "D": 0.21894135531366749,
+    "A": 0.1345060076844328
+   },
+   "plus_de_2_5": 0.494592540723378,
+   "les_deux_marquent": 0.44285316377050166,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Man City",
+   "prob": 0.647
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 29,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6466,
+   "label": "Victoire Man City"
+  },
+  "N": {
+   "p": 0.2189,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1345,
+   "label": "Victoire Hull"
+  },
+  "1N": {
+   "p": 0.8655,
+   "label": "Man City ou nul"
+  },
+  "N2": {
+   "p": 0.3534,
+   "label": "Nul ou Hull"
+  },
+  "12": {
+   "p": 0.7811,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9245,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7475,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4946,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2754,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2525,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5054,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7246,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8699,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4429,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5571,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8512,
+   "label": "Man City marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5162,
+   "label": "Hull marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-16T03:41:51+00:00",
+ "sha256": "7a65ad830c592bef812741081714e76f4021059b5d144e3f5bde79d60a4a34f7"
+}
