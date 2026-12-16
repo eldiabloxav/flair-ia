@@ -60,6 +60,18 @@
    "prob": 0.495,
    "price": 2.15,
    "noted_at": "2026-12-16T19:41:30+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 6419,
+   "match": "Lecce - Inter",
+   "competition": "Serie A",
+   "utc_date": "2026-12-18T19:45:00+00:00",
+   "selection": "A",
+   "label": "Inter gagne",
+   "prob": 0.771,
+   "price": 1.25,
+   "noted_at": "2026-12-16T20:40:38+00:00"
   }
  ],
  "combos": []

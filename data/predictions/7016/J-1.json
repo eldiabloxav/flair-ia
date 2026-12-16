@@ -1,0 +1,349 @@
+{
+ "match_id": 7016,
+ "match": {
+  "id": 7016,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Twente",
+  "away": "Kairat Almaty",
+  "home_crest": "https://media.api-sports.io/football/teams/415.png",
+  "away_crest": "https://media.api-sports.io/football/teams/664.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5940123506799021,
+  "D": 0.22686301871195716,
+  "A": 0.17912463060814066
+ },
+ "final_probs": {
+  "H": 0.5940123506799022,
+  "D": 0.2268630187119572,
+  "A": 0.17912463060814068
+ },
+ "market_probs": {
+  "H": 0.8263397255216401,
+  "D": 0.1128611264073499,
+  "A": 0.06079914807100999
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Twente richt pijlen vol op topacht in Conference League: 'Dat is geen geheim'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/twente-richt-pijlen-vol-op-topacht-in-conference-league-dat-is-geen-geheim",
+    "published": "2026-12-16T16:10:00+00:00"
+   },
+   {
+    "title": "ADO krijgt Taylor Booth op proef: FC Twente werkt mee aan afbreken MLS-avontuur",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/ado-krijgt-taylor-booth-op-proef-fc-twente-werkt-mee-aan-afbreken-mls-avontuur",
+    "published": "2026-12-16T14:40:00+00:00"
+   },
+   {
+    "title": "Gaan Ajax en FC Twente rechtstreeks naar achtste finale Conference League? Dit is de stand van zaken",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/gaan-ajax-en-fc-twente-rechtstreeks-naar-achtste-finale-conference-league-dit-is-de-stand-van-zaken~afe62e37/",
+    "published": "2026-12-16T11:37:12+00:00"
+   },
+   {
+    "title": "Dit kan FC Twente verwachten van Kairat Almaty",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/pro/tactische-voorbeschouwing-twente-kairat",
+    "published": "2026-12-15T18:00:00+00:00"
+   },
+   {
+    "title": "Zo kunnen Ajax en FC Twente zich op de laatste speeldag plaatsen voor de achtste finales",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/zo-kunnen-ajax-en-fc-twente-zich-op-de-laatste-speeldag-plaatsen-voor-de-achtste-finales~abee3993/",
+    "published": "2026-12-14T18:28:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.816630104357364,
+  "A": 0.8833698956426361
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 40,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Twente (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 23 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 59%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Le marché voit le match autrement (écart de 23 pts).",
+  "Twente (favori) a perdu 2 de ses 3 derniers matchs."
+ ],
+ "why": [
+  "Twente est nettement mieux classé à l'Elo (+153 points, terrain compris).",
+  "Forme sur 5 matchs : Twente 9 pts, Kairat Almaty 5 pts.",
+  "Buts attendus par le modèle : 1.8 – 0.9."
+ ],
+ "data_quality": 0.5,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVVV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 0-1 vs Aarhus GF",
+     "D 1-2 vs Freiburg",
+     "V 3-1 vs Pafos",
+     "V 4-1 vs Lincoln Red Imps FC",
+     "V 1-0 vs FC Thun"
+    ]
+   },
+   "away": {
+    "serie": "DVNDN",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 0-3 vs Universitatea Craiova",
+     "V 1-0 vs Mjallby AIF",
+     "N 1-1 vs Atalanta",
+     "D 1-5 vs Panathinaikos",
+     "N 1-1 vs Riga"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.816630104357364,
+    "A": 0.8833698956426361
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 11.75,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 7.0,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.17,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.8263397255216401,
+    "D": 0.1128611264073499,
+    "A": 0.06079914807100999
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5940123506799022,
+    "D": 0.2268630187119572,
+    "A": 0.17912463060814068
+   },
+   "plus_de_2_5": 0.5063738267653566,
+   "les_deux_marquent": 0.491245016105475,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Twente",
+   "prob": 0.594
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 40,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.594,
+   "label": "Victoire Twente"
+  },
+  "N": {
+   "p": 0.2269,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1791,
+   "label": "Victoire Kairat Almaty"
+  },
+  "1N": {
+   "p": 0.8209,
+   "label": "Twente ou nul"
+  },
+  "N2": {
+   "p": 0.406,
+   "label": "Nul ou Kairat Almaty"
+  },
+  "12": {
+   "p": 0.7731,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4912,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5088,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8374,
+   "label": "Twente marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5866,
+   "label": "Kairat Almaty marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-16T20:40:56+00:00",
+ "sha256": "6bfe101bc87a1017d13db4a1fb295fa31df6f4ca09a46693b99cb99d6b7a6d05"
+}

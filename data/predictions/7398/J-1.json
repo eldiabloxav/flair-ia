@@ -1,0 +1,319 @@
+{
+ "match_id": 7398,
+ "match": {
+  "id": 7398,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "FK Jablonec",
+  "away": "Saburtalo",
+  "home_crest": "https://media.api-sports.io/football/teams/1122.png",
+  "away_crest": "https://highlightly.net/soccer/images/teams/2980986.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5434547428177745,
+  "D": 0.23906922358017868,
+  "A": 0.217476033602047
+ },
+ "final_probs": {
+  "H": 0.5434547428177744,
+  "D": 0.23906922358017862,
+  "A": 0.21747603360204695
+ },
+ "market_probs": {
+  "H": 0.6562566337424921,
+  "D": 0.20678546008516166,
+  "A": 0.1369579061723462
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Mohamed Salah Sets Up Opener as Trabzonspor Beat Jablonec",
+    "source": "kingfut.com",
+    "link": "https://www.kingfut.com/2026/12/10/mohamed-salah-sets-up-opener-as-trabzonspor-beat-jablonec/",
+    "published": "2026-12-10T19:55:13+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.7113983311981884,
+  "A": 0.9886016688018118
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 22,
+  "level": "normal",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (11 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 54%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Écart notable avec le marché (11 pts)."
+ ],
+ "why": [
+  "FK Jablonec est nettement mieux classé à l'Elo (+118 points, terrain compris).",
+  "Forme sur 5 matchs : FK Jablonec 5 pts, Saburtalo 4 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.0."
+ ],
+ "data_quality": 0.5,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVNND",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 0-2 vs Trabzonspor",
+     "V 2-0 vs FC Lugano",
+     "N 1-1 vs Riga",
+     "N 0-0 vs Brighton",
+     "D 2-3 vs Freiburg"
+    ]
+   },
+   "away": {
+    "serie": "DVDND",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-1 vs FK Crvena Zvezda",
+     "V 1-0 vs Getafe",
+     "D 1-2 vs FC Copenhagen",
+     "N 1-1 vs Mjallby AIF",
+     "D 0-2 vs St. Truiden"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.7113983311981884,
+    "A": 0.9886016688018118
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 6.9,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.75,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.38,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6562566337424921,
+    "D": 0.20678546008516166,
+    "A": 0.1369579061723462
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5434547428177744,
+    "D": 0.23906922358017862,
+    "A": 0.21747603360204695
+   },
+   "plus_de_2_5": 0.5063745455532193,
+   "les_deux_marquent": 0.5144955888672765,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire FK Jablonec",
+   "prob": 0.543
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 22,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5435,
+   "label": "Victoire FK Jablonec"
+  },
+  "N": {
+   "p": 0.2391,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2175,
+   "label": "Victoire Saburtalo"
+  },
+  "1N": {
+   "p": 0.7825,
+   "label": "FK Jablonec ou nul"
+  },
+  "N2": {
+   "p": 0.4565,
+   "label": "Nul ou Saburtalo"
+  },
+  "12": {
+   "p": 0.7609,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5145,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4855,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8194,
+   "label": "FK Jablonec marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6279,
+   "label": "Saburtalo marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-16T20:40:57+00:00",
+ "sha256": "f1e19b032eb0bf6288944cad9eaaffcd31240893a7539b42de00c861eeb60b3f"
+}

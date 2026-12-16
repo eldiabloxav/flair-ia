@@ -1,0 +1,376 @@
+{
+ "match_id": 7011,
+ "match": {
+  "id": 7011,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Monaco",
+  "away": "Lincoln Red Imps FC",
+  "home_crest": "https://media.api-sports.io/football/teams/91.png",
+  "away_crest": "https://media.api-sports.io/football/teams/667.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7008617994774222,
+  "D": 0.19181569383803382,
+  "A": 0.1073225066845438
+ },
+ "final_probs": {
+  "H": 0.7008617994774223,
+  "D": 0.19181569383803387,
+  "A": 0.10732250668454382
+ },
+ "market_probs": {
+  "H": 0.9215614752601236,
+  "D": 0.056702236726936105,
+  "A": 0.0217362880129404
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Leonardo Jardim révèle l’incroyable boulette commise par Monaco avec Kylian Mbappé",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4553091522937453002-leonardo-jardim-revele-lincroyable-boulette-commise-par-monaco-avec-kylian-mbappe",
+    "published": "2026-12-16T15:10:19+00:00"
+   },
+   {
+    "title": "L’OL et Monaco sur Norman Bassette",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7121479022961790624-lol-et-monaco-sur-norman-bassette",
+    "published": "2026-12-16T15:45:52+00:00"
+   },
+   {
+    "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+    "published": "2026-12-16T14:00:00+00:00"
+   },
+   {
+    "title": "« Je n'ai jamais sous-estimé qui que ce soit » : Filipe Luis et Monaco veulent aborder leur match face à Lincoln Red Imps avec respect",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/-je-n-ai-jamais-sous-estime-qui-que-ce-soit-filipe-luis-et-monaco-veulent-aborder-leur-match-face-a-lincoln-red-imps-avec-respect/1751305#at_medium=RSS_feeds",
+    "published": "2026-12-16T14:00:45+00:00"
+   },
+   {
+    "title": "Man Utd: Monaco reach decision on selling Balogun to Red Devils in ‘realistic scenario’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-monaco-reach-decision-balogun-transfer-realistic",
+    "published": "2026-12-16T12:26:38+00:00"
+   },
+   {
+    "title": "Brunner verlängert langfristig in Monaco - BVB besitzt Matching Right",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/brunner-verlaengert-langfristig-in-monaco-bvb-besitzt-matching-right-1281653/artikel#omrss",
+    "published": "2026-12-16T11:40:00+00:00"
+   },
+   {
+    "title": "Leonardo Jardim, premier entraîneur de l'attaquant à Monaco : « Personne ne croyait en Mbappé »",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Leonardo-jardim-ancien-entraineur-de-monaco-personne-ne-croyait-en-mbappe/1751280#at_medium=RSS_feeds",
+    "published": "2026-12-16T12:13:39+00:00"
+   },
+   {
+    "title": "Monaco, blindato il bomber del futuro: Paris Brunner rinnova fino al 2030",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/monaco-blindato-talento-futuro-paris-brunner-rinnova-2030-2304341",
+    "published": "2026-12-16T11:12:37+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.0475598674159756,
+  "A": 0.6524401325840246
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Monaco : 3 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 22 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 70%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Le marché voit le match autrement (écart de 22 pts).",
+  "Monaco : 3 blessés ou suspendus."
+ ],
+ "why": [
+  "Monaco est nettement mieux classé à l'Elo (+237 points, terrain compris).",
+  "Forme sur 5 matchs : Monaco 10 pts, Lincoln Red Imps FC 3 pts.",
+  "Buts attendus par le modèle : 2.0 – 0.7.",
+  "Blessés ou suspendus : Monaco 3, Lincoln Red Imps FC 0.",
+  "Météo au coup d'envoi : Couvert, 14 °C, pluie 0 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNVVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "D 2-4 vs Rennes",
+     "N 2-2 vs Brighton",
+     "V 2-1 vs Angers",
+     "V 3-1 vs Lyon",
+     "V 3-2 vs Heart Of Midlothian"
+    ]
+   },
+   "away": {
+    "serie": "DDVDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 0-4 vs FC Midtjylland",
+     "D 1-2 vs Egnatia Rrogozhinë",
+     "V 1-0 vs HNK Hajduk Split",
+     "D 1-4 vs Twente",
+     "D 1-2 vs Brann"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "P. Brunner",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Golovin",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Vanderson",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 14.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 12.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.0475598674159756,
+    "A": 0.6524401325840246
+   },
+   "saison": {
+    "home": {
+     "pour": 1.3,
+     "contre": 1.34
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 40.0,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 13.25,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.02,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.9215614752601236,
+    "D": 0.056702236726936105,
+    "A": 0.0217362880129404
+   },
+   "reference": "moyenne des bookmakers"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7008617994774223,
+    "D": 0.19181569383803387,
+    "A": 0.10732250668454382
+   },
+   "plus_de_2_5": 0.5063704211026107,
+   "les_deux_marquent": 0.4173819890862523,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Monaco",
+   "prob": 0.701
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7009,
+   "label": "Victoire Monaco"
+  },
+  "N": {
+   "p": 0.1918,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1073,
+   "label": "Victoire Lincoln Red Imps FC"
+  },
+  "1N": {
+   "p": 0.8927,
+   "label": "Monaco ou nul"
+  },
+  "N2": {
+   "p": 0.2991,
+   "label": "Nul ou Lincoln Red Imps FC"
+  },
+  "12": {
+   "p": 0.8082,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4174,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5826,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8709,
+   "label": "Monaco marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.4792,
+   "label": "Lincoln Red Imps FC marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-16T20:40:55+00:00",
+ "sha256": "bbd068398cda1cc34ecc546cf7ae63d0823e42d15394fdbb102eab5dd7e5432c"
+}

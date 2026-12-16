@@ -1,0 +1,292 @@
+{
+ "match_id": 7019,
+ "match": {
+  "id": 7019,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "FC Lugano",
+  "away": "St. Truiden",
+  "home_crest": "https://media.api-sports.io/football/teams/606.png",
+  "away_crest": "https://media.api-sports.io/football/teams/735.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4824823136566131,
+  "D": 0.24995619223664936,
+  "A": 0.26756149410673746
+ },
+ "final_probs": {
+  "H": 0.4824823136566131,
+  "D": 0.24995619223664936,
+  "A": 0.26756149410673746
+ },
+ "market_probs": {
+  "H": 0.4482449600217429,
+  "D": 0.24915434141468304,
+  "A": 0.3026006985635741
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.585321140302176,
+  "A": 1.114678859697824
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 21,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "St. Truiden est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "St. Truiden est invaincu sur ses 4 derniers matchs."
+ ],
+ "why": [
+  "FC Lugano est nettement mieux classé à l'Elo (+76 points, terrain compris).",
+  "Forme sur 5 matchs : FC Lugano 10 pts, St. Truiden 13 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.1."
+ ],
+ "data_quality": 0.5,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDVVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "N 1-1 vs FC Copenhagen",
+     "D 0-2 vs FK Jablonec",
+     "V 3-0 vs Kauno Žalgiris",
+     "V 5-2 vs Getafe",
+     "V 3-2 vs FK Crvena Zvezda"
+    ]
+   },
+   "away": {
+    "serie": "VVNVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 2-0 vs Ajax",
+     "V 2-0 vs HNK Hajduk Split",
+     "N 1-1 vs Brann",
+     "V 1-0 vs FC Midtjylland",
+     "V 2-0 vs Saburtalo"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.585321140302176,
+    "A": 1.114678859697824
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.12,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.75,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.03,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4482449600217429,
+    "D": 0.24915434141468304,
+    "A": 0.3026006985635741
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4824823136566131,
+    "D": 0.24995619223664936,
+    "A": 0.26756149410673746
+   },
+   "plus_de_2_5": 0.5063750309105373,
+   "les_deux_marquent": 0.5343027864271662,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire FC Lugano",
+   "prob": 0.482
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 21,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4825,
+   "label": "Victoire FC Lugano"
+  },
+  "N": {
+   "p": 0.25,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2676,
+   "label": "Victoire St. Truiden"
+  },
+  "1N": {
+   "p": 0.7324,
+   "label": "FC Lugano ou nul"
+  },
+  "N2": {
+   "p": 0.5175,
+   "label": "Nul ou St. Truiden"
+  },
+  "12": {
+   "p": 0.75,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5343,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4657,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7951,
+   "label": "FC Lugano marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.672,
+   "label": "St. Truiden marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-16T20:40:55+00:00",
+ "sha256": "9e8247abf69fdb476639b987f2595fff83f8b48f5511d65496f594b36422b5c1"
+}
