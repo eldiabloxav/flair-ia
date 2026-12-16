@@ -36,6 +36,30 @@
    "prob": 0.495,
    "price": 2.12,
    "noted_at": "2026-12-16T17:42:15+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6643,
+   "match": "Bayern Munich - Werder Bremen",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-18T19:30:00+00:00",
+   "selection": "HD",
+   "label": "Bayern Munich ou nul (1N)",
+   "prob": 0.93,
+   "price": null,
+   "noted_at": "2026-12-16T19:41:30+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 6415,
+   "match": "Frosinone - Lazio",
+   "competition": "Serie A",
+   "utc_date": "2026-12-18T17:30:00+00:00",
+   "selection": "A",
+   "label": "Lazio gagne",
+   "prob": 0.495,
+   "price": 2.15,
+   "noted_at": "2026-12-16T19:41:30+00:00"
   }
  ],
  "combos": []
