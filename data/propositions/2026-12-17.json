@@ -372,6 +372,30 @@
    "prob": 0.28,
    "price": 4.4,
    "noted_at": "2026-12-16T17:42:15+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7012,
+   "match": "Ajax - Getafe",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.8049,
+   "price": null,
+   "noted_at": "2026-12-16T18:40:10+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7016,
+   "match": "Twente - Kairat Almaty",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "1N",
+   "label": "Twente ou nul",
+   "prob": 0.8209,
+   "price": null,
+   "noted_at": "2026-12-16T18:40:10+00:00"
   }
  ],
  "combos": [
@@ -704,6 +728,37 @@
    ],
    "prob": 0.392,
    "noted_at": "2026-12-16T17:42:15+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     7011,
+     "12"
+    ],
+    [
+     7012,
+     "12"
+    ],
+    [
+     7016,
+     "1N"
+    ],
+    [
+     7023,
+     "-4.5"
+    ],
+    [
+     7019,
+     "-4.5"
+    ],
+    [
+     7020,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.343,
+   "noted_at": "2026-12-16T18:40:10+00:00"
   }
  ]
 }
