@@ -1,0 +1,292 @@
+{
+ "match_id": 7015,
+ "match": {
+  "id": 7015,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "FC Nordsjaelland",
+  "away": "KuPS",
+  "home_crest": "https://media.api-sports.io/football/teams/398.png",
+  "away_crest": "https://media.api-sports.io/football/teams/1165.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6412925497069264,
+  "D": 0.21290327155660274,
+  "A": 0.14580417873647075
+ },
+ "final_probs": {
+  "H": 0.6412925497069264,
+  "D": 0.21290327155660274,
+  "A": 0.14580417873647075
+ },
+ "market_probs": {
+  "H": 0.859187537312765,
+  "D": 0.09152573574061125,
+  "A": 0.049286726946623734
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.9168419384790014,
+  "A": 0.7831580615209988
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 30,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 22 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 64%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Le marché voit le match autrement (écart de 22 pts)."
+ ],
+ "why": [
+  "FC Nordsjaelland est nettement mieux classé à l'Elo (+189 points, terrain compris).",
+  "Forme sur 5 matchs : FC Nordsjaelland 8 pts, KuPS 1 pts.",
+  "Buts attendus par le modèle : 1.9 – 0.8."
+ ],
+ "data_quality": 0.5,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVDNN",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 4-0 vs HNK Hajduk Split",
+     "V 3-2 vs Panathinaikos",
+     "D 0-2 vs Monaco",
+     "N 2-2 vs CSKA Sofia",
+     "N 1-1 vs Heart Of Midlothian"
+    ]
+   },
+   "away": {
+    "serie": "DDNDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-1 vs CSKA Sofia",
+     "D 0-4 vs SC Braga",
+     "N 0-0 vs Gent",
+     "D 0-2 vs Borac Banja Luka",
+     "D 2-4 vs Trabzonspor"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.9168419384790014,
+    "A": 0.7831580615209988
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 19.75,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 9.0,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.09,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.859187537312765,
+    "D": 0.09152573574061125,
+    "A": 0.049286726946623734
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6412925497069264,
+    "D": 0.21290327155660274,
+    "A": 0.14580417873647075
+   },
+   "plus_de_2_5": 0.5063727373457529,
+   "les_deux_marquent": 0.4631737558327589,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire FC Nordsjaelland",
+   "prob": 0.641
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 30,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6413,
+   "label": "Victoire FC Nordsjaelland"
+  },
+  "N": {
+   "p": 0.2129,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1458,
+   "label": "Victoire KuPS"
+  },
+  "1N": {
+   "p": 0.8542,
+   "label": "FC Nordsjaelland ou nul"
+  },
+  "N2": {
+   "p": 0.3587,
+   "label": "Nul ou KuPS"
+  },
+  "12": {
+   "p": 0.7871,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4632,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5368,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8529,
+   "label": "FC Nordsjaelland marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.543,
+   "label": "KuPS marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-17T14:11:40+00:00",
+ "sha256": "432ffe1a13d39587fbb994d95da4aa944059bf76af740e627206062901b4b913"
+}

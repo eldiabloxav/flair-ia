@@ -132,6 +132,18 @@
    "prob": 0.561,
    "price": 1.89,
    "noted_at": "2026-12-17T13:11:49+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 6413,
+   "match": "Sassuolo - Parma",
+   "competition": "Serie A",
+   "utc_date": "2026-12-19T14:00:00+00:00",
+   "selection": "A",
+   "label": "Parma gagne",
+   "prob": 0.283,
+   "price": 4.0,
+   "noted_at": "2026-12-17T14:11:20+00:00"
   }
  ],
  "combos": []

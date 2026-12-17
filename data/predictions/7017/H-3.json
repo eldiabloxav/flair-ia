@@ -1,0 +1,387 @@
+{
+ "match_id": 7017,
+ "match": {
+  "id": 7017,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Atalanta",
+  "away": "Mjallby AIF",
+  "home_crest": "https://media.api-sports.io/football/teams/499.png",
+  "away_crest": "https://media.api-sports.io/football/teams/2240.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6399867821970584,
+  "D": 0.21332167970021507,
+  "A": 0.14669153810272645
+ },
+ "final_probs": {
+  "H": 0.6531117821970585,
+  "D": 0.21332167970021507,
+  "A": 0.13356653810272645
+ },
+ "market_probs": {
+  "H": 0.836307118433323,
+  "D": 0.10867267640658998,
+  "A": 0.05502020516008703
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 75,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Atalanta-Mjallby, le probabili formazioni: orobici all'assalto degli ottavi",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/probabili-formazioni/atalanta-mjallby-probabili-formazioni-orobici-assalto-ottavi-2304424",
+    "published": "2026-12-17T07:42:04+00:00"
+   },
+   {
+    "title": "Dove vedere Atalanta-Mjallby in tv? Sky o Dazn, orario",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/conference-league/2026/12/17-153357812/dove_vedere_atalanta-mjallby_in_tv_sky_o_dazn_orario/",
+    "published": "2026-12-17T08:20:36+00:00"
+   },
+   {
+    "title": "Atalanta, obiettivo ottavi di Conference. La storia bussa alla porta dei nerazzurri",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/atalanta-conference-league-qualificazione-prime-otto-mjallaby-sarri-bergamo-2304189",
+    "published": "2026-12-17T06:26:00+00:00"
+   },
+   {
+    "title": "Atalanta-Mjällby: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/conference-league/2026/12/17-153356271/atalanta-mjllby_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2026-12-17T06:43:22+00:00"
+   },
+   {
+    "title": "Oggi in TV, dove vedere Atalanta-Mjallby e le altre partite di Conference League",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/altre-notizie/i-oggi-tv-i-vedere-atalanta-mjallby-partite-conference-league-2304466",
+    "published": "2026-12-17T04:30:09+00:00"
+   },
+   {
+    "title": "Sarri: ‘Atalanta battle to avoid play-offs, club has faith in me’",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/sarri-atalanta-battle-to-avoid-play-offs/",
+    "published": "2026-12-16T19:32:18+00:00"
+   },
+   {
+    "title": "Atalanta in missione ottavi, Sarri: \"Playoff una trappola\". Zalewski: \"Dopo il Parma abbiamo capito che...\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/conference-league/2026/12/16-153342064/atalanta_in_missione_ottavi_sarri_playoff_una_trappola_zalewski_dopo_il_parma_abbiamo_capito_che_/",
+    "published": "2026-12-16T12:19:40+00:00"
+   },
+   {
+    "title": "Diretta Atalanta-Juve Primavera: formazioni e risultato in tempo reale. Padoin vuole ritrovare la vittoria",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/16-153336613/diretta_atalanta-juve_primavera_formazioni_e_risultato_in_tempo_reale_padoin_vuole_ritrovare_la_vittoria/",
+    "published": "2026-12-16T08:28:54+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.914040204291132,
+  "A": 0.7859597957088682
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 40,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Atalanta : seulement 3.1 jours de repos"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Atalanta : 3 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 20 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 64%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Le marché voit le match autrement (écart de 20 pts).",
+  "Atalanta : seulement 3.1 jours de repos.",
+  "Atalanta : 3 blessés ou suspendus."
+ ],
+ "why": [
+  "Atalanta est nettement mieux classé à l'Elo (+188 points, terrain compris).",
+  "Forme sur 5 matchs : Atalanta 13 pts, Mjallby AIF 7 pts.",
+  "Attention : Atalanta : seulement 3.1 jours de repos.",
+  "Blessés ou suspendus : Atalanta 3, Mjallby AIF 0.",
+  "Météo au coup d'envoi : Pluie faible, 5 °C, pluie 1.0 mm, vent 5 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVNVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 3-0 vs Genoa",
+     "V 6-1 vs Riga",
+     "N 2-2 vs Lazio",
+     "V 2-1 vs Lecce",
+     "V 3-2 vs Borac Banja Luka"
+    ]
+   },
+   "away": {
+    "serie": "DDVNV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-1 vs Pafos",
+     "D 0-1 vs Kairat Almaty",
+     "V 2-0 vs Borac Banja Luka",
+     "N 1-1 vs Saburtalo",
+     "V 2-0 vs Inter Club d'Escaldes"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Carnesecchi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Hien",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Raspadori",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 5.4,
+   "pluie_mm": 1.0,
+   "vent_kmh": 5.4,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.914040204291132,
+    "A": 0.7859597957088682
+   },
+   "saison": {
+    "home": {
+     "pour": 1.75,
+     "contre": 1.81
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 14.0,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 7.5,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.14,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.836307118433323,
+    "D": 0.10867267640658998,
+    "A": 0.05502020516008703
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6531117821970585,
+    "D": 0.21332167970021507,
+    "A": 0.13356653810272645
+   },
+   "plus_de_2_5": 0.5063727746459524,
+   "les_deux_marquent": 0.46403961919033243,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Atalanta",
+   "prob": 0.653
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 40,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6531,
+   "label": "Victoire Atalanta"
+  },
+  "N": {
+   "p": 0.2133,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1336,
+   "label": "Victoire Mjallby AIF"
+  },
+  "1N": {
+   "p": 0.8664,
+   "label": "Atalanta ou nul"
+  },
+  "N2": {
+   "p": 0.3469,
+   "label": "Nul ou Mjallby AIF"
+  },
+  "12": {
+   "p": 0.7867,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.464,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.536,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8525,
+   "label": "Atalanta marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5443,
+   "label": "Mjallby AIF marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-17T14:11:38+00:00",
+ "sha256": "e83f8c6984fc23894321570dc57443f166b9f1d3e6f5cc8e7d61cf7772775f05"
+}

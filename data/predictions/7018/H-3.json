@@ -1,0 +1,349 @@
+{
+ "match_id": 7018,
+ "match": {
+  "id": 7018,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "FK Crvena Zvezda",
+  "away": "Trabzonspor",
+  "home_crest": "https://media.api-sports.io/football/teams/598.png",
+  "away_crest": "https://media.api-sports.io/football/teams/998.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.44549945490374193,
+  "D": 0.25443001005293203,
+  "A": 0.3000705350433259
+ },
+ "final_probs": {
+  "H": 0.445499454903742,
+  "D": 0.2544300100529321,
+  "A": 0.300070535043326
+ },
+ "market_probs": {
+  "H": 0.4967301889412315,
+  "D": 0.24900686474056563,
+  "A": 0.2542629463182029
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Trabzonspor, Kızılyıldız maçına hazır!",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/16/trabzonspor-kizilyildiz-macina-hazir",
+    "published": "2026-12-16T19:32:53+00:00"
+   },
+   {
+    "title": "Trabzonspor, Avrupa kupalarında 163. maçına çıkacak",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/16/trabzonspor-avrupa-kupalarinda-163-macina-cikacak",
+    "published": "2026-12-16T08:03:35+00:00"
+   },
+   {
+    "title": "Trabzonspor, UEFA Konferans Ligi'nde Kızılyıldız ile karşılaşacak",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/16/trabzonspor-uefa-konferans-liginde-kizilyildiz-ile-karsilasacak",
+    "published": "2026-12-16T06:50:28+00:00"
+   },
+   {
+    "title": "Mohamed Salah Sets Up Winner as Trabzonspor Beat Göztepe",
+    "source": "kingfut.com",
+    "link": "https://www.kingfut.com/2026/11/30/mohamed-salah-sets-up-winner-as-trabzonspor-beat-goztepe/",
+    "published": "2026-11-30T18:07:26+00:00"
+   },
+   {
+    "title": "Mohamed Salah Scores as Trabzonspor Beat Çorum FK 3-0",
+    "source": "kingfut.com",
+    "link": "https://www.kingfut.com/2026/12/06/mohamed-salah-scores-as-trabzonspor-beat-corum-fk-3-0/",
+    "published": "2026-12-06T18:10:24+00:00"
+   },
+   {
+    "title": "Mohamed Salah Sets Up Opener as Trabzonspor Beat Jablonec",
+    "source": "kingfut.com",
+    "link": "https://www.kingfut.com/2026/12/10/mohamed-salah-sets-up-opener-as-trabzonspor-beat-jablonec/",
+    "published": "2026-12-10T19:55:13+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.5084340920283013,
+  "A": 1.191565907971699
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 20,
+  "level": "normal",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 45%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Pas de favori net : résultat très ouvert."
+ ],
+ "why": [
+  "FK Crvena Zvezda est nettement mieux classé à l'Elo (+51 points, terrain compris).",
+  "Forme sur 5 matchs : FK Crvena Zvezda 8 pts, Trabzonspor 12 pts.",
+  "Buts attendus par le modèle : 1.5 – 1.2."
+ ],
+ "data_quality": 0.5,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVND",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 1-0 vs Saburtalo",
+     "N 1-1 vs Gent",
+     "V 2-1 vs Inter Club d'Escaldes",
+     "N 2-2 vs FC Copenhagen",
+     "D 2-3 vs FC Lugano"
+    ]
+   },
+   "away": {
+    "serie": "VVDVV",
+    "points_sur_15": 12,
+    "matchs": [
+     "V 2-0 vs FK Jablonec",
+     "V 2-1 vs CSKA Sofia",
+     "D 0-1 vs Freiburg",
+     "V 2-0 vs Heart Of Midlothian",
+     "V 4-2 vs KuPS"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.5084340920283013,
+    "A": 1.191565907971699
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.15,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.55,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.08,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4967301889412315,
+    "D": 0.24900686474056563,
+    "A": 0.2542629463182029
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.445499454903742,
+    "D": 0.2544300100529321,
+    "A": 0.300070535043326
+   },
+   "plus_de_2_5": 0.5063751928011739,
+   "les_deux_marquent": 0.5422039813014721,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire FK Crvena Zvezda",
+   "prob": 0.445
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 20,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4455,
+   "label": "Victoire FK Crvena Zvezda"
+  },
+  "N": {
+   "p": 0.2544,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3001,
+   "label": "Victoire Trabzonspor"
+  },
+  "1N": {
+   "p": 0.6999,
+   "label": "FK Crvena Zvezda ou nul"
+  },
+  "N2": {
+   "p": 0.5545,
+   "label": "Nul ou Trabzonspor"
+  },
+  "12": {
+   "p": 0.7456,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5422,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4578,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7787,
+   "label": "FK Crvena Zvezda marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6963,
+   "label": "Trabzonspor marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-17T14:11:42+00:00",
+ "sha256": "7742950c7547c0bf4d1a50c1f1eabb4e4d03d5ca8bd548a1fdca566a4d96aa3f"
+}

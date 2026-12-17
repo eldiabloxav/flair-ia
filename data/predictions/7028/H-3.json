@@ -1,0 +1,296 @@
+{
+ "match_id": 7028,
+ "match": {
+  "id": 7028,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Kauno Žalgiris",
+  "away": "Freiburg",
+  "home_crest": "https://media.api-sports.io/football/teams/3872.png",
+  "away_crest": "https://media.api-sports.io/football/teams/160.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.24238461253069885,
+  "D": 0.24513367820611864,
+  "A": 0.5124817092631824
+ },
+ "final_probs": {
+  "H": 0.24238461253069885,
+  "D": 0.24513367820611864,
+  "A": 0.5124817092631824
+ },
+ "market_probs": {
+  "H": 0.05650359832319051,
+  "D": 0.14105034145670894,
+  "A": 0.8024460602201005
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.0526394997021726,
+  "A": 1.6473605002978275
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 21,
+  "level": "normal",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 6,
+    "text": "Quelques données manquantes"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 29 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 51%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Le marché voit le match autrement (écart de 29 pts).",
+  "Quelques données manquantes."
+ ],
+ "why": [
+  "Freiburg est nettement mieux classé à l'Elo (+96 points, terrain compris).",
+  "Forme sur 5 matchs : Kauno Žalgiris 3 pts, Freiburg 11 pts.",
+  "Buts attendus par le modèle : 1.1 – 1.6.",
+  "Blessés ou suspendus : Kauno Žalgiris 0, Freiburg 1."
+ ],
+ "data_quality": 0.62,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVDDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-3 vs Egnatia Rrogozhinë",
+     "V 2-0 vs Riga",
+     "D 0-3 vs FC Lugano",
+     "D 1-4 vs Brann",
+     "D 0-4 vs Brighton"
+    ]
+   },
+   "away": {
+    "serie": "VVNNV",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 4-1 vs Mainz",
+     "V 2-1 vs Panathinaikos",
+     "N 1-1 vs Hoffenheim",
+     "N 2-2 vs RB Leipzig",
+     "V 2-1 vs Twente"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "D. Scherhant",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.0526394997021726,
+    "A": 1.6473605002978275
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": 1.75,
+     "contre": 1.17
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.2,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 5.9,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 13.25,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.05650359832319051,
+    "D": 0.14105034145670894,
+    "A": 0.8024460602201005
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.24238461253069885,
+    "D": 0.24513367820611864,
+    "A": 0.5124817092631824
+   },
+   "plus_de_2_5": 0.5063748325769198,
+   "les_deux_marquent": 0.5256325380075213,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Freiburg",
+   "prob": 0.512
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 21,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2424,
+   "label": "Victoire Kauno Žalgiris"
+  },
+  "N": {
+   "p": 0.2451,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5125,
+   "label": "Victoire Freiburg"
+  },
+  "1N": {
+   "p": 0.4875,
+   "label": "Kauno Žalgiris ou nul"
+  },
+  "N2": {
+   "p": 0.7576,
+   "label": "Nul ou Freiburg"
+  },
+  "12": {
+   "p": 0.7549,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5256,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4744,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.651,
+   "label": "Kauno Žalgiris marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8074,
+   "label": "Freiburg marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-17T14:11:39+00:00",
+ "sha256": "52da4abcec3a6f81c6fbc1f764d0bd47b71a33304c4c1ed29c20fe9c32d209c1"
+}

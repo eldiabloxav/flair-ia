@@ -1,0 +1,393 @@
+{
+ "match_id": 7012,
+ "match": {
+  "id": 7012,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Ajax",
+  "away": "Getafe",
+  "home_crest": "https://media.api-sports.io/football/teams/194.png",
+  "away_crest": "https://media.api-sports.io/football/teams/546.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6922560811608485,
+  "D": 0.19510579766866626,
+  "A": 0.11263812117048534
+ },
+ "final_probs": {
+  "H": 0.6922560811608485,
+  "D": 0.19510579766866626,
+  "A": 0.11263812117048534
+ },
+ "market_probs": {
+  "H": 0.6758027722832306,
+  "D": 0.18348755958741633,
+  "A": 0.14070966812935298
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Ajax haalde Oscar Gloukh als trefzekere nummer 10, maar hij is nu linksbuiten en assistkoning",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/ajax-haalde-oscar-gloukh-als-trefzekere-nummer-10-maar-hij-is-nu-linksbuiten-en-assistkoning~aa7e255b/",
+    "published": "2026-12-17T11:30:00+00:00"
+   },
+   {
+    "title": "Míchel kan weinig met 'haat richting Getafe': 'Zijn we niet mee bezig'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/michel-kan-weinig-met-haat-richting-getafe-zijn-we-niet-mee-bezig",
+    "published": "2026-12-17T05:30:00+00:00"
+   },
+   {
+    "title": "Conference League-ontknoping: kijk gratis naar Ajax-Getafe en Twente-Kairat",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/conference-league-ontknoping-kijk-gratis-naar-ajax-getafe-en-twente-kairat",
+    "published": "2026-12-17T05:59:00+00:00"
+   },
+   {
+    "title": "Dit is het speelschema van Ajax in de Conference League",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/dit-is-het-speelschema-van-ajax-in-de-conference-league",
+    "published": "2026-12-17T06:10:00+00:00"
+   },
+   {
+    "title": "El Ajax de Míchel, último tren para el Getafe",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/conference-league/20261217/1004263957/ajax-ultimo-tren-getafe.html",
+    "published": "2026-12-17T06:00:00+00:00"
+   },
+   {
+    "title": "Feyenoord boekt tegen GVVV eerste zege in twee maanden, clash met Ajax bij laatste 16 KNVB-beker",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/feyenoord-boekt-tegen-gvvv-eerste-zege-in-twee-maanden-clash-met-ajax-bij-laatste-16-knvb-beker~a0165b40/",
+    "published": "2026-12-16T19:41:00+00:00"
+   },
+   {
+    "title": "Míchel, sorprendido con el Getafe",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/conference-league/20261216/1004263861/michel.html",
+    "published": "2026-12-16T15:47:29+00:00"
+   },
+   {
+    "title": "\"¿El Getafe? No voy mucho al dentista, así que no sé si es peor\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/europa-league/20261216/1004263856/getafe-no-dentista-asi-no-peor.html",
+    "published": "2026-12-16T15:27:06+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.028268262564643,
+  "A": 0.6717317374353571
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 10,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Getafe : 7 blessés ou suspendus"
+   },
+   {
+    "item": "qualité des données",
+    "points": 6,
+    "text": "Quelques données manquantes"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 69%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Quelques données manquantes.",
+  "Getafe : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Ajax est nettement mieux classé à l'Elo (+230 points, terrain compris).",
+  "Forme sur 5 matchs : Ajax 9 pts, Getafe 4 pts.",
+  "Buts attendus par le modèle : 2.0 – 0.7.",
+  "Blessés ou suspendus : Ajax 0, Getafe 7.",
+  "Météo au coup d'envoi : Couvert, 2 °C, pluie 0 mm, vent 16 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.75,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 0-2 vs St. Truiden",
+     "V 4-0 vs FC Thun",
+     "V 6-1 vs FC Midtjylland",
+     "V 2-0 vs Atalanta",
+     "D 1-2 vs HNK Hajduk Split"
+    ]
+   },
+   "away": {
+    "serie": "DVDND",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-2 vs Sociedad",
+     "V 4-1 vs Inter Club d'Escaldes",
+     "D 0-3 vs Valencia",
+     "N 0-0 vs Espanol",
+     "D 0-1 vs Saburtalo"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "S. Boselli",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "D. Carvajal",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Dakonam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Femenia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Juanmi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Mangala",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Uche",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 2.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 16.0,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.028268262564643,
+    "A": 0.6717317374353571
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": 0.74,
+     "contre": 1.64
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 6.25,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.8,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.43,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6758027722832306,
+    "D": 0.18348755958741633,
+    "A": 0.14070966812935298
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6922560811608485,
+    "D": 0.19510579766866626,
+    "A": 0.11263812117048534
+   },
+   "plus_de_2_5": 0.5063708436529332,
+   "les_deux_marquent": 0.42481854786574125,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Ajax",
+   "prob": 0.692
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 10,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6923,
+   "label": "Victoire Ajax"
+  },
+  "N": {
+   "p": 0.1951,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1126,
+   "label": "Victoire Getafe"
+  },
+  "1N": {
+   "p": 0.8874,
+   "label": "Ajax ou nul"
+  },
+  "N2": {
+   "p": 0.3077,
+   "label": "Nul ou Getafe"
+  },
+  "12": {
+   "p": 0.8049,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4248,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5752,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8684,
+   "label": "Ajax marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.4892,
+   "label": "Getafe marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-17T14:11:40+00:00",
+ "sha256": "341fddec301db09237f1266b58d50f577167c25b3a4eda715065a846aa20dfca"
+}
