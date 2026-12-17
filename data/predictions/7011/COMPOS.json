@@ -1,0 +1,525 @@
+{
+ "match_id": 7011,
+ "match": {
+  "id": 7011,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Monaco",
+  "away": "Lincoln Red Imps FC",
+  "home_crest": "https://media.api-sports.io/football/teams/91.png",
+  "away_crest": "https://media.api-sports.io/football/teams/667.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7008617994774222,
+  "D": 0.19181569383803382,
+  "A": 0.1073225066845438
+ },
+ "final_probs": {
+  "H": 0.8052367994774222,
+  "D": 0.1245691002612889,
+  "A": 0.07019410026128889
+ },
+ "market_probs": {
+  "H": 0.9127120892276926,
+  "D": 0.05415743635906029,
+  "A": 0.0331304744132472
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.85,
+   "D": 0.1,
+   "A": 0.05
+  }
+ },
+ "ai_disagreements": [
+  "Avis IA ramené à ±10 pts du modèle statistique (écart brut 15 pts)."
+ ],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.85,
+     "D": 0.1,
+     "A": 0.05
+    },
+    "likely_score": "2-0",
+    "confidence": "élevé",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 15,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le marché anticipe un écart de 21 points en faveur de Monaco, bien au-delà du modèle statistique."
+     },
+     {
+      "direction": "home",
+      "points": 10,
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "L'écart Elo de 237 points en faveur de Monaco suggère une domination nette."
+     },
+     {
+      "direction": "home",
+      "points": 8,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Les cotes sans marge donnent Monaco à 91%, confirmant une forte probabilité de victoire."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Monaco affiche une forme récente solide avec 3 victoires en 5 matchs, dont une large victoire contre Lyon.",
+     "Lincoln Red Imps, club de Gibraltar, évolue en 4-5-1 avec un budget et un niveau de compétition très inférieurs à Monaco.",
+     "Aucune confrontation passée n'est disponible, mais l'écart de niveau est abyssal (Elo de 1630 contre 1453)."
+    ],
+    "doubts": [
+     "Les absences de Brunner, Golovin et Vanderson pourraient fragiliser l'attaque monégasque.",
+     "La fatigue post-saison (4,2 jours de repos) pourrait impacter Monaco, bien que le match soit sans enjeu majeur.",
+     "Un scénario de surprise (score serré ou but de Lincoln) n'est pas exclu en cas de relâchement."
+    ],
+    "summary": "Monaco arrive en confiance avec 3 victoires consécutives en Ligue 1 et une attaque efficace (2,05 buts attendus). Lincoln Red Imps, club amateur gibraltarien, affiche une forme désastreuse (4 défaites en 5 matchs) et un Elo très faible. Les cotes sans marge (91% pour Monaco) reflètent un écart de niveau écrasant. Verdict : Monaco devrait dominer largement, avec une victoire probable par 2 buts d'écart (2-0), mais le risque de sous-estimer un adversaire très faible existe.",
+    "goals": {
+     "O1.5": 0.75,
+     "U3.5": 0.85,
+     "BTTS": 0.4
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.85,
+     "D": 0.1,
+     "A": 0.05
+    },
+    "likely_score": "2-0",
+    "confidence": "élevé",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 15,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le marché anticipe un écart de 21 points en faveur de Monaco, bien au-delà du modèle statistique."
+     },
+     {
+      "direction": "home",
+      "points": 10,
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "L'écart Elo de 237 points en faveur de Monaco suggère une domination nette."
+     },
+     {
+      "direction": "home",
+      "points": 8,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Les cotes sans marge donnent Monaco à 91%, confirmant une forte probabilité de victoire."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Monaco affiche une forme récente solide avec 3 victoires en 5 matchs, dont une large victoire contre Lyon.",
+     "Lincoln Red Imps, club de Gibraltar, évolue en 4-5-1 avec un budget et un niveau de compétition très inférieurs à Monaco.",
+     "Aucune confrontation passée n'est disponible, mais l'écart de niveau est abyssal (Elo de 1630 contre 1453)."
+    ],
+    "doubts": [
+     "Les absences de Brunner, Golovin et Vanderson pourraient fragiliser l'attaque monégasque.",
+     "La fatigue post-saison (4,2 jours de repos) pourrait impacter Monaco, bien que le match soit sans enjeu majeur.",
+     "Un scénario de surprise (score serré ou but de Lincoln) n'est pas exclu en cas de relâchement."
+    ],
+    "summary": "Monaco arrive en confiance avec 3 victoires consécutives en Ligue 1 et une attaque efficace (2,05 buts attendus). Lincoln Red Imps, club amateur gibraltarien, affiche une forme désastreuse (4 défaites en 5 matchs) et un Elo très faible. Les cotes sans marge (91% pour Monaco) reflètent un écart de niveau écrasant. Verdict : Monaco devrait dominer largement, avec une victoire probable par 2 buts d'écart (2-0), mais le risque de sous-estimer un adversaire très faible existe.",
+    "goals": {
+     "O1.5": 0.75,
+     "U3.5": 0.85,
+     "BTTS": 0.4
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.8008617994774222,
+   "D": 0.1245691002612889,
+   "A": 0.07456910026128889
+  },
+  "raw_average": {
+   "H": 0.85,
+   "D": 0.1,
+   "A": 0.05
+  },
+  "spread_points": 0.0,
+  "disagreements": [
+   "Avis IA ramené à ±10 pts du modèle statistique (écart brut 15 pts)."
+  ],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Paura al centro sportivo del Bayern Monaco: un uomo minaccia di darsi fuoco e chiede di Kimmich",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-estero/bundesliga/bayern-monaco/2026/12/17-153366093/paura_al_centro_sportivo_del_bayern_monaco_un_uomo_minaccia_di_darsi_fuoco_e_chiede_di_kimmich/",
+    "published": "2026-12-17T17:42:34+00:00"
+   },
+   {
+    "title": "Jardim, exentrenador del Mónaco: “El Mónaco se olvidó de renovar a Mbappé”",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264323/jardim-exentrenador-monaco-monaco-olvido-renovar-mbappe.html",
+    "published": "2026-12-17T17:03:28+00:00"
+   },
+   {
+    "title": "DIRECT. Monaco-Lincoln Red Imps: suivez le match de la dernière journée de Ligue Conférence en live",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/europa-conference-league/direct-monaco-lincoln-red-imps-suivez-le-match-de-la-derniere-journee-de-ligue-conference-en-live_LS-202612170547.html",
+    "published": "2026-12-17T16:28:00+00:00"
+   },
+   {
+    "title": "Il Bayern Monaco vuole blindare Olise fino al 2032. PSG e Real Madrid alla finestra",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/bayern-monaco-vuole-blindare-olise-2032-psg-real-madrid-finestra-2304751",
+    "published": "2026-12-17T16:42:38+00:00"
+   },
+   {
+    "title": "L'ancien joueur de Monaco, Guillermo Maripan, contraint de présenter ses excuses publiques dans une affaire de revenge porn",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/l-ancien-joueur-de-monaco-guillermo-maripan-contraint-de-presenter-ses-excuses-publiques-dans-une-affaire-de-revenge-porn_AV-202612170553.html",
+    "published": "2026-12-17T14:05:53+00:00"
+   },
+   {
+    "title": "Un gardien surveillant de prison et un budget 100 fois inférieur à l'ASM: Lincoln Red Imps, le Petit Poucet de Gibraltar qui va défier Monaco en Ligue Conférence",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/europa-conference-league/un-gardien-surveillant-de-prison-et-un-budget-100-fois-inferieur-a-l-asm-lincoln-red-imps-le-petit-poucet-de-gibraltar-qui-va-defier-monaco-en-ligue-conference_AV-202612170350.html",
+    "published": "2026-12-17T09:31:57+00:00"
+   },
+   {
+    "title": "Man Utd reach decision on signing Folarin Balogun in January after Romano confirms Monaco ‘open doors’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-decision-signing-balogun-january-romano-confirms-monaco-open-doors",
+    "published": "2026-12-17T07:36:21+00:00"
+   },
+   {
+    "title": "À quelle heure et sur quelle chaîne voir Monaco - Lincoln Red Imps en Ligue conférence ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-monaco-lincoln-red-imps-en-ligue-conference/1751047#at_medium=RSS_feeds",
+    "published": "2026-12-17T07:05:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.0475598674159756,
+  "A": 0.6524401325840246
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Monaco : 3 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 21 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 70%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Le marché voit le match autrement (écart de 21 pts).",
+  "Monaco : 3 blessés ou suspendus."
+ ],
+ "why": [
+  "Monaco est nettement mieux classé à l'Elo (+237 points, terrain compris).",
+  "Forme sur 5 matchs : Monaco 10 pts, Lincoln Red Imps FC 3 pts.",
+  "Buts attendus par le modèle : 2.0 – 0.7.",
+  "Blessés ou suspendus : Monaco 3, Lincoln Red Imps FC 0.",
+  "Météo au coup d'envoi : Couvert, 15 °C, pluie 0 mm, vent 14 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNVVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "D 2-4 vs Rennes",
+     "N 2-2 vs Brighton",
+     "V 2-1 vs Angers",
+     "V 3-1 vs Lyon",
+     "V 3-2 vs Heart Of Midlothian"
+    ]
+   },
+   "away": {
+    "serie": "DDVDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 0-4 vs FC Midtjylland",
+     "D 1-2 vs Egnatia Rrogozhinë",
+     "V 1-0 vs HNK Hajduk Split",
+     "D 1-4 vs Twente",
+     "D 1-2 vs Brann"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "P. Brunner",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Golovin",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Vanderson",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 15.1,
+   "pluie_mm": 0.0,
+   "vent_kmh": 13.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.0475598674159756,
+    "A": 0.6524401325840246
+   },
+   "saison": {
+    "home": {
+     "pour": 1.3,
+     "contre": 1.34
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 34.0,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 12.0,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.04,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.9127120892276926,
+    "D": 0.05415743635906029,
+    "A": 0.0331304744132472
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.8052367994774222,
+    "D": 0.1245691002612889,
+    "A": 0.07019410026128889
+   },
+   "plus_de_2_5": 0.5063704211026107,
+   "les_deux_marquent": 0.4173819890862523,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Monaco",
+   "prob": 0.805
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Monaco arrive en confiance avec 3 victoires consécutives en Ligue 1 et une attaque efficace (2,05 buts attendus). Lincoln Red Imps, club amateur gibraltarien, affiche une forme désastreuse (4 défaites en 5 matchs) et un Elo très faible. Les cotes sans marge (91% pour Monaco) reflètent un écart de niveau écrasant. Verdict : Monaco devrait dominer largement, avec une victoire probable par 2 buts d'écart (2-0), mais le risque de sous-estimer un adversaire très faible existe."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.8052,
+   "label": "Victoire Monaco"
+  },
+  "N": {
+   "p": 0.1246,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0702,
+   "label": "Victoire Lincoln Red Imps FC"
+  },
+  "1N": {
+   "p": 0.9298,
+   "label": "Monaco ou nul"
+  },
+  "N2": {
+   "p": 0.1948,
+   "label": "Nul ou Lincoln Red Imps FC"
+  },
+  "12": {
+   "p": 0.8754,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4174,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5826,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8709,
+   "label": "Monaco marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.4792,
+   "label": "Lincoln Red Imps FC marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.85,
+   "N": 0.1,
+   "2": 0.05,
+   "1N": 0.95,
+   "N2": 0.15,
+   "12": 0.9,
+   "+1.5": 0.75,
+   "-1.5": 0.25,
+   "-3.5": 0.85,
+   "+3.5": 0.15,
+   "BTTS_O": 0.4,
+   "BTTS_N": 0.6
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-17T19:43:35+00:00",
+ "sha256": "8d1bc3f9b7ce878db85f0211b2b910fd2893ef96bcbfda27562595cde90ed2b2"
+}

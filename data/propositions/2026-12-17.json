@@ -444,6 +444,78 @@
    "prob": 0.897,
    "price": null,
    "noted_at": "2026-12-17T18:43:15+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7011,
+   "match": "Monaco - Lincoln Red Imps FC",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "1",
+   "label": "Victoire Monaco",
+   "prob": 0.8052,
+   "price": null,
+   "noted_at": "2026-12-17T19:42:27+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7016,
+   "match": "Twente - Kairat Almaty",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.8,
+   "price": null,
+   "noted_at": "2026-12-17T19:42:27+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 7014,
+   "match": "FC Midtjylland - HNK Hajduk Split",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.26,
+   "price": 4.45,
+   "noted_at": "2026-12-17T19:42:27+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 7398,
+   "match": "FK Jablonec - Saburtalo",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.25,
+   "price": 4.6,
+   "noted_at": "2026-12-17T19:42:27+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 7398,
+   "match": "FK Jablonec - Saburtalo",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.25,
+   "price": 4.6,
+   "noted_at": "2026-12-17T19:42:27+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 7014,
+   "match": "FC Midtjylland - HNK Hajduk Split",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.26,
+   "price": 4.45,
+   "noted_at": "2026-12-17T19:42:27+00:00"
   }
  ],
  "combos": [
@@ -952,6 +1024,56 @@
    ],
    "prob": 0.712,
    "noted_at": "2026-12-17T18:43:15+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     7012,
+     "12"
+    ],
+    [
+     7011,
+     "1"
+    ],
+    [
+     7016,
+     "12"
+    ],
+    [
+     7023,
+     "-4.5"
+    ],
+    [
+     7019,
+     "-4.5"
+    ],
+    [
+     7020,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.339,
+   "noted_at": "2026-12-17T19:42:27+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     6643,
+     "HD"
+    ],
+    [
+     5968,
+     "HD"
+    ],
+    [
+     7015,
+     "HD"
+    ]
+   ],
+   "prob": 0.707,
+   "noted_at": "2026-12-17T19:42:27+00:00"
   }
  ]
 }

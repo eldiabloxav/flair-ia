@@ -1,0 +1,482 @@
+{
+ "match_id": 7018,
+ "match": {
+  "id": 7018,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "FK Crvena Zvezda",
+  "away": "Trabzonspor",
+  "home_crest": "https://media.api-sports.io/football/teams/598.png",
+  "away_crest": "https://media.api-sports.io/football/teams/998.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.44549945490374193,
+  "D": 0.25443001005293203,
+  "A": 0.3000705350433259
+ },
+ "final_probs": {
+  "H": 0.43543543543543545,
+  "D": 0.2652652652652653,
+  "A": 0.29929929929929927
+ },
+ "market_probs": {
+  "H": 0.44871794871794873,
+  "D": 0.27564102564102566,
+  "A": 0.27564102564102566
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.43543543543543545,
+   "D": 0.2652652652652653,
+   "A": 0.29929929929929927
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.43543543543543545,
+     "D": 0.2652652652652653,
+     "A": 0.29929929929929927
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 2.5,
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "L'écart Elo est faible (50.9) et les deux équipes ont des formes récentes contrastées mais équilibrées."
+     },
+     {
+      "direction": "away",
+      "points": -1.2,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Les cotes sans marge réduisent légèrement la probabilité de victoire à l'extérieur."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "FK Crvena Zvezda et Trabzonspor ont des formes récentes similaires (3V, 2N, 1D pour les deux).",
+     "L'écart Elo est minime (50.9), indiquant une rencontre très ouverte.",
+     "Aucune confrontation directe n'existe, ce qui limite les biais historiques."
+    ],
+    "doubts": [
+     "Absence de données sur les absences et la météo, facteurs pouvant influencer le résultat.",
+     "Les actualités mentionnent des performances récentes de Trabzonspor avec Mohamed Salah, mais sans impact direct sur ce match.",
+     "La faible taille de l'échantillon de confrontations (n=0) rend l'analyse historique peu fiable."
+    ],
+    "summary": "FK Crvena Zvezda et Trabzonspor affichent des formes récentes équilibrées (3V, 2N, 1D chacun). Les xG (1.51 vs 1.19) suggèrent un match serré, mais l'écart Elo faible (50.9) et l'absence de confrontations passées rendent le pronostic incertain. Les cotes sans marge favorisent légèrement le nul (27.6%) contre 44.9% pour la victoire à domicile. Verdict : match ouvert avec une légère tendance vers un match nul ou une victoire étroite à domicile (probabilité estimée entre 40% et 45%).",
+    "goals": {
+     "O1.5": 0.61,
+     "U3.5": 0.48,
+     "BTTS": 0.52
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.43543543543543545,
+     "D": 0.2652652652652653,
+     "A": 0.29929929929929927
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 2.5,
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "L'écart Elo est faible (50.9) et les deux équipes ont des formes récentes contrastées mais équilibrées."
+     },
+     {
+      "direction": "away",
+      "points": -1.2,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Les cotes sans marge réduisent légèrement la probabilité de victoire à l'extérieur."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "FK Crvena Zvezda et Trabzonspor ont des formes récentes similaires (3V, 2N, 1D pour les deux).",
+     "L'écart Elo est minime (50.9), indiquant une rencontre très ouverte.",
+     "Aucune confrontation directe n'existe, ce qui limite les biais historiques."
+    ],
+    "doubts": [
+     "Absence de données sur les absences et la météo, facteurs pouvant influencer le résultat.",
+     "Les actualités mentionnent des performances récentes de Trabzonspor avec Mohamed Salah, mais sans impact direct sur ce match.",
+     "La faible taille de l'échantillon de confrontations (n=0) rend l'analyse historique peu fiable."
+    ],
+    "summary": "FK Crvena Zvezda et Trabzonspor affichent des formes récentes équilibrées (3V, 2N, 1D chacun). Les xG (1.51 vs 1.19) suggèrent un match serré, mais l'écart Elo faible (50.9) et l'absence de confrontations passées rendent le pronostic incertain. Les cotes sans marge favorisent légèrement le nul (27.6%) contre 44.9% pour la victoire à domicile. Verdict : match ouvert avec une légère tendance vers un match nul ou une victoire étroite à domicile (probabilité estimée entre 40% et 45%).",
+    "goals": {
+     "O1.5": 0.61,
+     "U3.5": 0.48,
+     "BTTS": 0.52
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.43543543543543545,
+   "D": 0.2652652652652653,
+   "A": 0.29929929929929927
+  },
+  "raw_average": {
+   "H": 0.43543543543543545,
+   "D": 0.2652652652652653,
+   "A": 0.29929929929929927
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "SON DAKİKA! Kızılyıldız-Trabzonspor Konferans Ligi maçı! Muhtemel 11’ler...",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/17/son-dakika-kizilyildiz-trabzonspor-konferans-ligi-maci-muhtemel-11ler",
+    "published": "2026-12-17T17:12:43+00:00"
+   },
+   {
+    "title": "Trabzonspor, Kızılyıldız maçına hazır!",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/16/trabzonspor-kizilyildiz-macina-hazir",
+    "published": "2026-12-16T19:32:53+00:00"
+   },
+   {
+    "title": "Trabzonspor, Avrupa kupalarında 163. maçına çıkacak",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/16/trabzonspor-avrupa-kupalarinda-163-macina-cikacak",
+    "published": "2026-12-16T08:03:35+00:00"
+   },
+   {
+    "title": "Mohamed Salah Sets Up Winner as Trabzonspor Beat Göztepe",
+    "source": "kingfut.com",
+    "link": "https://www.kingfut.com/2026/11/30/mohamed-salah-sets-up-winner-as-trabzonspor-beat-goztepe/",
+    "published": "2026-11-30T18:07:26+00:00"
+   },
+   {
+    "title": "Mohamed Salah Scores as Trabzonspor Beat Çorum FK 3-0",
+    "source": "kingfut.com",
+    "link": "https://www.kingfut.com/2026/12/06/mohamed-salah-scores-as-trabzonspor-beat-corum-fk-3-0/",
+    "published": "2026-12-06T18:10:24+00:00"
+   },
+   {
+    "title": "Mohamed Salah Sets Up Opener as Trabzonspor Beat Jablonec",
+    "source": "kingfut.com",
+    "link": "https://www.kingfut.com/2026/12/10/mohamed-salah-sets-up-opener-as-trabzonspor-beat-jablonec/",
+    "published": "2026-12-10T19:55:13+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.5084340920283013,
+  "A": 1.191565907971699
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 20,
+  "level": "normal",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 45%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Pas de favori net : résultat très ouvert."
+ ],
+ "why": [
+  "FK Crvena Zvezda est nettement mieux classé à l'Elo (+51 points, terrain compris).",
+  "Forme sur 5 matchs : FK Crvena Zvezda 8 pts, Trabzonspor 12 pts.",
+  "Buts attendus par le modèle : 1.5 – 1.2."
+ ],
+ "data_quality": 0.56,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVND",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 1-0 vs Saburtalo",
+     "N 1-1 vs Gent",
+     "V 2-1 vs Inter Club d'Escaldes",
+     "N 2-2 vs FC Copenhagen",
+     "D 2-3 vs FC Lugano"
+    ]
+   },
+   "away": {
+    "serie": "VVDVV",
+    "points_sur_15": 12,
+    "matchs": [
+     "V 2-0 vs FK Jablonec",
+     "V 2-1 vs CSKA Sofia",
+     "D 0-1 vs Freiburg",
+     "V 2-0 vs Heart Of Midlothian",
+     "V 4-2 vs KuPS"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.5084340920283013,
+    "A": 1.191565907971699
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.15,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.55,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.08,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.44871794871794873,
+    "D": 0.27564102564102566,
+    "A": 0.27564102564102566
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.43543543543543545,
+    "D": 0.2652652652652653,
+    "A": 0.29929929929929927
+   },
+   "plus_de_2_5": 0.5063751928011739,
+   "les_deux_marquent": 0.5422039813014721,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire FK Crvena Zvezda",
+   "prob": 0.435
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 20,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "FK Crvena Zvezda et Trabzonspor affichent des formes récentes équilibrées (3V, 2N, 1D chacun). Les xG (1.51 vs 1.19) suggèrent un match serré, mais l'écart Elo faible (50.9) et l'absence de confrontations passées rendent le pronostic incertain. Les cotes sans marge favorisent légèrement le nul (27.6%) contre 44.9% pour la victoire à domicile. Verdict : match ouvert avec une légère tendance vers un match nul ou une victoire étroite à domicile (probabilité estimée entre 40% et 45%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4354,
+   "label": "Victoire FK Crvena Zvezda"
+  },
+  "N": {
+   "p": 0.2653,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2993,
+   "label": "Victoire Trabzonspor"
+  },
+  "1N": {
+   "p": 0.7007,
+   "label": "FK Crvena Zvezda ou nul"
+  },
+  "N2": {
+   "p": 0.5646,
+   "label": "Nul ou Trabzonspor"
+  },
+  "12": {
+   "p": 0.7347,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5422,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4578,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7787,
+   "label": "FK Crvena Zvezda marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6963,
+   "label": "Trabzonspor marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.435,
+   "N": 0.265,
+   "2": 0.299,
+   "1N": 0.701,
+   "N2": 0.565,
+   "12": 0.735,
+   "+1.5": 0.61,
+   "-1.5": 0.39,
+   "-3.5": 0.48,
+   "+3.5": 0.52,
+   "BTTS_O": 0.52,
+   "BTTS_N": 0.48
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-17T19:44:56+00:00",
+ "sha256": "5510e06ce6aca1f49ee6d8bd1afa86d3794afe4842393d2a79143313a663f31b"
+}

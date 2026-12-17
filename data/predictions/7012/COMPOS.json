@@ -1,0 +1,550 @@
+{
+ "match_id": 7012,
+ "match": {
+  "id": 7012,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Ajax",
+  "away": "Getafe",
+  "home_crest": "https://media.api-sports.io/football/teams/194.png",
+  "away_crest": "https://media.api-sports.io/football/teams/546.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6922560811608485,
+  "D": 0.19510579766866626,
+  "A": 0.11263812117048534
+ },
+ "final_probs": {
+  "H": 0.72,
+  "D": 0.18,
+  "A": 0.1
+ },
+ "market_probs": {
+  "H": 0.6525143130170917,
+  "D": 0.19900332782886407,
+  "A": 0.14848235915404412
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.72,
+   "D": 0.18,
+   "A": 0.1
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.72,
+     "D": 0.18,
+     "A": 0.1
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "elo.rating_home",
+      "reason": "Écart Elo de 230 points en faveur de l'Ajax, bien supérieur à la moyenne des confrontations."
+     },
+     {
+      "direction": "away",
+      "points": -3,
+      "data_ref": "absences",
+      "reason": "Sept absences majeures (blessures/suspensions) pour Getafe, dont des titulaires clés."
+     },
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "forme_domicile",
+      "reason": "Trois victoires en cinq matchs à domicile, avec des performances offensives marquées."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "forme_exterieur",
+      "reason": "Aucune victoire en cinq matchs à l'extérieur, avec des résultats défensifs inquiétants."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "L'Ajax bénéficie d'un avantage Elo significatif et d'une dynamique offensive récente.",
+     "Getafe arrive avec une équipe très affaiblie par les absences, ce qui limite ses options offensives.",
+     "Les confrontations passées (bien que limitées) ne montrent aucune victoire pour Getafe."
+    ],
+    "doubts": [
+     "La forme irrégulière de l'Ajax à domicile (2 défaites en 5 matchs) pourrait fragiliser leur avantage.",
+     "Les conditions météo (couvert, vent à 14.5 km/h) pourraient influencer le jeu aérien ou les transitions.",
+     "Les retours de joueurs blessés pour l'Ajax (mentionnés dans l'actualité) pourraient modifier la composition."
+    ],
+    "summary": "L'Ajax affiche une forme à domicile contrastée mais reste favori grâce à son avantage Elo et à la faiblesse offensive de Getafe. Les absences massives côté madrilène (7 joueurs) réduisent fortement leur capacité à marquer ou à résister. Les xG (2.03 vs 0.67) confirment cette tendance. Le score le plus probable est une victoire ajustée de l'Ajax (2-1), avec une probabilité de 72 %. Les conditions météo et les retours de blessés pourraient cependant perturber ce scénario.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.65,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.72,
+     "D": 0.18,
+     "A": 0.1
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "elo.rating_home",
+      "reason": "Écart Elo de 230 points en faveur de l'Ajax, bien supérieur à la moyenne des confrontations."
+     },
+     {
+      "direction": "away",
+      "points": -3,
+      "data_ref": "absences",
+      "reason": "Sept absences majeures (blessures/suspensions) pour Getafe, dont des titulaires clés."
+     },
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "forme_domicile",
+      "reason": "Trois victoires en cinq matchs à domicile, avec des performances offensives marquées."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "forme_exterieur",
+      "reason": "Aucune victoire en cinq matchs à l'extérieur, avec des résultats défensifs inquiétants."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "L'Ajax bénéficie d'un avantage Elo significatif et d'une dynamique offensive récente.",
+     "Getafe arrive avec une équipe très affaiblie par les absences, ce qui limite ses options offensives.",
+     "Les confrontations passées (bien que limitées) ne montrent aucune victoire pour Getafe."
+    ],
+    "doubts": [
+     "La forme irrégulière de l'Ajax à domicile (2 défaites en 5 matchs) pourrait fragiliser leur avantage.",
+     "Les conditions météo (couvert, vent à 14.5 km/h) pourraient influencer le jeu aérien ou les transitions.",
+     "Les retours de joueurs blessés pour l'Ajax (mentionnés dans l'actualité) pourraient modifier la composition."
+    ],
+    "summary": "L'Ajax affiche une forme à domicile contrastée mais reste favori grâce à son avantage Elo et à la faiblesse offensive de Getafe. Les absences massives côté madrilène (7 joueurs) réduisent fortement leur capacité à marquer ou à résister. Les xG (2.03 vs 0.67) confirment cette tendance. Le score le plus probable est une victoire ajustée de l'Ajax (2-1), avec une probabilité de 72 %. Les conditions météo et les retours de blessés pourraient cependant perturber ce scénario.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.65,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.72,
+   "D": 0.18,
+   "A": 0.1
+  },
+  "raw_average": {
+   "H": 0.72,
+   "D": 0.18,
+   "A": 0.1
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Jaime Mata recuerda su gol al Ajax: “Lo tengo hasta tatuado”",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/getafe/20261217/1004264320/jaime-mata-recuerda-gol-ajax-tatuado.html",
+    "published": "2026-12-17T16:56:33+00:00"
+   },
+   {
+    "title": "Un apellido histórico del Getafe viaja a Ámsterdam para medirse al Ajax de Míchel",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/getafe/20261217/1004264329/apellido-historico-getafe-viaja-amsterdam.html",
+    "published": "2026-12-17T17:28:20+00:00"
+   },
+   {
+    "title": "Kompany gaat in op rentree Saibari en omstreden oefenduel met Ajax",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/kompany-gaat-in-op-rentree-saibari-en-omstreden-oefenduel-met-ajax",
+    "published": "2026-12-17T13:18:47+00:00"
+   },
+   {
+    "title": "VI Live: Getafe-fans verzamelen zich in groten getale in hartje Amsterdam",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/vi-live-conference-league-ontknoping-voor-ajax-en-twente-bekerduel-nec",
+    "published": "2026-12-17T13:41:19+00:00"
+   },
+   {
+    "title": "Het Clubhuis: 'GVVV past bij Feyenoord, buurman DOVO bij Ajax'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/het-clubhuis-gvvv",
+    "published": "2026-12-17T15:09:34+00:00"
+   },
+   {
+    "title": "Messi, Mbappé, Schalke, Ajax: Kehrer gibt spannende Einblicke",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/messi-mbappe-schalke-ajax-kehrer-gibt-spannende-einblicke-1281786/artikel#omrss",
+    "published": "2026-12-17T14:26:59+00:00"
+   },
+   {
+    "title": "Míchel, técnico del Ajax, sobre el jugador del que todos hablan en Países Bajos: \"Está al mismo nivel que Lamine Yamal\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264272/michel-tecnico-ajax-sobre-jugador-todos-hablan-paises-bajos-nivel-lamine-yamal.html",
+    "published": "2026-12-17T14:55:37+00:00"
+   },
+   {
+    "title": "Ajax haalde Oscar Gloukh als trefzekere nummer 10, maar hij is nu linksbuiten en assistkoning",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/ajax-haalde-oscar-gloukh-als-trefzekere-nummer-10-maar-hij-is-nu-linksbuiten-en-assistkoning~aa7e255b/",
+    "published": "2026-12-17T11:30:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.028268262564643,
+  "A": 0.6717317374353571
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 10,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Getafe : 7 blessés ou suspendus"
+   },
+   {
+    "item": "qualité des données",
+    "points": 6,
+    "text": "Quelques données manquantes"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 69%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Quelques données manquantes.",
+  "Getafe : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Ajax est nettement mieux classé à l'Elo (+230 points, terrain compris).",
+  "Forme sur 5 matchs : Ajax 9 pts, Getafe 4 pts.",
+  "Buts attendus par le modèle : 2.0 – 0.7.",
+  "Blessés ou suspendus : Ajax 0, Getafe 7.",
+  "Météo au coup d'envoi : Couvert, 3 °C, pluie 0 mm, vent 14 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.78,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 0-2 vs St. Truiden",
+     "V 4-0 vs FC Thun",
+     "V 6-1 vs FC Midtjylland",
+     "V 2-0 vs Atalanta",
+     "D 1-2 vs HNK Hajduk Split"
+    ]
+   },
+   "away": {
+    "serie": "DVDND",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-2 vs Sociedad",
+     "V 4-1 vs Inter Club d'Escaldes",
+     "D 0-3 vs Valencia",
+     "N 0-0 vs Espanol",
+     "D 0-1 vs Saburtalo"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "S. Boselli",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "D. Carvajal",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Dakonam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Femenia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Juanmi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Mangala",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Uche",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 2.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 14.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.028268262564643,
+    "A": 0.6717317374353571
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": 0.74,
+     "contre": 1.64
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 6.25,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.8,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.43,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6525143130170917,
+    "D": 0.19900332782886407,
+    "A": 0.14848235915404412
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.72,
+    "D": 0.18,
+    "A": 0.1
+   },
+   "plus_de_2_5": 0.5063708436529332,
+   "les_deux_marquent": 0.42481854786574125,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Ajax",
+   "prob": 0.72
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 10,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "L'Ajax affiche une forme à domicile contrastée mais reste favori grâce à son avantage Elo et à la faiblesse offensive de Getafe. Les absences massives côté madrilène (7 joueurs) réduisent fortement leur capacité à marquer ou à résister. Les xG (2.03 vs 0.67) confirment cette tendance. Le score le plus probable est une victoire ajustée de l'Ajax (2-1), avec une probabilité de 72 %. Les conditions météo et les retours de blessés pourraient cependant perturber ce scénario."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.72,
+   "label": "Victoire Ajax"
+  },
+  "N": {
+   "p": 0.18,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1,
+   "label": "Victoire Getafe"
+  },
+  "1N": {
+   "p": 0.9,
+   "label": "Ajax ou nul"
+  },
+  "N2": {
+   "p": 0.28,
+   "label": "Nul ou Getafe"
+  },
+  "12": {
+   "p": 0.82,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4248,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5752,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8684,
+   "label": "Ajax marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.4892,
+   "label": "Getafe marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.72,
+   "N": 0.18,
+   "2": 0.1,
+   "1N": 0.9,
+   "N2": 0.28,
+   "12": 0.82,
+   "+1.5": 0.78,
+   "-1.5": 0.22,
+   "-3.5": 0.65,
+   "+3.5": 0.35,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-17T19:43:55+00:00",
+ "sha256": "dc8dcdebd9adcd3c783d4fa003a5c3833f81343a7bf36c712d74e5385f798b76"
+}

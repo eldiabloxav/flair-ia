@@ -1,0 +1,441 @@
+{
+ "match_id": 7028,
+ "match": {
+  "id": 7028,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Kauno Žalgiris",
+  "away": "Freiburg",
+  "home_crest": "https://media.api-sports.io/football/teams/3872.png",
+  "away_crest": "https://media.api-sports.io/football/teams/160.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.24238461253069885,
+  "D": 0.24513367820611864,
+  "A": 0.5124817092631824
+ },
+ "final_probs": {
+  "H": 0.21,
+  "D": 0.22,
+  "A": 0.57
+ },
+ "market_probs": {
+  "H": 0.04620901930487025,
+  "D": 0.1288006446573167,
+  "A": 0.824990336037813
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.21,
+   "D": 0.22,
+   "A": 0.57
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.21,
+     "D": 0.22,
+     "A": 0.57
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 6,
+      "data_ref": "elo.rating_away",
+      "reason": "L'écart Elo de 156 points en faveur de Freiburg justifie un ajustement à la hausse pour l'équipe à l'extérieur."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "La forme récente de Kauno Žalgiris (5 défaites consécutives) suggère un risque accru de défaite."
+     },
+     {
+      "direction": "away",
+      "points": 4,
+      "data_ref": "forme_exterieur",
+      "reason": "Freiburg affiche une bonne forme à l'extérieur avec 3 victoires et 2 matchs nuls sur les 5 derniers matchs."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Freiburg domine clairement en termes de classement Elo (1620 vs 1464) et de forme récente à l'extérieur.",
+     "Kauno Žalgiris est en grande difficulté avec 5 défaites d'affilée en compétition européenne.",
+     "L'absence de Scherhant (buteur important) pourrait peser sur l'attaque de Freiburg, mais leur collectif reste supérieur."
+    ],
+    "doubts": [
+     "L'absence de données météo pourrait influencer la performance des équipes.",
+     "Les confrontations directes sont inexistantes, ce qui limite la fiabilité des tendances historiques.",
+     "Le risque de surprise est marqué (21/100), notamment en raison de l'écart entre le modèle statistique et le marché."
+    ],
+    "summary": "Freiburg arrive avec une dynamique positive à l'extérieur (3V-2N), tandis que Kauno Žalgiris enchaîne les revers (5D). Les absences (Scherhant) et le contexte Elo défavorable pour l'équipe locale renforcent la probabilité d'une victoire de Freiburg. Le score le plus probable est 1-2, avec un risque de surprise modéré (écart marché vs modèle). La confiance est moyenne en raison des données manquantes (météo, actualité).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.21,
+     "D": 0.22,
+     "A": 0.57
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 6,
+      "data_ref": "elo.rating_away",
+      "reason": "L'écart Elo de 156 points en faveur de Freiburg justifie un ajustement à la hausse pour l'équipe à l'extérieur."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "La forme récente de Kauno Žalgiris (5 défaites consécutives) suggère un risque accru de défaite."
+     },
+     {
+      "direction": "away",
+      "points": 4,
+      "data_ref": "forme_exterieur",
+      "reason": "Freiburg affiche une bonne forme à l'extérieur avec 3 victoires et 2 matchs nuls sur les 5 derniers matchs."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Freiburg domine clairement en termes de classement Elo (1620 vs 1464) et de forme récente à l'extérieur.",
+     "Kauno Žalgiris est en grande difficulté avec 5 défaites d'affilée en compétition européenne.",
+     "L'absence de Scherhant (buteur important) pourrait peser sur l'attaque de Freiburg, mais leur collectif reste supérieur."
+    ],
+    "doubts": [
+     "L'absence de données météo pourrait influencer la performance des équipes.",
+     "Les confrontations directes sont inexistantes, ce qui limite la fiabilité des tendances historiques.",
+     "Le risque de surprise est marqué (21/100), notamment en raison de l'écart entre le modèle statistique et le marché."
+    ],
+    "summary": "Freiburg arrive avec une dynamique positive à l'extérieur (3V-2N), tandis que Kauno Žalgiris enchaîne les revers (5D). Les absences (Scherhant) et le contexte Elo défavorable pour l'équipe locale renforcent la probabilité d'une victoire de Freiburg. Le score le plus probable est 1-2, avec un risque de surprise modéré (écart marché vs modèle). La confiance est moyenne en raison des données manquantes (météo, actualité).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.21,
+   "D": 0.22,
+   "A": 0.57
+  },
+  "raw_average": {
+   "H": 0.21,
+   "D": 0.22,
+   "A": 0.57
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.0526394997021726,
+  "A": 1.6473605002978275
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 21,
+  "level": "normal",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 6,
+    "text": "Quelques données manquantes"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 31 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 51%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Le marché voit le match autrement (écart de 31 pts).",
+  "Quelques données manquantes."
+ ],
+ "why": [
+  "Freiburg est nettement mieux classé à l'Elo (+96 points, terrain compris).",
+  "Forme sur 5 matchs : Kauno Žalgiris 3 pts, Freiburg 11 pts.",
+  "Buts attendus par le modèle : 1.1 – 1.6.",
+  "Blessés ou suspendus : Kauno Žalgiris 0, Freiburg 1."
+ ],
+ "data_quality": 0.67,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVDDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-3 vs Egnatia Rrogozhinë",
+     "V 2-0 vs Riga",
+     "D 0-3 vs FC Lugano",
+     "D 1-4 vs Brann",
+     "D 0-4 vs Brighton"
+    ]
+   },
+   "away": {
+    "serie": "VVNNV",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 4-1 vs Mainz",
+     "V 2-1 vs Panathinaikos",
+     "N 1-1 vs Hoffenheim",
+     "N 2-2 vs RB Leipzig",
+     "V 2-1 vs Twente"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "D. Scherhant",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.0526394997021726,
+    "A": 1.6473605002978275
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": 1.75,
+     "contre": 1.17
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.2,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 5.9,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 13.25,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.04620901930487025,
+    "D": 0.1288006446573167,
+    "A": 0.824990336037813
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.21,
+    "D": 0.22,
+    "A": 0.57
+   },
+   "plus_de_2_5": 0.5063748325769198,
+   "les_deux_marquent": 0.5256325380075213,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Freiburg",
+   "prob": 0.57
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 21,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Freiburg arrive avec une dynamique positive à l'extérieur (3V-2N), tandis que Kauno Žalgiris enchaîne les revers (5D). Les absences (Scherhant) et le contexte Elo défavorable pour l'équipe locale renforcent la probabilité d'une victoire de Freiburg. Le score le plus probable est 1-2, avec un risque de surprise modéré (écart marché vs modèle). La confiance est moyenne en raison des données manquantes (météo, actualité)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.21,
+   "label": "Victoire Kauno Žalgiris"
+  },
+  "N": {
+   "p": 0.22,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.57,
+   "label": "Victoire Freiburg"
+  },
+  "1N": {
+   "p": 0.43,
+   "label": "Kauno Žalgiris ou nul"
+  },
+  "N2": {
+   "p": 0.79,
+   "label": "Nul ou Freiburg"
+  },
+  "12": {
+   "p": 0.78,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5256,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4744,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.651,
+   "label": "Kauno Žalgiris marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8074,
+   "label": "Freiburg marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.21,
+   "N": 0.22,
+   "2": 0.57,
+   "1N": 0.43,
+   "N2": 0.79,
+   "12": 0.78,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-17T19:43:39+00:00",
+ "sha256": "9b0632f08a3d00ec0351ce766e848da031f3ce575f004d377552006456182ddf"
+}

@@ -1,0 +1,482 @@
+{
+ "match_id": 7013,
+ "match": {
+  "id": 7013,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "SC Braga",
+  "away": "Egnatia Rrogozhinë",
+  "home_crest": "https://media.api-sports.io/football/teams/217.png",
+  "away_crest": "https://media.api-sports.io/football/teams/3327.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5249600787902305,
+  "D": 0.2428214953970624,
+  "A": 0.23221842581270705
+ },
+ "final_probs": {
+  "H": 0.535625,
+  "D": 0.23,
+  "A": 0.234375
+ },
+ "market_probs": {
+  "H": 0.7698463674335662,
+  "D": 0.15298229096436247,
+  "A": 0.0771713416020713
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.54,
+   "D": 0.23,
+   "A": 0.23
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.54,
+     "D": 0.23,
+     "A": 0.23
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 3.8,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Le marché accorde 77% à la victoire à domicile, bien au-delà du modèle statistique (52.5%)."
+     },
+     {
+      "direction": "draw",
+      "points": -4.9,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Le marché sous-évalue le match nul (15.3%) par rapport au modèle (24.3%)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "SC Braga affiche une forme irrégulière à domicile (2 victoires, 2 défaites, 1 nul sur 5 matchs), mais domine largement en xG (1.67 contre 1.03 pour Egnatia).",
+     "Les confrontations sont inexistantes (0 match), limitant toute analyse historique entre les deux équipes.",
+     "Le marché des cotes (77% pour Braga) reflète une forte confiance, malgré un Elo légèrement en faveur de Braga (1548 vs 1503)."
+    ],
+    "doubts": [
+     "L'absence de données sur les absences ou la météo pourrait impacter la performance réelle des joueurs.",
+     "La forme récente de Braga (défaite 0-3 contre FC Copenhagen) contraste avec les attentes du marché.",
+     "L'actualité autour de Braga (tensions avec Benfica) pourrait influencer la motivation des joueurs."
+    ],
+    "summary": "['SC Braga : 2 victoires, 2 défaites et 1 nul sur les 5 derniers matchs, avec une attaque solide (4 buts marqués contre Gent) mais une défense fragile (3 buts encaissés contre FC Copenhagen).', 'Egnatia Rrogozhinë : 3 victoires, 1 défaite et 1 nul, avec une défense organisée (seulement 2 buts encaissés en 5 matchs) mais une attaque limitée (3 buts marqués).', 'xG en faveur de Braga (1.67 vs 1.03), mais le marché des cotes (77% pour Braga) suggère une confiance accrue dans leur capacité à marquer.', 'Confrontations inexistantes, ce qui rend le pronostic plus incertain malgré les données statistiques.', 'Verdict : Match serré avec une légère préférence pour une victoire de Braga (54%), mais un score nul (1-1) reste plausible (23%). Probabilité de plus de 1.5 buts : 68%.']",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.55,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.54,
+     "D": 0.23,
+     "A": 0.23
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 3.8,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Le marché accorde 77% à la victoire à domicile, bien au-delà du modèle statistique (52.5%)."
+     },
+     {
+      "direction": "draw",
+      "points": -4.9,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Le marché sous-évalue le match nul (15.3%) par rapport au modèle (24.3%)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "SC Braga affiche une forme irrégulière à domicile (2 victoires, 2 défaites, 1 nul sur 5 matchs), mais domine largement en xG (1.67 contre 1.03 pour Egnatia).",
+     "Les confrontations sont inexistantes (0 match), limitant toute analyse historique entre les deux équipes.",
+     "Le marché des cotes (77% pour Braga) reflète une forte confiance, malgré un Elo légèrement en faveur de Braga (1548 vs 1503)."
+    ],
+    "doubts": [
+     "L'absence de données sur les absences ou la météo pourrait impacter la performance réelle des joueurs.",
+     "La forme récente de Braga (défaite 0-3 contre FC Copenhagen) contraste avec les attentes du marché.",
+     "L'actualité autour de Braga (tensions avec Benfica) pourrait influencer la motivation des joueurs."
+    ],
+    "summary": "['SC Braga : 2 victoires, 2 défaites et 1 nul sur les 5 derniers matchs, avec une attaque solide (4 buts marqués contre Gent) mais une défense fragile (3 buts encaissés contre FC Copenhagen).', 'Egnatia Rrogozhinë : 3 victoires, 1 défaite et 1 nul, avec une défense organisée (seulement 2 buts encaissés en 5 matchs) mais une attaque limitée (3 buts marqués).', 'xG en faveur de Braga (1.67 vs 1.03), mais le marché des cotes (77% pour Braga) suggère une confiance accrue dans leur capacité à marquer.', 'Confrontations inexistantes, ce qui rend le pronostic plus incertain malgré les données statistiques.', 'Verdict : Match serré avec une légère préférence pour une victoire de Braga (54%), mais un score nul (1-1) reste plausible (23%). Probabilité de plus de 1.5 buts : 68%.']",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.55,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.54,
+   "D": 0.23,
+   "A": 0.23
+  },
+  "raw_average": {
+   "H": 0.54,
+   "D": 0.23,
+   "A": 0.23
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Pintou cabelo de verde antes do Sp. Braga: \"O presidente diz que dá sorte...\"",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/liga-conferencia/fernando-medeiros/pintou-cabelo-de-verde-antes-do-sp-braga-o-presidente-diz-que-da-sorte",
+    "published": "2026-12-16T20:57:00+00:00"
+   },
+   {
+    "title": "Benfica multado pelos festejos no golo de Palhinha contra o Sp. Braga",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/benfica/liga/benfica-multado-pelos-festejos-no-golo-de-palhinha-contra-o-sp-braga",
+    "published": "2026-12-16T16:15:01+00:00"
+   },
+   {
+    "title": "Árbitro do Benfica-Lech Poznan dirige a receção do Sp. Braga ao Egnatia",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/sp-braga/liga-conferencia/arbitro-do-benfica-lech-poznan-dirige-a-rececao-do-sp-braga-ao-egnatia",
+    "published": "2026-12-15T15:57:28+00:00"
+   },
+   {
+    "title": "Benfica vient à bout de Braga au buzzer dans un choc spectaculaire et reste au contact de Porto",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Benfica-vient-a-bout-de-braga-au-buzzer-dans-un-choc-spectaculaire-et-reste-au-contact-de-porto/1751027#at_medium=RSS_feeds",
+    "published": "2026-12-14T23:26:52+00:00"
+   },
+   {
+    "title": "Benfica, Braga’yı 90+5’te yıktı!",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/14/benfica-bragayi-905te-yikti",
+    "published": "2026-12-14T22:16:03+00:00"
+   },
+   {
+    "title": "Palhinha fa impazzire il Da Luz al 95': Benfica-Braga 3-2, le Aquile restano a 3 punti dal Porto",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/palhinha-impazzire-luz-95-benfica-braga-3-2-aquile-restano-3-punti-porto-2303925",
+    "published": "2026-12-14T22:26:53+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.673146322274397,
+  "A": 1.0268536777256032
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 30,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 24 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Le marché voit le match autrement (écart de 24 pts)."
+ ],
+ "why": [
+  "SC Braga est nettement mieux classé à l'Elo (+105 points, terrain compris).",
+  "Forme sur 5 matchs : SC Braga 7 pts, Egnatia Rrogozhinë 8 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.0."
+ ],
+ "data_quality": 0.56,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVNVD",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-1 vs Brann",
+     "V 4-0 vs KuPS",
+     "N 0-0 vs Aarhus GF",
+     "V 2-0 vs Gent",
+     "D 0-3 vs FC Copenhagen"
+    ]
+   },
+   "away": {
+    "serie": "VVDNN",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 3-1 vs Kauno Žalgiris",
+     "V 2-1 vs Lincoln Red Imps FC",
+     "D 0-2 vs Universitatea Craiova",
+     "N 1-1 vs Aarhus GF",
+     "N 1-1 vs FC Midtjylland"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.673146322274397,
+    "A": 1.0268536777256032
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 11.5,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 6.25,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.2,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7698463674335662,
+    "D": 0.15298229096436247,
+    "A": 0.0771713416020713
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.535625,
+    "D": 0.23,
+    "A": 0.234375
+   },
+   "plus_de_2_5": 0.5063747282465686,
+   "les_deux_marquent": 0.5214176210762423,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire SC Braga",
+   "prob": 0.536
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 30,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "['SC Braga : 2 victoires, 2 défaites et 1 nul sur les 5 derniers matchs, avec une attaque solide (4 buts marqués contre Gent) mais une défense fragile (3 buts encaissés contre FC Copenhagen).', 'Egnatia Rrogozhinë : 3 victoires, 1 défaite et 1 nul, avec une défense organisée (seulement 2 buts encaissés en 5 matchs) mais une attaque limitée (3 buts marqués).', 'xG en faveur de Braga (1.67 vs 1.03), mais le marché des cotes (77% pour Braga) suggère une confiance accrue dans leur capacité à marquer.', 'Confrontations inexistantes, ce qui rend le pronostic plus incertain malgré les données statistiques.', 'Verdict : Match serré avec une légère préférence pour une victoire de Braga (54%), mais un score nul (1-1) reste plausible (23%). Probabilité de plus de 1.5 buts : 68%.']"
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5356,
+   "label": "Victoire SC Braga"
+  },
+  "N": {
+   "p": 0.23,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2344,
+   "label": "Victoire Egnatia Rrogozhinë"
+  },
+  "1N": {
+   "p": 0.7656,
+   "label": "SC Braga ou nul"
+  },
+  "N2": {
+   "p": 0.4644,
+   "label": "Nul ou Egnatia Rrogozhinë"
+  },
+  "12": {
+   "p": 0.77,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5214,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4786,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8123,
+   "label": "SC Braga marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6419,
+   "label": "Egnatia Rrogozhinë marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.54,
+   "N": 0.23,
+   "2": 0.23,
+   "1N": 0.77,
+   "N2": 0.46,
+   "12": 0.77,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.55,
+   "+3.5": 0.45,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-17T19:44:16+00:00",
+ "sha256": "4ef011f4343bdc01321cc8f9159916b687328630ad2503c4048bdc15ebc34212"
+}

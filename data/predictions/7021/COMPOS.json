@@ -1,0 +1,486 @@
+{
+ "match_id": 7021,
+ "match": {
+  "id": 7021,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "Gent",
+  "away": "Brann",
+  "home_crest": "https://media.api-sports.io/football/teams/631.png",
+  "away_crest": "https://media.api-sports.io/football/teams/319.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4331992523554639,
+  "D": 0.25554608107522686,
+  "A": 0.31125466656930906
+ },
+ "final_probs": {
+  "H": 0.42,
+  "D": 0.27,
+  "A": 0.31
+ },
+ "market_probs": {
+  "H": 0.444553548771473,
+  "D": 0.2657523969239935,
+  "A": 0.2896940543045335
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.42,
+   "D": 0.27,
+   "A": 0.31
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.42,
+     "D": 0.27,
+     "A": 0.31
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 0.03,
+      "data_ref": "elo.rating_home",
+      "reason": "L'écart Elo en faveur de Brann (1541 vs 1524) réduit légèrement la probabilité de victoire à domicile."
+     },
+     {
+      "direction": "draw",
+      "points": 0.02,
+      "data_ref": "modele_statistique.D",
+      "reason": "L'historique de confrontations nulles et le contexte tactique équilibré renforcent la probabilité d'un match serré."
+     },
+     {
+      "direction": "away",
+      "points": -0.01,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Les cotes ajustées sans marge confirment une légère sous-évaluation du modèle pour la victoire à l'extérieur."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Les deux équipes affichent une forme récente contrastée mais équilibrée : Gent alterne victoires et nuls, Brann domine à l'extérieur mais a subi des défaites.",
+     "L'absence de données sur les absences limite l'analyse des compositions réelles, mais les formations officielles (4-3-3) suggèrent un jeu offensif.",
+     "Les confrontations inexistantes et l'Elo très proche rendent le match très ouvert, avec un léger avantage pour Brann en termes de dynamique récente."
+    ],
+    "doubts": [
+     "L'absence d'informations sur les absences clés (ex. Van der Heyden) pourrait modifier significativement l'équilibre tactique.",
+     "La forme à l'extérieur de Brann (1V, 1D, 1N, 2V) est contrastée, avec des performances inégales contre des adversaires de niveau variable.",
+     "Les conditions météo (couvert, 8.5°C) pourraient influencer un jeu plus direct ou des erreurs défensives."
+    ],
+    "summary": "Gent et Brann présentent des profils similaires : une défense solide (0 but encaissé en 2 matchs pour Gent, 1 pour Brann) mais des attaques irrégulières. Les deux équipes ont des xG proches (1.48 vs 1.22), ce qui suggère un match équilibré. Les cotes (H: 2.25, D: 3.75, A: 3.20) reflètent cette incertitude. Verdict : match serré avec une légère tendance vers un match ouvert (plus de 1.5 buts) et une probabilité modérée de BTTS (52%). Probabilité estimée : 42% pour Gent, 27% pour le nul, 31% pour Brann.",
+    "goals": {
+     "O1.5": 0.58,
+     "U3.5": 0.45,
+     "BTTS": 0.52
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.42,
+     "D": 0.27,
+     "A": 0.31
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 0.03,
+      "data_ref": "elo.rating_home",
+      "reason": "L'écart Elo en faveur de Brann (1541 vs 1524) réduit légèrement la probabilité de victoire à domicile."
+     },
+     {
+      "direction": "draw",
+      "points": 0.02,
+      "data_ref": "modele_statistique.D",
+      "reason": "L'historique de confrontations nulles et le contexte tactique équilibré renforcent la probabilité d'un match serré."
+     },
+     {
+      "direction": "away",
+      "points": -0.01,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Les cotes ajustées sans marge confirment une légère sous-évaluation du modèle pour la victoire à l'extérieur."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Les deux équipes affichent une forme récente contrastée mais équilibrée : Gent alterne victoires et nuls, Brann domine à l'extérieur mais a subi des défaites.",
+     "L'absence de données sur les absences limite l'analyse des compositions réelles, mais les formations officielles (4-3-3) suggèrent un jeu offensif.",
+     "Les confrontations inexistantes et l'Elo très proche rendent le match très ouvert, avec un léger avantage pour Brann en termes de dynamique récente."
+    ],
+    "doubts": [
+     "L'absence d'informations sur les absences clés (ex. Van der Heyden) pourrait modifier significativement l'équilibre tactique.",
+     "La forme à l'extérieur de Brann (1V, 1D, 1N, 2V) est contrastée, avec des performances inégales contre des adversaires de niveau variable.",
+     "Les conditions météo (couvert, 8.5°C) pourraient influencer un jeu plus direct ou des erreurs défensives."
+    ],
+    "summary": "Gent et Brann présentent des profils similaires : une défense solide (0 but encaissé en 2 matchs pour Gent, 1 pour Brann) mais des attaques irrégulières. Les deux équipes ont des xG proches (1.48 vs 1.22), ce qui suggère un match équilibré. Les cotes (H: 2.25, D: 3.75, A: 3.20) reflètent cette incertitude. Verdict : match serré avec une légère tendance vers un match ouvert (plus de 1.5 buts) et une probabilité modérée de BTTS (52%). Probabilité estimée : 42% pour Gent, 27% pour le nul, 31% pour Brann.",
+    "goals": {
+     "O1.5": 0.58,
+     "U3.5": 0.45,
+     "BTTS": 0.52
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.42,
+   "D": 0.27,
+   "A": 0.31
+  },
+  "raw_average": {
+   "H": 0.42,
+   "D": 0.27,
+   "A": 0.31
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": 50
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 50,
+    "away": 50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Hoezo overbodig? Waarom AA Gent nog veel te winnen heeft tegen Brann",
+    "source": "hln.be",
+    "link": "https://www.hln.be/aa-gent/hoezo-overbodig-waarom-aa-gent-nog-veel-te-winnen-heeft-tegen-brann~a80abbaf/",
+    "published": "2026-12-17T12:03:13+00:00"
+   },
+   {
+    "title": "LIVE (21u). Siebe Van der Heyden traint mee bij AA Gent, wel vraagteken of verdediger fit geraakt voor duel met SK Brann",
+    "source": "hln.be",
+    "link": "https://www.hln.be/aa-gent/live-21u-siebe-van-der-heyden-traint-mee-bij-aa-gent-wel-vraagteken-of-verdediger-fit-geraakt-voor-duel-met-sk-brann~ac45b372/",
+    "published": "2026-12-16T14:33:00+00:00"
+   },
+   {
+    "title": "LIVE. Siebe Van der Heyden traint mee bij AA Gent, wel vraagteken of verdediger fit geraakt voor duel met SK Brann",
+    "source": "hln.be",
+    "link": "https://www.hln.be/aa-gent/live-siebe-van-der-heyden-traint-mee-bij-aa-gent-wel-vraagteken-of-verdediger-fit-geraakt-voor-duel-met-sk-brann~ac45b372/",
+    "published": "2026-12-16T14:33:15+00:00"
+   },
+   {
+    "title": "Mikelis Menniks: In Gent auf den Spuren von David, Orban & Yaremchuk",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/mikelis-menniks-schritt-fur-schritt-in-die-fussstapfen-von-david-orban-und-yaremchuk/view/news/491899",
+    "published": "2026-12-14T08:00:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": 50
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.4826841212278397,
+  "A": 1.2173158787721605
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 11,
+  "level": "normal",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 6,
+    "text": "Quelques données manquantes"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 43%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Quelques données manquantes.",
+  "Pas de favori net : résultat très ouvert."
+ ],
+ "why": [
+  "Gent est nettement mieux classé à l'Elo (+43 points, terrain compris).",
+  "Forme sur 5 matchs : Gent 8 pts, Brann 10 pts.",
+  "Buts attendus par le modèle : 1.5 – 1.2.",
+  "Météo au coup d'envoi : Couvert, 8 °C, pluie 0 mm, vent 13 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.67,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "absences",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNNDV",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 3-2 vs FC Thun",
+     "N 1-1 vs FK Crvena Zvezda",
+     "N 0-0 vs KuPS",
+     "D 0-2 vs SC Braga",
+     "V 1-0 vs Aarhus GF"
+    ]
+   },
+   "away": {
+    "serie": "VDNVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 1-0 vs SC Braga",
+     "D 1-4 vs Aarhus GF",
+     "N 1-1 vs St. Truiden",
+     "V 4-1 vs Kauno Žalgiris",
+     "V 2-1 vs Lincoln Red Imps FC"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 8.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 13.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.4826841212278397,
+    "A": 1.2173158787721605
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.98,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.88,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.75,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.444553548771473,
+    "D": 0.2657523969239935,
+    "A": 0.2896940543045335
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.42,
+    "D": 0.27,
+    "A": 0.31
+   },
+   "plus_de_2_5": 0.5063752300256662,
+   "les_deux_marquent": 0.5441542520550449,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Gent",
+   "prob": 0.42
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 11,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Gent et Brann présentent des profils similaires : une défense solide (0 but encaissé en 2 matchs pour Gent, 1 pour Brann) mais des attaques irrégulières. Les deux équipes ont des xG proches (1.48 vs 1.22), ce qui suggère un match équilibré. Les cotes (H: 2.25, D: 3.75, A: 3.20) reflètent cette incertitude. Verdict : match serré avec une légère tendance vers un match ouvert (plus de 1.5 buts) et une probabilité modérée de BTTS (52%). Probabilité estimée : 42% pour Gent, 27% pour le nul, 31% pour Brann."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.42,
+   "label": "Victoire Gent"
+  },
+  "N": {
+   "p": 0.27,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.31,
+   "label": "Victoire Brann"
+  },
+  "1N": {
+   "p": 0.69,
+   "label": "Gent ou nul"
+  },
+  "N2": {
+   "p": 0.58,
+   "label": "Nul ou Brann"
+  },
+  "12": {
+   "p": 0.73,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5442,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4558,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.773,
+   "label": "Gent marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.704,
+   "label": "Brann marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.42,
+   "N": 0.27,
+   "2": 0.31,
+   "1N": 0.69,
+   "N2": 0.58,
+   "12": 0.73,
+   "+1.5": 0.58,
+   "-1.5": 0.42,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.52,
+   "BTTS_N": 0.48
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-17T19:44:31+00:00",
+ "sha256": "3c5e9530e90fac50f609e413485db8b52714c681b959d7e076e216dc7da7f3a9"
+}

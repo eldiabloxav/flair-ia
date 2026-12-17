@@ -1,0 +1,476 @@
+{
+ "match_id": 7019,
+ "match": {
+  "id": 7019,
+  "competition": "Conference League",
+  "competition_id": "ECL",
+  "home": "FC Lugano",
+  "away": "St. Truiden",
+  "home_crest": "https://media.api-sports.io/football/teams/606.png",
+  "away_crest": "https://media.api-sports.io/football/teams/735.png",
+  "utc_date": "2026-12-17T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4824823136566131,
+  "D": 0.24995619223664936,
+  "A": 0.26756149410673746
+ },
+ "final_probs": {
+  "H": 0.455625,
+  "D": 0.27,
+  "A": 0.27437500000000004
+ },
+ "market_probs": {
+  "H": 0.40786783967535317,
+  "D": 0.2655623022062052,
+  "A": 0.3265698581184416
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.46,
+   "D": 0.27,
+   "A": 0.27
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.46,
+     "D": 0.27,
+     "A": 0.27
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "elo.rating_home",
+      "reason": "Écart Elo faible (16 points) malgré l'avantage à domicile."
+     },
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "risque_surprise.elements",
+      "reason": "St. Truiden invaincu sur ses 4 derniers matchs, dynamique positive."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Marché sans marge suggère une probabilité de match nul proche de la moyenne."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "FC Lugano affiche une forme irrégulière avec 3 victoires et 2 nuls sur 5 matchs, mais domine en xG à domicile (1.59 contre 1.11 pour l'adversaire).",
+     "St. Truiden est invaincu sur ses 4 derniers matchs en déplacement, avec des victoires nettes (2-0) contre des adversaires de niveau similaire.",
+     "Les confrontations directes sont inexistantes, mais l'Elo et les xG suggèrent un match équilibré."
+    ],
+    "doubts": [
+     "Absence d'informations sur les absences clés ou la météo, ce qui peut fausser l'évaluation.",
+     "Données incomplètes sur les compositions officielles ou les tactiques récentes.",
+     "Risque de surprise élevé en raison de l'invincibilité récente de St. Truiden."
+    ],
+    "summary": "FC Lugano montre une forme contrastée avec des victoires larges (3-0, 5-2) mais aussi un nul contre Copenhague. St. Truiden, invaincu en déplacement, mise sur une défense solide (2-0 en déplacement). Les xG (1.59 vs 1.11) et l'Elo (1570 vs 1554) penchent légèrement pour Lugano, mais le marché sans marge et l'invincibilité adverse réduisent l'écart. Verdict : match serré avec une probabilité modérée de match nul (27%), mais un léger avantage pour Lugano à domicile. Probabilité de plus de 1.5 buts : 62%.",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.58,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.46,
+     "D": 0.27,
+     "A": 0.27
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "elo.rating_home",
+      "reason": "Écart Elo faible (16 points) malgré l'avantage à domicile."
+     },
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "risque_surprise.elements",
+      "reason": "St. Truiden invaincu sur ses 4 derniers matchs, dynamique positive."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Marché sans marge suggère une probabilité de match nul proche de la moyenne."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "FC Lugano affiche une forme irrégulière avec 3 victoires et 2 nuls sur 5 matchs, mais domine en xG à domicile (1.59 contre 1.11 pour l'adversaire).",
+     "St. Truiden est invaincu sur ses 4 derniers matchs en déplacement, avec des victoires nettes (2-0) contre des adversaires de niveau similaire.",
+     "Les confrontations directes sont inexistantes, mais l'Elo et les xG suggèrent un match équilibré."
+    ],
+    "doubts": [
+     "Absence d'informations sur les absences clés ou la météo, ce qui peut fausser l'évaluation.",
+     "Données incomplètes sur les compositions officielles ou les tactiques récentes.",
+     "Risque de surprise élevé en raison de l'invincibilité récente de St. Truiden."
+    ],
+    "summary": "FC Lugano montre une forme contrastée avec des victoires larges (3-0, 5-2) mais aussi un nul contre Copenhague. St. Truiden, invaincu en déplacement, mise sur une défense solide (2-0 en déplacement). Les xG (1.59 vs 1.11) et l'Elo (1570 vs 1554) penchent légèrement pour Lugano, mais le marché sans marge et l'invincibilité adverse réduisent l'écart. Verdict : match serré avec une probabilité modérée de match nul (27%), mais un léger avantage pour Lugano à domicile. Probabilité de plus de 1.5 buts : 62%.",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.58,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.46,
+   "D": 0.27,
+   "A": 0.27
+  },
+  "raw_average": {
+   "H": 0.46,
+   "D": 0.27,
+   "A": 0.27
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "LIVE (21u). Johan Museeuw wenst STVV succes in ‘zijn’ Lugano: “brul zoals de Leeuw van Vlaanderen 30 jaar geleden”",
+    "source": "hln.be",
+    "link": "https://www.hln.be/stvv/live-21u-johan-museeuw-wenst-stvv-succes-in-zijn-lugano-brul-zoals-de-leeuw-van-vlaanderen-30-jaar-geleden~afb4ab94/",
+    "published": "2026-12-17T14:57:00+00:00"
+   },
+   {
+    "title": "LIVE (21u). Geblesseerde Hannes Delcroix (ex-Anderlecht) ontbreekt bij STVV-opponent Lugano",
+    "source": "hln.be",
+    "link": "https://www.hln.be/stvv/live-21u-geblesseerde-hannes-delcroix-ex-anderlecht-ontbreekt-bij-stvv-opponent-lugano~afb4ab94/",
+    "published": "2026-12-17T10:00:00+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.585321140302176,
+  "A": 1.114678859697824
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 28,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "St. Truiden est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "qualité des données",
+    "points": 15,
+    "text": "Données incomplètes : incertitude plus élevée"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (7 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Données incomplètes : incertitude plus élevée.",
+  "Écart notable avec le marché (7 pts).",
+  "St. Truiden est invaincu sur ses 4 derniers matchs."
+ ],
+ "why": [
+  "FC Lugano est nettement mieux classé à l'Elo (+76 points, terrain compris).",
+  "Forme sur 5 matchs : FC Lugano 10 pts, St. Truiden 13 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.1."
+ ],
+ "data_quality": 0.56,
+ "missing_fields": [
+  "modele_dixon_coles",
+  "xg_saison",
+  "meteo",
+  "absences",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDVVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "N 1-1 vs FC Copenhagen",
+     "D 0-2 vs FK Jablonec",
+     "V 3-0 vs Kauno Žalgiris",
+     "V 5-2 vs Getafe",
+     "V 3-2 vs FK Crvena Zvezda"
+    ]
+   },
+   "away": {
+    "serie": "VVNVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 2-0 vs Ajax",
+     "V 2-0 vs HNK Hajduk Split",
+     "N 1-1 vs Brann",
+     "V 1-0 vs FC Midtjylland",
+     "V 2-0 vs Saburtalo"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": false,
+   "effet": "Météo pas encore disponible (prévision jusqu'à 15 jours avant).",
+   "niveau": 0
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.585321140302176,
+    "A": 1.114678859697824
+   },
+   "saison": {
+    "home": {
+     "pour": null,
+     "contre": null
+    },
+    "away": {
+     "pour": null,
+     "contre": null
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.12,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.75,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.03,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.40786783967535317,
+    "D": 0.2655623022062052,
+    "A": 0.3265698581184416
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.455625,
+    "D": 0.27,
+    "A": 0.27437500000000004
+   },
+   "plus_de_2_5": 0.5063750309105373,
+   "les_deux_marquent": 0.5343027864271662,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire FC Lugano",
+   "prob": 0.456
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 28,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "FC Lugano montre une forme contrastée avec des victoires larges (3-0, 5-2) mais aussi un nul contre Copenhague. St. Truiden, invaincu en déplacement, mise sur une défense solide (2-0 en déplacement). Les xG (1.59 vs 1.11) et l'Elo (1570 vs 1554) penchent légèrement pour Lugano, mais le marché sans marge et l'invincibilité adverse réduisent l'écart. Verdict : match serré avec une probabilité modérée de match nul (27%), mais un léger avantage pour Lugano à domicile. Probabilité de plus de 1.5 buts : 62%."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4556,
+   "label": "Victoire FC Lugano"
+  },
+  "N": {
+   "p": 0.27,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2744,
+   "label": "Victoire St. Truiden"
+  },
+  "1N": {
+   "p": 0.7256,
+   "label": "FC Lugano ou nul"
+  },
+  "N2": {
+   "p": 0.5444,
+   "label": "Nul ou St. Truiden"
+  },
+  "12": {
+   "p": 0.73,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9328,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7513,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5064,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2859,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2487,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4936,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7141,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8629,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5343,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4657,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7951,
+   "label": "FC Lugano marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.672,
+   "label": "St. Truiden marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.46,
+   "N": 0.27,
+   "2": 0.27,
+   "1N": 0.73,
+   "N2": 0.54,
+   "12": 0.73,
+   "+1.5": 0.62,
+   "-1.5": 0.38,
+   "-3.5": 0.58,
+   "+3.5": 0.42,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-17T19:43:49+00:00",
+ "sha256": "fd88158859755d64fddbae5a41768e2a1af49187efaf969eb8819063d6380afd"
+}
