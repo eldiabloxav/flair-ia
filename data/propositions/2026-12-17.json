@@ -396,6 +396,18 @@
    "prob": 0.8209,
    "price": null,
    "noted_at": "2026-12-16T18:40:10+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 7027,
+   "match": "Pafos - Heart Of Midlothian",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "H",
+   "label": "Pafos gagne",
+   "prob": 0.503,
+   "price": 2.3,
+   "noted_at": "2026-12-17T07:11:04+00:00"
   }
  ],
  "combos": [
