@@ -1,0 +1,369 @@
+{
+ "match_id": 5964,
+ "match": {
+  "id": 5964,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Nott'm Forest",
+  "away": "Everton",
+  "home_crest": "https://media.api-sports.io/football/teams/65.png",
+  "away_crest": "https://media.api-sports.io/football/teams/45.png",
+  "utc_date": "2026-12-20T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4706297148141969,
+  "D": 0.27404638138014026,
+  "A": 0.25532390380566283
+ },
+ "final_probs": {
+  "H": 0.4706297148141969,
+  "D": 0.27404638138014026,
+  "A": 0.25532390380566283
+ },
+ "market_probs": {
+  "H": 0.45152074495453776,
+  "D": 0.28468316763995777,
+  "A": 0.26379608740550436
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Lateral-direito Everton se apresenta para assinar com o Criciúma",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/16/lateral-direito-everton-se-apresenta-para-assinar-com-o-criciuma.ghtml",
+    "published": "2026-12-16T18:37:21+00:00"
+   },
+   {
+    "title": "Everton to stage gigs at Hill Dickinson Stadium",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-16T12:08:37+00:00"
+   },
+   {
+    "title": "Vasco inicia troca de documentos com Nottingham Forest para concluir compra de Cuiabano",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/15/vasco-inicia-troca-de-documentos-com-nottingham-forest-para-concluir-compra-de-cuiabano.ghtml",
+    "published": "2026-12-15T17:49:44+00:00"
+   },
+   {
+    "title": "Milan satisfied with Hutchinson: How much Nottingham Forest could earn from sale",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/milan-satisfied-hutchinson-nottingham-forest/",
+    "published": "2026-12-15T18:05:00+00:00"
+   },
+   {
+    "title": "Everton are facing another existential crisis after slipping to defeat at Brighton",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/brighton-everton-reaction-david-moyes-defeat-relatable",
+    "published": "2026-12-13T16:23:47+00:00"
+   },
+   {
+    "title": "Nottingham Forest coach requires stitches after overenthusiastic goal celebration",
+    "source": "90min.com",
+    "link": "https://www.90min.com/nottingham-forest-coach-stitches-overenthusiastic-goal-celebration?utm_source=RSS",
+    "published": "2025-08-18T12:40:00+00:00"
+   },
+   {
+    "title": "Everton’s River Mersey-inspired 2025/26 third kit has unique feature",
+    "source": "90min.com",
+    "link": "https://www.90min.com/everton-river-mersey-inspired-2025-26-third-kit?utm_source=RSS",
+    "published": "2025-08-30T13:20:00+00:00"
+   },
+   {
+    "title": "Watch Brighton vs Everton for FREE: Live streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-brighton-everton-premier-league-2026-27-free",
+    "published": "2026-12-13T11:15:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.4705069019944972,
+  "A": 1.0065520049167362
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 0,
+  "level": "normal",
+  "items": []
+ },
+ "devils_advocate": [
+  "Même à 47%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Confrontations directes : l'outsider a gagné 5 des 6 derniers duels."
+ ],
+ "why": [
+  "Nott'm Forest est nettement mieux classé à l'Elo (+75 points, terrain compris).",
+  "Forme sur 5 matchs : Nott'm Forest 6 pts, Everton 2 pts.",
+  "Buts attendus par le modèle : 1.5 – 1.0.",
+  "Blessés ou suspendus : Nott'm Forest 1, Everton 1.",
+  "Météo au coup d'envoi : Partiellement nuageux, 7 °C, pluie 0 mm, vent 11 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NNNVD",
+    "points_sur_15": 6,
+    "matchs": [
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton",
+     "N 1-1 vs Hull",
+     "V 3-2 vs Chelsea",
+     "D 0-2 vs Bournemouth"
+    ]
+   },
+   "away": {
+    "serie": "DNDND",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 1-2 vs Brighton",
+     "N 2-2 vs Fulham",
+     "D 1-2 vs Aston Villa",
+     "N 1-1 vs Liverpool",
+     "D 0-4 vs Brentford"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Norgaard",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 6.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 11.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 0,
+   "away_wins": 5,
+   "goals_avg": 1.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.4705069019944972,
+    "A": 1.0065520049167362
+   },
+   "saison": {
+    "home": {
+     "pour": 1.59,
+     "contre": 1.39
+    },
+    "away": {
+     "pour": 1.34,
+     "contre": 1.61
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.35,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.25,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.05,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.93,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.65,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.45152074495453776,
+    "D": 0.28468316763995777,
+    "A": 0.26379608740550436
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4706297148141969,
+    "D": 0.27404638138014026,
+    "A": 0.25532390380566283
+   },
+   "plus_de_2_5": 0.45028853235697475,
+   "les_deux_marquent": 0.494895807612232,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Nott'm Forest",
+   "prob": 0.471
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 0,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4706,
+   "label": "Victoire Nott'm Forest"
+  },
+  "N": {
+   "p": 0.274,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2553,
+   "label": "Victoire Everton"
+  },
+  "1N": {
+   "p": 0.7447,
+   "label": "Nott'm Forest ou nul"
+  },
+  "N2": {
+   "p": 0.5294,
+   "label": "Nul ou Everton"
+  },
+  "12": {
+   "p": 0.726,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9105,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7135,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4503,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2375,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2865,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5497,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7625,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8942,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4949,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5051,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.769,
+   "label": "Nott'm Forest marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6363,
+   "label": "Everton marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-17T02:41:36+00:00",
+ "sha256": "6103ddb7ff0beb7673691cb31ab20e5af484520ecf3b53a304309dfa4bd99346"
+}

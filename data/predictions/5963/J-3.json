@@ -1,0 +1,383 @@
+{
+ "match_id": 5963,
+ "match": {
+  "id": 5963,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Brighton",
+  "away": "Ipswich",
+  "home_crest": "https://media.api-sports.io/football/teams/51.png",
+  "away_crest": "https://media.api-sports.io/football/teams/57.png",
+  "utc_date": "2026-12-20T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.8060177733071571,
+  "D": 0.13307025099481815,
+  "A": 0.06091197569802481
+ },
+ "final_probs": {
+  "H": 0.8060177733071571,
+  "D": 0.13307025099481815,
+  "A": 0.06091197569802481
+ },
+ "market_probs": {
+  "H": 0.7317001839818783,
+  "D": 0.16652486945794473,
+  "A": 0.10177494656017698
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "No win in nine - can O'Neil save big-spending Ipswich?",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-16T08:23:02+00:00"
+   },
+   {
+    "title": "Ipswich Town: Ranking five available firefighters after O’Neil sack leaves one clear favourite",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/ipswich-town-ranking-five-available-firefighters-after-oneil-sack-leaves-one-clear-favourite",
+    "published": "2026-12-15T11:46:59+00:00"
+   },
+   {
+    "title": "Ed Sheeran wil Ipswich Town met poparena op de kaart zetten",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/ed-sheeran-wil-ipswich-town-met-poparena-op-de-kaart-zetten",
+    "published": "2026-12-14T16:09:16+00:00"
+   },
+   {
+    "title": "Everton are facing another existential crisis after slipping to defeat at Brighton",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/brighton-everton-reaction-david-moyes-defeat-relatable",
+    "published": "2026-12-13T16:23:47+00:00"
+   },
+   {
+    "title": "How to watch Ipswich Town vs Newcastle United: Live Streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-newcastle-united-premier-league-2026-27",
+    "published": "2026-12-12T12:00:00+00:00"
+   },
+   {
+    "title": "Watch Brighton vs Everton for FREE: Live streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-brighton-everton-premier-league-2026-27-free",
+    "published": "2026-12-13T11:15:00+00:00"
+   },
+   {
+    "title": "Brighton breekt decembervloek, Verbruggen troeft Raya en Oblak af",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/brighton-breekt-decembervloek-verbruggen-troeft-raya-en-oblak-af",
+    "published": "2026-12-14T11:51:14+00:00"
+   },
+   {
+    "title": "Ipswich rue 'harsh' red card after Women's FA Cup exit",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cr78203gn69go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-14T11:12:28+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.5775434389519893,
+  "A": 0.7698319149563294
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 21,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Brighton (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Ipswich joue le maintien (motivation forte)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (7 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 81%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Ipswich joue le maintien (motivation forte).",
+  "Écart notable avec le marché (7 pts).",
+  "Brighton (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Brighton est nettement mieux classé à l'Elo (+375 points, terrain compris).",
+  "Forme sur 5 matchs : Brighton 6 pts, Ipswich 1 pts.",
+  "Buts attendus par le modèle : 2.6 – 0.8.",
+  "Blessés ou suspendus : Brighton 1, Ipswich 2.",
+  "Météo au coup d'envoi : Bruine légère, 8 °C, pluie 0.2 mm, vent 16 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNNND",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 2-1 vs Everton",
+     "N 2-2 vs Monaco",
+     "N 0-0 vs Nott'm Forest",
+     "N 0-0 vs Bournemouth",
+     "D 0-1 vs Newcastle"
+    ]
+   },
+   "away": {
+    "serie": "DDDND",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-3 vs Newcastle",
+     "D 1-2 vs Leeds",
+     "D 0-2 vs Coventry",
+     "N 2-2 vs Aston Villa",
+     "D 0-2 vs Tottenham"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Tzimas",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "D. Furlong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Palacios",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 7.7,
+   "pluie_mm": 0.2,
+   "vent_kmh": 16.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 1.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.5775434389519893,
+    "A": 0.7698319149563294
+   },
+   "saison": {
+    "home": {
+     "pour": 1.87,
+     "contre": 1.35
+    },
+    "away": {
+     "pour": 1.13,
+     "contre": 1.91
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 8.0,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 5.4,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.29,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7317001839818783,
+    "D": 0.16652486945794473,
+    "A": 0.10177494656017698
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.8060177733071571,
+    "D": 0.13307025099481815,
+    "A": 0.06091197569802481
+   },
+   "plus_de_2_5": 0.6499526417955717,
+   "les_deux_marquent": 0.43699843695784235,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Brighton",
+   "prob": 0.806
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 21,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.806,
+   "label": "Victoire Brighton"
+  },
+  "N": {
+   "p": 0.1331,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0609,
+   "label": "Victoire Ipswich"
+  },
+  "1N": {
+   "p": 0.9391,
+   "label": "Brighton ou nul"
+  },
+  "N2": {
+   "p": 0.194,
+   "label": "Nul ou Ipswich"
+  },
+  "12": {
+   "p": 0.8669,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9617,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8502,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.65,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.43,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1498,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.35,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.57,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.754,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.437,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.563,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9334,
+   "label": "Brighton marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.4653,
+   "label": "Ipswich marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-17T02:41:37+00:00",
+ "sha256": "9b0ea5992c0c5fa9a05064d8bc03af8e657da4c3d51e95e9a605df1f51252544"
+}
