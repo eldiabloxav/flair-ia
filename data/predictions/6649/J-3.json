@@ -1,0 +1,411 @@
+{
+ "match_id": 6649,
+ "match": {
+  "id": 6649,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Union Berlin",
+  "away": "Hoffenheim",
+  "home_crest": "https://media.api-sports.io/football/teams/182.png",
+  "away_crest": "https://media.api-sports.io/football/teams/167.png",
+  "utc_date": "2026-12-20T16:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.2435395952985977,
+  "D": 0.2297323652527583,
+  "A": 0.5267280394486439
+ },
+ "final_probs": {
+  "H": 0.24353959529859773,
+  "D": 0.22973236525275834,
+  "A": 0.526728039448644
+ },
+ "market_probs": {
+  "H": 0.24948214938467161,
+  "D": 0.21274521749725842,
+  "A": 0.5377726331180699
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Torcida do Union Berlin ajuda a tirar neve do campo e garante jogo do time feminino na Bundesliga",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/noticia/2026/12/13/torcida-do-union-berlin-ajuda-a-tirar-neve-do-campo-e-garante-jogo-do-time-feminino-na-bundesliga.ghtml",
+    "published": "2026-12-13T20:42:13+00:00"
+   },
+   {
+    "title": "Anderlecht corrigé par Hoffenheim, qui donne des nouvelles de Nathan De Cat",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-11/hoffenheim-donne-des-nouvelles-de-nathan-de-cat",
+    "published": "2026-12-11T10:00:00+00:00"
+   },
+   {
+    "title": "Oublier Hoffenheim au plus vite : Anderlecht n'aura pas la tâche facile contre Charleroi (13h30)",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-13/oublier-hoffenheim-au-plus-vite-anderlecht-naura-pas-la-tache-facile-contre-charleroi-13h30",
+    "published": "2026-12-13T10:20:00+00:00"
+   },
+   {
+    "title": "Un grand Bertaccini aide Anderlecht à oublier Hoffenheim et à surclasser Charleroi",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-13/un-grand-bertaccini-aide-anderlecht-a-oublier-hoffenheim-et-a-surclasser-charleroi",
+    "published": "2026-12-13T02:22:00+00:00"
+   },
+   {
+    "title": "Bayern finally beaten in Bundesliga after shock loss at Hoffenheim",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cqj9mx3vlld9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-13T23:12:07+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.265164033275478,
+  "A": 1.802517510052312
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 30,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Union Berlin joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Hoffenheim (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Union Berlin : 6 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Hoffenheim : 7 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 53%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Hoffenheim : 7 blessés ou suspendus.",
+  "Union Berlin joue le maintien (motivation forte).",
+  "Hoffenheim (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Hoffenheim est nettement mieux classé à l'Elo (+114 points, terrain compris).",
+  "Forme sur 5 matchs : Union Berlin 0 pts, Hoffenheim 10 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.8.",
+  "Blessés ou suspendus : Union Berlin 6, Hoffenheim 7.",
+  "Météo au coup d'envoi : Couvert, 6 °C, pluie 0 mm, vent 5 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDDDD",
+    "points_sur_15": 0,
+    "matchs": [
+     "D 1-2 vs Stuttgart",
+     "D 1-2 vs Hamburg",
+     "D 1-2 vs Mainz",
+     "D 1-5 vs RB Leipzig",
+     "D 0-2 vs Freiburg"
+    ]
+   },
+   "away": {
+    "serie": "VVNDV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 3-1 vs Bayern Munich",
+     "V 4-1 vs Anderlecht",
+     "N 1-1 vs Freiburg",
+     "D 0-4 vs Augsburg",
+     "V 3-1 vs Sturm Graz"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Juranovic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Khedira",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Markgraf",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Nsoki",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Skov",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Uduokhai",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "Bernardo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. De Cat",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Engelns",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Gendrey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Gjasula",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Hajdari",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Kramaric",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 6.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 4.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 0,
+   "away_wins": 3,
+   "goals_avg": 3.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.265164033275478,
+    "A": 1.802517510052312
+   },
+   "saison": {
+    "home": {
+     "pour": 1.0,
+     "contre": 2.36
+    },
+    "away": {
+     "pour": 2.01,
+     "contre": 1.58
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.74,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.8,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.24948214938467161,
+    "D": 0.21274521749725842,
+    "A": 0.5377726331180699
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.24353959529859773,
+    "D": 0.22973236525275834,
+    "A": 0.526728039448644
+   },
+   "plus_de_2_5": 0.5917992916024611,
+   "les_deux_marquent": 0.5925571206817015,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Hoffenheim",
+   "prob": 0.527
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 30,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2435,
+   "label": "Victoire Union Berlin"
+  },
+  "N": {
+   "p": 0.2297,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5267,
+   "label": "Victoire Hoffenheim"
+  },
+  "1N": {
+   "p": 0.4733,
+   "label": "Union Berlin ou nul"
+  },
+  "N2": {
+   "p": 0.7565,
+   "label": "Nul ou Hoffenheim"
+  },
+  "12": {
+   "p": 0.7703,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9516,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8126,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5918,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3679,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1874,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4082,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6321,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8038,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5926,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4074,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6993,
+   "label": "Union Berlin marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8449,
+   "label": "Hoffenheim marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-17T05:14:36+00:00",
+ "sha256": "8180c2e6ee56f13a45c67d0960de7e647149be57f444379773ec7441f77b391d"
+}

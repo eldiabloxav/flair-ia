@@ -1,0 +1,405 @@
+{
+ "match_id": 5969,
+ "match": {
+  "id": 5969,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Arsenal",
+  "away": "Man United",
+  "home_crest": "https://media.api-sports.io/football/teams/42.png",
+  "away_crest": "https://media.api-sports.io/football/teams/33.png",
+  "utc_date": "2026-12-20T16:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7518286970685422,
+  "D": 0.1610980390004723,
+  "A": 0.0870732639309856
+ },
+ "final_probs": {
+  "H": 0.7430786970685421,
+  "D": 0.1610980390004723,
+  "A": 0.09582326393098561
+ },
+ "market_probs": {
+  "H": 0.7011209057824506,
+  "D": 0.17655964415689446,
+  "A": 0.12231945006065506
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -50,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Why Arsenal & Man City enter play-offs without fear",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T00:20:59+00:00"
+   },
+   {
+    "title": "Russo nets hat-trick as Arsenal secure spot in WCL knockout play-offs",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279",
+    "published": "2026-12-16T22:00:00+00:00"
+   },
+   {
+    "title": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal",
+    "published": "2026-12-16T16:20:00+00:00"
+   },
+   {
+    "title": "WCL LIVE! Arsenal, Chelsea, Man City aiming for top-four spot in final league phase games",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/live/578279",
+    "published": "2026-12-16T19:00:00+00:00"
+   },
+   {
+    "title": "Arsenal-Manchester City : les audios de la VAR révèlent une grosse erreur d’arbitrage",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a3029279682726583245-arsenal-manchester-city-les-audios-de-la-var-revelent-une-grosse-erreur-darbitrage",
+    "published": "2026-12-16T16:58:23+00:00"
+   },
+   {
+    "title": "Arsenal may have to sell Kai Havertz - however much Mikel Arteta loves him - for one simple reason",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/person/player/arsenal-may-have-to-sell-kai-havertz-however-much-mikel-arteta-loves-him-for-one-simple-reason",
+    "published": "2026-12-16T16:54:56+00:00"
+   },
+   {
+    "title": "La millonaria cifra que desembolsaría el Manchester United de Pochettino por un delantero",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/millonaria-cifra-desembolsaria-united-pochettino-delantero_0_wUtA06lVsz.html",
+    "published": "2026-12-16T17:12:46+00:00"
+   },
+   {
+    "title": "Arsenal blinde l'un de ses cadres",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-16/arsenal-blinde-lun-de-ses-cadres",
+    "published": "2026-12-16T05:00:00+00:00"
+   }
+  ],
+  "applied_points_home": -0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.378147173683116,
+  "A": 0.832009830257208
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 12,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Man United joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Man United : 7 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 75%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Man United joue le maintien (motivation forte).",
+  "Man United : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Arsenal est nettement mieux classé à l'Elo (+305 points, terrain compris).",
+  "Forme sur 5 matchs : Arsenal 6 pts, Man United 4 pts.",
+  "Buts attendus par le modèle : 2.4 – 0.8.",
+  "Blessés ou suspendus : Arsenal 2, Man United 7.",
+  "Météo au coup d'envoi : Couvert, 7 °C, pluie 0 mm, vent 13 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDNNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 4-1 vs Bournemouth",
+     "D 2-4 vs Real Madrid",
+     "N 1-1 vs Tottenham",
+     "N 1-1 vs Brentford",
+     "N 2-2 vs Man City"
+    ]
+   },
+   "away": {
+    "serie": "DNVDD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 1-2 vs Crystal Palace",
+     "N 1-1 vs RB Leipzig",
+     "V 3-1 vs Coventry",
+     "D 1-2 vs Newcastle",
+     "D 0-4 vs Brentford"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "B. Saka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Zubimendi",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Baleba",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Martinez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Rashford",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Sesko",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Tielemans",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Ugarte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Yoro",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Mainoo",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 7.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 12.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.378147173683116,
+    "A": 0.832009830257208
+   },
+   "saison": {
+    "home": {
+     "pour": 1.81,
+     "contre": 1.0
+    },
+    "away": {
+     "pour": 1.79,
+     "contre": 1.97
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 7.0,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 5.25,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.32,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7011209057824506,
+    "D": 0.17655964415689446,
+    "A": 0.12231945006065506
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7430786970685421,
+    "D": 0.1610980390004723,
+    "A": 0.09582326393098561
+   },
+   "plus_de_2_5": 0.6221896918794956,
+   "les_deux_marquent": 0.47715590758038895,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Arsenal",
+   "prob": 0.743
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 12,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7431,
+   "label": "Victoire Arsenal"
+  },
+  "N": {
+   "p": 0.1611,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0958,
+   "label": "Victoire Man United"
+  },
+  "1N": {
+   "p": 0.9042,
+   "label": "Arsenal ou nul"
+  },
+  "N2": {
+   "p": 0.2569,
+   "label": "Nul ou Man United"
+  },
+  "12": {
+   "p": 0.8389,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9561,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8337,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6222,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3997,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1663,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3778,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6003,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7788,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4772,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5228,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9158,
+   "label": "Arsenal marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5174,
+   "label": "Man United marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-17T05:14:37+00:00",
+ "sha256": "618e627be10040aa3c84e9a62960b5f5d784465abeb0c9860eab5c6ae3b409ff"
+}
