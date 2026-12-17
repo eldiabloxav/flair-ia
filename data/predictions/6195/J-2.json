@@ -1,0 +1,422 @@
+{
+ "match_id": 6195,
+ "match": {
+  "id": 6195,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Valencia",
+  "away": "Espanol",
+  "home_crest": "https://media.api-sports.io/football/teams/532.png",
+  "away_crest": "https://media.api-sports.io/football/teams/540.png",
+  "utc_date": "2026-12-19T15:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.47716330371106913,
+  "D": 0.2961055668953374,
+  "A": 0.22673112939359363
+ },
+ "final_probs": {
+  "H": 0.477163303711069,
+  "D": 0.29610556689533735,
+  "A": 0.22673112939359358
+ },
+ "market_probs": {
+  "H": 0.45523515042381246,
+  "D": 0.2826970467646415,
+  "A": 0.26206780281154607
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Mestalla se le atraganta al Espanyol durante los últimos años",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/valencia/20261217/1004264215/mestalla-le-atraganta-espanyol-ultimos-anos.html",
+    "published": "2026-12-17T12:25:19+00:00"
+   },
+   {
+    "title": "Doble alerta amarilla en el Espanyol de cara al derbi ante el Barça",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261217/1004264151/doble-alerta-amarilla-espanyol-cara-derbi-barca.html",
+    "published": "2026-12-17T10:01:39+00:00"
+   },
+   {
+    "title": "El Espanyol consuma el peor año de su historia como local",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/el-espanyol-consuma-el-peor-ano-de-su-historia-como-local-f202612-n/",
+    "published": "2026-12-16T23:55:32+00:00"
+   },
+   {
+    "title": "Taça do Rei: Atlético goleia, Osasuna cai e Real Sociedad e Valência dão a volta",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/espanha/taca-do-rei-atletico-goleia-osasuna-cai-e-real-sociedad-e-valencia-dao-a-volta",
+    "published": "2026-12-16T23:28:00+00:00"
+   },
+   {
+    "title": "1-2: El Valencia elimina al Sant Andreu gracias a dos penaltis",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261216/1004264010/valencia-elimina-sant-andreu-gracias-dos-penaltis.html",
+    "published": "2026-12-16T22:09:47+00:00"
+   },
+   {
+    "title": "Espanyol, PSG : Gabriel Moscardo opéré avec succès",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a375080956383296413-espanyol-psg-gabriel-moscardo-opere-avec-succes",
+    "published": "2026-12-16T10:51:52+00:00"
+   },
+   {
+    "title": "Valencia y el deseo de jugar con Plata en Boca: \"Ojalá que se dé\"",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-primera/enner-valencia-deseo-jugar-gonzalo-plata-boca-declaraciones_0_QvpO7YQ7E3.html",
+    "published": "2026-12-15T21:16:28+00:00"
+   },
+   {
+    "title": "Un Museo del fútbol español, en Madrid",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/un-museo-del-futbol-espanol-en-madrid-f202612-n/",
+    "published": "2026-12-15T18:26:29+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.191967209466595,
+  "A": 0.8946037344293658
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 30,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Espanol est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Valencia : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Espanol : 3 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Valencia : 4 blessés ou suspendus.",
+  "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer.",
+  "Espanol est invaincu sur ses 4 derniers matchs.",
+  "3 nuls sur les 4 dernières confrontations."
+ ],
+ "why": [
+  "Valencia est nettement mieux classé à l'Elo (+114 points, terrain compris).",
+  "Forme sur 5 matchs : Valencia 8 pts, Espanol 7 pts.",
+  "Buts attendus par le modèle : 1.2 – 0.9.",
+  "Blessés ou suspendus : Valencia 4, Espanol 3.",
+  "Météo au coup d'envoi : Couvert, 21 °C, pluie 0 mm, vent 24 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVNVD",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 2-2 vs Ath Madrid",
+     "V 3-0 vs Getafe",
+     "N 1-1 vs Osasuna",
+     "V 1-0 vs Vallecano",
+     "D 0-3 vs Real Madrid"
+    ]
+   },
+   "away": {
+    "serie": "NNNVN",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 1-1 vs Celta",
+     "N 2-2 vs Alaves",
+     "N 0-0 vs Getafe",
+     "V 1-0 vs Ath Bilbao",
+     "N 0-0 vs La Coruna"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Canos",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Dieng",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Duro",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "D. Lopez",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Calatrava",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Moscardo",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 20.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 23.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 1,
+   "draws": 3,
+   "away_wins": 0,
+   "goals_avg": 3.25
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.191967209466595,
+    "A": 0.8946037344293658
+   },
+   "saison": {
+    "home": {
+     "pour": 0.99,
+     "contre": 1.38
+    },
+    "away": {
+     "pour": 1.1,
+     "contre": 1.29
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.32,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.25,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.1,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.95,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.63,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.45523515042381246,
+    "D": 0.2826970467646415,
+    "A": 0.26206780281154607
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.477163303711069,
+    "D": 0.29610556689533735,
+    "A": 0.22673112939359358
+   },
+   "plus_de_2_5": 0.3467413750207604,
+   "les_deux_marquent": 0.40005973633220904,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Valencia",
+   "prob": 0.477
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 30,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.653,
+    "best_price": 1.63,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.53,
+    "edge_pct": 6.5
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4772,
+   "label": "Victoire Valencia"
+  },
+  "N": {
+   "p": 0.2961,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2267,
+   "label": "Victoire Espanol"
+  },
+  "1N": {
+   "p": 0.7733,
+   "label": "Valencia ou nul"
+  },
+  "N2": {
+   "p": 0.5228,
+   "label": "Nul ou Espanol"
+  },
+  "12": {
+   "p": 0.7039,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8714,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6214,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3467,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1588,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3786,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6533,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8412,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9392,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4001,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5999,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7239,
+   "label": "Valencia marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5476,
+   "label": "Espanol marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-17T16:11:42+00:00",
+ "sha256": "9922e83a2d43f97ecd9bbe510f9c37b95898f649dcc7e397c3e10882f8045b6b"
+}
