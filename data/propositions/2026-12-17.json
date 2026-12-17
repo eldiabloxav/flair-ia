@@ -408,6 +408,42 @@
    "prob": 0.503,
    "price": 2.3,
    "noted_at": "2026-12-17T07:11:04+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7017,
+   "match": "Atalanta - Mjallby AIF",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "DOM_MARQUE",
+   "label": "Atalanta marque",
+   "prob": 0.8525,
+   "price": null,
+   "noted_at": "2026-12-17T18:43:15+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 7028,
+   "match": "Kauno Žalgiris - Freiburg",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "EXT_MARQUE",
+   "label": "Freiburg marque",
+   "prob": 0.8074,
+   "price": null,
+   "noted_at": "2026-12-17T18:43:15+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 7011,
+   "match": "Monaco - Lincoln Red Imps FC",
+   "competition": "Conference League",
+   "utc_date": "2026-12-17T20:00:00+00:00",
+   "selection": "HD",
+   "label": "Monaco ou nul (1N)",
+   "prob": 0.897,
+   "price": null,
+   "noted_at": "2026-12-17T18:43:15+00:00"
   }
  ],
  "combos": [
@@ -847,6 +883,75 @@
    ],
    "prob": 0.717,
    "noted_at": "2026-12-17T15:12:52+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     7020,
+     "-4.5"
+    ],
+    [
+     7021,
+     "-4.5"
+    ],
+    [
+     7017,
+     "DOM_MARQUE"
+    ],
+    [
+     7011,
+     "12"
+    ],
+    [
+     7028,
+     "EXT_MARQUE"
+    ],
+    [
+     7012,
+     "12"
+    ]
+   ],
+   "prob": 0.333,
+   "noted_at": "2026-12-17T18:43:15+00:00"
+  },
+  {
+   "source": "sur",
+   "legs": [
+    [
+     6419,
+     "A"
+    ],
+    [
+     6645,
+     "H"
+    ],
+    [
+     7012,
+     "H"
+    ]
+   ],
+   "prob": 0.398,
+   "noted_at": "2026-12-17T18:43:15+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     6643,
+     "HD"
+    ],
+    [
+     7011,
+     "HD"
+    ],
+    [
+     5968,
+     "HD"
+    ]
+   ],
+   "prob": 0.712,
+   "noted_at": "2026-12-17T18:43:15+00:00"
   }
  ]
 }

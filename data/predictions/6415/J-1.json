@@ -1,0 +1,381 @@
+{
+ "match_id": 6415,
+ "match": {
+  "id": 6415,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Frosinone",
+  "away": "Lazio",
+  "home_crest": "https://media.api-sports.io/football/teams/512.png",
+  "away_crest": "https://media.api-sports.io/football/teams/487.png",
+  "utc_date": "2026-12-18T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3184285200791036,
+  "D": 0.19995887200099316,
+  "A": 0.4816126079199035
+ },
+ "final_probs": {
+  "H": 0.30092852007910353,
+  "D": 0.1999588720009931,
+  "A": 0.4991126079199034
+ },
+ "market_probs": {
+  "H": 0.29642048788666275,
+  "D": 0.23757230279151648,
+  "A": 0.46600720932182077
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 100
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 100
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Cos'è lo Snus bianco, l'oggetto sul tavolo alla cena della Lazio. A cosa serve e perché è così usato",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/17-153366419/cos_lo_snus_bianco_l_oggetto_sul_tavolo_alla_cena_della_lazio_a_cosa_serve_e_perch_cos_usato/",
+    "published": "2026-12-17T18:12:33+00:00"
+   },
+   {
+    "title": "Sorrentino: \"Gattuso se lo merita. Dopo la vittoria nel derby, la Lazio non può più nascondersi\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/sorrentino-gattuso-merita-vittoria-derby-lazio-nascondersi-2304721",
+    "published": "2026-12-17T15:42:46+00:00"
+   },
+   {
+    "title": "Gattuso: ‘Frosinone-Lazio will be a ping-pong game, we need to fight and bring our helmets’",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/gattuso-frosinone-lazio-will-be-ping-pong-game/",
+    "published": "2026-12-17T15:31:53+00:00"
+   },
+   {
+    "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T16:29:22+00:00"
+   },
+   {
+    "title": "Italie : Ousmane Bansé buteur face à la Lazio U20",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/afrique-football/burkina-faso/italie-ousmane-banse-buteur-face-a-la-lazio-u20/",
+    "published": "2026-12-17T14:52:55+00:00"
+   },
+   {
+    "title": "Lazio, Gattuso: \"Domani andiamo dal dentista. Squadra stanca, servirà l'elmetto\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/lazio-conferenza-stampa-gennaro-gattuso-2304697",
+    "published": "2026-12-17T14:29:00+00:00"
+   },
+   {
+    "title": "Inter-Lazio di Supercoppa con “Connect Me Too”, il servizio di audiodescrizione dedicato alle persone cieche e ipovedenti",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/2026/12/17-153363323/inter-lazio_di_supercoppa_con_connect_me_too_il_servizio_di_audiodescrizione_dedicato_alle_persone_cieche_e_ipovedenti/",
+    "published": "2026-12-17T14:14:09+00:00"
+   },
+   {
+    "title": "Gattuso verso Frosinone-Lazio: “Ci tocca andare dal dentista. Ci vuole l’elmetto”. Su Rovella-Taveres-Zaccagni...",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/lazio/2026/12/17-153363970/gattuso_verso_frosinone-lazio_ci_tocca_andare_dal_dentista_ci_vuole_lelmetto_su_rovella-taveres-zaccagni_/",
+    "published": "2026-12-17T15:06:23+00:00"
+   }
+  ],
+  "applied_points_home": -1.8
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 100
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-2",
+ "expected_goals": {
+  "H": 1.9162576768234796,
+  "A": 2.0155712586135834
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 0,
+  "level": "normal",
+  "items": []
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10."
+ ],
+ "why": [
+  "Lazio est nettement mieux classé à l'Elo (+87 points, terrain compris).",
+  "Forme sur 5 matchs : Frosinone 7 pts, Lazio 11 pts.",
+  "Buts attendus par le modèle : 1.9 – 2.0.",
+  "Blessés ou suspendus : Frosinone 2, Lazio 2.",
+  "Météo au coup d'envoi : Couvert, 11 °C, pluie 0 mm, vent 6 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVDD",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 3-2 vs Udinese",
+     "N 4-4 vs Inter",
+     "V 3-0 vs Parma",
+     "D 1-5 vs Milan",
+     "D 0-1 vs Cagliari"
+    ]
+   },
+   "away": {
+    "serie": "VNVVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-1 vs Roma",
+     "N 2-2 vs Atalanta",
+     "V 2-1 vs Torino",
+     "V 3-0 vs Lecce",
+     "N 1-1 vs Napoli"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "D. Birligea",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Monterisi",
+     "motif": "Suspension"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Furlanetto",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Sutalo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Zaccagni",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 10.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 5.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 2,
+   "goals_avg": 4.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.9162576768234796,
+    "A": 2.0155712586135834
+   },
+   "saison": {
+    "home": {
+     "pour": 1.8,
+     "contre": 1.95
+    },
+    "away": {
+     "pour": 1.61,
+     "contre": 1.28
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.15,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.85,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.82,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.29642048788666275,
+    "D": 0.23757230279151648,
+    "A": 0.46600720932182077
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.30092852007910353,
+    "D": 0.1999588720009931,
+    "A": 0.4991126079199034
+   },
+   "plus_de_2_5": 0.7517309216824192,
+   "les_deux_marquent": 0.7290084408709218,
+   "score_probable": "1-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Lazio",
+   "prob": 0.499
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 0,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Lazio",
+    "prob": 0.499,
+    "best_price": 2.15,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.0,
+    "edge_pct": 7.3
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3009,
+   "label": "Victoire Frosinone"
+  },
+  "N": {
+   "p": 0.2,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4991,
+   "label": "Victoire Lazio"
+  },
+  "1N": {
+   "p": 0.5009,
+   "label": "Frosinone ou nul"
+  },
+  "N2": {
+   "p": 0.6991,
+   "label": "Nul ou Lazio"
+  },
+  "12": {
+   "p": 0.8,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9821,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.9016,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7517,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.5531,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.0984,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2483,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.4469,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6422,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.729,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.271,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8253,
+   "label": "Frosinone marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8857,
+   "label": "Lazio marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-17T18:43:34+00:00",
+ "sha256": "795cde61971722d060ade6d77a5dceecb8c1ec9089e4587e223d1bd1e9fbfdae"
+}
