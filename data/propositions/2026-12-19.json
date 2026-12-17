@@ -96,6 +96,42 @@
    "prob": 0.457,
    "price": 2.63,
    "noted_at": "2026-12-15T19:42:24+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5965,
+   "match": "Brentford - Newcastle",
+   "competition": "Premier League",
+   "utc_date": "2026-12-19T12:30:00+00:00",
+   "selection": "HD",
+   "label": "Brentford ou nul (1N)",
+   "prob": 0.791,
+   "price": null,
+   "noted_at": "2026-12-17T13:11:49+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6201,
+   "match": "Sevilla - Santander",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-19T13:00:00+00:00",
+   "selection": "HD",
+   "label": "Sevilla ou nul (1N)",
+   "prob": 0.762,
+   "price": null,
+   "noted_at": "2026-12-17T13:11:49+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5965,
+   "match": "Brentford - Newcastle",
+   "competition": "Premier League",
+   "utc_date": "2026-12-19T12:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Brentford",
+   "prob": 0.561,
+   "price": 1.89,
+   "noted_at": "2026-12-17T13:11:49+00:00"
   }
  ],
  "combos": []
