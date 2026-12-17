@@ -1,0 +1,434 @@
+{
+ "match_id": 6193,
+ "match": {
+  "id": 6193,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Getafe",
+  "away": "Levante",
+  "home_crest": "https://media.api-sports.io/football/teams/546.png",
+  "away_crest": "https://media.api-sports.io/football/teams/539.png",
+  "utc_date": "2026-12-20T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.37522722846040124,
+  "D": 0.3140310689932188,
+  "A": 0.3107417025463801
+ },
+ "final_probs": {
+  "H": 0.37522722846040113,
+  "D": 0.31403106899321875,
+  "A": 0.31074170254638006
+ },
+ "market_probs": {
+  "H": 0.3913735868507399,
+  "D": 0.30812904615550313,
+  "A": 0.30049736699375695
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Babels 'boiling point': 'We werden verrast door de mentaliteit van Getafe'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/pro/babels-boiling-point-we-werden-verrast-door-de-mentaliteit-van-getafe",
+    "published": "2026-12-17T05:00:00+00:00"
+   },
+   {
+    "title": "Getafe koestert geweldige herinneringen aan Ajax: 'Onmogelijk om te vergeten'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/getafe-spreekt-van-geweldig-ajax-en-coach-met-veel-aanzien-michel",
+    "published": "2026-12-16T19:39:17+00:00"
+   },
+   {
+    "title": "Míchel, sorprendido con el Getafe",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/conference-league/20261216/1004263861/michel.html",
+    "published": "2026-12-16T15:47:29+00:00"
+   },
+   {
+    "title": "\"¿El Getafe? No voy mucho al dentista, así que no sé si es peor\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/europa-league/20261216/1004263856/getafe-no-dentista-asi-no-peor.html",
+    "published": "2026-12-16T15:27:06+00:00"
+   },
+   {
+    "title": "Ajax-coach Míchel gedold op trainingsveld richting duel met Getafe",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/ajax-coach-michel-gedold-op-trainingsveld-richting-duel-met-getafe",
+    "published": "2026-12-16T12:50:00+00:00"
+   },
+   {
+    "title": "Solo quedan tres de aquel Getafe que eliminó al Ajax",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/getafe/20261216/1004263729/bordalas-soria-djene-unicos-quedan-getafe-quer-elimino-ajax.html",
+    "published": "2026-12-16T11:56:17+00:00"
+   },
+   {
+    "title": "Acionista maioritário do Levante: \"Temos máxima confiança em Luís Castro\"",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/levante/acionista-maioritario-do-levante-temos-maxima-confianca-em-luis-castro",
+    "published": "2026-12-15T21:36:00+00:00"
+   },
+   {
+    "title": "Un 16-0 lejos del Coliseum: el Getafe, el peor visitante de LaLiga",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/un-16-0-lejos-del-coliseum-el-getafe-el-peor-visitante-de-laliga-f202612-n/",
+    "published": "2026-12-15T09:47:43+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 0.9873863888277069,
+  "A": 1.032212706826583
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 47,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Levante joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Getafe (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Getafe : 7 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Levante : 3 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.0 buts attendus) : un seul but peut tout changer"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Getafe : 7 blessés ou suspendus.",
+  "Getafe (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Levante joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Getafe est nettement mieux classé à l'Elo (+43 points, terrain compris).",
+  "Forme sur 5 matchs : Getafe 4 pts, Levante 3 pts.",
+  "Buts attendus par le modèle : 1.0 – 1.0.",
+  "Blessés ou suspendus : Getafe 7, Levante 3.",
+  "Météo au coup d'envoi : Ciel dégagé, 9 °C, pluie 0 mm, vent 17 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVDND",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-2 vs Sociedad",
+     "V 4-1 vs Inter Club d'Escaldes",
+     "D 0-3 vs Valencia",
+     "N 0-0 vs Espanol",
+     "D 0-1 vs Saburtalo"
+    ]
+   },
+   "away": {
+    "serie": "NDDNN",
+    "points_sur_15": 3,
+    "matchs": [
+     "N 3-3 vs Alaves",
+     "D 1-2 vs Vallecano",
+     "D 1-3 vs Santander",
+     "N 1-1 vs Elche",
+     "N 0-0 vs Celta"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Boselli",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "D. Carvajal",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Dakonam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Femenia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Juanmi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Mangala",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Uche",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "O. Rey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Sanchez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Toljan",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 9.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 17.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 0,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.9873863888277069,
+    "A": 1.032212706826583
+   },
+   "saison": {
+    "home": {
+     "pour": 0.74,
+     "contre": 1.64
+    },
+    "away": {
+     "pour": 1.27,
+     "contre": 1.98
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.0,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.1,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 2.3,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 2.12,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.53,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.3913735868507399,
+    "D": 0.30812904615550313,
+    "A": 0.30049736699375695
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.37522722846040113,
+    "D": 0.31403106899321875,
+    "A": 0.31074170254638006
+   },
+   "plus_de_2_5": 0.3286282922487169,
+   "les_deux_marquent": 0.405570041734694,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Getafe",
+   "prob": 0.375
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 47,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3752,
+   "label": "Victoire Getafe"
+  },
+  "N": {
+   "p": 0.314,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3107,
+   "label": "Victoire Levante"
+  },
+  "1N": {
+   "p": 0.6893,
+   "label": "Getafe ou nul"
+  },
+  "N2": {
+   "p": 0.6248,
+   "label": "Nul ou Levante"
+  },
+  "12": {
+   "p": 0.686,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8627,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6039,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3286,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1464,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3961,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6714,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8536,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9456,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4056,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5944,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6568,
+   "label": "Getafe marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6115,
+   "label": "Levante marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-17T06:12:15+00:00",
+ "sha256": "0fdb1b48bf0a455296a1ca00be9aeb2ff8a9eca90a438668f71af450fc26c8e4"
+}
