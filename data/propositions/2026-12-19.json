@@ -192,6 +192,30 @@
    "prob": 0.8,
    "price": null,
    "noted_at": "2026-12-17T15:12:52+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5970,
+   "match": "Liverpool - Tottenham",
+   "competition": "Premier League",
+   "utc_date": "2026-12-19T17:30:00+00:00",
+   "selection": "HD",
+   "label": "Liverpool ou nul (1N)",
+   "prob": 0.83,
+   "price": null,
+   "noted_at": "2026-12-17T17:40:46+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 6647,
+   "match": "RB Leipzig - Dortmund",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-19T17:30:00+00:00",
+   "selection": "A",
+   "label": "Dortmund gagne",
+   "prob": 0.457,
+   "price": 2.77,
+   "noted_at": "2026-12-17T17:40:46+00:00"
   }
  ],
  "combos": []

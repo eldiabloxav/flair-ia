@@ -1,0 +1,579 @@
+{
+ "match_id": 6643,
+ "match": {
+  "id": 6643,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Bayern Munich",
+  "away": "Werder Bremen",
+  "home_crest": "https://media.api-sports.io/football/teams/157.png",
+  "away_crest": "https://media.api-sports.io/football/teams/162.png",
+  "utc_date": "2026-12-18T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.8351816141709385,
+  "D": 0.1033820454211322,
+  "A": 0.06143634040792939
+ },
+ "final_probs": {
+  "H": 0.784375,
+  "D": 0.12,
+  "A": 0.095625
+ },
+ "market_probs": {
+  "H": 0.7207483876713447,
+  "D": 0.15653206474547846,
+  "A": 0.12271954758317688
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.78,
+   "D": 0.12,
+   "A": 0.1
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.78,
+     "D": 0.12,
+     "A": 0.1
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Écart notable avec le marché et contexte de crise interne au Bayern."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "absences",
+      "reason": "Werder Bremen perd 10 joueurs clés, affaiblissant significativement son effectif."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Bayern Munich, malgré une série de 2 défaites en 3 matchs, reste largement favori avec un écart Elo de 362 points.",
+     "Les absences massives (6 joueurs pour le Bayern, 10 pour le Werder) réduisent la compétitivité du match.",
+     "Les confrontations récentes (5 victoires à 0 pour le Bayern) et une moyenne de 3,33 buts par match confirment la tendance offensive du Bayern."
+    ],
+    "doubts": [
+     "L'état psychologique du Bayern après les incidents à l'entraînement pourrait perturber la performance.",
+     "Le Werder Bremen, malgré ses absences, a montré des signes de résilience avec une victoire 4-0 contre Hambourg en forme récente."
+    ],
+    "summary": "Bayern Munich, en crise interne avec des absences majeures (Gnabry, Kane, Musiala, Neuer) et des incidents à l'entraînement, doit réagir face à un Werder Bremen affaibli (10 absents dont Friedl suspendu). Malgré une forme à domicile irrégulière (2 victoires, 3 défaites en 5 matchs), l'écart Elo et les confrontations passées (5 victoires bayernaises en 6 matchs) penchent en faveur des Bavarois. Le match s'annonce ouvert mais avec une tendance à un score prolifique (xG de 3,34 pour le Bayern). Verdict : victoire du Bayern avec un score probable de 2-0 ou 3-1, mais avec un risque de surprise lié à la crise interne.",
+    "goals": {
+     "O1.5": 0.85,
+     "U3.5": 0.65,
+     "BTTS": 0.6
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.78,
+     "D": 0.12,
+     "A": 0.1
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Écart notable avec le marché et contexte de crise interne au Bayern."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "absences",
+      "reason": "Werder Bremen perd 10 joueurs clés, affaiblissant significativement son effectif."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Bayern Munich, malgré une série de 2 défaites en 3 matchs, reste largement favori avec un écart Elo de 362 points.",
+     "Les absences massives (6 joueurs pour le Bayern, 10 pour le Werder) réduisent la compétitivité du match.",
+     "Les confrontations récentes (5 victoires à 0 pour le Bayern) et une moyenne de 3,33 buts par match confirment la tendance offensive du Bayern."
+    ],
+    "doubts": [
+     "L'état psychologique du Bayern après les incidents à l'entraînement pourrait perturber la performance.",
+     "Le Werder Bremen, malgré ses absences, a montré des signes de résilience avec une victoire 4-0 contre Hambourg en forme récente."
+    ],
+    "summary": "Bayern Munich, en crise interne avec des absences majeures (Gnabry, Kane, Musiala, Neuer) et des incidents à l'entraînement, doit réagir face à un Werder Bremen affaibli (10 absents dont Friedl suspendu). Malgré une forme à domicile irrégulière (2 victoires, 3 défaites en 5 matchs), l'écart Elo et les confrontations passées (5 victoires bayernaises en 6 matchs) penchent en faveur des Bavarois. Le match s'annonce ouvert mais avec une tendance à un score prolifique (xG de 3,34 pour le Bayern). Verdict : victoire du Bayern avec un score probable de 2-0 ou 3-1, mais avec un risque de surprise lié à la crise interne.",
+    "goals": {
+     "O1.5": 0.85,
+     "U3.5": 0.65,
+     "BTTS": 0.6
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.78,
+   "D": 0.12,
+   "A": 0.1
+  },
+  "raw_average": {
+   "H": 0.78,
+   "D": 0.12,
+   "A": 0.1
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Hij stuurde kapitein Joshua Kimmich al liefdesbrieven: man klimt in lichtmast aan oefencomplex van Bayern en dreigt zichzelf in brand te steken",
+    "source": "hln.be",
+    "link": "https://www.hln.be/bundesliga/hij-stuurde-kapitein-joshua-kimmich-al-liefdesbrieven-man-klimt-in-lichtmast-aan-oefencomplex-van-bayern-en-dreigt-zichzelf-in-brand-te-steken~ae9385cb/",
+    "published": "2026-12-17T16:39:00+00:00"
+   },
+   {
+    "title": "Il Bayern Monaco vuole blindare Olise fino al 2032. PSG e Real Madrid alla finestra",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/bayern-monaco-vuole-blindare-olise-2032-psg-real-madrid-finestra-2304751",
+    "published": "2026-12-17T16:42:38+00:00"
+   },
+   {
+    "title": "VÍDEO: Pânico no Bayern! Homem ameaça incendiar-se e exige falar com capitão",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/alemanha/video-panico-no-bayern-homem-ameaca-incendiar-se-e-exige-falar-com-capitao",
+    "published": "2026-12-17T15:38:00+00:00"
+   },
+   {
+    "title": "Une offre en or du Bayern et des géants d'Europe en embuscade: pourquoi Michael Olise pourrait être le tube de l'été 2027",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/transferts/une-offre-en-or-du-bayern-et-des-geants-d-europe-en-embuscade-pourquoi-michael-olise-pourrait-etre-le-tube-de-l-ete-2027_AV-202612170625.html",
+    "published": "2026-12-17T15:16:47+00:00"
+   },
+   {
+    "title": "Bayern Munich",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/bayern-de-munich_DN-201307180413.html",
+    "published": "2026-12-17T15:21:16+00:00"
+   },
+   {
+    "title": "Stupeur à l'entraînement du Bayern Munich: un homme cagoulé monte sur un projecteur et menace de s'immoler",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/bundesliga/stupeur-a-l-entrainement-du-bayern-munich-un-homme-cagoule-monte-sur-un-projecteur-et-menace-de-s-immoler_AV-202612170628.html",
+    "published": "2026-12-17T15:21:16+00:00"
+   },
+   {
+    "title": "Vincent Kompany a dû intervenir, la police aussi : scène d'urgence à l'entraînement du Bayern Munich !",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-17/vincent-kompany-a-du-intervenir-la-police-aussi-scene-durgence-a-lentranement-du-bayern-munich-",
+    "published": "2026-12-17T02:56:00+00:00"
+   },
+   {
+    "title": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispuesto a ayudar\"",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/robert-lewandowski-vuelta-bayern-munich-lesiones-delanteros_0_9KfQb5Mj8u.html",
+    "published": "2026-12-17T14:00:42+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "3-0",
+ "expected_goals": {
+  "H": 3.3418415732784297,
+  "A": 0.9115895880229786
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 33,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Bayern Munich (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Bayern Munich : 6 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Werder Bremen : 10 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (11 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 84%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Bayern Munich : 6 blessés ou suspendus.",
+  "Bayern Munich (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Écart notable avec le marché (11 pts)."
+ ],
+ "why": [
+  "Bayern Munich est nettement mieux classé à l'Elo (+362 points, terrain compris).",
+  "Forme sur 5 matchs : Bayern Munich 4 pts, Werder Bremen 4 pts.",
+  "Buts attendus par le modèle : 3.3 – 0.9.",
+  "Blessés ou suspendus : Bayern Munich 6, Werder Bremen 10.",
+  "Météo au coup d'envoi : Couvert, 7 °C, pluie 0 mm, vent 3 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVND",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 1-3 vs Hoffenheim",
+     "D 3-5 vs Slavia Praha",
+     "V 1-0 vs Paderborn",
+     "N 0-0 vs Hamburg",
+     "D 1-2 vs Lille"
+    ]
+   },
+   "away": {
+    "serie": "DDNVD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-3 vs Leverkusen",
+     "D 1-2 vs Ein Frankfurt",
+     "N 3-3 vs M'gladbach",
+     "V 4-0 vs Hamburg",
+     "D 0-1 vs Stuttgart"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Gnabry",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Kane",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Laimer",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Musiala",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Neuer",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Saibari",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Upamecano",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "J. Urbig",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "F. Agu",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Alvero",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Deman",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Friedl",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "S. Musah",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. N'Diaye",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Regeer",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Stage",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Topp",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Weiser",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 7.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 2.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 5,
+   "draws": 0,
+   "away_wins": 1,
+   "goals_avg": 3.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 3.3418415732784297,
+    "A": 0.9115895880229786
+   },
+   "saison": {
+    "home": {
+     "pour": 2.82,
+     "contre": 1.31
+    },
+    "away": {
+     "pour": 1.54,
+     "contre": 1.71
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 7.0,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 5.9,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.31,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7207483876713447,
+    "D": 0.15653206474547846,
+    "A": 0.12271954758317688
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.784375,
+    "D": 0.12,
+    "A": 0.095625
+   },
+   "plus_de_2_5": 0.7965802040334231,
+   "les_deux_marquent": 0.5706295162774826,
+   "score_probable": "3-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Bayern Munich",
+   "prob": 0.784
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 33,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Bayern Munich, en crise interne avec des absences majeures (Gnabry, Kane, Musiala, Neuer) et des incidents à l'entraînement, doit réagir face à un Werder Bremen affaibli (10 absents dont Friedl suspendu). Malgré une forme à domicile irrégulière (2 victoires, 3 défaites en 5 matchs), l'écart Elo et les confrontations passées (5 victoires bayernaises en 6 matchs) penchent en faveur des Bavarois. Le match s'annonce ouvert mais avec une tendance à un score prolifique (xG de 3,34 pour le Bayern). Verdict : victoire du Bayern avec un score probable de 2-0 ou 3-1, mais avec un risque de surprise lié à la crise interne."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7844,
+   "label": "Victoire Bayern Munich"
+  },
+  "N": {
+   "p": 0.12,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0956,
+   "label": "Victoire Werder Bremen"
+  },
+  "1N": {
+   "p": 0.9044,
+   "label": "Bayern Munich ou nul"
+  },
+  "N2": {
+   "p": 0.2156,
+   "label": "Nul ou Werder Bremen"
+  },
+  "12": {
+   "p": 0.88,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.985,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.926,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7966,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.6141,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.074,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2034,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.3859,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.5799,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5706,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4294,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9653,
+   "label": "Bayern Munich marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5904,
+   "label": "Werder Bremen marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.78,
+   "N": 0.12,
+   "2": 0.1,
+   "1N": 0.9,
+   "N2": 0.22,
+   "12": 0.88,
+   "+1.5": 0.85,
+   "-1.5": 0.15,
+   "-3.5": 0.65,
+   "+3.5": 0.35,
+   "BTTS_O": 0.6,
+   "BTTS_N": 0.4
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-17T17:41:51+00:00",
+ "sha256": "72e4f479f1b3eb67c77de093dd32696f7a3f37550cf687493fd3b14a0aa06d5f"
+}

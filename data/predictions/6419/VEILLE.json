@@ -1,0 +1,544 @@
+{
+ "match_id": 6419,
+ "match": {
+  "id": 6419,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Lecce",
+  "away": "Inter",
+  "home_crest": "https://media.api-sports.io/football/teams/867.png",
+  "away_crest": "https://media.api-sports.io/football/teams/505.png",
+  "utc_date": "2026-12-18T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.08453694733896047,
+  "D": 0.1360015893139162,
+  "A": 0.7794614633471234
+ },
+ "final_probs": {
+  "H": 0.06,
+  "D": 0.12,
+  "A": 0.82
+ },
+ "market_probs": {
+  "H": 0.10098486813140421,
+  "D": 0.1490654910167723,
+  "A": 0.7499496408518235
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.06,
+   "D": 0.12,
+   "A": 0.82
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.06,
+     "D": 0.12,
+     "A": 0.82
+    },
+    "likely_score": "0-3",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "L'Inter a un rating Elo supérieur de 377 points et une probabilité Elo de victoire à 79,5%."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "modele_statistique.H",
+      "reason": "Lecce, en lutte pour le maintien, montre une forme irrégulière et des absences majeures."
+     },
+     {
+      "direction": "away",
+      "points": 2,
+      "data_ref": "risque_surprise.elements",
+      "reason": "L'Inter a 3 absences notables mais reste largement favori."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "L'Inter domine largement en Elo (1763 vs 1386) et en xG (2,62 vs 0,85).",
+     "Lecce cumule 4 absences majeures en défense et joue pour éviter la relégation.",
+     "Les confrontations directes sont historiquement défavorables à Lecce (0 victoire en 6 matchs)."
+    ],
+    "doubts": [
+     "Les absences de l'Inter pourraient réduire son efficacité offensive malgré son avantage Elo.",
+     "La motivation de Lecce pour le maintien pourrait générer une réaction imprévisible.",
+     "La forme récente de l'Inter (4 matchs sans victoire) contraste avec son statut de favori."
+    ],
+    "summary": "L'Inter arrive avec un avantage Elo écrasant (1763 vs 1386) et un xG bien supérieur (2,62 vs 0,85). Lecce, en lutte pour le maintien, cumule 4 absences défensives majeures et une forme irrégulière (1V-3D-1N sur 5 matchs). Les confrontations directes sont historiquement défavorables (0V-0N-6D). Malgré les absences de l'Inter (3 joueurs clés), les cotes et les données statistiques penchent clairement pour une victoire nette de l'Inter. Probabilité estimée : 82% pour une victoire à l'extérieur, avec un score probable autour de 0-3.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.35,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.06,
+     "D": 0.12,
+     "A": 0.82
+    },
+    "likely_score": "0-3",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "L'Inter a un rating Elo supérieur de 377 points et une probabilité Elo de victoire à 79,5%."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "modele_statistique.H",
+      "reason": "Lecce, en lutte pour le maintien, montre une forme irrégulière et des absences majeures."
+     },
+     {
+      "direction": "away",
+      "points": 2,
+      "data_ref": "risque_surprise.elements",
+      "reason": "L'Inter a 3 absences notables mais reste largement favori."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "L'Inter domine largement en Elo (1763 vs 1386) et en xG (2,62 vs 0,85).",
+     "Lecce cumule 4 absences majeures en défense et joue pour éviter la relégation.",
+     "Les confrontations directes sont historiquement défavorables à Lecce (0 victoire en 6 matchs)."
+    ],
+    "doubts": [
+     "Les absences de l'Inter pourraient réduire son efficacité offensive malgré son avantage Elo.",
+     "La motivation de Lecce pour le maintien pourrait générer une réaction imprévisible.",
+     "La forme récente de l'Inter (4 matchs sans victoire) contraste avec son statut de favori."
+    ],
+    "summary": "L'Inter arrive avec un avantage Elo écrasant (1763 vs 1386) et un xG bien supérieur (2,62 vs 0,85). Lecce, en lutte pour le maintien, cumule 4 absences défensives majeures et une forme irrégulière (1V-3D-1N sur 5 matchs). Les confrontations directes sont historiquement défavorables (0V-0N-6D). Malgré les absences de l'Inter (3 joueurs clés), les cotes et les données statistiques penchent clairement pour une victoire nette de l'Inter. Probabilité estimée : 82% pour une victoire à l'extérieur, avec un score probable autour de 0-3.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.35,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.06,
+   "D": 0.12,
+   "A": 0.82
+  },
+  "raw_average": {
+   "H": 0.06,
+   "D": 0.12,
+   "A": 0.82
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Inter, Chivu difende il suo portiere: \"Inaccettabili i fischi a Pepo Martinez\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/inter-chivu-difende-portiere-inaccettabili-fischi-pepo-martinez-2304716",
+    "published": "2026-12-17T15:45:14+00:00"
+   },
+   {
+    "title": "Former Inter star Ince arrested for assaulting police officer and resisting arrest",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/inter-ince-arrested-assaulting-police-officer/",
+    "published": "2026-12-17T16:55:50+00:00"
+   },
+   {
+    "title": "L'accusa all'ex Inter inglese: \"Ha aggredito un agente di polizia\"",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/17-153365657/l_accusa_all_ex_inter_inglese_ha_aggredito_un_agente_di_polizia/",
+    "published": "2026-12-17T16:47:45+00:00"
+   },
+   {
+    "title": "Lecce, Di Francesco apre a degli addii a gennaio: \"Vogliamo solo gente pronta a lottare\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/lecce-francesco-apre-addii-gennaio-vogliamo-pronta-lottare-2304700",
+    "published": "2026-12-17T14:00:20+00:00"
+   },
+   {
+    "title": "Inter, Chivu difende i tre inglesi: \"Non siamo preoccupati, sappiamo il loro valore\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/inter-chivu-difende-inglesi-non-preoccupati-sappiamo-valore-2304704",
+    "published": "2026-12-17T14:30:32+00:00"
+   },
+   {
+    "title": "Chivu: ‘Inter obliged to compete, Bastoni is back, Bisseck made a serious mistake’",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/chivu-inter-obliged-to-compete-bastoni-is-back/",
+    "published": "2026-12-17T14:22:00+00:00"
+   },
+   {
+    "title": "Chivu admits ‘it’s not easy’ for England trio Stones, Spence and Jones at Inter",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/chivu-admits-not-easy-for-stones-spence-jones/",
+    "published": "2026-12-17T14:41:42+00:00"
+   },
+   {
+    "title": "Inter-Lazio di Supercoppa con “Connect Me Too”, il servizio di audiodescrizione dedicato alle persone cieche e ipovedenti",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/2026/12/17-153363323/inter-lazio_di_supercoppa_con_connect_me_too_il_servizio_di_audiodescrizione_dedicato_alle_persone_cieche_e_ipovedenti/",
+    "published": "2026-12-17T14:14:09+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "0-2",
+ "expected_goals": {
+  "H": 0.8493207476107926,
+  "A": 2.621102624113234
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 21,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Lecce joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Lecce : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Inter : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 78%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Inter : 3 blessés ou suspendus.",
+  "Lecce joue le maintien (motivation forte).",
+  "Lecce : 4 blessés ou suspendus."
+ ],
+ "why": [
+  "Inter est nettement mieux classé à l'Elo (+317 points, terrain compris).",
+  "Forme sur 5 matchs : Lecce 4 pts, Inter 8 pts.",
+  "Buts attendus par le modèle : 0.8 – 2.6.",
+  "Blessés ou suspendus : Lecce 4, Inter 3.",
+  "Météo au coup d'envoi : Plutôt dégagé, 12 °C, pluie 0 mm, vent 10 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVDDN",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-1 vs Sassuolo",
+     "V 1-0 vs Napoli",
+     "D 1-2 vs Atalanta",
+     "D 0-3 vs Lazio",
+     "N 1-1 vs Torino"
+    ]
+   },
+   "away": {
+    "serie": "NDNVV",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 3-3 vs Torino",
+     "D 1-2 vs Dortmund",
+     "N 4-4 vs Frosinone",
+     "V 4-0 vs Genoa",
+     "V 2-0 vs Stuttgart"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Berisha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Gandelman",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Ilic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Pierotti",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Augusto",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Bastoni",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Calhanoglu",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 11.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 6,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.8493207476107926,
+    "A": 2.621102624113234
+   },
+   "saison": {
+    "home": {
+     "pour": 1.23,
+     "contre": 1.83
+    },
+    "away": {
+     "pour": 2.66,
+     "contre": 1.21
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.27,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 6.25,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 8.25,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.10098486813140421,
+    "D": 0.1490654910167723,
+    "A": 0.7499496408518235
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.06,
+    "D": 0.12,
+    "A": 0.82
+   },
+   "plus_de_2_5": 0.6736085548049259,
+   "les_deux_marquent": 0.500753059369602,
+   "score_probable": "0-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Inter",
+   "prob": 0.82
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 21,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "L'Inter arrive avec un avantage Elo écrasant (1763 vs 1386) et un xG bien supérieur (2,62 vs 0,85). Lecce, en lutte pour le maintien, cumule 4 absences défensives majeures et une forme irrégulière (1V-3D-1N sur 5 matchs). Les confrontations directes sont historiquement défavorables (0V-0N-6D). Malgré les absences de l'Inter (3 joueurs clés), les cotes et les données statistiques penchent clairement pour une victoire nette de l'Inter. Probabilité estimée : 82% pour une victoire à l'extérieur, avec un score probable autour de 0-3."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.06,
+   "label": "Victoire Lecce"
+  },
+  "N": {
+   "p": 0.12,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.82,
+   "label": "Victoire Inter"
+  },
+  "1N": {
+   "p": 0.18,
+   "label": "Lecce ou nul"
+  },
+  "N2": {
+   "p": 0.94,
+   "label": "Nul ou Inter"
+  },
+  "12": {
+   "p": 0.88,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9704,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8594,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6736,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4569,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1406,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3264,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5431,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7311,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5008,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4992,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.5389,
+   "label": "Lecce marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.9323,
+   "label": "Inter marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.06,
+   "N": 0.12,
+   "2": 0.82,
+   "1N": 0.18,
+   "N2": 0.94,
+   "12": 0.88,
+   "+1.5": 0.78,
+   "-1.5": 0.22,
+   "-3.5": 0.35,
+   "+3.5": 0.65,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-17T17:41:57+00:00",
+ "sha256": "aa3dd33a39c391b08e650505afcbcebe239d37b0535a93cef376cb44efcb48d6"
+}

@@ -1,0 +1,447 @@
+{
+ "match_id": 6647,
+ "match": {
+  "id": 6647,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "RB Leipzig",
+  "away": "Dortmund",
+  "home_crest": "https://media.api-sports.io/football/teams/173.png",
+  "away_crest": "https://media.api-sports.io/football/teams/165.png",
+  "utc_date": "2026-12-19T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3139027199058272,
+  "D": 0.22875397784092386,
+  "A": 0.457343302253249
+ },
+ "final_probs": {
+  "H": 0.3139027199058272,
+  "D": 0.22875397784092386,
+  "A": 0.457343302253249
+ },
+ "market_probs": {
+  "H": 0.4487734283999858,
+  "D": 0.23024954996293812,
+  "A": 0.320977021637076
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Transfer rumors, news: Man United eye Dortmund defender Schlotterbeck",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+    "published": "2026-12-17T08:36:48+00:00"
+   },
+   {
+    "title": "Mercato PSG : le RB Leipzig fixe un prix fou pour Antonio Nusa, la réaction de Luis Campos",
+    "source": "livefoot.fr",
+    "link": "https://www.footparisien.com/actualite/mercato-psg-le-rb-leipzig-fixe-un-prix-fou-pour-antonio-nusa-la-reaction-de-luis-campos.html",
+    "published": "2026-12-17T06:15:59+00:00"
+   },
+   {
+    "title": "Papers: Man Utd make Dortmund defender prime January target",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk",
+    "published": "2026-12-16T23:00:00+00:00"
+   },
+   {
+    "title": "Report: Inter offered Dortmund and former Chelsea midfielder Chuwuemeka",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/report-inter-offered-chuwuemeka/",
+    "published": "2026-12-16T13:59:14+00:00"
+   },
+   {
+    "title": "Antonio Nusa reaches verdict on joining Arsenal as RB Leipzig set terms for January transfer revealed",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/antonio-nusa-reaches-verdict-joining-arsenal-rb-leipzig-set-terms-january-transfer",
+    "published": "2026-12-15T14:18:51+00:00"
+   },
+   {
+    "title": "RB Leipzig: Eintracht Frankfurt, FC Augsburg & Werder Bremen an Langsteiner dran",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/rb-talent-langsteiner-bei-bundesligisten-im-visier-in-leipzig-fehlt-der-zwischenschritt/view/news/492406",
+    "published": "2026-12-15T10:58:33+00:00"
+   },
+   {
+    "title": "Le RB Leipzig fixe un tarif fou pour Antonio Nusa",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a1935016179617022854-le-rb-leipzig-fixe-un-tarif-fou-pour-antonio-nusa",
+    "published": "2026-12-15T10:00:47+00:00"
+   },
+   {
+    "title": "PSG hat Marktwert-Gewinner Nusa im Visier – RB Leipzig mit hoher Schmerzgrenze",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/psg-hat-marktwert-gewinner-nusa-im-visier-rb-leipzig-mit-hoher-schmerzgrenze/view/news/492385",
+    "published": "2026-12-15T06:41:47+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.6579052285378761,
+  "A": 1.6107670788602275
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 45,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "RB Leipzig : 5 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Dortmund : 8 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 14 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 46%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Le marché voit le match autrement (écart de 14 pts).",
+  "Dortmund : 8 blessés ou suspendus.",
+  "Le favori du marché n'est pas celui du modèle.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Dortmund est nettement mieux classé à l'Elo (+90 points, terrain compris).",
+  "Forme sur 5 matchs : RB Leipzig 5 pts, Dortmund 10 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.6.",
+  "Blessés ou suspendus : RB Leipzig 5, Dortmund 8.",
+  "Météo au coup d'envoi : Pluie faible, 8 °C, pluie 0.1 mm, vent 7 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDNV",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 1-4 vs FC Koln",
+     "N 1-1 vs Man United",
+     "D 1-3 vs Mainz",
+     "N 2-2 vs Freiburg",
+     "V 3-1 vs Lens"
+    ]
+   },
+   "away": {
+    "serie": "VVVDN",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 4-2 vs Augsburg",
+     "V 2-1 vs Inter",
+     "V 1-0 vs Schalke 04",
+     "D 1-2 vs Leverkusen",
+     "N 1-1 vs Arsenal"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Esteve",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Guiu",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Ouedraogo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Seiwald",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Zingerle",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "W. Anton",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Can",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Inacio",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Karetsas",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Konstantelias",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Lerma",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Reggiani",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Svensson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Beier",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 8.0,
+   "pluie_mm": 0.1,
+   "vent_kmh": 7.2,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 2,
+   "away_wins": 1,
+   "goals_avg": 3.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.6579052285378761,
+    "A": 1.6107670788602275
+   },
+   "saison": {
+    "home": {
+     "pour": 2.63,
+     "contre": 1.78
+    },
+    "away": {
+     "pour": 1.53,
+     "contre": 1.44
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.77,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.9,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.1,
+     "book": "Unibet (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4487734283999858,
+    "D": 0.23024954996293812,
+    "A": 0.320977021637076
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.3139027199058272,
+    "D": 0.22875397784092386,
+    "A": 0.457343302253249
+   },
+   "plus_de_2_5": 0.6342414754732596,
+   "les_deux_marquent": 0.638884187249314,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Dortmund",
+   "prob": 0.457
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 45,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Dortmund",
+    "prob": 0.457,
+    "best_price": 2.77,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.19,
+    "edge_pct": 26.7
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3139,
+   "label": "Victoire RB Leipzig"
+  },
+  "N": {
+   "p": 0.2288,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4573,
+   "label": "Victoire Dortmund"
+  },
+  "1N": {
+   "p": 0.5427,
+   "label": "RB Leipzig ou nul"
+  },
+  "N2": {
+   "p": 0.6861,
+   "label": "Nul ou Dortmund"
+  },
+  "12": {
+   "p": 0.7712,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9601,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8394,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6342,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4127,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1606,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3658,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5873,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7683,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6389,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3611,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7654,
+   "label": "RB Leipzig marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8336,
+   "label": "Dortmund marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-17T17:41:59+00:00",
+ "sha256": "3da17fb36ca777e96bbf351f4e450f2b88a664813783abcb0c895dd6fa5a0da6"
+}

@@ -108,6 +108,42 @@
    "prob": 0.8,
    "price": null,
    "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6643,
+   "match": "Bayern Munich - Werder Bremen",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-18T19:30:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.88,
+   "price": null,
+   "noted_at": "2026-12-17T17:40:46+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6419,
+   "match": "Lecce - Inter",
+   "competition": "Serie A",
+   "utc_date": "2026-12-18T19:45:00+00:00",
+   "selection": "2",
+   "label": "Victoire Inter",
+   "prob": 0.82,
+   "price": null,
+   "noted_at": "2026-12-17T17:40:46+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6415,
+   "match": "Frosinone - Lazio",
+   "competition": "Serie A",
+   "utc_date": "2026-12-18T17:30:00+00:00",
+   "selection": "DOM_MARQUE",
+   "label": "Frosinone marque",
+   "prob": 0.8253,
+   "price": null,
+   "noted_at": "2026-12-17T17:40:46+00:00"
   }
  ],
  "combos": [
@@ -339,6 +375,49 @@
     "2026-12-18T19:30:00+00:00"
    ],
    "noted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6643,
+     "12"
+    ],
+    [
+     6419,
+     "2"
+    ],
+    [
+     6415,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.596,
+   "noted_at": "2026-12-17T17:40:46+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "10. Accord des IA",
+   "legs": [
+    [
+     6419,
+     "N2"
+    ],
+    [
+     6643,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.87,
+   "labels": [
+    "Nul ou Inter (Lecce - Inter)",
+    "Plus de 1,5 buts (Bayern Munich - Werder Bremen)"
+   ],
+   "dates": [
+    "2026-12-18T19:45:00+00:00",
+    "2026-12-18T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-17T17:40:46+00:00"
   }
  ]
 }
