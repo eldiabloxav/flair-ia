@@ -216,6 +216,54 @@
    "prob": 0.457,
    "price": 2.77,
    "noted_at": "2026-12-17T17:40:46+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 6197,
+   "match": "Barcelona - Sociedad",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-19T20:00:00+00:00",
+   "selection": "H",
+   "label": "Barcelona gagne",
+   "prob": 0.882,
+   "price": 1.11,
+   "noted_at": "2026-12-17T20:41:18+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6644,
+   "match": "Elversberg - Hamburg",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-19T14:30:00+00:00",
+   "selection": "HD",
+   "label": "Elversberg ou nul (1N)",
+   "prob": 0.781,
+   "price": null,
+   "noted_at": "2026-12-17T20:41:18+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6196,
+   "match": "Osasuna - Villarreal",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-19T17:30:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Villarreal (N2)",
+   "prob": 0.781,
+   "price": null,
+   "noted_at": "2026-12-17T20:41:18+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6195,
+   "match": "Valencia - Espanol",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-19T15:15:00+00:00",
+   "selection": "HD",
+   "label": "Valencia ou nul (1N)",
+   "prob": 0.773,
+   "price": null,
+   "noted_at": "2026-12-17T20:41:18+00:00"
   }
  ],
  "combos": []

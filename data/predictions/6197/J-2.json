@@ -1,0 +1,405 @@
+{
+ "match_id": 6197,
+ "match": {
+  "id": 6197,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Barcelona",
+  "away": "Sociedad",
+  "home_crest": "https://media.api-sports.io/football/teams/529.png",
+  "away_crest": "https://media.api-sports.io/football/teams/548.png",
+  "utc_date": "2026-12-19T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.886590364994897,
+  "D": 0.07125992241307287,
+  "A": 0.042149712592030264
+ },
+ "final_probs": {
+  "H": 0.882215364994897,
+  "D": 0.07125992241307287,
+  "A": 0.04652471259203027
+ },
+ "market_probs": {
+  "H": 0.8565345547171591,
+  "D": 0.08847203353111424,
+  "A": 0.054993411751726694
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Estos son los clubes que más dinero deben a la Real Sociedad: el Arsenal, a la cabeza",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-sociedad/20261217/1004264372/son-clubes-deben-dinero-real-sociedad-arsenal-cabeza.html",
+    "published": "2026-12-17T19:25:57+00:00"
+   },
+   {
+    "title": "INCRÍVEL: jogador da Real Sociedad expulso por urinar junto ao relvado",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/insolito/incrivel/incrivel-jogador-da-real-sociedad-expulso-por-urinar-junto-ao-relvado",
+    "published": "2026-12-17T17:29:33+00:00"
+   },
+   {
+    "title": "El Bayern avisa al Barça: \"Por supuesto, queremos renovar a Bühl\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264319/bayern-avisa-supuesto-queremos-renovar-buehl.html",
+    "published": "2026-12-17T17:03:24+00:00"
+   },
+   {
+    "title": "Non solo Dovbyk, la Real Sociedad guarda in Serie A. Nel mirino anche Lorenzo Lucca",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/dovbyk-real-sociedad-guarda-serie-a-mirino-lorenzo-lucca-2304745",
+    "published": "2026-12-17T15:38:00+00:00"
+   },
+   {
+    "title": "Guedes, tocado de la rodilla, duda para Barcelona; Soler se reincorpora al equipo",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-sociedad/20261217/1004264279/guedes-tocado-rodilla-duda-barcelona-soler-reincorpora-equipo.html",
+    "published": "2026-12-17T15:11:52+00:00"
+   },
+   {
+    "title": "Puigdemont, homenaje a Maragall y Marc Márquez en el Barça-Real Sociedad",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/puigdemont-homenaje-a-maragall-y-marc-marquez-en-el-barca-real-sociedad-f202612-n/",
+    "published": "2026-12-17T15:36:01+00:00"
+   },
+   {
+    "title": "Pedri et Xavi Espart de retour à l'entraînement collectif du Barça",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Pedri-et-xavi-espart-de-retour-a-l-entrainement-collectif-du-barca/1751577#at_medium=RSS_feeds",
+    "published": "2026-12-17T16:15:12+00:00"
+   },
+   {
+    "title": "Barça: le domicile de Jules Koundé cambriolé en Catalogne",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/liga/barca-le-domicile-de-jules-kounde-cambriole-en-catalogne_AV-202612170526.html",
+    "published": "2026-12-17T13:40:00+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "4-1",
+ "expected_goals": {
+  "H": 4.197604764725022,
+  "A": 1.0106553196566768
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 16,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Barcelona : 6 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Sociedad : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 89%, le favori perd ou fait nul environ 1 fois sur 10.",
+  "Barcelona : 6 blessés ou suspendus.",
+  "Sociedad : 4 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Barcelona est nettement mieux classé à l'Elo (+428 points, terrain compris).",
+  "Forme sur 5 matchs : Barcelona 15 pts, Sociedad 6 pts.",
+  "Buts attendus par le modèle : 4.2 – 1.0.",
+  "Blessés ou suspendus : Barcelona 6, Sociedad 4.",
+  "Météo au coup d'envoi : Couvert, 13 °C, pluie 0 mm, vent 5 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVVV",
+    "points_sur_15": 15,
+    "matchs": [
+     "V 6-0 vs Malaga",
+     "V 2-1 vs Man City",
+     "V 4-1 vs Celta",
+     "V 2-1 vs Ath Madrid",
+     "V 5-1 vs La Coruna"
+    ]
+   },
+   "away": {
+    "serie": "VVDDD",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 2-0 vs Getafe",
+     "V 3-2 vs Torreense",
+     "D 1-3 vs Villarreal",
+     "D 0-4 vs Real Madrid",
+     "D 2-4 vs Sevilla"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "R. Bardghji",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Christensen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. de Jong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "X. Espart",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Lamine Yamal",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Pedri",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Barrenetxea",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Herrera",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Martin",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "A. Odriozola",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 13.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 4.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 0,
+   "away_wins": 2,
+   "goals_avg": 2.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 4.197604764725022,
+    "A": 1.0106553196566768
+   },
+   "saison": {
+    "home": {
+     "pour": 3.26,
+     "contre": 1.04
+    },
+    "away": {
+     "pour": 1.47,
+     "contre": 1.71
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 15.0,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 9.5,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.11,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.8565345547171591,
+    "D": 0.08847203353111424,
+    "A": 0.054993411751726694
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.882215364994897,
+    "D": 0.07125992241307287,
+    "A": 0.04652471259203027
+   },
+   "plus_de_2_5": 0.8913946307419118,
+   "les_deux_marquent": 0.6303396230052809,
+   "score_probable": "4-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Barcelona",
+   "prob": 0.882
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 16,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.8822,
+   "label": "Victoire Barcelona"
+  },
+  "N": {
+   "p": 0.0713,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0465,
+   "label": "Victoire Sociedad"
+  },
+  "1N": {
+   "p": 0.9535,
+   "label": "Barcelona ou nul"
+  },
+  "N2": {
+   "p": 0.1178,
+   "label": "Nul ou Sociedad"
+  },
+  "12": {
+   "p": 0.9287,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9937,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.9667,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.8914,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.7621,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.0333,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.1086,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.2379,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.4064,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6303,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3697,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9848,
+   "label": "Barcelona marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6393,
+   "label": "Sociedad marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-17T20:44:12+00:00",
+ "sha256": "dec0fa353c765e93cd999cdeaa893f4b1024fdd1a990402c3f0539cff484ac36"
+}
