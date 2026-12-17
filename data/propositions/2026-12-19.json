@@ -264,7 +264,345 @@
    "prob": 0.773,
    "price": null,
    "noted_at": "2026-12-17T20:41:18+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6412,
+   "match": "Milan - Como",
+   "competition": "Serie A",
+   "utc_date": "2026-12-19T17:00:00+00:00",
+   "selection": "+0.5",
+   "label": "Plus de 0,5 buts",
+   "prob": 0.9083,
+   "price": null,
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6413,
+   "match": "Sassuolo - Parma",
+   "competition": "Serie A",
+   "utc_date": "2026-12-19T14:00:00+00:00",
+   "selection": "+0.5",
+   "label": "Plus de 0,5 buts",
+   "prob": 0.9053,
+   "price": null,
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6201,
+   "match": "Sevilla - Santander",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-19T13:00:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8913,
+   "price": null,
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6197,
+   "match": "Barcelona - Sociedad",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-19T20:00:00+00:00",
+   "selection": "1",
+   "label": "Victoire Barcelona",
+   "prob": 0.8822,
+   "price": null,
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6650,
+   "match": "Augsburg - Paderborn",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-19T14:30:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8519,
+   "price": null,
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5966,
+   "match": "Man City - Hull",
+   "competition": "Premier League",
+   "utc_date": "2026-12-19T15:00:00+00:00",
+   "selection": "DOM_MARQUE",
+   "label": "Man City marque",
+   "prob": 0.8512,
+   "price": null,
+   "noted_at": "2026-12-17T23:10:58+00:00"
   }
  ],
- "combos": []
+ "combos": [
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6412,
+     "+0.5"
+    ],
+    [
+     6413,
+     "+0.5"
+    ],
+    [
+     6201,
+     "+1.5"
+    ],
+    [
+     6197,
+     "1"
+    ],
+    [
+     6650,
+     "+1.5"
+    ],
+    [
+     5966,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.469,
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "1. Le plus sûr",
+   "legs": [
+    [
+     6644,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.9,
+   "labels": [
+    "Elversberg marque (Elversberg - Hamburg)"
+   ],
+   "dates": [
+    "2026-12-19T14:30:00+00:00"
+   ],
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "2. Doublé sûr",
+   "legs": [
+    [
+     6195,
+     "-4.5"
+    ],
+    [
+     6645,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.88,
+   "labels": [
+    "Moins de 4,5 buts (Valencia - Espanol)",
+    "Leverkusen marque (Leverkusen - Ein Frankfurt)"
+   ],
+   "dates": [
+    "2026-12-19T15:15:00+00:00",
+    "2026-12-19T14:30:00+00:00"
+   ],
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "3. Triplé",
+   "legs": [
+    [
+     6195,
+     "-4.5"
+    ],
+    [
+     6645,
+     "DOM_MARQUE"
+    ],
+    [
+     6414,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.822,
+   "labels": [
+    "Moins de 4,5 buts (Valencia - Espanol)",
+    "Leverkusen marque (Leverkusen - Ein Frankfurt)",
+    "Plus de 0,5 buts (Roma - Juventus)"
+   ],
+   "dates": [
+    "2026-12-19T15:15:00+00:00",
+    "2026-12-19T14:30:00+00:00",
+    "2026-12-19T19:45:00+00:00"
+   ],
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "4. Spécial buts",
+   "legs": [
+    [
+     6195,
+     "-4.5"
+    ],
+    [
+     6414,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.877,
+   "labels": [
+    "Moins de 4,5 buts (Valencia - Espanol)",
+    "Plus de 0,5 buts (Roma - Juventus)"
+   ],
+   "dates": [
+    "2026-12-19T15:15:00+00:00",
+    "2026-12-19T19:45:00+00:00"
+   ],
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "5. Double chance x3",
+   "legs": [
+    [
+     6197,
+     "12"
+    ],
+    [
+     5968,
+     "1N"
+    ],
+    [
+     6645,
+     "1N"
+    ]
+   ],
+   "prob": 0.703,
+   "labels": [
+    "Pas de match nul (Barcelona - Sociedad)",
+    "Bournemouth ou nul (Bournemouth - Coventry)",
+    "Leverkusen ou nul (Leverkusen - Ein Frankfurt)"
+   ],
+   "dates": [
+    "2026-12-19T20:00:00+00:00",
+    "2026-12-19T15:00:00+00:00",
+    "2026-12-19T14:30:00+00:00"
+   ],
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "6. Les deux marquent",
+   "legs": [
+    [
+     6201,
+     "BTTS_O"
+    ],
+    [
+     6644,
+     "BTTS_O"
+    ]
+   ],
+   "prob": 0.466,
+   "labels": [
+    "Les deux équipes marquent (Sevilla - Santander)",
+    "Les deux équipes marquent (Elversberg - Hamburg)"
+   ],
+   "dates": [
+    "2026-12-19T13:00:00+00:00",
+    "2026-12-19T14:30:00+00:00"
+   ],
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "7. Favori du jour",
+   "legs": [
+    [
+     6197,
+     "1"
+    ]
+   ],
+   "prob": 0.882,
+   "labels": [
+    "Victoire Barcelona (Barcelona - Sociedad)"
+   ],
+   "dates": [
+    "2026-12-19T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "8. Combiné favoris",
+   "legs": [
+    [
+     6197,
+     "1"
+    ],
+    [
+     5968,
+     "1"
+    ]
+   ],
+   "prob": 0.633,
+   "labels": [
+    "Victoire Barcelona (Barcelona - Sociedad)",
+    "Victoire Bournemouth (Bournemouth - Coventry)"
+   ],
+   "dates": [
+    "2026-12-19T20:00:00+00:00",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "9. Value bet",
+   "legs": [
+    [
+     6195,
+     "U25"
+    ]
+   ],
+   "prob": 0.653,
+   "labels": [
+    "Moins de 2,5 buts (Valencia - Espanol)"
+   ],
+   "dates": [
+    "2026-12-19T15:15:00+00:00"
+   ],
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "10. Accord des IA",
+   "legs": [
+    [
+     5962,
+     "-4.5"
+    ],
+    [
+     5970,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.865,
+   "labels": [
+    "Moins de 4,5 buts (Leeds - Fulham)",
+    "Plus de 0,5 buts (Liverpool - Tottenham)"
+   ],
+   "dates": [
+    "2026-12-19T15:00:00+00:00",
+    "2026-12-19T17:30:00+00:00"
+   ],
+   "noted_at": "2026-12-17T23:10:58+00:00"
+  }
+ ]
 }
