@@ -1,0 +1,388 @@
+{
+ "match_id": 6645,
+ "match": {
+  "id": 6645,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Leverkusen",
+  "away": "Ein Frankfurt",
+  "home_crest": "https://media.api-sports.io/football/teams/168.png",
+  "away_crest": "https://media.api-sports.io/football/teams/169.png",
+  "utc_date": "2026-12-19T14:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6967407542908065,
+  "D": 0.16057169063596244,
+  "A": 0.1426875550732311
+ },
+ "final_probs": {
+  "H": 0.7011157542908065,
+  "D": 0.16057169063596244,
+  "A": 0.13831255507323112
+ },
+ "market_probs": {
+  "H": 0.6539628413108343,
+  "D": 0.1753378632500063,
+  "A": 0.17069929543915954
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Eintracht Frankfurt kämpft bei Bayer Leverkusen gegen Horror-Serie",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/frankfurt-kampft-in-leverkusen-gegen-horror-serie-musste-man-gar-nicht-anreisen-quot-/view/news/492572",
+    "published": "2026-12-17T15:07:18+00:00"
+   },
+   {
+    "title": "Leverkusen bestätigt \"eigenmächtige Kontrollen von Zuschauern\" gegen Besiktas",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/leverkusen-bestaetigt-eigenmaechtige-kontrollen-von-zuschauern-gegen-besiktas-1281986/artikel#omrss",
+    "published": "2026-12-17T12:47:02+00:00"
+   },
+   {
+    "title": "Eintracht Frankfurt plant Verkauf von Can Uzun und Nnamdi Collins",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/berichte-frankfurt-plant-mit-uzun-verkauf-im-sommer-chaibi-und-knauff-zuruckhaltend/view/news/492505",
+    "published": "2026-12-16T16:01:00+00:00"
+   },
+   {
+    "title": "Ben Seghir soll Bayer Leverkusen verlassen – Rückkehr in Ligue 1?",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/32-millionen-einkauf-ben-seghir-soll-leverkusen-verlassen-ruckkehr-in-ligue-1-angestrebt/view/news/492477",
+    "published": "2026-12-16T08:42:33+00:00"
+   },
+   {
+    "title": "Buena noticia para el Bayer Leverkusen, segundo en la Bundesliga",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261214/1004263030/buena-noticia-bayer-leverkusen-segundo-bundesliga.html",
+    "published": "2026-12-14T16:37:56+00:00"
+   },
+   {
+    "title": "Arthur reencontra o Bayer Leverkusen em duelo pela Bundesliga",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/13/arthur-reencontra-o-bayer-leverkusen-em-duelo-pela-bundesliga.ghtml",
+    "published": "2026-12-13T14:19:19+00:00"
+   },
+   {
+    "title": "El Eintracht de Frankfurt se interesa por Buba Sangaré",
+    "source": "e00-marca.uecdn.es",
+    "link": "https://www.marca.com/futbol/elche/2026/11/05/eintracht-frankfurt-interesa-buba-sangare.html",
+    "published": "2026-11-05T12:58:43+00:00"
+   },
+   {
+    "title": "Le Bayer Leverkusen enchaîne sur la pelouse du Werder Brême, Moussa Diaby passeur décisif",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Le-bayer-leverkusen-enchaine-sur-la-pelouse-du-werder-breme-moussa-diaby-passeur-decisif/1750762#at_medium=RSS_feeds",
+    "published": "2026-12-13T20:46:46+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-1",
+ "expected_goals": {
+  "H": 2.7037858443987757,
+  "A": 1.2913022617992502
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 18,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Ein Frankfurt est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Leverkusen : 5 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 70%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Leverkusen : 5 blessés ou suspendus.",
+  "Ein Frankfurt est invaincu sur ses 4 derniers matchs."
+ ],
+ "why": [
+  "Leverkusen est nettement mieux classé à l'Elo (+231 points, terrain compris).",
+  "Forme sur 5 matchs : Leverkusen 15 pts, Ein Frankfurt 9 pts.",
+  "Buts attendus par le modèle : 2.7 – 1.3.",
+  "Blessés ou suspendus : Leverkusen 5, Ein Frankfurt 1.",
+  "Météo au coup d'envoi : Bruine légère, 8 °C, pluie 0.3 mm, vent 20 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVVV",
+    "points_sur_15": 15,
+    "matchs": [
+     "V 3-0 vs Werder Bremen",
+     "V 4-0 vs Beşiktaş",
+     "V 3-1 vs M'gladbach",
+     "V 2-1 vs Dortmund",
+     "V 2-0 vs Dinamo Zagreb"
+    ]
+   },
+   "away": {
+    "serie": "NVNVN",
+    "points_sur_15": 9,
+    "matchs": [
+     "N 2-2 vs M'gladbach",
+     "V 2-1 vs Werder Bremen",
+     "N 2-2 vs Stuttgart",
+     "V 1-0 vs Hoffenheim",
+     "N 2-2 vs Paderborn"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "R. Andrich",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Boniface",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Eichhorn",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Oermann",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Terrier",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "R. Koch",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 7.5,
+   "pluie_mm": 0.3,
+   "vent_kmh": 20.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 6,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 4.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.7037858443987757,
+    "A": 1.2913022617992502
+   },
+   "saison": {
+    "home": {
+     "pour": 2.44,
+     "contre": 1.47
+    },
+    "away": {
+     "pour": 1.82,
+     "contre": 1.87
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.1,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 5.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.4,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6539628413108343,
+    "D": 0.1753378632500063,
+    "A": 0.17069929543915954
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7011157542908065,
+    "D": 0.16057169063596244,
+    "A": 0.13831255507323112
+   },
+   "plus_de_2_5": 0.7611396410901898,
+   "les_deux_marquent": 0.6619589724544312,
+   "score_probable": "2-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Leverkusen",
+   "prob": 0.701
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 18,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7011,
+   "label": "Victoire Leverkusen"
+  },
+  "N": {
+   "p": 0.1606,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1383,
+   "label": "Victoire Ein Frankfurt"
+  },
+  "1N": {
+   "p": 0.8617,
+   "label": "Leverkusen ou nul"
+  },
+  "N2": {
+   "p": 0.2989,
+   "label": "Nul ou Ein Frankfurt"
+  },
+  "12": {
+   "p": 0.8394,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9804,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.9092,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7611,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.5655,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.0908,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2389,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.4345,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6299,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.662,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.338,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9374,
+   "label": "Leverkusen marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.705,
+   "label": "Ein Frankfurt marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-17T15:13:15+00:00",
+ "sha256": "e00bf5a80418cb627f3309796eb114fb64a151844bcdc51d30bda19c66461670"
+}

@@ -1,0 +1,319 @@
+{
+ "match_id": 6644,
+ "match": {
+  "id": 6644,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Elversberg",
+  "away": "Hamburg",
+  "home_crest": "https://media.api-sports.io/football/teams/1660.png",
+  "away_crest": "https://media.api-sports.io/football/teams/175.png",
+  "utc_date": "2026-12-19T14:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5827474919963139,
+  "D": 0.19798829905885262,
+  "A": 0.21926420894483362
+ },
+ "final_probs": {
+  "H": 0.5827474919963139,
+  "D": 0.19798829905885262,
+  "A": 0.21926420894483362
+ },
+ "market_probs": {
+  "H": 0.5324251120298001,
+  "D": 0.23237738702499675,
+  "A": 0.23519750094520303
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": false,
+  "reason": "aucun signal (pas de flux RSS configuré ni de mouvement de cotes)",
+  "headlines": [],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": false,
+  "score": null,
+  "consensus": null
+ },
+ "likely_score": "2-1",
+ "expected_goals": {
+  "H": 2.3986305364342417,
+  "A": 1.2785405785639732
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 10,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Elversberg (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Hamburg : 5 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 58%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Elversberg (favori) a peu d'enjeu au classement.",
+  "Hamburg : 5 blessés ou suspendus."
+ ],
+ "why": [
+  "Elversberg est nettement mieux classé à l'Elo (+115 points, terrain compris).",
+  "Forme sur 5 matchs : Elversberg 6 pts, Hamburg 7 pts.",
+  "Buts attendus par le modèle : 2.4 – 1.3.",
+  "Blessés ou suspendus : Elversberg 1, Hamburg 5.",
+  "Météo au coup d'envoi : Couvert, 9 °C, pluie 0 mm, vent 15 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVDDD",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 4-1 vs Paderborn",
+     "V 5-2 vs Stuttgart",
+     "D 0-5 vs FC Koln",
+     "D 0-1 vs Freiburg",
+     "D 1-2 vs Dortmund"
+    ]
+   },
+   "away": {
+    "serie": "DVNDV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 1-3 vs Schalke 04",
+     "V 2-1 vs Union Berlin",
+     "N 0-0 vs Bayern Munich",
+     "D 0-4 vs Werder Bremen",
+     "V 3-1 vs M'gladbach"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "C. Campbell",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "M. Muheim",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Omari",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Pherai",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Poulsen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Remberg",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 8.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 14.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.3986305364342417,
+    "A": 1.2785405785639732
+   },
+   "saison": {
+    "home": {
+     "pour": 1.75,
+     "contre": 2.04
+    },
+    "away": {
+     "pour": 1.3,
+     "contre": 1.76
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.88,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.9,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.74,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5324251120298001,
+    "D": 0.23237738702499675,
+    "A": 0.23519750094520303
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5827474919963139,
+    "D": 0.19798829905885262,
+    "A": 0.21926420894483362
+   },
+   "plus_de_2_5": 0.7106740613083262,
+   "les_deux_marquent": 0.672124498435359,
+   "score_probable": "2-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Elversberg",
+   "prob": 0.583
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 10,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5827,
+   "label": "Victoire Elversberg"
+  },
+  "N": {
+   "p": 0.198,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2193,
+   "label": "Victoire Hamburg"
+  },
+  "1N": {
+   "p": 0.7807,
+   "label": "Elversberg ou nul"
+  },
+  "N2": {
+   "p": 0.4173,
+   "label": "Nul ou Hamburg"
+  },
+  "12": {
+   "p": 0.802,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9733,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8831,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7107,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.5011,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1169,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2893,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.4989,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6916,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6721,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3279,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9001,
+   "label": "Elversberg marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7453,
+   "label": "Hamburg marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-17T15:13:14+00:00",
+ "sha256": "590ea962e76787f5a80ae4c8a03d2d9b327acc0359fa923c33128ab010e7dec7"
+}

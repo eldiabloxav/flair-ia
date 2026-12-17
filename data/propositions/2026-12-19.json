@@ -144,6 +144,54 @@
    "prob": 0.283,
    "price": 4.0,
    "noted_at": "2026-12-17T14:11:20+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 6645,
+   "match": "Leverkusen - Ein Frankfurt",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-19T14:30:00+00:00",
+   "selection": "H",
+   "label": "Leverkusen gagne",
+   "prob": 0.701,
+   "price": 1.4,
+   "noted_at": "2026-12-17T15:12:52+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 5966,
+   "match": "Man City - Hull",
+   "competition": "Premier League",
+   "utc_date": "2026-12-19T15:00:00+00:00",
+   "selection": "H",
+   "label": "Man City gagne",
+   "prob": 0.629,
+   "price": 1.21,
+   "noted_at": "2026-12-17T15:12:52+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5968,
+   "match": "Bournemouth - Coventry",
+   "competition": "Premier League",
+   "utc_date": "2026-12-19T15:00:00+00:00",
+   "selection": "HD",
+   "label": "Bournemouth ou nul (1N)",
+   "prob": 0.878,
+   "price": null,
+   "noted_at": "2026-12-17T15:12:52+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5962,
+   "match": "Leeds - Fulham",
+   "competition": "Premier League",
+   "utc_date": "2026-12-19T15:00:00+00:00",
+   "selection": "HD",
+   "label": "Leeds ou nul (1N)",
+   "prob": 0.8,
+   "price": null,
+   "noted_at": "2026-12-17T15:12:52+00:00"
   }
  ],
  "combos": []
