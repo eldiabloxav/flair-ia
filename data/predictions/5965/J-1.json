@@ -1,0 +1,413 @@
+{
+ "match_id": 5965,
+ "match": {
+  "id": 5965,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Brentford",
+  "away": "Newcastle",
+  "home_crest": "https://media.api-sports.io/football/teams/55.png",
+  "away_crest": "https://media.api-sports.io/football/teams/34.png",
+  "utc_date": "2026-12-19T12:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5562334907394193,
+  "D": 0.23050627321052936,
+  "A": 0.2132602360500513
+ },
+ "final_probs": {
+  "H": 0.5606084907394193,
+  "D": 0.23050627321052936,
+  "A": 0.2088852360500513
+ },
+ "market_probs": {
+  "H": 0.4923689449236895,
+  "D": 0.24618447246184474,
+  "A": 0.26144658261446585
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Em alta na Inglaterra, Igor Thiago é blindado pelo Brentford após entrar no radar de gigantes europeus",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/18/em-alta-na-inglaterra-igor-thiago-e-blindado-pelo-brentford-apos-entrar-no-radar-de-gigantes-europeus.ghtml",
+    "published": "2026-12-18T06:29:12+00:00"
+   },
+   {
+    "title": "Newcastle x Manchester City - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/26-12-2026/Newcastle-Manchestercity.ghtml",
+    "published": "2026-12-18T01:46:57+00:00"
+   },
+   {
+    "title": "Brentford vs Newcastle prediction: Top flight’s most goal-laden fixture to deliver again",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/brentford-vs-newcastle-prediction-top-flights-most-goal-laden-fixture-to-deliver-again",
+    "published": "2026-12-17T18:29:32+00:00"
+   },
+   {
+    "title": "Newcastle planeja construir novo estádio de quase R$ 10 bilhões; entenda",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/17/newcastle-planeja-construir-novo-estadio-de-quase-r-10-bilhoes-entenda.ghtml",
+    "published": "2026-12-17T08:33:24+00:00"
+   },
+   {
+    "title": "Newcastle ontvouwt ambitieuze plannen om iconisch St. James' Park te vervangen",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/newcastle-ontvouwt-ambitieuze-plannen-om-iconisch-st-james-park-te-vervangen",
+    "published": "2026-12-16T20:15:01+00:00"
+   },
+   {
+    "title": "Newcastle plant „neues Weltklasse-Stadion“ - St. James' Park muss weichen",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/legendarer-st-james-park-muss-wohl-weichen-newcastle-plant-neues-weltklasse-stadion-quot-/view/news/492511",
+    "published": "2026-12-16T20:16:40+00:00"
+   },
+   {
+    "title": "El Newcastle tendrá nuevo estadio",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261216/1004263967/newcastle-tendra-nuevo-estadio.html",
+    "published": "2026-12-16T20:18:41+00:00"
+   },
+   {
+    "title": "Neues Stadion und neuer Stadtteil: Newcastle plant Großprojekt",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/neues-stadion-und-neuer-stadtteil-newcastle-plant-grossprojekt-1281705/artikel#omrss",
+    "published": "2026-12-16T14:55:20+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.8825800389433867,
+  "A": 1.1485204235685633
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 12,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Brentford : 5 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 56%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Brentford : 5 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Brentford est nettement mieux classé à l'Elo (+132 points, terrain compris).",
+  "Forme sur 5 matchs : Brentford 11 pts, Newcastle 10 pts.",
+  "Buts attendus par le modèle : 1.9 – 1.1.",
+  "Blessés ou suspendus : Brentford 5, Newcastle 2.",
+  "Météo au coup d'envoi : Ciel dégagé, 9 °C, pluie 0 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNNVV",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-0 vs Fulham",
+     "N 1-1 vs Man City",
+     "N 1-1 vs Arsenal",
+     "V 4-0 vs Man United",
+     "V 4-0 vs Everton"
+    ]
+   },
+   "away": {
+    "serie": "VDVVN",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 3-0 vs Ipswich",
+     "D 0-1 vs Sunderland",
+     "V 2-1 vs Man United",
+     "V 1-0 vs Brighton",
+     "N 2-2 vs Arsenal"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "N. Collins",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Henry",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Hickey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Schuster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Wilson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Furo",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "Y. Yarmolyuk",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "E. Jaouen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Livramento",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 8.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 11.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 0,
+   "away_wins": 3,
+   "goals_avg": 4.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.8825800389433867,
+    "A": 1.1485204235685633
+   },
+   "saison": {
+    "home": {
+     "pour": 1.68,
+     "contre": 1.65
+    },
+    "away": {
+     "pour": 1.25,
+     "contre": 1.52
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.53,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.75,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.9,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.53,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.14,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4923689449236895,
+    "D": 0.24618447246184474,
+    "A": 0.26144658261446585
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5606084907394193,
+    "D": 0.23050627321052936,
+    "A": 0.2088852360500513
+   },
+   "plus_de_2_5": 0.5837391104993698,
+   "les_deux_marquent": 0.5774055125118822,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Brentford",
+   "prob": 0.561
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 12,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Brentford",
+    "prob": 0.561,
+    "best_price": 1.9,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.78,
+    "edge_pct": 6.5
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5606,
+   "label": "Victoire Brentford"
+  },
+  "N": {
+   "p": 0.2305,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2089,
+   "label": "Victoire Newcastle"
+  },
+  "1N": {
+   "p": 0.7911,
+   "label": "Brentford ou nul"
+  },
+  "N2": {
+   "p": 0.4394,
+   "label": "Nul ou Newcastle"
+  },
+  "12": {
+   "p": 0.7695,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9471,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8101,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5837,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3597,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1899,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4163,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6403,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.81,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5774,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4226,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8529,
+   "label": "Brentford marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6716,
+   "label": "Newcastle marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-18T12:33:22+00:00",
+ "sha256": "483889ca7b473fc26526fc2ae79c1adc87953a7fb4a397911a6e1950f7973644"
+}
