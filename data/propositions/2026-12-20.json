@@ -132,6 +132,18 @@
    "prob": 0.492,
    "price": 2.2,
    "noted_at": "2026-12-18T18:40:57+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 6416,
+   "match": "Atalanta - Napoli",
+   "competition": "Serie A",
+   "utc_date": "2026-12-20T19:45:00+00:00",
+   "selection": "H",
+   "label": "Atalanta gagne",
+   "prob": 0.438,
+   "price": 2.5,
+   "noted_at": "2026-12-18T19:42:55+00:00"
   }
  ],
  "combos": []
