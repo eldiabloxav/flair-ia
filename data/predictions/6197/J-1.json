@@ -1,0 +1,404 @@
+{
+ "match_id": 6197,
+ "match": {
+  "id": 6197,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Barcelona",
+  "away": "Sociedad",
+  "home_crest": "https://media.api-sports.io/football/teams/529.png",
+  "away_crest": "https://media.api-sports.io/football/teams/548.png",
+  "utc_date": "2026-12-19T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.8866154428986903,
+  "D": 0.07124346055610704,
+  "A": 0.04214109654520258
+ },
+ "final_probs": {
+  "H": 0.8734904428986904,
+  "D": 0.07124346055610706,
+  "A": 0.055266096545202585
+ },
+ "market_probs": {
+  "H": 0.854069743040063,
+  "D": 0.09011193367276106,
+  "A": 0.05581832328717589
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -50,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Barcelona x Real Sociedad em LaLiga: onde assistir ao vivo e horário",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/18/barcelona-x-real-sociedad-em-laliga-onde-assistir-ao-vivo-e-horario.ghtml",
+    "published": "2026-12-18T17:57:26+00:00"
+   },
+   {
+    "title": "Barcelona jagt die 100-Tore-Marke - doch Flick will nichts von Statistiken wissen",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/barcelona-jagt-die-100-tore-marke-doch-flick-will-nichts-von-statistiken-wissen-1282258/artikel#omrss",
+    "published": "2026-12-18T17:43:08+00:00"
+   },
+   {
+    "title": "Flick recupera efectivos ante la Real Sociedad y marca el plazo para la vuelta de Lamine",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264691/flick-recupera-efectivos-real-sociedad-marca-plazo-vuelta-lamine.html",
+    "published": "2026-12-18T16:21:51+00:00"
+   },
+   {
+    "title": "\"El Barça es fútbol total, da gusto verles jugar\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264685/premio-recibir-barcelona-fiesta.html",
+    "published": "2026-12-18T16:32:05+00:00"
+   },
+   {
+    "title": "Flick recupera a Pedri, pone nota al Barça y el club conoce a sus rivales en Copa y Champions",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264639/barca-acelera-2027-copa-champions-pedri-ultima-cita-spotify-camp-nou.html",
+    "published": "2026-12-18T17:14:36+00:00"
+   },
+   {
+    "title": "¿A qué hora es el Barcelona - Real Sociedad? TV, horario, dónde y cómo ver LaLiga EA Sports online hoy",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/a-que-hora-es-el-barcelona-real-sociedad-tv-horario-donde-y-como-ver-laliga-ea-sports-online-hoy-f202612-n/",
+    "published": "2026-12-18T16:00:00+00:00"
+   },
+   {
+    "title": "UWCL knockout draw results, bracket: Arsenal face PSG, Man City play Benfica before potential Barcelona clash",
+    "source": "cbssports.com",
+    "link": "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash/",
+    "published": "2026-12-18T14:15:30+00:00"
+   },
+   {
+    "title": "Matarazzo: “En Barcelona será clave aprovechar las ocasiones”",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/matarazzo-en-barcelona-sera-clave-aprovechar-las-ocasiones-f202612-n/",
+    "published": "2026-12-18T15:24:42+00:00"
+   }
+  ],
+  "applied_points_home": -1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "4-1",
+ "expected_goals": {
+  "H": 4.198472721004609,
+  "A": 1.010655378057593
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 16,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Barcelona : 6 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Sociedad : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 89%, le favori perd ou fait nul environ 1 fois sur 10.",
+  "Barcelona : 6 blessés ou suspendus.",
+  "Sociedad : 4 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Barcelona est nettement mieux classé à l'Elo (+428 points, terrain compris).",
+  "Forme sur 5 matchs : Barcelona 15 pts, Sociedad 6 pts.",
+  "Buts attendus par le modèle : 4.2 – 1.0.",
+  "Blessés ou suspendus : Barcelona 6, Sociedad 4.",
+  "Météo au coup d'envoi : Partiellement nuageux, 14 °C, pluie 0 mm, vent 9 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVVV",
+    "points_sur_15": 15,
+    "matchs": [
+     "V 6-0 vs Malaga",
+     "V 2-1 vs Man City",
+     "V 4-1 vs Celta",
+     "V 2-1 vs Ath Madrid",
+     "V 5-1 vs La Coruna"
+    ]
+   },
+   "away": {
+    "serie": "VVDDD",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 2-0 vs Getafe",
+     "V 3-2 vs Torreense",
+     "D 1-3 vs Villarreal",
+     "D 0-4 vs Real Madrid",
+     "D 2-4 vs Sevilla"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "R. Bardghji",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Christensen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. de Jong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "X. Espart",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Lamine Yamal",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Pedri",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Barrenetxea",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Herrera",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Martin",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "A. Odriozola",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 13.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 9.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 0,
+   "away_wins": 2,
+   "goals_avg": 2.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 4.198472721004609,
+    "A": 1.010655378057593
+   },
+   "saison": {
+    "home": {
+     "pour": 3.26,
+     "contre": 1.04
+    },
+    "away": {
+     "pour": 1.47,
+     "contre": 1.71
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 15.0,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 10.5,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.11,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.854069743040063,
+    "D": 0.09011193367276106,
+    "A": 0.05581832328717589
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.8734904428986904,
+    "D": 0.07124346055610706,
+    "A": 0.055266096545202585
+   },
+   "plus_de_2_5": 0.8914587582156248,
+   "les_deux_marquent": 0.6304093450716448,
+   "score_probable": "4-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Barcelona",
+   "prob": 0.873
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 16,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.8735,
+   "label": "Victoire Barcelona"
+  },
+  "N": {
+   "p": 0.0712,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0553,
+   "label": "Victoire Sociedad"
+  },
+  "1N": {
+   "p": 0.9447,
+   "label": "Barcelona ou nul"
+  },
+  "N2": {
+   "p": 0.1265,
+   "label": "Nul ou Sociedad"
+  },
+  "12": {
+   "p": 0.9288,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9937,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.9667,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.8915,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.7622,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.0333,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.1085,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.2378,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.4062,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6304,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3696,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9848,
+   "label": "Barcelona marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6393,
+   "label": "Sociedad marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-18T20:41:57+00:00",
+ "sha256": "b91659e61e79fb76929bf26c5c62fc7ea87638cbd128a968570f5c9069c6749c"
+}

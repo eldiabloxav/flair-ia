@@ -144,6 +144,18 @@
    "prob": 0.438,
    "price": 2.5,
    "noted_at": "2026-12-18T19:42:55+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 6200,
+   "match": "La Coruna - Real Madrid",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-20T20:00:00+00:00",
+   "selection": "A",
+   "label": "Real Madrid gagne",
+   "prob": 0.716,
+   "price": 1.19,
+   "noted_at": "2026-12-18T20:41:24+00:00"
   }
  ],
  "combos": []

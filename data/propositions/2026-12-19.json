@@ -420,6 +420,18 @@
    "prob": 0.802,
    "price": null,
    "noted_at": "2026-12-18T17:58:18+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6201,
+   "match": "Sevilla - Santander",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-19T13:00:00+00:00",
+   "selection": "DOM_MARQUE",
+   "label": "Sevilla marque",
+   "prob": 0.8985,
+   "price": null,
+   "noted_at": "2026-12-18T20:41:24+00:00"
   }
  ],
  "combos": [
@@ -787,6 +799,56 @@
    ],
    "prob": 0.701,
    "noted_at": "2026-12-18T19:42:55+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6645,
+     "12"
+    ],
+    [
+     5968,
+     "12"
+    ],
+    [
+     6644,
+     "12"
+    ],
+    [
+     6412,
+     "+0.5"
+    ],
+    [
+     6413,
+     "+0.5"
+    ],
+    [
+     6201,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.418,
+   "noted_at": "2026-12-18T20:41:24+00:00"
+  },
+  {
+   "source": "sur",
+   "legs": [
+    [
+     6197,
+     "H"
+    ],
+    [
+     5969,
+     "H"
+    ],
+    [
+     6200,
+     "A"
+    ]
+   ],
+   "prob": 0.462,
+   "noted_at": "2026-12-18T20:41:24+00:00"
   }
  ]
 }

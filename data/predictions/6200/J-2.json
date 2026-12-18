@@ -1,0 +1,401 @@
+{
+ "match_id": 6200,
+ "match": {
+  "id": 6200,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "La Coruna",
+  "away": "Real Madrid",
+  "home_crest": "https://media.api-sports.io/football/teams/544.png",
+  "away_crest": "https://media.api-sports.io/football/teams/541.png",
+  "utc_date": "2026-12-20T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.09335314684516002,
+  "D": 0.18147522616773903,
+  "A": 0.7251716269871009
+ },
+ "final_probs": {
+  "H": 0.10210314684516003,
+  "D": 0.18147522616773903,
+  "A": 0.7164216269871009
+ },
+ "market_probs": {
+  "H": 0.07829916883831313,
+  "D": 0.1322911781196774,
+  "A": 0.7894096530420095
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "L'AC Milan vise un grand talent du Real Madrid mais garde un œil... sur le Club de Bruges",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-18/lac-milan-vise-un-grand-talent-du-real-madrid-mais-garde-un-il-sur-le-club-de-bruges",
+    "published": "2026-12-18T07:00:00+00:00"
+   },
+   {
+    "title": "Man United: Verhandlung mit Real Madrid über höhere Ablöse für JJ Gabriel",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/man-utd-konnte-doch-million-fur-gabriel-von-real-kassieren-keine-halben-sachen-bei-zugangen/view/news/492672",
+    "published": "2026-12-18T18:07:23+00:00"
+   },
+   {
+    "title": "¿Qué postura debe tener el Real Madrid ante el pulso que le lanzó Endrick?",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261218/1004264729/postura-debe-real-madrid-pulso-le-lanzo-endrick.html",
+    "published": "2026-12-18T18:34:52+00:00"
+   },
+   {
+    "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
+    "published": "2026-08-01T07:00:00+00:00"
+   },
+   {
+    "title": "Real Madrid ‘advancing’ for Man Utd star as ‘amicable’ departure takes shape",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-real-madrid-jj-gabriel-amicable-departure",
+    "published": "2026-12-18T17:24:44+00:00"
+   },
+   {
+    "title": "El Real Madrid se enfrentará a un histórico que quiere dar el golpe en la Copa del Rey",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/espana/real-madrid-copa-rey-jose-mourinho-octavos-final_0_ugPeTixmNd.html",
+    "published": "2026-12-18T16:51:09+00:00"
+   },
+   {
+    "title": "El gesto de Mourinho con Endrick ante las dudas sobre su futuro en el Real Madrid",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/espana/endrick-instagram-mourinho-continuidad-salida-real-madrid_0_z7tIjq632H.html",
+    "published": "2026-12-18T17:32:16+00:00"
+   },
+   {
+    "title": "Busca por sequência e disputa com Mbappé: entenda por que Endrick quer sair do Real Madrid",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/18/busca-por-sequencia-e-disputa-com-mbappe-entenda-por-que-endrick-quer-sair-do-real-madrid.ghtml",
+    "published": "2026-12-18T16:16:34+00:00"
+   }
+  ],
+  "applied_points_home": 0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "0-2",
+ "expected_goals": {
+  "H": 0.7841944101004451,
+  "A": 2.0416880957976344
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 19,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Real Madrid (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "La Coruna : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Real Madrid : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 73%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Real Madrid : 3 blessés ou suspendus.",
+  "Real Madrid (favori) a peu d'enjeu au classement.",
+  "La Coruna : 3 blessés ou suspendus."
+ ],
+ "why": [
+  "Real Madrid est nettement mieux classé à l'Elo (+300 points, terrain compris).",
+  "Forme sur 5 matchs : La Coruna 5 pts, Real Madrid 10 pts.",
+  "Buts attendus par le modèle : 0.8 – 2.0.",
+  "Blessés ou suspendus : La Coruna 3, Real Madrid 3.",
+  "Météo au coup d'envoi : Couvert, 12 °C, pluie 0 mm, vent 11 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVDDN",
+    "points_sur_15": 5,
+    "matchs": [
+     "N 1-1 vs Ath Bilbao",
+     "V 2-1 vs Santander",
+     "D 1-5 vs Barcelona",
+     "D 1-3 vs Alaves",
+     "N 0-0 vs Espanol"
+    ]
+   },
+   "away": {
+    "serie": "VVNVD",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 5-0 vs Osasuna",
+     "V 4-2 vs Arsenal",
+     "N 1-1 vs Ath Bilbao",
+     "V 4-0 vs Sociedad",
+     "D 1-2 vs Alaves"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "N. Carrillo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Ede",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Gimenez",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "Z. Eddahchouri",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "Y. Hernandez",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "R. Asencio",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Mendy",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Rodrygo",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 11.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.7841944101004451,
+    "A": 2.0416880957976344
+   },
+   "saison": {
+    "home": {
+     "pour": 1.11,
+     "contre": 1.44
+    },
+    "away": {
+     "pour": 2.44,
+     "contre": 0.96
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.19,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 7.0,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 9.75,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.07829916883831313,
+    "D": 0.1322911781196774,
+    "A": 0.7894096530420095
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.10210314684516003,
+    "D": 0.18147522616773903,
+    "A": 0.7164216269871009
+   },
+   "plus_de_2_5": 0.5366835789761792,
+   "les_deux_marquent": 0.41785088558707123,
+   "score_probable": "0-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Real Madrid",
+   "prob": 0.716
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 19,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1021,
+   "label": "Victoire La Coruna"
+  },
+  "N": {
+   "p": 0.1815,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.7164,
+   "label": "Victoire Real Madrid"
+  },
+  "1N": {
+   "p": 0.2836,
+   "label": "La Coruna ou nul"
+  },
+  "N2": {
+   "p": 0.8979,
+   "label": "Nul ou Real Madrid"
+  },
+  "12": {
+   "p": 0.8185,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9375,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7765,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5367,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3138,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2235,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4633,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6862,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8436,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4179,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5821,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.4684,
+   "label": "La Coruna marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8869,
+   "label": "Real Madrid marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-18T20:42:01+00:00",
+ "sha256": "a786b4ade7a95a418a6677da6d4b9625bdf362ecaebed5d027f612aed61f5248"
+}
