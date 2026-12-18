@@ -1,0 +1,587 @@
+{
+ "match_id": 6647,
+ "match": {
+  "id": 6647,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "RB Leipzig",
+  "away": "Dortmund",
+  "home_crest": "https://media.api-sports.io/football/teams/173.png",
+  "away_crest": "https://media.api-sports.io/football/teams/165.png",
+  "utc_date": "2026-12-19T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.31390272942870723,
+  "D": 0.22875397933597597,
+  "A": 0.45734329123531686
+ },
+ "final_probs": {
+  "H": 0.38,
+  "D": 0.23,
+  "A": 0.39
+ },
+ "market_probs": {
+  "H": 0.4749330115158829,
+  "D": 0.22324040172635973,
+  "A": 0.30182658675775736
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.38,
+   "D": 0.23,
+   "A": 0.39
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.38,
+     "D": 0.23,
+     "A": 0.39
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 12,
+      "data_ref": "elo.probs.A",
+      "reason": "Le modèle Elo donne un avantage net à Dortmund (51.6% vs 26.3% pour Leipzig)."
+     },
+     {
+      "direction": "home",
+      "points": -8,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Le marché voit Leipzig comme favori (47.5% vs 30.2% pour Dortmund)."
+     },
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise est élevé (41) en raison des nombreux absents des deux côtés."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Dortmund affiche une forme extérieure solide avec 3 victoires en 5 matchs, malgré un match nul contre Arsenal.",
+     "RB Leipzig montre des signes de fragilité avec 3 défaites en 5 matchs et une défense très sollicitée.",
+     "Les absences massives (5 pour Leipzig, 8 pour Dortmund) pourraient déséquilibrer le match."
+    ],
+    "doubts": [
+     "Les absences de joueurs clés pourraient être compensées par des jeunes talents ou des remplaçants.",
+     "La motivation de Leipzig pourrait être affectée par leur position en championnat (5e à 4 points de l'Europe).",
+     "Dortmund, leader, pourrait gérer son effectif pour préserver ses joueurs pour d'autres matchs."
+    ],
+    "summary": "RB Leipzig arrive avec une forme irrégulière (1V, 2N, 2D) et une défense fragilisée par les absences. Dortmund, leader du championnat, montre une bonne dynamique (3V, 1N, 1D) malgré des absences majeures. Les xG sont proches (1.66 pour Leipzig, 1.61 pour Dortmund), mais le risque de surprise est élevé (41) en raison des nombreux blessés. Le marché favorise Leipzig (47.5%), mais le modèle Elo et les absences donnent un léger avantage à Dortmund. Verdict : match serré avec une probabilité élevée de buts (68% de plus de 1.5 buts) et une tendance vers un score nul ou une victoire étroite de Dortmund.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.35,
+     "BTTS": 0.65
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.38,
+     "D": 0.23,
+     "A": 0.39
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 12,
+      "data_ref": "elo.probs.A",
+      "reason": "Le modèle Elo donne un avantage net à Dortmund (51.6% vs 26.3% pour Leipzig)."
+     },
+     {
+      "direction": "home",
+      "points": -8,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Le marché voit Leipzig comme favori (47.5% vs 30.2% pour Dortmund)."
+     },
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise est élevé (41) en raison des nombreux absents des deux côtés."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Dortmund affiche une forme extérieure solide avec 3 victoires en 5 matchs, malgré un match nul contre Arsenal.",
+     "RB Leipzig montre des signes de fragilité avec 3 défaites en 5 matchs et une défense très sollicitée.",
+     "Les absences massives (5 pour Leipzig, 8 pour Dortmund) pourraient déséquilibrer le match."
+    ],
+    "doubts": [
+     "Les absences de joueurs clés pourraient être compensées par des jeunes talents ou des remplaçants.",
+     "La motivation de Leipzig pourrait être affectée par leur position en championnat (5e à 4 points de l'Europe).",
+     "Dortmund, leader, pourrait gérer son effectif pour préserver ses joueurs pour d'autres matchs."
+    ],
+    "summary": "RB Leipzig arrive avec une forme irrégulière (1V, 2N, 2D) et une défense fragilisée par les absences. Dortmund, leader du championnat, montre une bonne dynamique (3V, 1N, 1D) malgré des absences majeures. Les xG sont proches (1.66 pour Leipzig, 1.61 pour Dortmund), mais le risque de surprise est élevé (41) en raison des nombreux blessés. Le marché favorise Leipzig (47.5%), mais le modèle Elo et les absences donnent un léger avantage à Dortmund. Verdict : match serré avec une probabilité élevée de buts (68% de plus de 1.5 buts) et une tendance vers un score nul ou une victoire étroite de Dortmund.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.35,
+     "BTTS": 0.65
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.38,
+   "D": 0.23,
+   "A": 0.39
+  },
+  "raw_average": {
+   "H": 0.38,
+   "D": 0.23,
+   "A": 0.39
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "RB Leipzig: Druck auf Demichelis – Schmidt fehlt Überzeugung bei Nagelsmann",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/druck-auf-demichelis-in-leipzig-wachst-boss-schmidt-fehlt-uberzeugung-bei-nagelsmann/view/news/492643",
+    "published": "2026-12-18T12:53:31+00:00"
+   },
+   {
+    "title": "OFICIAL: Waldemar Anton renova com o Dortmund",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/alemanha/oficial-waldemar-anton-renova-com-o-dortmund",
+    "published": "2026-12-18T10:14:23+00:00"
+   },
+   {
+    "title": "RB Leipzig : Marcel Schäfer refait sa spéciale à Arsenal et au PSG !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a5738162948494911566-rb-leipzig-marcel-schafer-refait-sa-speciale-a-arsenal-et-au-psg",
+    "published": "2026-12-18T08:37:16+00:00"
+   },
+   {
+    "title": "Nusa mit Arsenal einig – RB Leipzig schließt Winter-Wechsel aus",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/-sky-quot-nusa-grundsatzlich-mit-arsenal-einig-leipzig-schliesst-wechsel-im-winter-aus/view/news/492584",
+    "published": "2026-12-17T17:55:20+00:00"
+   },
+   {
+    "title": "Le RB Leipzig ferme définitivement la porte à un départ d’Antonio Nusa cet hiver !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8484945701862512016-le-rb-leipzig-ferme-definitivement-la-porte-a-un-depart-dantonio-nusa-cet-hiver",
+    "published": "2026-12-17T21:00:50+00:00"
+   },
+   {
+    "title": "Arsenal: RB Leipzig reach decision on selling Antonio Nusa to Gunners in January with ‘agreement’ struck",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-rb-leipzig-reach-decision-selling-antonio-nusa-january-agreement-struck",
+    "published": "2026-12-17T20:03:28+00:00"
+   },
+   {
+    "title": "Transfer rumors, news: Man United eye Dortmund defender Schlotterbeck",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+    "published": "2026-12-18T08:42:17+00:00"
+   },
+   {
+    "title": "Nusa mit Arsenal einig – RB Leipzig schließt Winter-Wechsel aus",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/-sky-quot-nusa-mit-arsenal-grundsatzlich-einig-leipzig-schliesst-winter-wechsel-aus/view/news/492584",
+    "published": "2026-12-17T17:55:20+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.657905273274134,
+  "A": 1.6107670024156022
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 41,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "RB Leipzig : 5 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Dortmund : 8 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 16 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 46%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Le marché voit le match autrement (écart de 16 pts).",
+  "Dortmund : 8 blessés ou suspendus.",
+  "Le favori du marché n'est pas celui du modèle.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Dortmund est nettement mieux classé à l'Elo (+90 points, terrain compris).",
+  "Forme sur 5 matchs : RB Leipzig 5 pts, Dortmund 10 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.6.",
+  "Blessés ou suspendus : RB Leipzig 5, Dortmund 8.",
+  "Météo au coup d'envoi : Couvert, 8 °C, pluie 0 mm, vent 10 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDNV",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 1-4 vs FC Koln",
+     "N 1-1 vs Man United",
+     "D 1-3 vs Mainz",
+     "N 2-2 vs Freiburg",
+     "V 3-1 vs Lens"
+    ]
+   },
+   "away": {
+    "serie": "VVVDN",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 4-2 vs Augsburg",
+     "V 2-1 vs Inter",
+     "V 1-0 vs Schalke 04",
+     "D 1-2 vs Leverkusen",
+     "N 1-1 vs Arsenal"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Esteve",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Guiu",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Ouedraogo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Seiwald",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Zingerle",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "W. Anton",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Can",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Inacio",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Karetsas",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Konstantelias",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Lerma",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Reggiani",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Svensson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Beier",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 8.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.0,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 2,
+   "away_wins": 1,
+   "goals_avg": 3.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.657905273274134,
+    "A": 1.6107670024156022
+   },
+   "saison": {
+    "home": {
+     "pour": 2.63,
+     "contre": 1.78
+    },
+    "away": {
+     "pour": 1.53,
+     "contre": 1.44
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.12,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.1,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.95,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4749330115158829,
+    "D": 0.22324040172635973,
+    "A": 0.30182658675775736
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.38,
+    "D": 0.23,
+    "A": 0.39
+   },
+   "plus_de_2_5": 0.6342414690269169,
+   "les_deux_marquent": 0.6388841821683922,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Dortmund",
+   "prob": 0.39
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 41,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Dortmund",
+    "prob": 0.39,
+    "best_price": 3.12,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.56,
+    "edge_pct": 21.7
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "RB Leipzig arrive avec une forme irrégulière (1V, 2N, 2D) et une défense fragilisée par les absences. Dortmund, leader du championnat, montre une bonne dynamique (3V, 1N, 1D) malgré des absences majeures. Les xG sont proches (1.66 pour Leipzig, 1.61 pour Dortmund), mais le risque de surprise est élevé (41) en raison des nombreux blessés. Le marché favorise Leipzig (47.5%), mais le modèle Elo et les absences donnent un léger avantage à Dortmund. Verdict : match serré avec une probabilité élevée de buts (68% de plus de 1.5 buts) et une tendance vers un score nul ou une victoire étroite de Dortmund."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.38,
+   "label": "Victoire RB Leipzig"
+  },
+  "N": {
+   "p": 0.23,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.39,
+   "label": "Victoire Dortmund"
+  },
+  "1N": {
+   "p": 0.61,
+   "label": "RB Leipzig ou nul"
+  },
+  "N2": {
+   "p": 0.62,
+   "label": "Nul ou Dortmund"
+  },
+  "12": {
+   "p": 0.77,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9601,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8394,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6342,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4127,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1606,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3658,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5873,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7683,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6389,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3611,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7654,
+   "label": "RB Leipzig marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8336,
+   "label": "Dortmund marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.38,
+   "N": 0.23,
+   "2": 0.39,
+   "1N": 0.61,
+   "N2": 0.62,
+   "12": 0.77,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.35,
+   "+3.5": 0.65,
+   "BTTS_O": 0.65,
+   "BTTS_N": 0.35
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-18T17:13:55+00:00",
+ "sha256": "cce3d609f0e635c8a21ea8fa3081bb2f41acad6d91f007271cb1d6c423308d90"
+}

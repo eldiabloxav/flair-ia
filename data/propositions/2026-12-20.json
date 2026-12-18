@@ -108,6 +108,18 @@
    "prob": 0.367,
    "price": 3.0,
    "noted_at": "2026-12-18T14:11:55+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 5969,
+   "match": "Arsenal - Man United",
+   "competition": "Premier League",
+   "utc_date": "2026-12-20T16:30:00+00:00",
+   "selection": "H",
+   "label": "Arsenal gagne",
+   "prob": 0.734,
+   "price": 1.35,
+   "noted_at": "2026-12-18T17:11:28+00:00"
   }
  ],
  "combos": []

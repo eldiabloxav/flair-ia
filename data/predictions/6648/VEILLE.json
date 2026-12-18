@@ -1,0 +1,542 @@
+{
+ "match_id": 6648,
+ "match": {
+  "id": 6648,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Mainz",
+  "away": "FC Koln",
+  "home_crest": "https://media.api-sports.io/football/teams/164.png",
+  "away_crest": "https://media.api-sports.io/football/teams/192.png",
+  "utc_date": "2026-12-19T14:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5110055501535848,
+  "D": 0.2282027734253053,
+  "A": 0.2607916764211098
+ },
+ "final_probs": {
+  "H": 0.52,
+  "D": 0.23,
+  "A": 0.25
+ },
+ "market_probs": {
+  "H": 0.4851617478588184,
+  "D": 0.24753150400960122,
+  "A": 0.2673067481315804
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.52,
+   "D": 0.23,
+   "A": 0.25
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.52,
+     "D": 0.23,
+     "A": 0.25
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "elo.rating_home",
+      "reason": "Écart Elo favorable à Mainz (1489 vs 1434) mais impact réduit par les absences massives à Cologne."
+     },
+     {
+      "direction": "away",
+      "points": -10,
+      "data_ref": "absences",
+      "reason": "FC Köln privé de 8 joueurs clés (dont 7 blessés), ce qui déséquilibre fortement son effectif."
+     },
+     {
+      "direction": "draw",
+      "points": 5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Contexte de match serré avec peu d'enjeu pour Mainz et météo perturbante (pluie faible)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Mainz, bien que favori Elo, voit son avantage réduit par des absences majeures à domicile (Potulski, Silas, Sano incertain).",
+     "FC Köln, déjà en difficulté défensive, perd 8 joueurs dont des cadres comme Skhiri ou Dallinga, fragilisant leur attaque.",
+     "La météo (pluie faible) peut favoriser un jeu plus direct et moins technique, réduisant l'écart entre les équipes."
+    ],
+    "doubts": [
+     "L'impact réel des absences à Cologne reste difficile à quantifier sans compositions précises.",
+     "Mainz, en milieu de tableau, pourrait sous-estimer l'enjeu et manquer de motivation.",
+     "La forme récente de Mainz (2 victoires, 3 défaites) et celle de Cologne (2 victoires, 3 défaites) sont contrastées."
+    ],
+    "summary": "Mainz (12e) et Cologne (11e) se neutralisent dans un match sans enjeu majeur. Les absences massives à Cologne (8 joueurs) et celles à domicile pour Mainz (Potulski, Silas) déséquilibrent les compositions. Les xG (1.75 vs 1.40) et l'Elo (1490 vs 1434) donnent un léger avantage aux locaux, mais la pluie et le manque de motivation pourraient limiter les buts. Verdict : match serré avec une probabilité élevée de score bas (1-1 ou 2-1), mais un risque de surprise lié aux absences. Probabilité estimée : 52% pour le nul.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.52,
+     "D": 0.23,
+     "A": 0.25
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "elo.rating_home",
+      "reason": "Écart Elo favorable à Mainz (1489 vs 1434) mais impact réduit par les absences massives à Cologne."
+     },
+     {
+      "direction": "away",
+      "points": -10,
+      "data_ref": "absences",
+      "reason": "FC Köln privé de 8 joueurs clés (dont 7 blessés), ce qui déséquilibre fortement son effectif."
+     },
+     {
+      "direction": "draw",
+      "points": 5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Contexte de match serré avec peu d'enjeu pour Mainz et météo perturbante (pluie faible)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Mainz, bien que favori Elo, voit son avantage réduit par des absences majeures à domicile (Potulski, Silas, Sano incertain).",
+     "FC Köln, déjà en difficulté défensive, perd 8 joueurs dont des cadres comme Skhiri ou Dallinga, fragilisant leur attaque.",
+     "La météo (pluie faible) peut favoriser un jeu plus direct et moins technique, réduisant l'écart entre les équipes."
+    ],
+    "doubts": [
+     "L'impact réel des absences à Cologne reste difficile à quantifier sans compositions précises.",
+     "Mainz, en milieu de tableau, pourrait sous-estimer l'enjeu et manquer de motivation.",
+     "La forme récente de Mainz (2 victoires, 3 défaites) et celle de Cologne (2 victoires, 3 défaites) sont contrastées."
+    ],
+    "summary": "Mainz (12e) et Cologne (11e) se neutralisent dans un match sans enjeu majeur. Les absences massives à Cologne (8 joueurs) et celles à domicile pour Mainz (Potulski, Silas) déséquilibrent les compositions. Les xG (1.75 vs 1.40) et l'Elo (1490 vs 1434) donnent un léger avantage aux locaux, mais la pluie et le manque de motivation pourraient limiter les buts. Verdict : match serré avec une probabilité élevée de score bas (1-1 ou 2-1), mais un risque de surprise lié aux absences. Probabilité estimée : 52% pour le nul.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.52,
+   "D": 0.23,
+   "A": 0.25
+  },
+  "raw_average": {
+   "H": 0.52,
+   "D": 0.23,
+   "A": 0.25
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Augenprellung: Mainz muss auf Sano verzichten",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/augenprellung-mainz-muss-auf-sano-verzichten-1282269/artikel#omrss",
+    "published": "2026-12-18T12:18:42+00:00"
+   },
+   {
+    "title": "Tietz bald für Polen? Mainz-Stürmer träumt von DFB-Debüt",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/-sky-quot-polen-bemuht-sich-um-tietz-mainz-sturmer-unter-treffsichersten-deutschen/view/news/492615",
+    "published": "2026-12-18T08:59:10+00:00"
+   },
+   {
+    "title": "1. FC Köln und Trainer Kwasniok einigen sich außergerichtlich",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/1-fc-koln-und-trainer-kwasniok-einigen-sich-aussergerichtlich-erneute-ksc-geruchte/view/news/492468",
+    "published": "2026-12-15T20:36:11+00:00"
+   },
+   {
+    "title": "Kwasniok und Köln legen Rechtsstreit vorzeitig bei",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/kwasniok-und-koeln-legen-rechtsstreit-vorzeitig-bei-1281499/artikel#omrss",
+    "published": "2026-12-15T20:11:16+00:00"
+   },
+   {
+    "title": "LIVE! Andrade-Solo bringt Köln in Führung - Bayer im doppelten Alupech",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/leverkusen-gegen-koeln-2026-frauen-bundesliga-5243513/spielbericht#omrss",
+    "published": "2026-12-14T16:38:35+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7482274067560495,
+  "A": 1.404903604976398
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 14,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Mainz (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "FC Koln : 8 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 51%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Mainz (favori) a peu d'enjeu au classement.",
+  "FC Koln : 8 blessés ou suspendus.",
+  "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles..",
+  "Confrontations directes : l'outsider a gagné 2 des 4 derniers duels."
+ ],
+ "why": [
+  "Mainz est nettement mieux classé à l'Elo (+115 points, terrain compris).",
+  "Forme sur 5 matchs : Mainz 6 pts, FC Koln 7 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.4.",
+  "Blessés ou suspendus : Mainz 2, FC Koln 8.",
+  "Météo au coup d'envoi : Pluie faible, 8 °C, pluie 0.3 mm, vent 12 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVDD",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 1-4 vs Freiburg",
+     "V 3-1 vs RB Leipzig",
+     "V 2-1 vs Union Berlin",
+     "D 1-3 vs Augsburg",
+     "D 1-2 vs Bayern Munich"
+    ]
+   },
+   "away": {
+    "serie": "VDVND",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 4-1 vs RB Leipzig",
+     "D 0-2 vs Augsburg",
+     "V 5-0 vs Elversberg",
+     "N 1-1 vs Bayern Munich",
+     "D 1-2 vs Leverkusen"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "K. Potulski",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Silas",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Sano",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Castro-Montes",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Dallinga",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Hubers",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Rondic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Schmied",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Schwabe",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Skhiri",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. van den Berg",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 7.5,
+   "pluie_mm": 0.3,
+   "vent_kmh": 11.6,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 0,
+   "draws": 2,
+   "away_wins": 2,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.7482274067560495,
+    "A": 1.404903604976398
+   },
+   "saison": {
+    "home": {
+     "pour": 1.78,
+     "contre": 1.75
+    },
+    "away": {
+     "pour": 1.89,
+     "contre": 1.63
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.4,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.73,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.93,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4851617478588184,
+    "D": 0.24753150400960122,
+    "A": 0.2673067481315804
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.52,
+    "D": 0.23,
+    "A": 0.25
+   },
+   "plus_de_2_5": 0.6102268224057361,
+   "les_deux_marquent": 0.6107501330327554,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Mainz",
+   "prob": 0.52
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 14,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Mainz (12e) et Cologne (11e) se neutralisent dans un match sans enjeu majeur. Les absences massives à Cologne (8 joueurs) et celles à domicile pour Mainz (Potulski, Silas) déséquilibrent les compositions. Les xG (1.75 vs 1.40) et l'Elo (1490 vs 1434) donnent un léger avantage aux locaux, mais la pluie et le manque de motivation pourraient limiter les buts. Verdict : match serré avec une probabilité élevée de score bas (1-1 ou 2-1), mais un risque de surprise lié aux absences. Probabilité estimée : 52% pour le nul."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.52,
+   "label": "Victoire Mainz"
+  },
+  "N": {
+   "p": 0.23,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.25,
+   "label": "Victoire FC Koln"
+  },
+  "1N": {
+   "p": 0.75,
+   "label": "Mainz ou nul"
+  },
+  "N2": {
+   "p": 0.48,
+   "label": "Nul ou FC Koln"
+  },
+  "12": {
+   "p": 0.77,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9554,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8245,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6102,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.387,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1755,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3898,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.613,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7889,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6108,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3892,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8455,
+   "label": "Mainz marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7207,
+   "label": "FC Koln marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.52,
+   "N": 0.23,
+   "2": 0.25,
+   "1N": 0.75,
+   "N2": 0.48,
+   "12": 0.77,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-18T17:13:13+00:00",
+ "sha256": "232357d69b3bdd3baad9ce19d05a989227ca9b72bc23aa607bc39de0cd13494f"
+}

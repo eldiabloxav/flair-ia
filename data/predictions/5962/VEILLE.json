@@ -1,0 +1,548 @@
+{
+ "match_id": 5962,
+ "match": {
+  "id": 5962,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Leeds",
+  "away": "Fulham",
+  "home_crest": "https://media.api-sports.io/football/teams/63.png",
+  "away_crest": "https://media.api-sports.io/football/teams/36.png",
+  "utc_date": "2026-12-19T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5150082127766278,
+  "D": 0.28489703078782597,
+  "A": 0.2000947564355463
+ },
+ "final_probs": {
+  "H": 0.52,
+  "D": 0.27,
+  "A": 0.21
+ },
+ "market_probs": {
+  "H": 0.5286252230870577,
+  "D": 0.2559217349865915,
+  "A": 0.21545304192635092
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.52,
+   "D": 0.27,
+   "A": 0.21
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.52,
+     "D": 0.27,
+     "A": 0.21
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "elo.probs.H",
+      "reason": "L'avantage Elo à domicile est marqué (128.5 points) malgré des absences côté Leeds."
+     },
+     {
+      "direction": "away",
+      "points": -5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Fulham, en lutte pour le maintien, a une motivation forte et 6 absences majeures."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Leeds a un avantage Elo significatif à domicile malgré 3 absences (dont 2 titulaires probables).",
+     "Fulham, en crise défensive (6 absences), pourrait souffrir face à une attaque de Leeds en forme.",
+     "Les confrontations récentes (1 victoire chacun) et un xG équilibré (2.17) confirment un match serré."
+    ],
+    "doubts": [
+     "L'incertitude sur les compositions (indisponibles) pourrait fausser les projections.",
+     "La motivation de Leeds pour l'Europe (7e) est moins forte que celle de Fulham pour le maintien.",
+     "Les blessures cumulées des deux équipes pourraient réduire l'intensité du match."
+    ],
+    "summary": "Leeds aligne une forme irrégulière (2 victoires, 2 défaites sur 5 matchs) mais domine Fulham en Elo (1557 vs 1488). Les absences côté Fulham (6 joueurs clés) fragilisent leur défense, tandis que Leeds en a 3 mais avec des joueurs offensifs moins impactés. Les xG (1.34 vs 0.83) et les confrontations (1 victoire chacun) suggèrent un match équilibré. Verdict : match serré avec une légère préférence pour Leeds à domicile, mais la motivation de Fulham pourrait créer des surprises. Probabilité estimée : 52% pour Leeds, 27% pour le nul, 21% pour Fulham.",
+    "goals": {
+     "O1.5": 0.58,
+     "U3.5": 0.65,
+     "BTTS": 0.42
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.52,
+     "D": 0.27,
+     "A": 0.21
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "elo.probs.H",
+      "reason": "L'avantage Elo à domicile est marqué (128.5 points) malgré des absences côté Leeds."
+     },
+     {
+      "direction": "away",
+      "points": -5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Fulham, en lutte pour le maintien, a une motivation forte et 6 absences majeures."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Leeds a un avantage Elo significatif à domicile malgré 3 absences (dont 2 titulaires probables).",
+     "Fulham, en crise défensive (6 absences), pourrait souffrir face à une attaque de Leeds en forme.",
+     "Les confrontations récentes (1 victoire chacun) et un xG équilibré (2.17) confirment un match serré."
+    ],
+    "doubts": [
+     "L'incertitude sur les compositions (indisponibles) pourrait fausser les projections.",
+     "La motivation de Leeds pour l'Europe (7e) est moins forte que celle de Fulham pour le maintien.",
+     "Les blessures cumulées des deux équipes pourraient réduire l'intensité du match."
+    ],
+    "summary": "Leeds aligne une forme irrégulière (2 victoires, 2 défaites sur 5 matchs) mais domine Fulham en Elo (1557 vs 1488). Les absences côté Fulham (6 joueurs clés) fragilisent leur défense, tandis que Leeds en a 3 mais avec des joueurs offensifs moins impactés. Les xG (1.34 vs 0.83) et les confrontations (1 victoire chacun) suggèrent un match équilibré. Verdict : match serré avec une légère préférence pour Leeds à domicile, mais la motivation de Fulham pourrait créer des surprises. Probabilité estimée : 52% pour Leeds, 27% pour le nul, 21% pour Fulham.",
+    "goals": {
+     "O1.5": 0.58,
+     "U3.5": 0.65,
+     "BTTS": 0.42
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.52,
+   "D": 0.27,
+   "A": 0.21
+  },
+  "raw_average": {
+   "H": 0.52,
+   "D": 0.27,
+   "A": 0.21
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Danny Mills reveals why he refused to play against Leeds for Middlesbrough",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/person/i-could-be-hammering-a-nail-into-the-coffin-danny-mills-on-why-he-refused-to-face-leeds-while-on-loan-at-middlesbrough",
+    "published": "2026-12-18T10:11:46+00:00"
+   },
+   {
+    "title": "Brighton and Leeds double-up plus Chelsea star brought back in from the cold: The best FPL Free Hit XI for Gameweek 16",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/brighton-and-leeds-double-up-plus-chelsea-star-brought-back-in-from-the-cold-the-best-fpl-free-hit-xi-for-gameweek-16",
+    "published": "2026-12-18T08:00:00+00:00"
+   },
+   {
+    "title": "Leeds United nearly sacked Daniel Farke days after promotion but 18 months on he has them eyeing Europe",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/person/coaches-managers/leeds-united-nearly-sacked-daniel-farke-days-after-promotion-but-18-months-on-he-has-them-eyeing-europe",
+    "published": "2026-12-18T07:00:00+00:00"
+   },
+   {
+    "title": "Chelsea, Arsenal e Fulham su Kike Salas: il Siviglia chiede almeno 50 milioni",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/chelsea-arsenal-fulham-kike-salas-siviglia-chiede-50-2304769",
+    "published": "2026-12-17T18:27:40+00:00"
+   },
+   {
+    "title": "Chelsea, Villa and Leeds mistakes among eight summer signings who could already move again in January",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/summer-signings-january-transfers-move-again-2027",
+    "published": "2026-12-17T07:26:20+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3438370131431403,
+  "A": 0.8308619558123372
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 29,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fulham joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Leeds : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Fulham : 6 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.2 buts attendus) : un seul but peut tout changer"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Leeds : 3 blessés ou suspendus.",
+  "Fulham joue le maintien (motivation forte).",
+  "Match attendu fermé (2.2 buts attendus) : un seul but peut tout changer."
+ ],
+ "why": [
+  "Leeds est nettement mieux classé à l'Elo (+128 points, terrain compris).",
+  "Forme sur 5 matchs : Leeds 10 pts, Fulham 3 pts.",
+  "Buts attendus par le modèle : 1.3 – 0.8.",
+  "Blessés ou suspendus : Leeds 3, Fulham 6.",
+  "Météo au coup d'envoi : Partiellement nuageux, 8 °C, pluie 0 mm, vent 8 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVDVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "N 0-0 vs Liverpool",
+     "V 2-1 vs Ipswich",
+     "D 0-2 vs Man City",
+     "V 3-0 vs Coventry",
+     "V 4-1 vs Chelsea"
+    ]
+   },
+   "away": {
+    "serie": "DNNDN",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 0-2 vs Brentford",
+     "N 2-2 vs Everton",
+     "N 1-1 vs Tottenham",
+     "D 1-2 vs Bournemouth",
+     "N 1-1 vs Man City"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "B. Aaronson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Joseph",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Okafor",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Gudmundsson",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "O. Bobb",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. King",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Larsson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Lecomte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Sessegnon",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Smith Rowe",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 8.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 8.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 0,
+   "away_wins": 1,
+   "goals_avg": 1.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3438370131431403,
+    "A": 0.8308619558123372
+   },
+   "saison": {
+    "home": {
+     "pour": 1.43,
+     "contre": 1.17
+    },
+    "away": {
+     "pour": 1.42,
+     "contre": 1.46
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.35,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.76,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.82,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.74,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5286252230870577,
+    "D": 0.2559217349865915,
+    "A": 0.21545304192635092
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.52,
+    "D": 0.27,
+    "A": 0.21
+   },
+   "plus_de_2_5": 0.3704942381390432,
+   "les_deux_marquent": 0.40988561034405757,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Leeds",
+   "prob": 0.52
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 29,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.63,
+    "best_price": 1.74,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.59,
+    "edge_pct": 9.5
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Leeds aligne une forme irrégulière (2 victoires, 2 défaites sur 5 matchs) mais domine Fulham en Elo (1557 vs 1488). Les absences côté Fulham (6 joueurs clés) fragilisent leur défense, tandis que Leeds en a 3 mais avec des joueurs offensifs moins impactés. Les xG (1.34 vs 0.83) et les confrontations (1 victoire chacun) suggèrent un match équilibré. Verdict : match serré avec une légère préférence pour Leeds à domicile, mais la motivation de Fulham pourrait créer des surprises. Probabilité estimée : 52% pour Leeds, 27% pour le nul, 21% pour Fulham."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.52,
+   "label": "Victoire Leeds"
+  },
+  "N": {
+   "p": 0.27,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.21,
+   "label": "Victoire Fulham"
+  },
+  "1N": {
+   "p": 0.79,
+   "label": "Leeds ou nul"
+  },
+  "N2": {
+   "p": 0.48,
+   "label": "Nul ou Fulham"
+  },
+  "12": {
+   "p": 0.73,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8807,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6449,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3705,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1757,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3551,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6295,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8243,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9302,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4099,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5901,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7543,
+   "label": "Leeds marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5363,
+   "label": "Fulham marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.52,
+   "N": 0.27,
+   "2": 0.21,
+   "1N": 0.79,
+   "N2": 0.48,
+   "12": 0.73,
+   "+1.5": 0.58,
+   "-1.5": 0.42,
+   "-3.5": 0.65,
+   "+3.5": 0.35,
+   "BTTS_O": 0.42,
+   "BTTS_N": 0.58
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-18T17:13:25+00:00",
+ "sha256": "d5bf9f28afa433c89d53de7b9bf0c74896fd6f739681217539fe8fc97ab03346"
+}

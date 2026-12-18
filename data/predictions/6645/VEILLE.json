@@ -1,0 +1,507 @@
+{
+ "match_id": 6645,
+ "match": {
+  "id": 6645,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Leverkusen",
+  "away": "Ein Frankfurt",
+  "home_crest": "https://media.api-sports.io/football/teams/168.png",
+  "away_crest": "https://media.api-sports.io/football/teams/169.png",
+  "utc_date": "2026-12-19T14:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6967407528402896,
+  "D": 0.1605716892298295,
+  "A": 0.14268755792988086
+ },
+ "final_probs": {
+  "H": 0.714375,
+  "D": 0.16,
+  "A": 0.12562500000000001
+ },
+ "market_probs": {
+  "H": 0.6539628413108343,
+  "D": 0.1753378632500063,
+  "A": 0.17069929543915954
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.71,
+   "D": 0.16,
+   "A": 0.13
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.71,
+     "D": 0.16,
+     "A": 0.13
+    },
+    "likely_score": "2-1",
+    "confidence": "élevé",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (231.3) et la probabilité Elo (71.5%) suggèrent un avantage marqué pour Leverkusen."
+     },
+     {
+      "direction": "away",
+      "points": -3,
+      "data_ref": "risque_surprise.score",
+      "reason": "Ein Frankfurt est invaincu sur ses 4 derniers matchs, ce qui réduit légèrement l'écart."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Leverkusen domine largement les confrontations directes (6 victoires, 0 défaite) avec une moyenne de 4.17 buts par match.",
+     "L'équipe à domicile affiche une forme exceptionnelle (5 victoires en 5 matchs) et vise le titre.",
+     "Ein Frankfurt, 6e, est en difficulté défensive malgré son invincibilité récente."
+    ],
+    "doubts": [
+     "L'absence de 5 joueurs clés pour Leverkusen (dont Andrich et Boniface) pourrait perturber l'équilibre offensif.",
+     "Ein Frankfurt a marqué à chaque match récent, ce qui pourrait compliquer une victoire nette."
+    ],
+    "summary": "Leverkusen arrive en pleine confiance avec 5 victoires consécutives et un écart Elo très favorable (1701 vs 1529). Ein Frankfurt, invaincu mais en milieu de classement, montre des signes de fragilité malgré ses résultats récents. Les xG (2.70 vs 1.29) et les confrontations historiques (6 victoires pour Leverkusen) renforcent l'avis favorable. Le risque de surprise est modéré (18%) en raison des absences et de la dynamique adverse. Verdict : victoire probable de Leverkusen avec une probabilité élevée de plus de 1.5 buts.",
+    "goals": {
+     "O1.5": 0.82,
+     "U3.5": 0.78,
+     "BTTS": 0.75
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.71,
+     "D": 0.16,
+     "A": 0.13
+    },
+    "likely_score": "2-1",
+    "confidence": "élevé",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (231.3) et la probabilité Elo (71.5%) suggèrent un avantage marqué pour Leverkusen."
+     },
+     {
+      "direction": "away",
+      "points": -3,
+      "data_ref": "risque_surprise.score",
+      "reason": "Ein Frankfurt est invaincu sur ses 4 derniers matchs, ce qui réduit légèrement l'écart."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Leverkusen domine largement les confrontations directes (6 victoires, 0 défaite) avec une moyenne de 4.17 buts par match.",
+     "L'équipe à domicile affiche une forme exceptionnelle (5 victoires en 5 matchs) et vise le titre.",
+     "Ein Frankfurt, 6e, est en difficulté défensive malgré son invincibilité récente."
+    ],
+    "doubts": [
+     "L'absence de 5 joueurs clés pour Leverkusen (dont Andrich et Boniface) pourrait perturber l'équilibre offensif.",
+     "Ein Frankfurt a marqué à chaque match récent, ce qui pourrait compliquer une victoire nette."
+    ],
+    "summary": "Leverkusen arrive en pleine confiance avec 5 victoires consécutives et un écart Elo très favorable (1701 vs 1529). Ein Frankfurt, invaincu mais en milieu de classement, montre des signes de fragilité malgré ses résultats récents. Les xG (2.70 vs 1.29) et les confrontations historiques (6 victoires pour Leverkusen) renforcent l'avis favorable. Le risque de surprise est modéré (18%) en raison des absences et de la dynamique adverse. Verdict : victoire probable de Leverkusen avec une probabilité élevée de plus de 1.5 buts.",
+    "goals": {
+     "O1.5": 0.82,
+     "U3.5": 0.78,
+     "BTTS": 0.75
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.71,
+   "D": 0.16,
+   "A": 0.13
+  },
+  "raw_average": {
+   "H": 0.71,
+   "D": 0.16,
+   "A": 0.13
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "\"Ein Meister Leverkusen würde nicht überraschen\": Die große Analyse zum Titelkampf",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/ein-meister-leverkusen-wuerde-nicht-ueberraschen-die-grosse-analyse-zum-titelkampf-1282066/video#omrss",
+    "published": "2026-12-17T16:19:34+00:00"
+   },
+   {
+    "title": "Eintracht Frankfurt kämpft bei Bayer Leverkusen gegen Horror-Serie",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/frankfurt-kampft-in-leverkusen-gegen-horror-serie-musste-man-gar-nicht-anreisen-quot-/view/news/492572",
+    "published": "2026-12-17T15:07:18+00:00"
+   },
+   {
+    "title": "Leverkusen bestätigt \"eigenmächtige Kontrollen von Zuschauern\" gegen Besiktas",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/leverkusen-bestaetigt-eigenmaechtige-kontrollen-von-zuschauern-gegen-besiktas-1281986/artikel#omrss",
+    "published": "2026-12-17T12:47:02+00:00"
+   },
+   {
+    "title": "Eintracht Frankfurt plant Verkauf von Can Uzun und Nnamdi Collins",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/berichte-frankfurt-plant-mit-uzun-verkauf-im-sommer-chaibi-und-knauff-zuruckhaltend/view/news/492505",
+    "published": "2026-12-16T16:01:00+00:00"
+   },
+   {
+    "title": "Ben Seghir soll Bayer Leverkusen verlassen – Rückkehr in Ligue 1?",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/32-millionen-einkauf-ben-seghir-soll-leverkusen-verlassen-ruckkehr-in-ligue-1-angestrebt/view/news/492477",
+    "published": "2026-12-16T08:42:33+00:00"
+   },
+   {
+    "title": "Buena noticia para el Bayer Leverkusen, segundo en la Bundesliga",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261214/1004263030/buena-noticia-bayer-leverkusen-segundo-bundesliga.html",
+    "published": "2026-12-14T16:37:56+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-1",
+ "expected_goals": {
+  "H": 2.7037858729384947,
+  "A": 1.29130231112972
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 18,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Ein Frankfurt est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Leverkusen : 5 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 70%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Leverkusen : 5 blessés ou suspendus.",
+  "Ein Frankfurt est invaincu sur ses 4 derniers matchs."
+ ],
+ "why": [
+  "Leverkusen est nettement mieux classé à l'Elo (+231 points, terrain compris).",
+  "Forme sur 5 matchs : Leverkusen 15 pts, Ein Frankfurt 9 pts.",
+  "Buts attendus par le modèle : 2.7 – 1.3.",
+  "Blessés ou suspendus : Leverkusen 5, Ein Frankfurt 1.",
+  "Météo au coup d'envoi : Couvert, 8 °C, pluie 0 mm, vent 20 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVVV",
+    "points_sur_15": 15,
+    "matchs": [
+     "V 3-0 vs Werder Bremen",
+     "V 4-0 vs Beşiktaş",
+     "V 3-1 vs M'gladbach",
+     "V 2-1 vs Dortmund",
+     "V 2-0 vs Dinamo Zagreb"
+    ]
+   },
+   "away": {
+    "serie": "NVNVN",
+    "points_sur_15": 9,
+    "matchs": [
+     "N 2-2 vs M'gladbach",
+     "V 2-1 vs Werder Bremen",
+     "N 2-2 vs Stuttgart",
+     "V 1-0 vs Hoffenheim",
+     "N 2-2 vs Paderborn"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "R. Andrich",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Boniface",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Eichhorn",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Oermann",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Terrier",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "R. Koch",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 8.3,
+   "pluie_mm": 0.0,
+   "vent_kmh": 20.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 6,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 4.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.7037858729384947,
+    "A": 1.29130231112972
+   },
+   "saison": {
+    "home": {
+     "pour": 2.44,
+     "contre": 1.47
+    },
+    "away": {
+     "pour": 1.82,
+     "contre": 1.87
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.2,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 5.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.44,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6539628413108343,
+    "D": 0.1753378632500063,
+    "A": 0.17069929543915954
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.714375,
+    "D": 0.16,
+    "A": 0.12562500000000001
+   },
+   "plus_de_2_5": 0.7611396525253731,
+   "les_deux_marquent": 0.6619589844764993,
+   "score_probable": "2-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Leverkusen",
+   "prob": 0.714
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 18,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Leverkusen arrive en pleine confiance avec 5 victoires consécutives et un écart Elo très favorable (1701 vs 1529). Ein Frankfurt, invaincu mais en milieu de classement, montre des signes de fragilité malgré ses résultats récents. Les xG (2.70 vs 1.29) et les confrontations historiques (6 victoires pour Leverkusen) renforcent l'avis favorable. Le risque de surprise est modéré (18%) en raison des absences et de la dynamique adverse. Verdict : victoire probable de Leverkusen avec une probabilité élevée de plus de 1.5 buts."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7144,
+   "label": "Victoire Leverkusen"
+  },
+  "N": {
+   "p": 0.16,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1256,
+   "label": "Victoire Ein Frankfurt"
+  },
+  "1N": {
+   "p": 0.8744,
+   "label": "Leverkusen ou nul"
+  },
+  "N2": {
+   "p": 0.2856,
+   "label": "Nul ou Ein Frankfurt"
+  },
+  "12": {
+   "p": 0.84,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9804,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.9092,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7611,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.5655,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.0908,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2389,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.4345,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6299,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.662,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.338,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9374,
+   "label": "Leverkusen marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.705,
+   "label": "Ein Frankfurt marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.71,
+   "N": 0.16,
+   "2": 0.13,
+   "1N": 0.87,
+   "N2": 0.29,
+   "12": 0.84,
+   "+1.5": 0.82,
+   "-1.5": 0.18,
+   "-3.5": 0.78,
+   "+3.5": 0.22,
+   "BTTS_O": 0.75,
+   "BTTS_N": 0.25
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-18T17:13:07+00:00",
+ "sha256": "db38609762253b619b5118c75c363a29a972b05840659b6ca0518751940c7e54"
+}

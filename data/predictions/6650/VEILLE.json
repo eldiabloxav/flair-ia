@@ -1,0 +1,483 @@
+{
+ "match_id": 6650,
+ "match": {
+  "id": 6650,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Augsburg",
+  "away": "Paderborn",
+  "home_crest": "https://media.api-sports.io/football/teams/170.png",
+  "away_crest": "https://media.api-sports.io/football/teams/185.png",
+  "utc_date": "2026-12-19T14:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5584049399448653,
+  "D": 0.21238975222535347,
+  "A": 0.22920530782978116
+ },
+ "final_probs": {
+  "H": 0.578,
+  "D": 0.215,
+  "A": 0.207
+ },
+ "market_probs": {
+  "H": 0.5874605015373813,
+  "D": 0.20890298007256017,
+  "A": 0.20363651839005864
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.578,
+   "D": 0.215,
+   "A": 0.207
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.578,
+     "D": 0.215,
+     "A": 0.207
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 3.2,
+      "data_ref": "elo.probs.H",
+      "reason": "L'avantage Elo (1514 vs 1437) et la dynamique récente d'Augsburg (3 victoires, 2 défaites) soutiennent un léger renforcement du favori."
+     },
+     {
+      "direction": "away",
+      "points": -1.5,
+      "data_ref": "forme_exterieur",
+      "reason": "La forme à l'extérieur de Paderborn est très irrégulière (1 victoire, 3 défaites, 1 nul) malgré un match contre Schalke 04."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Augsburg, favori Elo, affiche une meilleure régularité récente (3V-2D) malgré des matchs contre des équipes du top 5.",
+     "Paderborn, 15e, a une défense fragile (13 buts encaissés en 5 matchs à l'extérieur) mais une attaque limitée (1.37 buts attendus).",
+     "Les absences (Curda, Hansen) pourraient affaiblir la défense de Paderborn, déjà vulnérable."
+    ],
+    "doubts": [
+     "La forme d'Augsburg inclut une lourde défaite 2-5 contre Leipzig, suggérant une possible fragilité défensive.",
+     "Paderborn a marqué 8 buts contre Schalke 04, mais son manque de constance rend le pronostic incertain.",
+     "Aucune confrontation directe n'existe pour évaluer la dynamique entre les deux équipes."
+    ],
+    "summary": "Augsburg (9e) montre une forme contrastée (3V-2D) mais reste solide à domicile, tandis que Paderborn (15e) alterne entre performances explosives (8-1 vs Schalke) et défaites lourdes (0-4 vs Leverkusen). Les absences défensives de Paderborn et l'avantage Elo d'Augsburg (1514 vs 1437) justifient un léger avantage pour le match à domicile. Le score probable (2-1) reflète une victoire étroite du favori, avec une probabilité élevée de plus de 1.5 buts (68%) mais une incertitude sur la solidité défensive d'Augsburg. Verdict : probabilité de victoire à domicile modérée, avec un match ouvert.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.51
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.578,
+     "D": 0.215,
+     "A": 0.207
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 3.2,
+      "data_ref": "elo.probs.H",
+      "reason": "L'avantage Elo (1514 vs 1437) et la dynamique récente d'Augsburg (3 victoires, 2 défaites) soutiennent un léger renforcement du favori."
+     },
+     {
+      "direction": "away",
+      "points": -1.5,
+      "data_ref": "forme_exterieur",
+      "reason": "La forme à l'extérieur de Paderborn est très irrégulière (1 victoire, 3 défaites, 1 nul) malgré un match contre Schalke 04."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Augsburg, favori Elo, affiche une meilleure régularité récente (3V-2D) malgré des matchs contre des équipes du top 5.",
+     "Paderborn, 15e, a une défense fragile (13 buts encaissés en 5 matchs à l'extérieur) mais une attaque limitée (1.37 buts attendus).",
+     "Les absences (Curda, Hansen) pourraient affaiblir la défense de Paderborn, déjà vulnérable."
+    ],
+    "doubts": [
+     "La forme d'Augsburg inclut une lourde défaite 2-5 contre Leipzig, suggérant une possible fragilité défensive.",
+     "Paderborn a marqué 8 buts contre Schalke 04, mais son manque de constance rend le pronostic incertain.",
+     "Aucune confrontation directe n'existe pour évaluer la dynamique entre les deux équipes."
+    ],
+    "summary": "Augsburg (9e) montre une forme contrastée (3V-2D) mais reste solide à domicile, tandis que Paderborn (15e) alterne entre performances explosives (8-1 vs Schalke) et défaites lourdes (0-4 vs Leverkusen). Les absences défensives de Paderborn et l'avantage Elo d'Augsburg (1514 vs 1437) justifient un léger avantage pour le match à domicile. Le score probable (2-1) reflète une victoire étroite du favori, avec une probabilité élevée de plus de 1.5 buts (68%) mais une incertitude sur la solidité défensive d'Augsburg. Verdict : probabilité de victoire à domicile modérée, avec un match ouvert.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.51
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.578,
+   "D": 0.215,
+   "A": 0.207
+  },
+  "raw_average": {
+   "H": 0.578,
+   "D": 0.215,
+   "A": 0.207
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Zum Karriereende: Gouweleeuw kehrt in Augsburg-Kader zurück - Matsima fehlt",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/zum-karriereende-gouweleeuw-kehrt-in-augsburg-kader-zurueck-matsima-fehlt-1282007/artikel#omrss",
+    "published": "2026-12-17T14:16:32+00:00"
+   },
+   {
+    "title": "Augsburg-icoon Gouweleeuw (35) kondigt einde van carrière aan",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/gouweleeuw-35-kondigt-einde-van-carriere-aan",
+    "published": "2026-12-16T15:42:27+00:00"
+   },
+   {
+    "title": "FC Augsburg: Bundesliga-Rekordspieler Gouweleeuw beendet Karriere",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/rekordmann-gouweleeuw-beendet-karriere-verdient-platz-in-fca-geschichtsbuchern-quot-/view/news/492502",
+    "published": "2026-12-16T14:35:39+00:00"
+   },
+   {
+    "title": "RB Leipzig: Eintracht Frankfurt, FC Augsburg & Werder Bremen an Langsteiner dran",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/rb-talent-langsteiner-bei-bundesligisten-im-visier-in-leipzig-fehlt-der-zwischenschritt/view/news/492406",
+    "published": "2026-12-15T10:58:33+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 2.007768755221604,
+  "A": 1.3667816924706848
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 6,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Augsburg (favori) a peu d'enjeu au classement"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 56%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Augsburg (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Augsburg est nettement mieux classé à l'Elo (+136 points, terrain compris).",
+  "Forme sur 5 matchs : Augsburg 9 pts, Paderborn 4 pts.",
+  "Buts attendus par le modèle : 2.0 – 1.4.",
+  "Blessés ou suspendus : Augsburg 2, Paderborn 2.",
+  "Météo au coup d'envoi : Couvert, 6 °C, pluie 0 mm, vent 3 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 2-4 vs Dortmund",
+     "V 2-0 vs FC Koln",
+     "V 4-0 vs Hoffenheim",
+     "V 3-1 vs Mainz",
+     "D 2-5 vs RB Leipzig"
+    ]
+   },
+   "away": {
+    "serie": "DDVDN",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 1-4 vs Elversberg",
+     "D 0-1 vs Bayern Munich",
+     "V 8-1 vs Schalke 04",
+     "D 0-4 vs Leverkusen",
+     "N 2-2 vs Ein Frankfurt"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "C. Matsima",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Mounie",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "L. Curda",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Hansen",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 5.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 3.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.007768755221604,
+    "A": 1.3667816924706848
+   },
+   "saison": {
+    "home": {
+     "pour": 2.09,
+     "contre": 2.1
+    },
+    "away": {
+     "pour": 1.46,
+     "contre": 1.98
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.4,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.4,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.59,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5874605015373813,
+    "D": 0.20890298007256017,
+    "A": 0.20363651839005864
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.578,
+    "D": 0.215,
+    "A": 0.207
+   },
+   "plus_de_2_5": 0.6553207017706004,
+   "les_deux_marquent": 0.6341679056022047,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Augsburg",
+   "prob": 0.578
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 6,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Augsburg (9e) montre une forme contrastée (3V-2D) mais reste solide à domicile, tandis que Paderborn (15e) alterne entre performances explosives (8-1 vs Schalke) et défaites lourdes (0-4 vs Leverkusen). Les absences défensives de Paderborn et l'avantage Elo d'Augsburg (1514 vs 1437) justifient un léger avantage pour le match à domicile. Le score probable (2-1) reflète une victoire étroite du favori, avec une probabilité élevée de plus de 1.5 buts (68%) mais une incertitude sur la solidité défensive d'Augsburg. Verdict : probabilité de victoire à domicile modérée, avec un match ouvert."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.578,
+   "label": "Victoire Augsburg"
+  },
+  "N": {
+   "p": 0.215,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.207,
+   "label": "Victoire Paderborn"
+  },
+  "1N": {
+   "p": 0.793,
+   "label": "Augsburg ou nul"
+  },
+  "N2": {
+   "p": 0.422,
+   "label": "Nul ou Paderborn"
+  },
+  "12": {
+   "p": 0.785,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9641,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8519,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6553,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4361,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1481,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3447,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5639,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7489,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6342,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3658,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8763,
+   "label": "Augsburg marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.722,
+   "label": "Paderborn marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.578,
+   "N": 0.215,
+   "2": 0.207,
+   "1N": 0.793,
+   "N2": 0.422,
+   "12": 0.785,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.51,
+   "BTTS_N": 0.49
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-18T17:13:19+00:00",
+ "sha256": "edf25738c0230800e71dc44b15e65f8b78d147ecb78f2866e3ac780b4e46f625"
+}
