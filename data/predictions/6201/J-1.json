@@ -1,0 +1,404 @@
+{
+ "match_id": 6201,
+ "match": {
+  "id": 6201,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Sevilla",
+  "away": "Santander",
+  "home_crest": "https://media.api-sports.io/football/teams/536.png",
+  "away_crest": "https://media.api-sports.io/football/teams/4665.png",
+  "utc_date": "2026-12-19T13:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5585066016856634,
+  "D": 0.20308267092201432,
+  "A": 0.2384107273923222
+ },
+ "final_probs": {
+  "H": 0.5585066016856635,
+  "D": 0.20308267092201435,
+  "A": 0.23841072739232222
+ },
+ "market_probs": {
+  "H": 0.6184999565456706,
+  "D": 0.19771719922361602,
+  "A": 0.18378284423071353
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "De Rusia y Sevilla a Córdoba: los reencuentros que esconde el Trofeo de Campeones",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/river-plate/river-belgrano-reencuentros-driussi-rigoni-trofeo-campeones_0_sJLQneFcvP.html",
+    "published": "2026-12-17T23:01:31+00:00"
+   },
+   {
+    "title": "El rompecabezas del poder: Sevilla-Celta; Tebas; Atlético-Madrid y el fair play",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/el-rompecabezas-del-poder-sevilla-celta-tebas-atletico-madrid-y-el-fair-play-f202612-n/",
+    "published": "2026-12-17T07:48:53+00:00"
+   },
+   {
+    "title": "El alcalde abre la puerta a que Sevilla y Betis compartan La Cartuja",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/20261216/1004263825/alcalde-abre-puerta-sevilla-betis-compartan-cartuja.html",
+    "published": "2026-12-16T13:27:57+00:00"
+   },
+   {
+    "title": "Peque, otro mártir para el Sevilla",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/peque-otro-martir-para-el-sevilla-f202612-n/",
+    "published": "2026-12-16T11:18:09+00:00"
+   },
+   {
+    "title": "Bekerblamages Málaga en Villarreal, Sevilla ontsnapt dankzij penaltykiller",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/bekerblamages-malaga-en-villarreal-sevilla-ontsnapt-dankzij-penaltykiller",
+    "published": "2026-12-15T23:08:51+00:00"
+   },
+   {
+    "title": "1-1: El Sevilla pasa en los penaltis tras un final de infarto",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261216/1004263645/sevilla-pasa-penaltis-final-infarto-1-1.html",
+    "published": "2026-12-15T23:02:58+00:00"
+   },
+   {
+    "title": "Cartagena - Sevilla, en directo | Copa del Rey",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261215/1004261657/cartagena-sevilla-directo-copa-rey.html",
+    "published": "2026-12-15T19:00:00+00:00"
+   },
+   {
+    "title": "Sevilla en LaLiga EA Sports 2026/27: plantilla, fichajes, bajas, figuras y claves de la temporada",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/sevilla-en-laliga-ea-sports-202627-plantilla-fichajes-bajas-figuras-y-claves-de-la-temporada-f202608-n/",
+    "published": "2026-08-13T06:32:24+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "2-1",
+ "expected_goals": {
+  "H": 2.3671285046873773,
+  "A": 1.3872241248491066
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 16,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Sevilla : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Santander : 5 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 56%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Sevilla : 4 blessés ou suspendus.",
+  "Santander : 5 blessés ou suspendus."
+ ],
+ "why": [
+  "Sevilla est nettement mieux classé à l'Elo (+101 points, terrain compris).",
+  "Forme sur 5 matchs : Sevilla 9 pts, Santander 10 pts.",
+  "Buts attendus par le modèle : 2.4 – 1.4.",
+  "Blessés ou suspendus : Sevilla 4, Santander 5.",
+  "Météo au coup d'envoi : Couvert, 19 °C, pluie 0 mm, vent 16 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVNN",
+    "points_sur_15": 9,
+    "matchs": [
+     "N 0-0 vs Elche",
+     "V 6-1 vs Malaga",
+     "V 4-2 vs Sociedad",
+     "N 1-1 vs Betis",
+     "N 0-0 vs Alaves"
+    ]
+   },
+   "away": {
+    "serie": "NDVVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "N 1-1 vs Betis",
+     "D 1-2 vs La Coruna",
+     "V 3-1 vs Levante",
+     "V 3-2 vs Sociedad",
+     "V 2-1 vs Malaga"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Carmona",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Fernandez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Gonzalez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Sierra",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Sangante",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "P. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gueye",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Mantilla",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Martin",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ramon",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 19.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 16.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.3671285046873773,
+    "A": 1.3872241248491066
+   },
+   "saison": {
+    "home": {
+     "pour": 1.21,
+     "contre": 1.2
+    },
+    "away": {
+     "pour": 1.56,
+     "contre": 2.25
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.3,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 4.5,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.51,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6184999565456706,
+    "D": 0.19771719922361602,
+    "A": 0.18378284423071353
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5585066016856635,
+    "D": 0.20308267092201435,
+    "A": 0.23841072739232222
+   },
+   "plus_de_2_5": 0.7236423944948502,
+   "les_deux_marquent": 0.6928565550451719,
+   "score_probable": "2-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Sevilla",
+   "prob": 0.559
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 16,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5585,
+   "label": "Victoire Sevilla"
+  },
+  "N": {
+   "p": 0.2031,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2384,
+   "label": "Victoire Santander"
+  },
+  "1N": {
+   "p": 0.7616,
+   "label": "Sevilla ou nul"
+  },
+  "N2": {
+   "p": 0.4415,
+   "label": "Nul ou Santander"
+  },
+  "12": {
+   "p": 0.7969,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.974,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8913,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7236,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.5171,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1087,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2764,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.4829,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6767,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6929,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3071,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8985,
+   "label": "Sevilla marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7683,
+   "label": "Santander marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-18T13:10:42+00:00",
+ "sha256": "87a8fc8e7bfa767c760169cd57ecefc14d52e1efa4736bac5b698ab14099cc0f"
+}

@@ -1,0 +1,436 @@
+{
+ "match_id": 6199,
+ "match": {
+  "id": 6199,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Vallecano",
+  "away": "Malaga",
+  "home_crest": "https://media.api-sports.io/football/teams/728.png",
+  "away_crest": "https://media.api-sports.io/football/teams/535.png",
+  "utc_date": "2026-12-20T13:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6202158171556191,
+  "D": 0.22041054104233954,
+  "A": 0.15937364180204147
+ },
+ "final_probs": {
+  "H": 0.620215817155619,
+  "D": 0.22041054104233948,
+  "A": 0.15937364180204144
+ },
+ "market_probs": {
+  "H": 0.6053544868616758,
+  "D": 0.22012890431333665,
+  "A": 0.17451660882498762
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "El Málaga pone su cantera en manos de José Mari y Jesús Gámez",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/el-malaga-pone-su-cantera-en-manos-de-jose-mari-y-jesus-gamez-f202612-n/",
+    "published": "2026-12-18T09:45:20+00:00"
+   },
+   {
+    "title": "La plantilla del Málaga se enteró del fichaje de Paco López “por redes sociales”",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/malaga/20261216/1004263944/plantilla-malaga-entero-fichaje-paco-lopez-redes-sociales.html",
+    "published": "2026-12-16T19:19:16+00:00"
+   },
+   {
+    "title": "Paco López se pone ya a los mandos del Málaga",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/malaga/20261216/1004263848/paco-lopez-pone-mandos-malaga.html",
+    "published": "2026-12-16T15:01:22+00:00"
+   },
+   {
+    "title": "La plantilla del Málaga se enteró por las redes sociales del fichaje de Paco López",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/la-plantilla-del-malaga-se-entero-por-las-redes-sociales-del-fichaje-de-paco-lopez-f202612-n/",
+    "published": "2026-12-16T14:32:43+00:00"
+   },
+   {
+    "title": "Bekerblamages Málaga en Villarreal, Sevilla ontsnapt dankzij penaltykiller",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/bekerblamages-malaga-en-villarreal-sevilla-ontsnapt-dankzij-penaltykiller",
+    "published": "2026-12-15T23:08:51+00:00"
+   },
+   {
+    "title": "Histórico Europa: Se carga al Málaga y ya está en octavos de final de la Copa del Rey (1-0)",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261215/1004263555/historico-europa-carga-malaga-octavos-final-copa-rey.html",
+    "published": "2026-12-15T20:14:10+00:00"
+   },
+   {
+    "title": "Un club de Liga à la trappe en 16es de finale de Coupe du Roi : Malaga éliminé par le CE Europa, un club de D3",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Un-club-de-liga-a-la-trappe-en-16es-de-finale-de-coupe-du-roi-malaga-elimine-par-le-ce-europa-un-club-de-d3/1751186#at_medium=RSS_feeds",
+    "published": "2026-12-15T20:14:51+00:00"
+   },
+   {
+    "title": "OFICIAL: Paco López é o novo treinador do Málaga",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/espanha/internacional/oficial-paco-lopez-e-o-novo-treinador-do-malaga",
+    "published": "2026-12-15T15:59:17+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 1.9691493830467717,
+  "A": 0.8459606036562719
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 37,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Vallecano (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Malaga joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Vallecano (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Vallecano : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Malaga : 5 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 62%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Vallecano (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Vallecano : 3 blessés ou suspendus.",
+  "Malaga joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Vallecano est nettement mieux classé à l'Elo (+167 points, terrain compris).",
+  "Forme sur 5 matchs : Vallecano 6 pts, Malaga 0 pts.",
+  "Buts attendus par le modèle : 2.0 – 0.8.",
+  "Blessés ou suspendus : Vallecano 3, Malaga 5.",
+  "Météo au coup d'envoi : Plutôt dégagé, 12 °C, pluie 0 mm, vent 19 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVVD",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 0-2 vs Villarreal",
+     "D 0-5 vs Ath Bilbao",
+     "V 2-1 vs Levante",
+     "V 1-0 vs Betis",
+     "D 0-1 vs Valencia"
+    ]
+   },
+   "away": {
+    "serie": "DDDDD",
+    "points_sur_15": 0,
+    "matchs": [
+     "D 0-6 vs Barcelona",
+     "D 1-6 vs Sevilla",
+     "D 3-4 vs Ath Bilbao",
+     "D 0-1 vs Osasuna",
+     "D 1-2 vs Santander"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Batalla",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Diaz",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "Luiz Felipe",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Lejeune",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "J. Vertrouwd",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Dotor",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Garrido",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Lobete",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Ochoa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Puga",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "D. Lorenzo",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "J. Salinas",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 11.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 18.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.9691493830467717,
+    "A": 0.8459606036562719
+   },
+   "saison": {
+    "home": {
+     "pour": 1.37,
+     "contre": 1.54
+    },
+    "away": {
+     "pour": 0.99,
+     "contre": 2.01
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.1,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.1,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.54,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.62,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.97,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6053544868616758,
+    "D": 0.22012890431333665,
+    "A": 0.17451660882498762
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.620215817155619,
+    "D": 0.22041054104233948,
+    "A": 0.15937364180204144
+   },
+   "plus_de_2_5": 0.5341374166556806,
+   "les_deux_marquent": 0.5023809768133549,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Vallecano",
+   "prob": 0.62
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 37,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6202,
+   "label": "Victoire Vallecano"
+  },
+  "N": {
+   "p": 0.2204,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1594,
+   "label": "Victoire Malaga"
+  },
+  "1N": {
+   "p": 0.8406,
+   "label": "Vallecano ou nul"
+  },
+  "N2": {
+   "p": 0.3798,
+   "label": "Nul ou Malaga"
+  },
+  "12": {
+   "p": 0.7796,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9367,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7749,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5341,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3114,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2251,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4659,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6886,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8453,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5024,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4976,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8564,
+   "label": "Vallecano marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5827,
+   "label": "Malaga marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-18T13:10:46+00:00",
+ "sha256": "39eea71737d95e7301d5e9b7b3cd439000c0d5145985b5028b68a1e40b25a684"
+}

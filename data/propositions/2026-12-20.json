@@ -72,6 +72,18 @@
    "prob": 0.414,
    "price": 3.1,
    "noted_at": "2026-12-18T11:42:00+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6199,
+   "match": "Vallecano - Malaga",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-20T13:00:00+00:00",
+   "selection": "HD",
+   "label": "Vallecano ou nul (1N)",
+   "prob": 0.841,
+   "price": null,
+   "noted_at": "2026-12-18T13:10:10+00:00"
   }
  ],
  "combos": []
