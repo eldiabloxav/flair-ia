@@ -1,0 +1,441 @@
+{
+ "match_id": 6417,
+ "match": {
+  "id": 6417,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Fiorentina",
+  "away": "Bologna",
+  "home_crest": "https://media.api-sports.io/football/teams/502.png",
+  "away_crest": "https://media.api-sports.io/football/teams/500.png",
+  "utc_date": "2026-12-20T11:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3363960957428838,
+  "D": 0.25373137240307303,
+  "A": 0.40987253185404315
+ },
+ "final_probs": {
+  "H": 0.3320210957428838,
+  "D": 0.25373137240307303,
+  "A": 0.41424753185404317
+ },
+ "market_probs": {
+  "H": 0.42351040073016455,
+  "D": 0.2852467110800226,
+  "A": 0.2912428881898128
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Dodô, da Fiorentina, entra na reta final de contrato e desperta interesse do Atlético de Madrid",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/18/dodo-entra-na-reta-final-de-contrato-com-a-fiorentina-e-desperta-interesse-do-atletico-de-madrid.ghtml",
+    "published": "2026-12-18T10:36:56+00:00"
+   },
+   {
+    "title": "Severa sanción para McTominay y Viery por lo ocurrido en en Nápoles-Fiorentina de la Coppa",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/internacional/20261218/1004264540/severa-sancion-mctominay-viery-ocurrido-napoles-fiorentina-coppa.html",
+    "published": "2026-12-18T10:17:54+00:00"
+   },
+   {
+    "title": "Fiorentina-Bologna: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/18-153374459/fiorentina-bologna_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2026-12-18T08:46:00+00:00"
+   },
+   {
+    "title": "Fiorentina, occhi su Palmisani",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/fiorentina-occhi-palmisani-2304891",
+    "published": "2026-12-18T07:04:47+00:00"
+   },
+   {
+    "title": "Confusão no final do jogo entre Fiorentina e Nápoles vale três jogos de suspensão",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/italia/confusao-no-final-do-jogo-entre-fiorentina-e-napoles-vale-tres-jogos-de-suspensao",
+    "published": "2026-12-17T19:10:00+00:00"
+   },
+   {
+    "title": "Stangata per McTominay e Viery: tre turni per la rissa in Napoli-Fiorentina",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/17-153365876/stangata_per_mctominay_e_viery_tre_giornate_per_la_rissa_in_napoli-fiorentina/",
+    "published": "2026-12-17T17:02:12+00:00"
+   },
+   {
+    "title": "Scott McTominay (Naples) et Viery (Fiorentina) écopent de trois matches de suspension en Coupe d'Italie après leur violente bagarre",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Scott-mctominay-naples-et-viery-fiorentina-ecopent-de-trois-matches-de-suspension-en-coupe-d-italie-apres-leur-violente-bagarre/1751622#at_medium=RSS_feeds",
+    "published": "2026-12-17T18:00:20+00:00"
+   },
+   {
+    "title": "Bologna, Orsolini può tornare dopo la sosta. Intanto gioca a carte: \"Dall'ospizio tutto regolare\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/bologna-orsolini-tornare-sosta-gioca-carte-dall-ospizio-regolare-2304744",
+    "published": "2026-12-17T15:30:32+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3059394081270534,
+  "A": 1.353005090326848
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 52,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fiorentina joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Bologna (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Bologna : 6 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (12 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 41%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Bologna : 6 blessés ou suspendus.",
+  "Le favori du marché n'est pas celui du modèle.",
+  "Fiorentina joue le maintien (motivation forte).",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Fiorentina 4 pts, Bologna 8 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.4.",
+  "Blessés ou suspendus : Fiorentina 1, Bologna 6.",
+  "Météo au coup d'envoi : Pluie faible, 15 °C, pluie 2.0 mm, vent 12 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVDDN",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-1 vs Parma",
+     "V 3-1 vs Cagliari",
+     "D 0-1 vs Udinese",
+     "D 0-3 vs Monza",
+     "N 2-2 vs Juventus"
+    ]
+   },
+   "away": {
+    "serie": "DVNNV",
+    "points_sur_15": 8,
+    "matchs": [
+     "D 1-2 vs Como",
+     "V 1-0 vs Roma",
+     "N 0-0 vs Venezia",
+     "N 1-1 vs Udinese",
+     "V 2-1 vs Parma"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "R. Sottil",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "J. Enem",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Ferguson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Holm",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Miranda",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Orsolini",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Pobega",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "F. Bernardeschi",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 15.4,
+   "pluie_mm": 2.0,
+   "vent_kmh": 12.1,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 1,
+   "away_wins": 2,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3059394081270534,
+    "A": 1.353005090326848
+   },
+   "saison": {
+    "home": {
+     "pour": 1.69,
+     "contre": 1.36
+    },
+    "away": {
+     "pour": 1.59,
+     "contre": 1.47
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.1,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.2,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.78,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.78,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.42351040073016455,
+    "D": 0.2852467110800226,
+    "A": 0.2912428881898128
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.3320210957428838,
+    "D": 0.25373137240307303,
+    "A": 0.41424753185404317
+   },
+   "plus_de_2_5": 0.49626525027083157,
+   "les_deux_marquent": 0.535831053059043,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Bologna",
+   "prob": 0.414
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 52,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Bologna",
+    "prob": 0.414,
+    "best_price": 3.1,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 2.41,
+    "edge_pct": 28.4
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.332,
+   "label": "Victoire Fiorentina"
+  },
+  "N": {
+   "p": 0.2537,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4142,
+   "label": "Victoire Bologna"
+  },
+  "1N": {
+   "p": 0.5858,
+   "label": "Fiorentina ou nul"
+  },
+  "N2": {
+   "p": 0.668,
+   "label": "Nul ou Bologna"
+  },
+  "12": {
+   "p": 0.7463,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9327,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7411,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4963,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2769,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2589,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5037,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7231,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.869,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5358,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4642,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7132,
+   "label": "Fiorentina marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7553,
+   "label": "Bologna marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-18T11:43:59+00:00",
+ "sha256": "ed3794f619c9bb32422b5099217bfebf078ab4be5e28cf8373bc11aabfce27fb"
+}

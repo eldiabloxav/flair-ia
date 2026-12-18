@@ -1,0 +1,378 @@
+{
+ "match_id": 6415,
+ "match": {
+  "id": 6415,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Frosinone",
+  "away": "Lazio",
+  "home_crest": "https://media.api-sports.io/football/teams/512.png",
+  "away_crest": "https://media.api-sports.io/football/teams/487.png",
+  "utc_date": "2026-12-18T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.31842145981417813,
+  "D": 0.1999533754716621,
+  "A": 0.4816251647141597
+ },
+ "final_probs": {
+  "H": 0.30529645981417813,
+  "D": 0.1999533754716621,
+  "A": 0.4947501647141597
+ },
+ "market_probs": {
+  "H": 0.30009352226006253,
+  "D": 0.24052160717121632,
+  "A": 0.45938487056872124
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 100
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 100
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Lazio, da Sebastiano Esposito a Chiesa: i nomi per l'attacco di Gattuso. Cataldi se ne va?",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/lazio-sebastiano-esposito-chiesa-nomi-attacco-gattuso-cataldi-va-2304901",
+    "published": "2026-12-18T08:45:19+00:00"
+   },
+   {
+    "title": "Today’s Papers – Lazio and Inter for the Scudetto, Napoli’s endless crisis",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/todays-papers-lazio-inter-scudetto-napoli-cris/",
+    "published": "2026-12-18T08:38:31+00:00"
+   },
+   {
+    "title": "Serie A: Frosinone vs. Lazio – probable line-ups, where to watch on TV",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/frosinone-v-lazio-probable-line-ups-watch-tv/",
+    "published": "2026-12-18T09:20:08+00:00"
+   },
+   {
+    "title": "Lazio: Who are the top scorers in Europe’s only unbeaten team?",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/lazio-top-scorers-in-europe-only-unbeaten-team/",
+    "published": "2026-12-18T09:38:00+00:00"
+   },
+   {
+    "title": "Dove vedere Frosinone-Lazio in tv? Dazn o Sky, orario",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/18-153374185/dove_vedere_frosinone-lazio_in_tv_dazn_o_sky_orario/",
+    "published": "2026-12-18T08:20:08+00:00"
+   },
+   {
+    "title": "Crespo: \"Ho la sensazione che questo sia l'anno della Lazio. L'Inter mi sta deludendo\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/crespo-ho-sensazione-lazio-inter-deludendo-2304890",
+    "published": "2026-12-18T06:27:00+00:00"
+   },
+   {
+    "title": "Federico Chiesa vuole tornare in A. La Lazio ci pensa, ma ha un problema ingaggio",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/federico-chiesa-vuole-tornare-a-lazio-pensa-problema-ingaggio-2304816",
+    "published": "2026-12-18T06:45:16+00:00"
+   },
+   {
+    "title": "Frosinone-Lazio: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/18-153370479/frosinone-lazio_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2026-12-18T06:43:12+00:00"
+   }
+  ],
+  "applied_points_home": -1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 100
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-2",
+ "expected_goals": {
+  "H": 1.9162848902717704,
+  "A": 2.0157268715374093
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 9,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Lazio : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Lazio : 3 blessés ou suspendus."
+ ],
+ "why": [
+  "Lazio est nettement mieux classé à l'Elo (+87 points, terrain compris).",
+  "Forme sur 5 matchs : Frosinone 7 pts, Lazio 11 pts.",
+  "Buts attendus par le modèle : 1.9 – 2.0.",
+  "Blessés ou suspendus : Frosinone 2, Lazio 3.",
+  "Météo au coup d'envoi : Couvert, 11 °C, pluie 0 mm, vent 6 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVDD",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 3-2 vs Udinese",
+     "N 4-4 vs Inter",
+     "V 3-0 vs Parma",
+     "D 1-5 vs Milan",
+     "D 0-1 vs Cagliari"
+    ]
+   },
+   "away": {
+    "serie": "VNVVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-1 vs Roma",
+     "N 2-2 vs Atalanta",
+     "V 2-1 vs Torino",
+     "V 3-0 vs Lecce",
+     "N 1-1 vs Napoli"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "D. Birligea",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Monterisi",
+     "motif": "Suspension"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Furlanetto",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Pedraza",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Sutalo",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 11.3,
+   "pluie_mm": 0.0,
+   "vent_kmh": 6.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 2,
+   "goals_avg": 4.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.9162848902717704,
+    "A": 2.0157268715374093
+   },
+   "saison": {
+    "home": {
+     "pour": 1.8,
+     "contre": 1.95
+    },
+    "away": {
+     "pour": 1.61,
+     "contre": 1.28
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.07,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.95,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 3.08,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.30009352226006253,
+    "D": 0.24052160717121632,
+    "A": 0.45938487056872124
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.30529645981417813,
+    "D": 0.1999533754716621,
+    "A": 0.4947501647141597
+   },
+   "plus_de_2_5": 0.7517586280418584,
+   "les_deux_marquent": 0.729030492432339,
+   "score_probable": "1-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Lazio",
+   "prob": 0.495
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 9,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3053,
+   "label": "Victoire Frosinone"
+  },
+  "N": {
+   "p": 0.2,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4948,
+   "label": "Victoire Lazio"
+  },
+  "1N": {
+   "p": 0.5052,
+   "label": "Frosinone ou nul"
+  },
+  "N2": {
+   "p": 0.6947,
+   "label": "Nul ou Lazio"
+  },
+  "12": {
+   "p": 0.8,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9821,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.9016,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7518,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.5531,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.0984,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2482,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.4469,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6421,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.729,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.271,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8253,
+   "label": "Frosinone marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8858,
+   "label": "Lazio marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-18T11:42:25+00:00",
+ "sha256": "8669cec87c8a11a2e41ebf5aae9d367044d9fa88fe5099fef1cfa784a4f1e48e"
+}

@@ -60,6 +60,18 @@
    "prob": 0.518,
    "price": 2.14,
    "noted_at": "2026-12-15T19:42:24+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 6417,
+   "match": "Fiorentina - Bologna",
+   "competition": "Serie A",
+   "utc_date": "2026-12-20T11:30:00+00:00",
+   "selection": "A",
+   "label": "Bologna gagne",
+   "prob": 0.414,
+   "price": 3.1,
+   "noted_at": "2026-12-18T11:42:00+00:00"
   }
  ],
  "combos": []
