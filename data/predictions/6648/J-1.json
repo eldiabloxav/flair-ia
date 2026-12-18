@@ -1,0 +1,408 @@
+{
+ "match_id": 6648,
+ "match": {
+  "id": 6648,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Mainz",
+  "away": "FC Koln",
+  "home_crest": "https://media.api-sports.io/football/teams/164.png",
+  "away_crest": "https://media.api-sports.io/football/teams/192.png",
+  "utc_date": "2026-12-19T14:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5110055520451338,
+  "D": 0.22820277727332436,
+  "A": 0.2607916706815418
+ },
+ "final_probs": {
+  "H": 0.5110055520451339,
+  "D": 0.2282027772733244,
+  "A": 0.26079167068154185
+ },
+ "market_probs": {
+  "H": 0.4851617478588184,
+  "D": 0.24753150400960122,
+  "A": 0.2673067481315804
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Augenprellung: Mainz muss auf Sano verzichten",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/augenprellung-mainz-muss-auf-sano-verzichten-1282269/artikel#omrss",
+    "published": "2026-12-18T12:18:42+00:00"
+   },
+   {
+    "title": "Tietz bald für Polen? Mainz-Stürmer träumt von DFB-Debüt",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/-sky-quot-polen-bemuht-sich-um-tietz-mainz-sturmer-unter-treffsichersten-deutschen/view/news/492615",
+    "published": "2026-12-18T08:59:10+00:00"
+   },
+   {
+    "title": "1. FC Köln und Trainer Kwasniok einigen sich außergerichtlich",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/1-fc-koln-und-trainer-kwasniok-einigen-sich-aussergerichtlich-erneute-ksc-geruchte/view/news/492468",
+    "published": "2026-12-15T20:36:11+00:00"
+   },
+   {
+    "title": "Kwasniok und Köln legen Rechtsstreit vorzeitig bei",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/kwasniok-und-koeln-legen-rechtsstreit-vorzeitig-bei-1281499/artikel#omrss",
+    "published": "2026-12-15T20:11:16+00:00"
+   },
+   {
+    "title": "LIVE! Andrade-Solo bringt Köln in Führung - Bayer im doppelten Alupech",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/leverkusen-gegen-koeln-2026-frauen-bundesliga-5243513/spielbericht#omrss",
+    "published": "2026-12-14T16:38:35+00:00"
+   },
+   {
+    "title": "FC Koln head coach turning heads for unusual touchline antics",
+    "source": "90min.com",
+    "link": "https://www.90min.com/fc-koln-head-coach-turning-heads-unusual-touchline-antics?utm_source=RSS",
+    "published": "2025-09-04T02:00:00+00:00"
+   },
+   {
+    "title": "Elf des 13. Spieltages: 3-mal 1. FC Köln und 2-mal BVB vertreten",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/elf-des-13-spieltages-3-mal-koln-und-borussia-meiste-stimmen-fur-veerman-und-moore/view/news/492320",
+    "published": "2026-12-14T10:36:23+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7482273699093922,
+  "A": 1.4049035287426208
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 14,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Mainz (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "FC Koln : 8 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 51%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Mainz (favori) a peu d'enjeu au classement.",
+  "FC Koln : 8 blessés ou suspendus.",
+  "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles..",
+  "Confrontations directes : l'outsider a gagné 2 des 4 derniers duels."
+ ],
+ "why": [
+  "Mainz est nettement mieux classé à l'Elo (+115 points, terrain compris).",
+  "Forme sur 5 matchs : Mainz 6 pts, FC Koln 7 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.4.",
+  "Blessés ou suspendus : Mainz 2, FC Koln 8.",
+  "Météo au coup d'envoi : Pluie faible, 8 °C, pluie 0 mm, vent 11 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVDD",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 1-4 vs Freiburg",
+     "V 3-1 vs RB Leipzig",
+     "V 2-1 vs Union Berlin",
+     "D 1-3 vs Augsburg",
+     "D 1-2 vs Bayern Munich"
+    ]
+   },
+   "away": {
+    "serie": "VDVND",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 4-1 vs RB Leipzig",
+     "D 0-2 vs Augsburg",
+     "V 5-0 vs Elversberg",
+     "N 1-1 vs Bayern Munich",
+     "D 1-2 vs Leverkusen"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "K. Potulski",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Silas",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Sano",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Castro-Montes",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Dallinga",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Hubers",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Rondic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Schmied",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Schwabe",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Skhiri",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. van den Berg",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 8.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 11.2,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 0,
+   "draws": 2,
+   "away_wins": 2,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.7482273699093922,
+    "A": 1.4049035287426208
+   },
+   "saison": {
+    "home": {
+     "pour": 1.78,
+     "contre": 1.75
+    },
+    "away": {
+     "pour": 1.89,
+     "contre": 1.63
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.4,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.73,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.93,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4851617478588184,
+    "D": 0.24753150400960122,
+    "A": 0.2673067481315804
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5110055520451339,
+    "D": 0.2282027772733244,
+    "A": 0.26079167068154185
+   },
+   "plus_de_2_5": 0.6102267983927583,
+   "les_deux_marquent": 0.610750113173292,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Mainz",
+   "prob": 0.511
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 14,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.511,
+   "label": "Victoire Mainz"
+  },
+  "N": {
+   "p": 0.2282,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2608,
+   "label": "Victoire FC Koln"
+  },
+  "1N": {
+   "p": 0.7392,
+   "label": "Mainz ou nul"
+  },
+  "N2": {
+   "p": 0.489,
+   "label": "Nul ou FC Koln"
+  },
+  "12": {
+   "p": 0.7718,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9554,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8245,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6102,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.387,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1755,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3898,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.613,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7889,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6108,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3892,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8455,
+   "label": "Mainz marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7207,
+   "label": "FC Koln marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-18T15:13:33+00:00",
+ "sha256": "cb53a8cca8c2b4404e6f121c062aaee8765d8769595b2c758a9f800b6854fc24"
+}
