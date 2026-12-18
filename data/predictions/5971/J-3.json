@@ -1,0 +1,428 @@
+{
+ "match_id": 5971,
+ "match": {
+  "id": 5971,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Chelsea",
+  "away": "Aston Villa",
+  "home_crest": "https://media.api-sports.io/football/teams/49.png",
+  "away_crest": "https://media.api-sports.io/football/teams/66.png",
+  "utc_date": "2026-12-21T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.41813674432293774,
+  "D": 0.228693219718285,
+  "A": 0.3531700359587773
+ },
+ "final_probs": {
+  "H": 0.4137617443229377,
+  "D": 0.228693219718285,
+  "A": 0.3575450359587773
+ },
+ "market_probs": {
+  "H": 0.4775642356066581,
+  "D": 0.24857830725167077,
+  "A": 0.27385745714167115
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Palestra torna sulla scelta Chelsea: \"In Premier ti misuri con i campioni ogni settimana\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/palestra-torna-scelta-chelsea-in-premier-misuri-campioni-settimana-2304885",
+    "published": "2026-12-18T06:42:00+00:00"
+   },
+   {
+    "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-18T07:11:21+00:00"
+   },
+   {
+    "title": "Chelsea x Aston Villa - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/21-12-2026/Chelsea-Astonvilla.ghtml",
+    "published": "2026-12-18T01:44:59+00:00"
+   },
+   {
+    "title": "Coventry City x Chelsea - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/coventry-city-Chelsea.ghtml",
+    "published": "2026-12-18T01:47:59+00:00"
+   },
+   {
+    "title": "Julian Alvarez reaches shock decision on joining Chelsea as Blues ‘have green light’ for blockbuster deal",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/julian-alvarez-shock-decision-joining-chelsea-blues-green-light-blockbuster-deal",
+    "published": "2026-12-17T23:16:32+00:00"
+   },
+   {
+    "title": "Chelsea now ‘intensify’ move to sign Liverpool star in January and key ‘promise’ could seal transfer",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/chelsea-now-intensify-move-sign-liverpool-star-january-key-promise-seal-transfer",
+    "published": "2026-12-17T18:56:32+00:00"
+   },
+   {
+    "title": "Locatelli: ‘I rejected Arsenal and Chelsea, but mistake to snub Arteta’",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/locatelli-snub-arsenal-chelsea-mistake-arteta/",
+    "published": "2026-12-17T18:57:58+00:00"
+   },
+   {
+    "title": "Chelsea, Arsenal e Fulham su Kike Salas: il Siviglia chiede almeno 50 milioni",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/chelsea-arsenal-fulham-kike-salas-siviglia-chiede-50-2304769",
+    "published": "2026-12-17T18:27:40+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.910259474408871,
+  "A": 1.6242481082083169
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 34,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Aston Villa est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Chelsea : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Aston Villa : 4 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Chelsea : 4 blessés ou suspendus.",
+  "Écart notable avec le marché (8 pts).",
+  "Aston Villa est invaincu sur ses 4 derniers matchs.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Chelsea 7 pts, Aston Villa 9 pts.",
+  "Buts attendus par le modèle : 1.9 – 1.6.",
+  "Blessés ou suspendus : Chelsea 4, Aston Villa 4.",
+  "Météo au coup d'envoi : Bruine légère, 8 °C, pluie 0.2 mm, vent 11 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVDD",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 3-3 vs Man City",
+     "V 3-0 vs Liverpool",
+     "V 2-1 vs Crystal Palace",
+     "D 2-3 vs Nott'm Forest",
+     "D 1-4 vs Leeds"
+    ]
+   },
+   "away": {
+    "serie": "VNNVN",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 6-0 vs Coventry",
+     "N 1-1 vs Paris SG",
+     "N 3-3 vs Crystal Palace",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Ipswich"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Anselmino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hato",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. James",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Joao Pedro",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "M. Cisse",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Madjo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Onana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Ruggeri",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Mings",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 7.6,
+   "pluie_mm": 0.2,
+   "vent_kmh": 11.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 3.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.910259474408871,
+    "A": 1.6242481082083169
+   },
+   "saison": {
+    "home": {
+     "pour": 1.43,
+     "contre": 1.61
+    },
+    "away": {
+     "pour": 1.6,
+     "contre": 1.56
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.32,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.7,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.9,
+     "book": "Unibet (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4775642356066581,
+    "D": 0.24857830725167077,
+    "A": 0.27385745714167115
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4137617443229377,
+    "D": 0.228693219718285,
+    "A": 0.3575450359587773
+   },
+   "plus_de_2_5": 0.685486278630338,
+   "les_deux_marquent": 0.6900514865993468,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Chelsea",
+   "prob": 0.414
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 34,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Aston Villa",
+    "prob": 0.358,
+    "best_price": 3.32,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.8,
+    "edge_pct": 18.7
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4138,
+   "label": "Victoire Chelsea"
+  },
+  "N": {
+   "p": 0.2287,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3575,
+   "label": "Victoire Aston Villa"
+  },
+  "1N": {
+   "p": 0.6425,
+   "label": "Chelsea ou nul"
+  },
+  "N2": {
+   "p": 0.5862,
+   "label": "Nul ou Aston Villa"
+  },
+  "12": {
+   "p": 0.7713,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9668,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8717,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6855,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4708,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1283,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3145,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5292,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7189,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6901,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3099,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8421,
+   "label": "Chelsea marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8148,
+   "label": "Aston Villa marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-18T08:43:44+00:00",
+ "sha256": "1b3a8dd8b444d54fd1f1c456b522ba94e51facf78a9fdf15cf4583f52a37f648"
+}
