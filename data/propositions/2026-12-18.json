@@ -144,6 +144,18 @@
    "prob": 0.8253,
    "price": null,
    "noted_at": "2026-12-17T17:40:46+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6643,
+   "match": "Bayern Munich - Werder Bremen",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-18T19:30:00+00:00",
+   "selection": "1N",
+   "label": "Bayern Munich ou nul",
+   "prob": 0.87,
+   "price": null,
+   "noted_at": "2026-12-18T18:40:57+00:00"
   }
  ],
  "combos": [
@@ -547,6 +559,21 @@
    ],
    "prob": 0.718,
    "noted_at": "2026-12-18T17:58:18+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6643,
+     "1N"
+    ],
+    [
+     6419,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.748,
+   "noted_at": "2026-12-18T18:40:57+00:00"
   }
  ]
 }

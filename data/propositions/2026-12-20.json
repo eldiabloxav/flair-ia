@@ -120,6 +120,18 @@
    "prob": 0.734,
    "price": 1.35,
    "noted_at": "2026-12-18T17:11:28+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 6418,
+   "match": "Genoa - Udinese",
+   "competition": "Serie A",
+   "utc_date": "2026-12-20T17:00:00+00:00",
+   "selection": "H",
+   "label": "Genoa gagne",
+   "prob": 0.492,
+   "price": 2.2,
+   "noted_at": "2026-12-18T18:40:57+00:00"
   }
  ],
  "combos": []
