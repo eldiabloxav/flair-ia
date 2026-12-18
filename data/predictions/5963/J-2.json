@@ -1,0 +1,392 @@
+{
+ "match_id": 5963,
+ "match": {
+  "id": 5963,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Brighton",
+  "away": "Ipswich",
+  "home_crest": "https://media.api-sports.io/football/teams/51.png",
+  "away_crest": "https://media.api-sports.io/football/teams/57.png",
+  "utc_date": "2026-12-20T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.8056616879135097,
+  "D": 0.1332523930200804,
+  "A": 0.06108591906640985
+ },
+ "final_probs": {
+  "H": 0.8100366879135097,
+  "D": 0.1332523930200804,
+  "A": 0.05671091906640985
+ },
+ "market_probs": {
+  "H": 0.7311217552286333,
+  "D": 0.16696898216294048,
+  "A": 0.10190926260842618
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Brighton and Leeds double-up plus Chelsea star brought back in from the cold: The best FPL Free Hit XI for Gameweek 16",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/brighton-and-leeds-double-up-plus-chelsea-star-brought-back-in-from-the-cold-the-best-fpl-free-hit-xi-for-gameweek-16",
+    "published": "2026-12-18T08:00:00+00:00"
+   },
+   {
+    "title": "1-1: El Panathinaikos de Iñaki Peña resiste ante el Brighton",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/20261217/1004264404/brighton.html",
+    "published": "2026-12-17T22:02:43+00:00"
+   },
+   {
+    "title": "Brighton into Conference League last 16 after draw at Panathinaikos",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/report/577989",
+    "published": "2026-12-17T21:30:00+00:00"
+   },
+   {
+    "title": "Brighton latest: Hurzeler delighted as they ‘finish the job’ in Conference League",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "published": "2026-12-16T22:00:00+00:00"
+   },
+   {
+    "title": "Monaco 1er, Fribourg, l'Atalanta et Brighton directement en huitièmes, Getafe et Hearts dans le top 24 : le bilan après la phase de ligue de Ligue Conférence",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Monaco-1er-fribourg-l-atalanta-et-brighton-directement-en-huitiemes-getafe-et-hearts-dans-le-top-24-le-bilan-apres-la-phase-de-ligue-de-ligue-conference/1751715#at_medium=RSS_feeds",
+    "published": "2026-12-17T22:54:18+00:00"
+   },
+   {
+    "title": "Kostoulas steers Brighton in front at Panathinaikos LIVE!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/live/577989",
+    "published": "2026-12-17T18:51:00+00:00"
+   },
+   {
+    "title": "How to watch Panathinaikos vs Brighton for FREE: Live stream Conference League game online from anywhere",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-panathinaikos-vs-brighton-conference-league-2026-27",
+    "published": "2026-12-17T17:00:00+00:00"
+   },
+   {
+    "title": "Ipswich boss O'Neil's future uncertain ahead of Brighton clash",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T12:50:33+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.5775447524285484,
+  "A": 0.7698320733069987
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 45,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Brighton : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Brighton : a joué en coupe d'Europe il y a 2.8 j"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Brighton (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Ipswich joue le maintien (motivation forte)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (7 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 81%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Brighton : seulement 2.8 jours de repos.",
+  "Brighton : a joué en coupe d'Europe il y a 2.8 j.",
+  "Ipswich joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Brighton est nettement mieux classé à l'Elo (+374 points, terrain compris).",
+  "Forme sur 5 matchs : Brighton 7 pts, Ipswich 1 pts.",
+  "Attention : Brighton : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Brighton 1, Ipswich 2.",
+  "Météo au coup d'envoi : Couvert, 7 °C, pluie 0 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVNNN",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 1-1 vs Panathinaikos",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Monaco",
+     "N 0-0 vs Nott'm Forest",
+     "N 0-0 vs Bournemouth"
+    ]
+   },
+   "away": {
+    "serie": "DDDND",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-3 vs Newcastle",
+     "D 1-2 vs Leeds",
+     "D 0-2 vs Coventry",
+     "N 2-2 vs Aston Villa",
+     "D 0-2 vs Tottenham"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Tzimas",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "D. Furlong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Palacios",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 6.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 18.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 1.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.5775447524285484,
+    "A": 0.7698320733069987
+   },
+   "saison": {
+    "home": {
+     "pour": 1.87,
+     "contre": 1.35
+    },
+    "away": {
+     "pour": 1.13,
+     "contre": 1.91
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 8.75,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 5.6,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.29,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7311217552286333,
+    "D": 0.16696898216294048,
+    "A": 0.10190926260842618
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.8100366879135097,
+    "D": 0.1332523930200804,
+    "A": 0.05671091906640985
+   },
+   "plus_de_2_5": 0.6499531357044831,
+   "les_deux_marquent": 0.43760157749716266,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Brighton",
+   "prob": 0.81
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 45,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.81,
+   "label": "Victoire Brighton"
+  },
+  "N": {
+   "p": 0.1333,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0567,
+   "label": "Victoire Ipswich"
+  },
+  "1N": {
+   "p": 0.9433,
+   "label": "Brighton ou nul"
+  },
+  "N2": {
+   "p": 0.19,
+   "label": "Nul ou Ipswich"
+  },
+  "12": {
+   "p": 0.8667,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9617,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8502,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.65,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.43,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1498,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.35,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.57,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.754,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4376,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5624,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9333,
+   "label": "Brighton marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.466,
+   "label": "Ipswich marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-18T14:12:28+00:00",
+ "sha256": "67bcda3648d354368791d2bce59b218121a91773c3a1a5567f84aaf12059508b"
+}

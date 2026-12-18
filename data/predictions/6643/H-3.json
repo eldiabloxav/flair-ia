@@ -1,0 +1,457 @@
+{
+ "match_id": 6643,
+ "match": {
+  "id": 6643,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Bayern Munich",
+  "away": "Werder Bremen",
+  "home_crest": "https://media.api-sports.io/football/teams/157.png",
+  "away_crest": "https://media.api-sports.io/football/teams/162.png",
+  "utc_date": "2026-12-18T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.835181614399366,
+  "D": 0.10338204532493721,
+  "A": 0.061436340275696805
+ },
+ "final_probs": {
+  "H": 0.835181614399366,
+  "D": 0.10338204532493721,
+  "A": 0.061436340275696805
+ },
+ "market_probs": {
+  "H": 0.7186051199354969,
+  "D": 0.1562185043338037,
+  "A": 0.12517637573069945
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Spaziergang ausgeschlossen: Bayern im Viertelfinale gegen PSG oder Arsenal",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/spaziergang-ausgeschlossen-bayern-im-viertelfinale-gegen-psg-oder-arsenal-1282299/artikel#omrss",
+    "published": "2026-12-18T13:15:16+00:00"
+   },
+   {
+    "title": "Le Bayern Munich prépare en secret un gros coup à plus de 70 M€",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a2015933851958302973-le-bayern-munich-prepare-en-secret-un-gros-coup-a-plus-de-70-meur",
+    "published": "2026-12-18T11:46:32+00:00"
+   },
+   {
+    "title": "Liverpool close to huge contract breakthrough for elite talent as Bayern Munich lurk",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-close-huge-contract-breakthrough-rio-ngumoha-bayern-munich-interest",
+    "published": "2026-12-18T09:53:03+00:00"
+   },
+   {
+    "title": "Arsenal star Kai Havertz reaches verdict on joining Bayern Munich as ‘increasingly likely’ chances revealed",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-star-kai-havertz-verdict-joining-bayern-munich-increasingly-likely-revealed",
+    "published": "2026-12-18T10:19:34+00:00"
+   },
+   {
+    "title": "A match nobody wanted. Plus: Police attend Bayern training ground as masked man scales floodlight",
+    "source": "nytimes.com",
+    "link": "https://www.nytimes.com/athletic/7872355/2026/12/18/jesus-de-miguel-tenerife/",
+    "published": "2026-12-18T05:03:14+00:00"
+   },
+   {
+    "title": "Le récit hallucinant de la tentative de suicide au centre d’entraînement du Bayern Munich",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a1343049489558498954-le-recit-hallucinant-de-la-tentative-de-suicide-au-centre-dentrainement-du-bayern-munich",
+    "published": "2026-12-18T10:10:06+00:00"
+   },
+   {
+    "title": "Pourquoi Robert Lewandowski met le Bayern Munich dans l'embarras",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/bundesliga/pourquoi-robert-lewandowski-met-le-bayern-munich-dans-l-embarras_AV-202612180272.html",
+    "published": "2026-12-18T08:00:38+00:00"
+   },
+   {
+    "title": "Wer überträgt Bayern München gegen Werder Bremen live im Free-TV & Stream?",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/wer-uebertraegt-bayern-muenchen-gegen-werder-bremen-live-im-free-tv-stream-1281298/artikel#omrss",
+    "published": "2026-12-18T06:00:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "3-0",
+ "expected_goals": {
+  "H": 3.341841574724591,
+  "A": 0.9115895854995998
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 33,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Bayern Munich (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Bayern Munich : 6 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Werder Bremen : 10 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (12 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 84%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Bayern Munich : 6 blessés ou suspendus.",
+  "Bayern Munich (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Écart notable avec le marché (12 pts)."
+ ],
+ "why": [
+  "Bayern Munich est nettement mieux classé à l'Elo (+362 points, terrain compris).",
+  "Forme sur 5 matchs : Bayern Munich 4 pts, Werder Bremen 4 pts.",
+  "Buts attendus par le modèle : 3.3 – 0.9.",
+  "Blessés ou suspendus : Bayern Munich 6, Werder Bremen 10.",
+  "Météo au coup d'envoi : Partiellement nuageux, 2 °C, pluie 0 mm, vent 3 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVND",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 1-3 vs Hoffenheim",
+     "D 3-5 vs Slavia Praha",
+     "V 1-0 vs Paderborn",
+     "N 0-0 vs Hamburg",
+     "D 1-2 vs Lille"
+    ]
+   },
+   "away": {
+    "serie": "DDNVD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-3 vs Leverkusen",
+     "D 1-2 vs Ein Frankfurt",
+     "N 3-3 vs M'gladbach",
+     "V 4-0 vs Hamburg",
+     "D 0-1 vs Stuttgart"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Gnabry",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Kane",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Laimer",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Musiala",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Neuer",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Saibari",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Upamecano",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "J. Urbig",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "S. Alvero",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Deman",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Friedl",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "S. Musah",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. N'Diaye",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Quetant",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Regeer",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Stage",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Topp",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Weiser",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 2.3,
+   "pluie_mm": 0.0,
+   "vent_kmh": 3.0,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 5,
+   "draws": 0,
+   "away_wins": 1,
+   "goals_avg": 3.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 3.341841574724591,
+    "A": 0.9115895854995998
+   },
+   "saison": {
+    "home": {
+     "pour": 2.82,
+     "contre": 1.31
+    },
+    "away": {
+     "pour": 1.54,
+     "contre": 1.71
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 7.3,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 6.3,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.32,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7186051199354969,
+    "D": 0.1562185043338037,
+    "A": 0.12517637573069945
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.835181614399366,
+    "D": 0.10338204532493721,
+    "A": 0.061436340275696805
+   },
+   "plus_de_2_5": 0.796580203894756,
+   "les_deux_marquent": 0.5706295157954723,
+   "score_probable": "3-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Bayern Munich",
+   "prob": 0.835
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 33,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Bayern Munich",
+    "prob": 0.835,
+    "best_price": 1.32,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.2,
+    "edge_pct": 10.2
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.8352,
+   "label": "Victoire Bayern Munich"
+  },
+  "N": {
+   "p": 0.1034,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0614,
+   "label": "Victoire Werder Bremen"
+  },
+  "1N": {
+   "p": 0.9386,
+   "label": "Bayern Munich ou nul"
+  },
+  "N2": {
+   "p": 0.1648,
+   "label": "Nul ou Werder Bremen"
+  },
+  "12": {
+   "p": 0.8966,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.985,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.926,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7966,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.6141,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.074,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2034,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.3859,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.5799,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5706,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4294,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9653,
+   "label": "Bayern Munich marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5904,
+   "label": "Werder Bremen marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-18T14:12:23+00:00",
+ "sha256": "8551cbb16718730fce0629f6f3ffeba843e5336659a7a3a7aab0a344f4b79da2"
+}

@@ -1,0 +1,368 @@
+{
+ "match_id": 5964,
+ "match": {
+  "id": 5964,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Nott'm Forest",
+  "away": "Everton",
+  "home_crest": "https://media.api-sports.io/football/teams/65.png",
+  "away_crest": "https://media.api-sports.io/football/teams/45.png",
+  "utc_date": "2026-12-20T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4706297273643397,
+  "D": 0.27404632132092105,
+  "A": 0.25532395131473906
+ },
+ "final_probs": {
+  "H": 0.47062972736433983,
+  "D": 0.2740463213209211,
+  "A": 0.2553239513147391
+ },
+ "market_probs": {
+  "H": 0.4426176754527104,
+  "D": 0.28509785565924584,
+  "A": 0.27228446888804375
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "OFICIAL: Everton Cebolinha renova com o Santos até 2029",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/brasil/internacional/oficial-everton-cebolinha-renova-com-o-santos-ate-2029",
+    "published": "2026-12-18T08:30:00+00:00"
+   },
+   {
+    "title": "Manchester United x Nottingham Forest - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/Manchesterunited-nottingham-forest.ghtml",
+    "published": "2026-12-18T01:48:48+00:00"
+   },
+   {
+    "title": "Everton goleia na Taça da Liga inglesa e pode haver dérbi na final",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/inglaterra/everton-goleia-na-taca-da-liga-inglesa-e-pode-haver-derbi-na-final",
+    "published": "2026-12-17T23:42:00+00:00"
+   },
+   {
+    "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T22:30:26+00:00"
+   },
+   {
+    "title": "Thierno Barry envoie Everton en demi-finales de la Coupe de la Ligue et met fin au rêve de Fleetwood Town",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Thierno-barry-envoie-everton-en-demi-finales-de-la-coupe-de-la-ligue-et-met-fin-au-reve-de-fleetwood-town/1751701#at_medium=RSS_feeds",
+    "published": "2026-12-17T22:01:03+00:00"
+   },
+   {
+    "title": "Everton-Manchester City et Liverpool-Crystal Palace en demi-finales de la League Cup",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Everton-manchester-city-et-liverpool-crystal-palace-en-demi-finales-de-la-league-cup/1751712#at_medium=RSS_feeds",
+    "published": "2026-12-17T22:44:39+00:00"
+   },
+   {
+    "title": "Dumfries a segno, il Real agli ottavi di Coppa del Re. Il Bilbao ne fa 6, poker Everton in Carabao",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calcio-estero/2026/12/17-153369152/dumfries_a_segno_il_real_agli_ottavi_di_coppa_del_re_il_bilbao_ne_fa_6_poker_everton_in_carabao/",
+    "published": "2026-12-17T21:54:28+00:00"
+   },
+   {
+    "title": "Barry scores twice as Everton cruise into Carabao Cup semi-finals",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
+    "published": "2026-12-17T21:55:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.470507322296691,
+  "A": 1.006552535562399
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 0,
+  "level": "normal",
+  "items": []
+ },
+ "devils_advocate": [
+  "Même à 47%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Confrontations directes : l'outsider a gagné 5 des 6 derniers duels."
+ ],
+ "why": [
+  "Nott'm Forest est nettement mieux classé à l'Elo (+75 points, terrain compris).",
+  "Forme sur 5 matchs : Nott'm Forest 6 pts, Everton 2 pts.",
+  "Buts attendus par le modèle : 1.5 – 1.0.",
+  "Blessés ou suspendus : Nott'm Forest 1, Everton 1.",
+  "Météo au coup d'envoi : Partiellement nuageux, 5 °C, pluie 0 mm, vent 6 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NNNVD",
+    "points_sur_15": 6,
+    "matchs": [
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton",
+     "N 1-1 vs Hull",
+     "V 3-2 vs Chelsea",
+     "D 0-2 vs Bournemouth"
+    ]
+   },
+   "away": {
+    "serie": "DNDND",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 1-2 vs Brighton",
+     "N 2-2 vs Fulham",
+     "D 1-2 vs Aston Villa",
+     "N 1-1 vs Liverpool",
+     "D 0-4 vs Brentford"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Norgaard",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 5.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 6.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 0,
+   "away_wins": 5,
+   "goals_avg": 1.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.470507322296691,
+    "A": 1.006552535562399
+   },
+   "saison": {
+    "home": {
+     "pour": 1.59,
+     "contre": 1.39
+    },
+    "away": {
+     "pour": 1.34,
+     "contre": 1.61
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.4,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.27,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.1,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.94,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.64,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4426176754527104,
+    "D": 0.28509785565924584,
+    "A": 0.27228446888804375
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.47062972736433983,
+    "D": 0.2740463213209211,
+    "A": 0.2553239513147391
+   },
+   "plus_de_2_5": 0.4502887773902819,
+   "les_deux_marquent": 0.4948960091456978,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Nott'm Forest",
+   "prob": 0.471
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 0,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4706,
+   "label": "Victoire Nott'm Forest"
+  },
+  "N": {
+   "p": 0.274,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2553,
+   "label": "Victoire Everton"
+  },
+  "1N": {
+   "p": 0.7447,
+   "label": "Nott'm Forest ou nul"
+  },
+  "N2": {
+   "p": 0.5294,
+   "label": "Nul ou Everton"
+  },
+  "12": {
+   "p": 0.726,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9105,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7135,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4503,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2375,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2865,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5497,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7625,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8942,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4949,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5051,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.769,
+   "label": "Nott'm Forest marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6363,
+   "label": "Everton marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-18T14:12:28+00:00",
+ "sha256": "8517a09a3bfbdd01f80d2319abeba746626bf55d1b4b3efd4fedb11e49d6709f"
+}
