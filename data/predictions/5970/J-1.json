@@ -1,0 +1,449 @@
+{
+ "match_id": 5970,
+ "match": {
+  "id": 5970,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Liverpool",
+  "away": "Tottenham",
+  "home_crest": "https://media.api-sports.io/football/teams/40.png",
+  "away_crest": "https://media.api-sports.io/football/teams/47.png",
+  "utc_date": "2026-12-19T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6233833226855852,
+  "D": 0.2239821259673981,
+  "A": 0.15263455134701706
+ },
+ "final_probs": {
+  "H": 0.6277583226855848,
+  "D": 0.223982125967398,
+  "A": 0.14825955134701702
+ },
+ "market_probs": {
+  "H": 0.5148136050373696,
+  "D": 0.24502520948614043,
+  "A": 0.24016118547649
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": -50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": -50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Liverpool x Tottenham na Premier League: onde assistir ao vivo e horário",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/18/liverpool-x-tottenham-na-premier-league-onde-assistir-ao-vivo-e-horario.ghtml",
+    "published": "2026-12-18T17:00:18+00:00"
+   },
+   {
+    "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-18T17:19:03+00:00"
+   },
+   {
+    "title": "Tottenham s’inquiète pour Omar Marmoush, son flop à 60 M€",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a2396458767553882883-tottenham-sinquiete-pour-omar-marmoush-son-flop-a-60-meur",
+    "published": "2026-12-18T17:00:00+00:00"
+   },
+   {
+    "title": "Liverpool tipped to sign ‘potential bargain’ for as little as £8m to replace star Iraola ‘does not fancy’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-sign-bargain-lorient-avom-replace-endo-iraola",
+    "published": "2026-12-18T14:30:22+00:00"
+   },
+   {
+    "title": "Liverpool star has ‘made up his mind’ to leave in January as ‘one request’ to secure transfer revealed",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-star-made-up-mind-leave-january-one-request-seal-transfer-revealed",
+    "published": "2026-12-18T14:35:12+00:00"
+   },
+   {
+    "title": "Liverpool tegen Spurs naar alle waarschijnlijkheid nog zonder Van Dijk",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/liverpool-tegen-spurs-naar-alle-waarschijnlijkheid-nog-zonder-van-dijk",
+    "published": "2026-12-18T14:56:19+00:00"
+   },
+   {
+    "title": "Tottenham e Brighton puntano Leonel Flores: il Boca fissa il prezzo",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/tottenham-brighton-puntano-leonel-flores-boca-fissa-prezzo-2305030",
+    "published": "2026-12-18T15:27:55+00:00"
+   },
+   {
+    "title": "De Zerbi confirms Tonali injury boost for Tottenham ahead of Liverpool clash",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/de-zerbi-tonali-injury-news-liverpool-tottenha/",
+    "published": "2026-12-18T15:07:10+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": -50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7661733612780328,
+  "A": 0.9645756768718705
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 39,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Liverpool (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Liverpool (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Liverpool : 7 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Tottenham : 4 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (11 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 62%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Liverpool : 7 blessés ou suspendus.",
+  "Liverpool (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Écart notable avec le marché (11 pts)."
+ ],
+ "why": [
+  "Liverpool est nettement mieux classé à l'Elo (+213 points, terrain compris).",
+  "Forme sur 5 matchs : Liverpool 5 pts, Tottenham 8 pts.",
+  "Buts attendus par le modèle : 1.8 – 1.0.",
+  "Blessés ou suspendus : Liverpool 7, Tottenham 4.",
+  "Météo au coup d'envoi : Couvert, 8 °C, pluie 0 mm, vent 10 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDDVN",
+    "points_sur_15": 5,
+    "matchs": [
+     "N 0-0 vs Leeds",
+     "D 1-2 vs FC Porto",
+     "D 0-3 vs Chelsea",
+     "V 2-1 vs Sunderland",
+     "N 1-1 vs Everton"
+    ]
+   },
+   "away": {
+    "serie": "DNNVV",
+    "points_sur_15": 8,
+    "matchs": [
+     "D 0-2 vs Hull",
+     "N 1-1 vs Arsenal",
+     "N 1-1 vs Fulham",
+     "V 2-0 vs Sunderland",
+     "V 2-0 vs Ipswich"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "C. Bradley",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Chiesa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Ekitike",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Endo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Gravenberch",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Leoni",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Nallo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Gakpo",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "M. Mudryk",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Odobert",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Savio",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "X. Simons",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Adarabioyo",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 7.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 4.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.7661733612780328,
+    "A": 0.9645756768718705
+   },
+   "saison": {
+    "home": {
+     "pour": 1.83,
+     "contre": 1.28
+    },
+    "away": {
+     "pour": 1.34,
+     "contre": 1.09
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.9,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.8,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.79,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.56,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.08,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5148136050373696,
+    "D": 0.24502520948614043,
+    "A": 0.24016118547649
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6277583226855848,
+    "D": 0.223982125967398,
+    "A": 0.14825955134701702
+   },
+   "plus_de_2_5": 0.5138747050491526,
+   "les_deux_marquent": 0.4788522431797704,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Liverpool",
+   "prob": 0.628
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 39,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Liverpool",
+    "prob": 0.628,
+    "best_price": 1.79,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.59,
+    "edge_pct": 12.4
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6278,
+   "label": "Victoire Liverpool"
+  },
+  "N": {
+   "p": 0.224,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1483,
+   "label": "Victoire Tottenham"
+  },
+  "1N": {
+   "p": 0.8517,
+   "label": "Liverpool ou nul"
+  },
+  "N2": {
+   "p": 0.3722,
+   "label": "Nul ou Tottenham"
+  },
+  "12": {
+   "p": 0.776,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9299,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7618,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5139,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2927,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2382,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4861,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7073,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8583,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4789,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5211,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8505,
+   "label": "Liverpool marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5582,
+   "label": "Tottenham marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-18T17:58:41+00:00",
+ "sha256": "a6c2d74e380ebdc66b4d41f9f5b508873da7d134c1430bcf7080bc3bebf043a6"
+}

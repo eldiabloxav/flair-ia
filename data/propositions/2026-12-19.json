@@ -396,6 +396,30 @@
    "prob": 0.793,
    "price": null,
    "noted_at": "2026-12-18T17:11:28+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5968,
+   "match": "Bournemouth - Coventry",
+   "competition": "Premier League",
+   "utc_date": "2026-12-19T15:00:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.8398,
+   "price": null,
+   "noted_at": "2026-12-18T17:58:18+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6644,
+   "match": "Elversberg - Hamburg",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-19T14:30:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.802,
+   "price": null,
+   "noted_at": "2026-12-18T17:58:18+00:00"
   }
  ],
  "combos": [
@@ -694,6 +718,37 @@
    ],
    "prob": 0.369,
    "noted_at": "2026-12-18T17:11:28+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6645,
+     "12"
+    ],
+    [
+     6197,
+     "1"
+    ],
+    [
+     5968,
+     "12"
+    ],
+    [
+     6644,
+     "12"
+    ],
+    [
+     6412,
+     "+0.5"
+    ],
+    [
+     6413,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.406,
+   "noted_at": "2026-12-18T17:58:18+00:00"
   }
  ]
 }

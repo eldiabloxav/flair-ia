@@ -1,0 +1,456 @@
+{
+ "match_id": 6412,
+ "match": {
+  "id": 6412,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Milan",
+  "away": "Como",
+  "home_crest": "https://media.api-sports.io/football/teams/489.png",
+  "away_crest": "https://media.api-sports.io/football/teams/895.png",
+  "utc_date": "2026-12-19T17:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3799154158998087,
+  "D": 0.2733648684297183,
+  "A": 0.3467197156704731
+ },
+ "final_probs": {
+  "H": 0.3842904158998087,
+  "D": 0.2733648684297183,
+  "A": 0.3423447156704731
+ },
+ "market_probs": {
+  "H": 0.37165723209057194,
+  "D": 0.2717157915284013,
+  "A": 0.3566269763810267
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 50,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Maldini-Milan, ci può essere un ritorno in società per l'ex dirigente?",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/maldini-milan-ritorno-societa-dirigente-2305055",
+    "published": "2026-12-18T17:45:00+00:00"
+   },
+   {
+    "title": "Fabregas highlights Milan’s ‘different’ approach under Amorim and Lazio-Leicester similarity",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/fabregas-milan-approach-amorim-lazio-leicester/",
+    "published": "2026-12-18T16:35:03+00:00"
+   },
+   {
+    "title": "Football Italia Show: McTominay tensions, Cardinale’s Milan vision & has Spalletti been betrayed?",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/football-italia-show-mctominay-milan-spalletti/",
+    "published": "2026-12-18T16:47:16+00:00"
+   },
+   {
+    "title": "Fabregas al test Milan: \"Il mio Como grande con le grandi. Scudetto? Del Leicester dicevano che...\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/como/2026/12/18-153384389/fabregas_al_test_milan_il_mio_como_grande_con_le_grandi_scudetto_del_leicester_dicevano_che_/",
+    "published": "2026-12-18T17:09:24+00:00"
+   },
+   {
+    "title": "¿A qué hora es el Barcelona - Real Sociedad? TV, horario, dónde y cómo ver LaLiga EA Sports online hoy",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/a-que-hora-es-el-barcelona-real-sociedad-tv-horario-donde-y-como-ver-laliga-ea-sports-online-hoy-f202612-n/",
+    "published": "2026-12-18T16:00:00+00:00"
+   },
+   {
+    "title": "Fikayo Tomori reaches decision on joining Man Utd or signing new AC Milan deal",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-transfers-fikayo-tomori-reaches-decision-join-ac-milan",
+    "published": "2026-12-18T14:24:58+00:00"
+   },
+   {
+    "title": "Man Utd transfer: John Stones reaches decision on joining Red Devils after Inter Milan stint",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-transfer-john-stones-decision-inter-milan-man-city",
+    "published": "2026-12-18T15:09:54+00:00"
+   },
+   {
+    "title": "How to watch Serie A on Paramount+: AC Milan vs. Como, AS Roma vs. Juventus and more",
+    "source": "cbssports.com",
+    "link": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-ac-milan-vs-como-as-roma-vs-juventus-and-more/",
+    "published": "2026-12-18T13:23:37+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.176336520774852,
+  "A": 1.18133790131929
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 25,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Milan : 9 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Como : 7 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Milan : 9 blessés ou suspendus.",
+  "Pas de favori net : résultat très ouvert.",
+  "Como : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Milan 13 pts, Como 10 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.2.",
+  "Blessés ou suspendus : Milan 9, Como 7.",
+  "Météo au coup d'envoi : Pluie faible, 7 °C, pluie 0.85 mm, vent 2 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "N 1-1 vs Napoli",
+     "V 3-0 vs Sunderland",
+     "V 1-0 vs Parma",
+     "V 1-0 vs Cagliari",
+     "V 4-2 vs Olympiakos Piraeus"
+    ]
+   },
+   "away": {
+    "serie": "VNDVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 2-1 vs Bologna",
+     "N 0-0 vs Betis",
+     "D 0-2 vs Monza",
+     "V 3-0 vs Juventus",
+     "V 1-0 vs PAE AEK"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "W. Bondo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Chukwueze",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gabbia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gila",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Loftus-Cheek",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Perera",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "A. Rabiot",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Saelemaekers",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Terracciano",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "J. Addai",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Goldaniga",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Kambwala",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Kean",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Lahdo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Milla",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Rodriguez",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 7.2,
+   "pluie_mm": 0.85,
+   "vent_kmh": 2.1,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 3,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.176336520774852,
+    "A": 1.18133790131929
+   },
+   "saison": {
+    "home": {
+     "pour": 1.64,
+     "contre": 1.2
+    },
+    "away": {
+     "pour": 1.55,
+     "contre": 1.26
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.63,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.45,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.45,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.66,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.93,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.37165723209057194,
+    "D": 0.2717157915284013,
+    "A": 0.3566269763810267
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.3842904158998087,
+    "D": 0.2733648684297183,
+    "A": 0.3423447156704731
+   },
+   "plus_de_2_5": 0.41919494889215153,
+   "les_deux_marquent": 0.4758271324577066,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Milan",
+   "prob": 0.384
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 25,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.581,
+    "best_price": 1.93,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.72,
+    "edge_pct": 12.1
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3843,
+   "label": "Victoire Milan"
+  },
+  "N": {
+   "p": 0.2734,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3423,
+   "label": "Victoire Como"
+  },
+  "1N": {
+   "p": 0.6577,
+   "label": "Milan ou nul"
+  },
+  "N2": {
+   "p": 0.6157,
+   "label": "Nul ou Como"
+  },
+  "12": {
+   "p": 0.7266,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9083,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6793,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4192,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2125,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3207,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5808,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7875,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9094,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4758,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5242,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7025,
+   "label": "Milan marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6816,
+   "label": "Como marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-18T17:58:40+00:00",
+ "sha256": "b6a410ff28cbab803514db21355bed03794f9658f357b1ec67e5f2b291817697"
+}
