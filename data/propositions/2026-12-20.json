@@ -240,6 +240,30 @@
    "prob": 0.8487,
    "price": null,
    "noted_at": "2026-12-19T12:41:45+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6194,
+   "match": "Alaves - Elche",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-20T17:30:00+00:00",
+   "selection": "HD",
+   "label": "Alaves ou nul (1N)",
+   "prob": 0.769,
+   "price": null,
+   "noted_at": "2026-12-19T15:11:16+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6198,
+   "match": "Celta - Ath Madrid",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-20T15:15:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Ath Madrid (N2)",
+   "prob": 0.764,
+   "price": null,
+   "noted_at": "2026-12-19T15:11:16+00:00"
   }
  ],
  "combos": [

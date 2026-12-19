@@ -1,0 +1,575 @@
+{
+ "match_id": 6195,
+ "match": {
+  "id": 6195,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Valencia",
+  "away": "Espanol",
+  "home_crest": "https://media.api-sports.io/football/teams/532.png",
+  "away_crest": "https://media.api-sports.io/football/teams/540.png",
+  "utc_date": "2026-12-19T15:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.47716403614985053,
+  "D": 0.29606635000600257,
+  "A": 0.226769613844147
+ },
+ "final_probs": {
+  "H": 0.49,
+  "D": 0.31,
+  "A": 0.2
+ },
+ "market_probs": {
+  "H": 0.433419220437476,
+  "D": 0.291102461487857,
+  "A": 0.27547831807466694
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.49,
+   "D": 0.31,
+   "A": 0.2
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.49,
+     "D": 0.31,
+     "A": 0.2
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 2.3,
+      "data_ref": "elo.probs.H",
+      "reason": "L'avantage Elo (51.7%) est légèrement supérieur au modèle statistique (47.7%)."
+     },
+     {
+      "direction": "away",
+      "points": -12.3,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Les cotes sans marge réduisent significativement la probabilité de victoire à l'extérieur."
+     },
+     {
+      "direction": "draw",
+      "points": 5.4,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (30%) favorise un scénario plus équilibré."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Valencia, en lutte pour le maintien, a une forme irrégulière (2 victoires, 2 nuls, 1 défaite sur 5 matchs) mais évolue à domicile.",
+     "Espanol, 13e, est invaincu sur ses 4 derniers matchs mais affiche une dynamique défensive (3 matchs sans victoire à l'extérieur).",
+     "Les absences majeures (3 blessés/suspendus par équipe) pourraient limiter l'intensité offensive des deux côtés."
+    ],
+    "doubts": [
+     "La fatigue accumulée par Valencia (6.1 jours de repos) pourrait impacter sa performance offensive.",
+     "Espanol, malgré ses absences, pourrait exploiter les espaces laissés par une défense valencienne en reconstruction.",
+     "Les enjeux élevés pour Valencia (maintien) pourraient pousser l'équipe à prendre des risques inutiles."
+    ],
+    "summary": "Valencia, en difficulté offensive (3 buts en 5 matchs), affronte un Espanyol invaincu mais limité offensivement. Les absences (3 joueurs clés par équipe) et les enjeux (maintien vs milieu de tableau) rendent ce match incertain. Les xG (1.19 vs 0.90) et les confrontations passées (3 nuls en 4 matchs) penchent pour un score serré. Les cotes sans marge et le risque de surprise élevé renforcent l'hypothèse d'un match équilibré. Verdict : 1-1 probable (probabilité estimée à 31%).",
+    "goals": {
+     "O1.5": 0.58,
+     "U3.5": 0.72,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.49,
+     "D": 0.31,
+     "A": 0.2
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 2.3,
+      "data_ref": "elo.probs.H",
+      "reason": "L'avantage Elo (51.7%) est légèrement supérieur au modèle statistique (47.7%)."
+     },
+     {
+      "direction": "away",
+      "points": -12.3,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Les cotes sans marge réduisent significativement la probabilité de victoire à l'extérieur."
+     },
+     {
+      "direction": "draw",
+      "points": 5.4,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (30%) favorise un scénario plus équilibré."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Valencia, en lutte pour le maintien, a une forme irrégulière (2 victoires, 2 nuls, 1 défaite sur 5 matchs) mais évolue à domicile.",
+     "Espanol, 13e, est invaincu sur ses 4 derniers matchs mais affiche une dynamique défensive (3 matchs sans victoire à l'extérieur).",
+     "Les absences majeures (3 blessés/suspendus par équipe) pourraient limiter l'intensité offensive des deux côtés."
+    ],
+    "doubts": [
+     "La fatigue accumulée par Valencia (6.1 jours de repos) pourrait impacter sa performance offensive.",
+     "Espanol, malgré ses absences, pourrait exploiter les espaces laissés par une défense valencienne en reconstruction.",
+     "Les enjeux élevés pour Valencia (maintien) pourraient pousser l'équipe à prendre des risques inutiles."
+    ],
+    "summary": "Valencia, en difficulté offensive (3 buts en 5 matchs), affronte un Espanyol invaincu mais limité offensivement. Les absences (3 joueurs clés par équipe) et les enjeux (maintien vs milieu de tableau) rendent ce match incertain. Les xG (1.19 vs 0.90) et les confrontations passées (3 nuls en 4 matchs) penchent pour un score serré. Les cotes sans marge et le risque de surprise élevé renforcent l'hypothèse d'un match équilibré. Verdict : 1-1 probable (probabilité estimée à 31%).",
+    "goals": {
+     "O1.5": 0.58,
+     "U3.5": 0.72,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.49,
+   "D": 0.31,
+   "A": 0.2
+  },
+  "raw_average": {
+   "H": 0.49,
+   "D": 0.31,
+   "A": 0.2
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Lista de convocados del Espanyol para Mestalla",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261219/1004264927/lista-convocados-espanyol-mestalla.html",
+    "published": "2026-12-19T12:59:19+00:00"
+   },
+   {
+    "title": "Valencia - Espanyol, en directo: LaLiga EA Sports, en vivo hoy",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/valencia-espanyol-en-directo-laliga-ea-sports-en-vivo-hoy-f202612-d/",
+    "published": "2026-12-19T13:55:00+00:00"
+   },
+   {
+    "title": "El Valencia quiere llevarse a una promesa del Barça Atlètic",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004264891/valencia-quiere-llevarse-promesa-barca.html",
+    "published": "2026-12-19T11:26:41+00:00"
+   },
+   {
+    "title": "Bologna, Dovbyk via: sondaggi di 3 club italiani, scatto Real Sociedad sul Valencia",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/bologna-dovbyk-via-sondaggi-3-club-italiani-scatto-real-sociedad-valencia-2305234",
+    "published": "2026-12-19T06:33:14+00:00"
+   },
+   {
+    "title": "Mestalla, última parada del Espanyol en 2026",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261219/1004264694/mestalla-ultima-parada-espanyol-2026.html",
+    "published": "2026-12-19T06:00:00+00:00"
+   },
+   {
+    "title": "Valência confirma venda dos terrenos do histórico Estádio Mestalla",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/espanha/internacional/valencia-confirma-venda-dos-terrenos-do-historico-estadio-mestalla",
+    "published": "2026-12-18T13:06:00+00:00"
+   },
+   {
+    "title": "Mestalla tiene nuevo ‘dueño’: el Valencia y Acciona cierran la venta",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/la-parcela-de-mestalla-tiene-nuevo-dueno-f202612-n/",
+    "published": "2026-12-18T11:46:22+00:00"
+   },
+   {
+    "title": "“Marañón debería ser presidente honorífico del Espanyol”",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/maranon-deberia-ser-presidente-honorifico-del-espanyol-f202612-n/",
+    "published": "2026-12-17T18:45:11+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.192235987773198,
+  "A": 0.8950176894786299
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 30,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Espanol est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Valencia : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Espanol : 3 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Valencia : 4 blessés ou suspendus.",
+  "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer.",
+  "Espanol est invaincu sur ses 4 derniers matchs.",
+  "3 nuls sur les 4 dernières confrontations."
+ ],
+ "why": [
+  "Valencia est nettement mieux classé à l'Elo (+114 points, terrain compris).",
+  "Forme sur 5 matchs : Valencia 8 pts, Espanol 7 pts.",
+  "Buts attendus par le modèle : 1.2 – 0.9.",
+  "Blessés ou suspendus : Valencia 4, Espanol 3.",
+  "Météo au coup d'envoi : Plutôt dégagé, 22 °C, pluie 0 mm, vent 24 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVNVD",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 2-2 vs Ath Madrid",
+     "V 3-0 vs Getafe",
+     "N 1-1 vs Osasuna",
+     "V 1-0 vs Vallecano",
+     "D 0-3 vs Real Madrid"
+    ]
+   },
+   "away": {
+    "serie": "NNNVN",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 1-1 vs Celta",
+     "N 2-2 vs Alaves",
+     "N 0-0 vs Getafe",
+     "V 1-0 vs Ath Bilbao",
+     "N 0-0 vs La Coruna"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Canos",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Dieng",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Duro",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "D. Lopez",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Calatrava",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Moscardo",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 21.6,
+   "pluie_mm": 0.0,
+   "vent_kmh": 24.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 1,
+   "draws": 3,
+   "away_wins": 0,
+   "goals_avg": 3.25
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.192235987773198,
+    "A": 0.8950176894786299
+   },
+   "saison": {
+    "home": {
+     "pour": 0.99,
+     "contre": 1.38
+    },
+    "away": {
+     "pour": 1.1,
+     "contre": 1.29
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.43,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.3,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.15,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.96,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.62,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.433419220437476,
+    "D": 0.291102461487857,
+    "A": 0.27547831807466694
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.49,
+    "D": 0.31,
+    "A": 0.2
+   },
+   "plus_de_2_5": 0.34692583173446273,
+   "les_deux_marquent": 0.4002291052126482,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Valencia",
+   "prob": 0.49
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 30,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.653,
+    "best_price": 1.62,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.53,
+    "edge_pct": 5.8
+   },
+   {
+    "selection": "H",
+    "label": "Victoire Valencia",
+    "prob": 0.49,
+    "best_price": 2.15,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.04,
+    "edge_pct": 5.3
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Valencia, en difficulté offensive (3 buts en 5 matchs), affronte un Espanyol invaincu mais limité offensivement. Les absences (3 joueurs clés par équipe) et les enjeux (maintien vs milieu de tableau) rendent ce match incertain. Les xG (1.19 vs 0.90) et les confrontations passées (3 nuls en 4 matchs) penchent pour un score serré. Les cotes sans marge et le risque de surprise élevé renforcent l'hypothèse d'un match équilibré. Verdict : 1-1 probable (probabilité estimée à 31%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.49,
+   "label": "Victoire Valencia"
+  },
+  "N": {
+   "p": 0.31,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2,
+   "label": "Victoire Espanol"
+  },
+  "1N": {
+   "p": 0.8,
+   "label": "Valencia ou nul"
+  },
+  "N2": {
+   "p": 0.51,
+   "label": "Nul ou Espanol"
+  },
+  "12": {
+   "p": 0.69,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8715,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6216,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3469,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.159,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3784,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6531,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.841,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9391,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4002,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5998,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.724,
+   "label": "Valencia marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5477,
+   "label": "Espanol marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.49,
+   "N": 0.31,
+   "2": 0.2,
+   "1N": 0.8,
+   "N2": 0.51,
+   "12": 0.69,
+   "+1.5": 0.58,
+   "-1.5": 0.42,
+   "-3.5": 0.72,
+   "+3.5": 0.28,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-19T15:12:23+00:00",
+ "sha256": "c6d6be7d1465ba0a46df490d2783281af82b3a0953796bcc8d8885220829a1a8"
+}

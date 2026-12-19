@@ -1,0 +1,30 @@
+{
+ "day": "2026-12-26",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 5976,
+   "match": "Ipswich - Brentford",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T15:00:00+00:00",
+   "selection": "A",
+   "label": "Victoire Brentford",
+   "prob": 0.672,
+   "price": 1.73,
+   "noted_at": "2026-12-19T15:11:16+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5974,
+   "match": "Fulham - Brighton",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T15:00:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.576,
+   "price": 1.91,
+   "noted_at": "2026-12-19T15:11:16+00:00"
+  }
+ ],
+ "combos": []
+}
