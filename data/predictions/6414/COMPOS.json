@@ -1,0 +1,583 @@
+{
+ "match_id": 6414,
+ "match": {
+  "id": 6414,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Roma",
+  "away": "Juventus",
+  "home_crest": "https://media.api-sports.io/football/teams/497.png",
+  "away_crest": "https://media.api-sports.io/football/teams/496.png",
+  "utc_date": "2026-12-19T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5198201484264032,
+  "D": 0.24046523710470558,
+  "A": 0.23971461446889114
+ },
+ "final_probs": {
+  "H": 0.47125,
+  "D": 0.26,
+  "A": 0.26875
+ },
+ "market_probs": {
+  "H": 0.45830202854996244,
+  "D": 0.2749812171299775,
+  "A": 0.2667167543200601
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.48,
+   "D": 0.26,
+   "A": 0.26
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.48,
+     "D": 0.26,
+     "A": 0.26
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 1.5,
+      "data_ref": "confrontations.draws",
+      "reason": "4 matchs nuls en 6 confrontations récentes entre les deux équipes."
+     },
+     {
+      "direction": "home",
+      "points": -1.5,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Le modèle sans marge réduit significativement la probabilité de victoire à domicile."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "away",
+      "points": 2,
+      "data_ref": "elo_probs.A",
+      "reason": "Juventus affiche un rating Elo inférieur mais bénéficie de 8 absences majeures contre 4 pour la Roma."
+     }
+    ],
+    "arguments": [
+     "La Roma, malgré des absences notables, reste favorite grâce à son avantage Elo et son public à domicile.",
+     "La Juventus, très affaiblie (8 absences), pourrait souffrir en attaque mais reste dangereuse en contre.",
+     "Les confrontations passées montrent une tendance aux matchs serrés (4 nuls en 6 matchs)."
+    ],
+    "doubts": [
+     "La pluie faible pourrait perturber le jeu technique des deux équipes, favorisant les erreurs défensives.",
+     "La motivation de la Roma, en milieu de tableau, pourrait être limitée face à une Juventus en difficulté.",
+     "Les retours de blessure (Hermoso pour la Roma) pourraient modifier l'équilibre tactique."
+    ],
+    "summary": "La Roma, malgré 4 absences majeures, reste légèrement favorite grâce à son avantage Elo (1690 vs 1642) et son public. La Juventus, avec 8 absences, mise sur un jeu direct mais manque de créateurs. Les confrontations passées (4 nuls en 6 matchs) suggèrent un match équilibré. Les xG (1.61 vs 1.06) confirment cette tendance. Verdict : match serré avec une légère préférence pour la Roma (48%), mais un nul reste probable (26%).",
+    "goals": {
+     "O1.5": 0.65,
+     "U3.5": 0.55,
+     "BTTS": 0.58
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.48,
+     "D": 0.26,
+     "A": 0.26
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 1.5,
+      "data_ref": "confrontations.draws",
+      "reason": "4 matchs nuls en 6 confrontations récentes entre les deux équipes."
+     },
+     {
+      "direction": "home",
+      "points": -1.5,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Le modèle sans marge réduit significativement la probabilité de victoire à domicile."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "away",
+      "points": 2,
+      "data_ref": "elo_probs.A",
+      "reason": "Juventus affiche un rating Elo inférieur mais bénéficie de 8 absences majeures contre 4 pour la Roma."
+     }
+    ],
+    "arguments": [
+     "La Roma, malgré des absences notables, reste favorite grâce à son avantage Elo et son public à domicile.",
+     "La Juventus, très affaiblie (8 absences), pourrait souffrir en attaque mais reste dangereuse en contre.",
+     "Les confrontations passées montrent une tendance aux matchs serrés (4 nuls en 6 matchs)."
+    ],
+    "doubts": [
+     "La pluie faible pourrait perturber le jeu technique des deux équipes, favorisant les erreurs défensives.",
+     "La motivation de la Roma, en milieu de tableau, pourrait être limitée face à une Juventus en difficulté.",
+     "Les retours de blessure (Hermoso pour la Roma) pourraient modifier l'équilibre tactique."
+    ],
+    "summary": "La Roma, malgré 4 absences majeures, reste légèrement favorite grâce à son avantage Elo (1690 vs 1642) et son public. La Juventus, avec 8 absences, mise sur un jeu direct mais manque de créateurs. Les confrontations passées (4 nuls en 6 matchs) suggèrent un match équilibré. Les xG (1.61 vs 1.06) confirment cette tendance. Verdict : match serré avec une légère préférence pour la Roma (48%), mais un nul reste probable (26%).",
+    "goals": {
+     "O1.5": 0.65,
+     "U3.5": 0.55,
+     "BTTS": 0.58
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.48,
+   "D": 0.26,
+   "A": 0.26
+  },
+  "raw_average": {
+   "H": 0.48,
+   "D": 0.26,
+   "A": 0.26
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Video: Paulo Dybala revolucionó un hospital de niños en Roma",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/italia/paulo-dybala-hospital-ninos-roma_0_MUPvjBRea6.html",
+    "published": "2026-12-19T16:12:36+00:00"
+   },
+   {
+    "title": "Roma-Juve, diretta: formazioni e risultato in tempo reale. Spalletti contro Gasperini senza Yildiz",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/19-153400191/roma-juve_diretta_formazioni_e_risultato_in_tempo_reale_spalletti_contro_gasperini_senza_yildiz/",
+    "published": "2026-12-19T16:45:28+00:00"
+   },
+   {
+    "title": "Serie C, Potenza fermato dal Sorrento. Sorride il Trento, crolla la Juventus U23",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-c/2026/12/19-153406108/serie_c_potenza_fermato_dal_sorrento_sorride_il_trento_crolla_la_juventus_u23/",
+    "published": "2026-12-19T15:43:46+00:00"
+   },
+   {
+    "title": "Capello gives in-depth analysis of Roma vs. Juventus: ‘Still thinking about the Scudetto’",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/capello-gives-in-depth-analysis-roma-juventus/",
+    "published": "2026-12-19T12:54:13+00:00"
+   },
+   {
+    "title": "Serie A Liveblog: Roma-Juventus, Milan-Como, Sassuolo-Parma",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/serie-a-liveblog-roma-juventus-milan-como-sas/",
+    "published": "2026-12-19T13:58:58+00:00"
+   },
+   {
+    "title": "Roma, i convocati per la Juventus: due recuperi importanti per Gasperini, la scelta su Hermoso",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/roma/2026/12/19-153401991/roma_i_convocati_per_la_juventus_due_recuperi_importanti_per_gasperini_la_scelta_su_hermoso/",
+    "published": "2026-12-19T12:44:04+00:00"
+   },
+   {
+    "title": "Roma-Juventus, i convocati di Gasperini: c'è Hermoso, ancora fuori Wesley, Mancini",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/roma-juventus-convocati-gasperini-hermoso-wesley-mancini-2305279",
+    "published": "2026-12-19T11:30:16+00:00"
+   },
+   {
+    "title": "Women's Champions League, il calendario della sfide di Roma e Juve. Si gioca a febbraio",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-femminile/women-s-champions-league-calendario-sfide-roma-juve-gioca-febbraio-2305305",
+    "published": "2026-12-19T12:19:02+00:00"
+   }
+  ],
+  "applied_points_home": -0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.6052366312289161,
+  "A": 1.06181858716022
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 36,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Roma (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Roma (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Roma : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Juventus : 8 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Roma : 4 blessés ou suspendus.",
+  "Roma (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Roma (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Roma est nettement mieux classé à l'Elo (+108 points, terrain compris).",
+  "Forme sur 5 matchs : Roma 5 pts, Juventus 9 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.1.",
+  "Blessés ou suspendus : Roma 4, Juventus 8.",
+  "Météo au coup d'envoi : Pluie faible, 15 °C, pluie 0.7 mm, vent 14 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDVN",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 1-2 vs Lazio",
+     "N 0-0 vs Sporting CP",
+     "D 0-1 vs Bologna",
+     "V 4-0 vs Monza",
+     "N 2-2 vs Paris SG"
+    ]
+   },
+   "away": {
+    "serie": "DVVDV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 1-2 vs Monza",
+     "V 5-1 vs Hapoel Beer Sheva",
+     "V 4-0 vs Udinese",
+     "D 0-3 vs Como",
+     "V 4-1 vs Omonia Nicosia"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "L. Pellegrini",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Rensch",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. S. Vasquez Llach",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Wesley Franca",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "J. Cabal",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Grabara",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Locatelli",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Milik",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Rugani",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Thuram",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Yildiz",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Zhegrova",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 15.3,
+   "pluie_mm": 0.7,
+   "vent_kmh": 14.1,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 4,
+   "away_wins": 2,
+   "goals_avg": 2.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.6052366312289161,
+    "A": 1.06181858716022
+   },
+   "saison": {
+    "home": {
+     "pour": 2.47,
+     "contre": 1.33
+    },
+    "away": {
+     "pour": 1.43,
+     "contre": 0.73
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.55,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.53,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.07,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.57,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.02,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.45830202854996244,
+    "D": 0.2749812171299775,
+    "A": 0.2667167543200601
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.47125,
+    "D": 0.26,
+    "A": 0.26875
+   },
+   "plus_de_2_5": 0.49827039427769443,
+   "les_deux_marquent": 0.5144049887599534,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Roma",
+   "prob": 0.471
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 36,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "La Roma, malgré 4 absences majeures, reste légèrement favorite grâce à son avantage Elo (1690 vs 1642) et son public. La Juventus, avec 8 absences, mise sur un jeu direct mais manque de créateurs. Les confrontations passées (4 nuls en 6 matchs) suggèrent un match équilibré. Les xG (1.61 vs 1.06) confirment cette tendance. Verdict : match serré avec une légère préférence pour la Roma (48%), mais un nul reste probable (26%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4713,
+   "label": "Victoire Roma"
+  },
+  "N": {
+   "p": 0.26,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2687,
+   "label": "Victoire Juventus"
+  },
+  "1N": {
+   "p": 0.7312,
+   "label": "Roma ou nul"
+  },
+  "N2": {
+   "p": 0.5288,
+   "label": "Nul ou Juventus"
+  },
+  "12": {
+   "p": 0.74,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9332,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7426,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4983,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2787,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2574,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5017,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7213,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8678,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5144,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4856,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8061,
+   "label": "Roma marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6415,
+   "label": "Juventus marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.48,
+   "N": 0.26,
+   "2": 0.26,
+   "1N": 0.74,
+   "N2": 0.52,
+   "12": 0.74,
+   "+1.5": 0.65,
+   "-1.5": 0.35,
+   "-3.5": 0.55,
+   "+3.5": 0.45,
+   "BTTS_O": 0.58,
+   "BTTS_N": 0.42
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-19T19:41:04+00:00",
+ "sha256": "9b388b5d1a430585a6aa77882cd2e80c611f93392f809c3084d7c0815ef9e0b6"
+}
