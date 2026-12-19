@@ -468,6 +468,18 @@
    "prob": 0.8715,
    "price": null,
    "noted_at": "2026-12-19T08:41:55+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6414,
+   "match": "Roma - Juventus",
+   "competition": "Serie A",
+   "utc_date": "2026-12-19T19:45:00+00:00",
+   "selection": "H",
+   "label": "Victoire Roma",
+   "prob": 0.52,
+   "price": 2.07,
+   "noted_at": "2026-12-19T09:41:34+00:00"
   }
  ],
  "combos": [
