@@ -1,0 +1,461 @@
+{
+ "match_id": 6412,
+ "match": {
+  "id": 6412,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Milan",
+  "away": "Como",
+  "home_crest": "https://media.api-sports.io/football/teams/489.png",
+  "away_crest": "https://media.api-sports.io/football/teams/895.png",
+  "utc_date": "2026-12-19T17:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3773615473803982,
+  "D": 0.27463968735742095,
+  "A": 0.3479987652621809
+ },
+ "final_probs": {
+  "H": 0.38611154738039816,
+  "D": 0.27463968735742095,
+  "A": 0.3392487652621809
+ },
+ "market_probs": {
+  "H": 0.36745255894192064,
+  "D": 0.2732604945370903,
+  "A": 0.359286946520989
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 75,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Mourinho caccia via il Milan e blinda Endrick: \"Se la porta era chiusa, ora lo è ancora di più\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/mourinho-caccia-via-milan-blinda-endrick-se-porta-chiusa-piu-2305259",
+    "published": "2026-12-19T09:44:23+00:00"
+   },
+   {
+    "title": "Milan, Cisse: \"Voglio un 2027 pieno di gioie. Pio Esposito è un grande giocatore\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-cisse-voglio-2027-gioie-pio-esposito-giocatore-2305260",
+    "published": "2026-12-19T10:09:00+00:00"
+   },
+   {
+    "title": "Sarà anche la partita di Ricci. Come va il prestito al Como del centrocampista del Milan",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/partita-ricci-andando-como-centrocampista-milan-2304972",
+    "published": "2026-12-19T10:20:00+00:00"
+   },
+   {
+    "title": "Serie A: Milan vs. Como – probable line-ups, where to watch on TV",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/serie-a-milan-como-probable-line-ups-watch-tv/",
+    "published": "2026-12-19T08:48:00+00:00"
+   },
+   {
+    "title": "Mourinho drops cheeky Endrick transfer hint with two photos amid Milan speculation",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/mourinho-endrick-transfer-hint-2-pics-milan/",
+    "published": "2026-12-19T09:02:00+00:00"
+   },
+   {
+    "title": "Endrick spera, Mourinho frena: \"Stiamo parlando di un caso che non lo è\". E sull'interesse del Milan...",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calcio-estero/liga/real-madrid/2026/12/19-153400298/endrick_spera_mourinho_frena_stiamo_parlando_di_un_caso_che_non_lo_e_sull_interesse_del_milan_/",
+    "published": "2026-12-19T10:25:22+00:00"
+   },
+   {
+    "title": "Milan-Como, sfida Champions al Meazza: Amorim con Cisse e Ramos",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/19-153399086/milan-como_sfida_champions_al_meazza_amorim_con_cisse_e_ramos/",
+    "published": "2026-12-19T08:44:33+00:00"
+   },
+   {
+    "title": "Mourinho e la dura stoccata al Milan: \"Endrick? Parlano sempre di lui, non si comportano da grande club\"",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/milan/2026/12/19-153400299/mourinho_e_la_dura_stoccata_al_milan_endrick_parlano_sempre_di_lui_non_si_comportano_da_grande_club/",
+    "published": "2026-12-19T10:03:29+00:00"
+   }
+  ],
+  "applied_points_home": 0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1567222315795052,
+  "A": 1.1812389982040825
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 31,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Milan (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Milan : 9 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Como : 7 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Milan : 9 blessés ou suspendus.",
+  "Milan (favori) a peu d'enjeu au classement.",
+  "Pas de favori net : résultat très ouvert."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Milan 13 pts, Como 10 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.2.",
+  "Blessés ou suspendus : Milan 9, Como 7.",
+  "Météo au coup d'envoi : Pluie faible, 8 °C, pluie 1.2 mm, vent 2 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "N 1-1 vs Napoli",
+     "V 3-0 vs Sunderland",
+     "V 1-0 vs Parma",
+     "V 1-0 vs Cagliari",
+     "V 4-2 vs Olympiakos Piraeus"
+    ]
+   },
+   "away": {
+    "serie": "VNDVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 2-1 vs Bologna",
+     "N 0-0 vs Betis",
+     "D 0-2 vs Monza",
+     "V 3-0 vs Juventus",
+     "V 1-0 vs PAE AEK"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "W. Bondo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Chukwueze",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gabbia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gila",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Loftus-Cheek",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Perera",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "A. Rabiot",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Saelemaekers",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Terracciano",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "J. Addai",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Goldaniga",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Kambwala",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Kean",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Lahdo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Milla",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Rodriguez",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 7.6,
+   "pluie_mm": 1.2,
+   "vent_kmh": 1.6,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 3,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1567222315795052,
+    "A": 1.1812389982040825
+   },
+   "saison": {
+    "home": {
+     "pour": 1.64,
+     "contre": 1.2
+    },
+    "away": {
+     "pour": 1.55,
+     "contre": 1.26
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.53,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.45,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.67,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.65,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.93,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.36745255894192064,
+    "D": 0.2732604945370903,
+    "A": 0.359286946520989
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.38611154738039816,
+    "D": 0.27463968735742095,
+    "A": 0.3392487652621809
+   },
+   "plus_de_2_5": 0.41400206447999144,
+   "les_deux_marquent": 0.4715425336075399,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Milan",
+   "prob": 0.386
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 31,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.586,
+    "best_price": 1.93,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.71,
+    "edge_pct": 13.1
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3861,
+   "label": "Victoire Milan"
+  },
+  "N": {
+   "p": 0.2746,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3392,
+   "label": "Victoire Como"
+  },
+  "1N": {
+   "p": 0.6608,
+   "label": "Milan ou nul"
+  },
+  "N2": {
+   "p": 0.6139,
+   "label": "Nul ou Como"
+  },
+  "12": {
+   "p": 0.7254,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9064,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6748,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.414,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2084,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3252,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.586,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7916,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9117,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4715,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5285,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6983,
+   "label": "Milan marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6797,
+   "label": "Como marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-19T11:42:26+00:00",
+ "sha256": "60d3d0ff5e1a5871ad389f5c78665dbd93c59b6e1375df9169cf198378705dcd"
+}

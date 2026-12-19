@@ -1,0 +1,404 @@
+{
+ "match_id": 6196,
+ "match": {
+  "id": 6196,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Osasuna",
+  "away": "Villarreal",
+  "home_crest": "https://media.api-sports.io/football/teams/727.png",
+  "away_crest": "https://media.api-sports.io/football/teams/533.png",
+  "utc_date": "2026-12-19T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.23165302769649582,
+  "D": 0.24099673928461782,
+  "A": 0.5273502330188865
+ },
+ "final_probs": {
+  "H": 0.22727802769649577,
+  "D": 0.24099673928461776,
+  "A": 0.5317252330188864
+ },
+ "market_probs": {
+  "H": 0.29292131214701667,
+  "D": 0.2663652591226992,
+  "A": 0.4407134287302842
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Osasuna y Villarreal, a olvidar el fracaso en Copa",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/laliga/20261219/1004264752/osasuna-villarreal-olvidar-fracaso-copa.html",
+    "published": "2026-12-19T06:00:00+00:00"
+   },
+   {
+    "title": "Alineación posible de Osasuna contra el Villarreal en LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/alineacion-posible-de-osasuna-contra-el-villarreal-en-laliga-ea-sports-f202612-n/",
+    "published": "2026-12-19T00:32:20+00:00"
+   },
+   {
+    "title": "Iñigo Pérez explica lo que se vivió en el Villarreal: \"Hubo dolor en el vestuario\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/villarreal/20261218/1004264618/inigo-perez-explica-vivio-villarreal-hubo-dolor-vestuario.html",
+    "published": "2026-12-18T12:56:04+00:00"
+   },
+   {
+    "title": "Arrasate: “El Villarreal nos va a exigir lo mejor”",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/arrasate-el-villarreal-nos-va-a-exigir-lo-mejor-f202612-n/",
+    "published": "2026-12-18T12:37:09+00:00"
+   },
+   {
+    "title": "Gerard Moreno se pronuncia tras el adiós del Villarreal a la Copa: “Asumo la responsabilidad”",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/villarreal/20261217/1004264400/gerard-moreno-pronuncia-adios-villarreal-copa-asumo-responsabilidad.html",
+    "published": "2026-12-17T20:15:33+00:00"
+   },
+   {
+    "title": "Coupe du Roi : l'Atlético de Madrid déroule, la Real Sociedad et Valence se font peur, Osasuna éliminé par une D3",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Coupe-du-roi-l-atletico-de-madrid-deroule-la-real-sociedad-et-valence-se-font-peur-osasuna-elimine-par-une-d3/1751444#at_medium=RSS_feeds",
+    "published": "2026-12-16T23:33:20+00:00"
+   },
+   {
+    "title": "Taça do Rei: Atlético goleia, Osasuna cai e Real Sociedad e Valência dão a volta",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/espanha/taca-do-rei-atletico-goleia-osasuna-cai-e-real-sociedad-e-valencia-dao-a-volta",
+    "published": "2026-12-16T23:28:00+00:00"
+   },
+   {
+    "title": "El Villarreal sigue eligiendo la Copa envenenada",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/el-villarreal-sigue-eligiendo-la-copa-envenenada-f202612-n/",
+    "published": "2026-12-16T11:31:54+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1236992690486947,
+  "A": 1.7550518652802434
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 22,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Villarreal (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Villarreal : 3 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (9 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 53%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Villarreal : 3 blessés ou suspendus.",
+  "Écart notable avec le marché (9 pts).",
+  "Villarreal (favori) a peu d'enjeu au classement.",
+  "3 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Villarreal est nettement mieux classé à l'Elo (+110 points, terrain compris).",
+  "Forme sur 5 matchs : Osasuna 8 pts, Villarreal 15 pts.",
+  "Buts attendus par le modèle : 1.1 – 1.8.",
+  "Blessés ou suspendus : Osasuna 1, Villarreal 3.",
+  "Météo au coup d'envoi : Couvert, 10 °C, pluie 0 mm, vent 14 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVNVN",
+    "points_sur_15": 8,
+    "matchs": [
+     "D 0-5 vs Real Madrid",
+     "V 2-0 vs Elche",
+     "N 1-1 vs Valencia",
+     "V 1-0 vs Malaga",
+     "N 1-1 vs Ath Bilbao"
+    ]
+   },
+   "away": {
+    "serie": "VVVVV",
+    "points_sur_15": 15,
+    "matchs": [
+     "V 2-0 vs Vallecano",
+     "V 4-2 vs Sabah FK",
+     "V 3-1 vs Sociedad",
+     "V 2-1 vs Celta",
+     "V 1-0 vs Slavia Praha"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Fernandez",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Diatta",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Saliba",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Veiga",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 10.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 14.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 3,
+   "away_wins": 3,
+   "goals_avg": 3.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1236992690486947,
+    "A": 1.7550518652802434
+   },
+   "saison": {
+    "home": {
+     "pour": 1.34,
+     "contre": 1.57
+    },
+    "away": {
+     "pour": 1.85,
+     "contre": 1.2
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.12,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.48,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 3.1,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.62,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.97,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.29292131214701667,
+    "D": 0.2663652591226992,
+    "A": 0.4407134287302842
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.22727802769649577,
+    "D": 0.24099673928461776,
+    "A": 0.5317252330188864
+   },
+   "plus_de_2_5": 0.5491029830490778,
+   "les_deux_marquent": 0.5587147940001072,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Villarreal",
+   "prob": 0.532
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 22,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Villarreal",
+    "prob": 0.532,
+    "best_price": 2.12,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.88,
+    "edge_pct": 12.7
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2273,
+   "label": "Victoire Osasuna"
+  },
+  "N": {
+   "p": 0.241,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5317,
+   "label": "Victoire Villarreal"
+  },
+  "1N": {
+   "p": 0.4683,
+   "label": "Osasuna ou nul"
+  },
+  "N2": {
+   "p": 0.7727,
+   "label": "Nul ou Villarreal"
+  },
+  "12": {
+   "p": 0.759,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.94,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7858,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5491,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3256,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2142,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4509,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6744,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8352,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5587,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4413,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6682,
+   "label": "Osasuna marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8306,
+   "label": "Villarreal marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-19T11:42:27+00:00",
+ "sha256": "e849d31d2b5534ab7d7960690b95ee6c53c8bb7cb1c27faf116581e1cd6d8aa0"
+}
