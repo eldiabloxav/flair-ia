@@ -1,0 +1,578 @@
+{
+ "match_id": 5968,
+ "match": {
+  "id": 5968,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Bournemouth",
+  "away": "Coventry",
+  "home_crest": "https://media.api-sports.io/football/teams/35.png",
+  "away_crest": "https://media.api-sports.io/football/teams/1346.png",
+  "utc_date": "2026-12-19T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7355123927436871,
+  "D": 0.16015500522339737,
+  "A": 0.10433260203291567
+ },
+ "final_probs": {
+  "H": 0.705625,
+  "D": 0.17,
+  "A": 0.124375
+ },
+ "market_probs": {
+  "H": 0.6833866102070187,
+  "D": 0.19330856304660687,
+  "A": 0.1233048267463744
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.71,
+   "D": 0.17,
+   "A": 0.12
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.71,
+     "D": 0.17,
+     "A": 0.12
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -2,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (264 points) et les buts attendus (2.59 vs 0.94) justifient une légère baisse par rapport au modèle."
+     },
+     {
+      "direction": "away",
+      "points": 1.5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Coventry, en lutte pour le maintien, pourrait créer la surprise malgré des absences."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "draw",
+      "points": 1,
+      "data_ref": "forme_domicile[0]",
+      "reason": "Bournemouth a concédé un match nul contre Brighton après une série de défaites, limitant son avantage."
+     }
+    ],
+    "arguments": [
+     "Bournemouth, favori, a perdu 3 de ses 5 derniers matchs et compte 11 absences majeures.",
+     "Coventry, malgré 3 absences, reste motivé pour le maintien et a battu Ipswich et Crystal Palace récemment.",
+     "Les confrontations directes n'existent pas, mais Coventry a montré des capacités offensives en déplacement."
+    ],
+    "doubts": [
+     "L'absence massive à Bournemouth pourrait déséquilibrer l'équipe malgré son statut de favori.",
+     "Coventry pourrait jouer en contre, exploitant les espaces laissés par une défense affaiblie.",
+     "La motivation de Bournemouth, en milieu de tableau, pourrait être limitée."
+    ],
+    "summary": "Bournemouth, malgré son statut de favori, montre des signes de fragilité avec 11 absences et une forme en dents de scie (2 victoires, 3 défaites sur les 5 derniers matchs). Coventry, en lutte pour le maintien, a remporté 2 de ses 5 derniers matchs et pourrait jouer avec une motivation accrue. Les buts attendus (2.59 vs 0.94) et l'écart Elo (264 points) favorisent Bournemouth, mais les absences et la dynamique de Coventry limitent la confiance. Le score probable est 2-1, avec une probabilité de plus de 1.5 buts élevée (68%) et une faible probabilité de moins de 3.5 buts (75%).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.75,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.71,
+     "D": 0.17,
+     "A": 0.12
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -2,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (264 points) et les buts attendus (2.59 vs 0.94) justifient une légère baisse par rapport au modèle."
+     },
+     {
+      "direction": "away",
+      "points": 1.5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Coventry, en lutte pour le maintien, pourrait créer la surprise malgré des absences."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "draw",
+      "points": 1,
+      "data_ref": "forme_domicile[0]",
+      "reason": "Bournemouth a concédé un match nul contre Brighton après une série de défaites, limitant son avantage."
+     }
+    ],
+    "arguments": [
+     "Bournemouth, favori, a perdu 3 de ses 5 derniers matchs et compte 11 absences majeures.",
+     "Coventry, malgré 3 absences, reste motivé pour le maintien et a battu Ipswich et Crystal Palace récemment.",
+     "Les confrontations directes n'existent pas, mais Coventry a montré des capacités offensives en déplacement."
+    ],
+    "doubts": [
+     "L'absence massive à Bournemouth pourrait déséquilibrer l'équipe malgré son statut de favori.",
+     "Coventry pourrait jouer en contre, exploitant les espaces laissés par une défense affaiblie.",
+     "La motivation de Bournemouth, en milieu de tableau, pourrait être limitée."
+    ],
+    "summary": "Bournemouth, malgré son statut de favori, montre des signes de fragilité avec 11 absences et une forme en dents de scie (2 victoires, 3 défaites sur les 5 derniers matchs). Coventry, en lutte pour le maintien, a remporté 2 de ses 5 derniers matchs et pourrait jouer avec une motivation accrue. Les buts attendus (2.59 vs 0.94) et l'écart Elo (264 points) favorisent Bournemouth, mais les absences et la dynamique de Coventry limitent la confiance. Le score probable est 2-1, avec une probabilité de plus de 1.5 buts élevée (68%) et une faible probabilité de moins de 3.5 buts (75%).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.75,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.71,
+   "D": 0.17,
+   "A": 0.12
+  },
+  "raw_average": {
+   "H": 0.71,
+   "D": 0.17,
+   "A": 0.12
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -100,
+   "away": -75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -100,
+    "away": -75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Bournemouth - Coventry City, en directo | Premier League",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261219/1004262986/bournemouth-coventry-city-directo-premier-league.html",
+    "published": "2026-12-19T14:00:00+00:00"
+   },
+   {
+    "title": "Bournemouth bring in Adli for Rayan as Coventry change two LIVE!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595",
+    "published": "2026-12-19T13:00:00+00:00"
+   },
+   {
+    "title": "Watch Bournemouth vs Coventry City: Live Streams and TV Details",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-bournemouth-vs-coventry-city-premier-league-2026-27",
+    "published": "2026-12-19T12:00:00+00:00"
+   },
+   {
+    "title": "Lazio, Mandas: \"Il Bournemouth voleva tenermi. Gattuso? Ci diciamo le cose con gli occhi\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/lazio-mandas-volevano-tenermi-bournemouth-gattuso-diciamo-cose-occhi-2305254",
+    "published": "2026-12-19T09:55:00+00:00"
+   },
+   {
+    "title": "Coventry City x Chelsea - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/coventry-city-Chelsea.ghtml",
+    "published": "2026-12-18T01:47:59+00:00"
+   },
+   {
+    "title": "Bournemouth, muro su Truffert: Tottenham e Manchester United dovranno aspettare",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/bournemouth-muro-truffert-tottenham-manchester-united-dovranno-aspettare-2304794",
+    "published": "2026-12-17T20:27:18+00:00"
+   },
+   {
+    "title": "Rio Ngumoha struggles highlighted by superb Liverpool pair in Bournemouth victory",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/opinion-rio-ngumoha-struggles-highlighted-superb-liverpool-pair-bournemouth-victory",
+    "published": "2026-12-16T22:23:33+00:00"
+   },
+   {
+    "title": "Liverpool, Bournemouth’u 4 golle eledi!",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/16/liverpool-bournemouthu-4-golle-eledi",
+    "published": "2026-12-16T21:57:56+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -100,
+   "away": -75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.5935006466522177,
+  "A": 0.9369321481784313
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 40,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Bournemouth (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Coventry joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Bournemouth (favori) a perdu 3 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Bournemouth : 9 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Coventry : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 74%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Bournemouth : 9 blessés ou suspendus.",
+  "Bournemouth (favori) a perdu 3 de ses 3 derniers matchs.",
+  "Coventry joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Bournemouth est nettement mieux classé à l'Elo (+264 points, terrain compris).",
+  "Forme sur 5 matchs : Bournemouth 4 pts, Coventry 6 pts.",
+  "Buts attendus par le modèle : 2.6 – 0.9.",
+  "Blessés ou suspendus : Bournemouth 9, Coventry 3.",
+  "Météo au coup d'envoi : Bruine, 9 °C, pluie 0.6 mm, vent 17 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDDNV",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 1-4 vs Arsenal",
+     "D 2-3 vs Plzen",
+     "D 0-2 vs Hull",
+     "N 0-0 vs Brighton",
+     "V 2-1 vs Fulham"
+    ]
+   },
+   "away": {
+    "serie": "DDVDV",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 0-6 vs Aston Villa",
+     "D 1-3 vs Man United",
+     "V 2-0 vs Ipswich",
+     "D 0-3 vs Leeds",
+     "V 3-2 vs Crystal Palace"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Aarons",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Araujo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Diakite",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "F. Forster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Gannon-Doak",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Jebbison",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Milosavljevic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Sanchez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Toth",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "T. Awoniyi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Eccles",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Wright",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine",
+   "temp_c": 9.3,
+   "pluie_mm": 0.6,
+   "vent_kmh": 16.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.5935006466522177,
+    "A": 0.9369321481784313
+   },
+   "saison": {
+    "home": {
+     "pour": 1.82,
+     "contre": 1.38
+    },
+    "away": {
+     "pour": 1.09,
+     "contre": 1.75
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 7.0,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 5.0,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.36,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6833866102070187,
+    "D": 0.19330856304660687,
+    "A": 0.1233048267463744
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.705625,
+    "D": 0.17,
+    "A": 0.124375
+   },
+   "plus_de_2_5": 0.6847157522716116,
+   "les_deux_marquent": 0.5575222091238459,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Bournemouth",
+   "prob": 0.706
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 40,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Bournemouth, malgré son statut de favori, montre des signes de fragilité avec 11 absences et une forme en dents de scie (2 victoires, 3 défaites sur les 5 derniers matchs). Coventry, en lutte pour le maintien, a remporté 2 de ses 5 derniers matchs et pourrait jouer avec une motivation accrue. Les buts attendus (2.59 vs 0.94) et l'écart Elo (264 points) favorisent Bournemouth, mais les absences et la dynamique de Coventry limitent la confiance. Le score probable est 2-1, avec une probabilité de plus de 1.5 buts élevée (68%) et une faible probabilité de moins de 3.5 buts (75%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7056,
+   "label": "Victoire Bournemouth"
+  },
+  "N": {
+   "p": 0.17,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1244,
+   "label": "Victoire Coventry"
+  },
+  "1N": {
+   "p": 0.8756,
+   "label": "Bournemouth ou nul"
+  },
+  "N2": {
+   "p": 0.2944,
+   "label": "Nul ou Coventry"
+  },
+  "12": {
+   "p": 0.83,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9675,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8704,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6847,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4699,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1296,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3153,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5301,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7198,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5575,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4425,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9271,
+   "label": "Bournemouth marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.598,
+   "label": "Coventry marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.71,
+   "N": 0.17,
+   "2": 0.12,
+   "1N": 0.88,
+   "N2": 0.29,
+   "12": 0.83,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.75,
+   "+3.5": 0.25,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2026-12-19T14:15:28+00:00",
+ "sha256": "02c69e0b879e8be985a8396fc298362af0fa4719d51025811c265c07992dabfa"
+}

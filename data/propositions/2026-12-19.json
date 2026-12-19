@@ -492,6 +492,30 @@
    "prob": 0.8505,
    "price": null,
    "noted_at": "2026-12-19T13:10:36+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6650,
+   "match": "Augsburg - Paderborn",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-19T14:30:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.8,
+   "price": null,
+   "noted_at": "2026-12-19T14:12:20+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5962,
+   "match": "Leeds - Fulham",
+   "competition": "Premier League",
+   "utc_date": "2026-12-19T15:00:00+00:00",
+   "selection": "1N",
+   "label": "Leeds ou nul",
+   "prob": 0.8044,
+   "price": null,
+   "noted_at": "2026-12-19T14:12:20+00:00"
   }
  ],
  "combos": [
@@ -1033,6 +1057,37 @@
    ],
    "prob": 0.442,
    "noted_at": "2026-12-19T13:10:36+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6645,
+     "12"
+    ],
+    [
+     5968,
+     "12"
+    ],
+    [
+     6644,
+     "12"
+    ],
+    [
+     6650,
+     "12"
+    ],
+    [
+     5962,
+     "1N"
+    ],
+    [
+     5966,
+     "12"
+    ]
+   ],
+   "prob": 0.291,
+   "noted_at": "2026-12-19T14:12:20+00:00"
   }
  ]
 }
