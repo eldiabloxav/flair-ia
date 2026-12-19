@@ -1,0 +1,398 @@
+{
+ "match_id": 6198,
+ "match": {
+  "id": 6198,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Celta",
+  "away": "Ath Madrid",
+  "home_crest": "https://media.api-sports.io/football/teams/538.png",
+  "away_crest": "https://media.api-sports.io/football/teams/530.png",
+  "utc_date": "2026-12-20T15:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.23580895971204813,
+  "D": 0.25161363581441254,
+  "A": 0.5125774044735392
+ },
+ "final_probs": {
+  "H": 0.23580895971204818,
+  "D": 0.2516136358144126,
+  "A": 0.5125774044735393
+ },
+ "market_probs": {
+  "H": 0.26089375909596785,
+  "D": 0.28131153154695665,
+  "A": 0.4577947093570756
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Atletico Madrid, Simeone: \"Per il 2027 chiedo salute e un titolo. David? Si è adattato bene\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/atletico-madrid-simeone-per-2027-chiedo-salute-titolo-david-adattato-bene-2305314",
+    "published": "2026-12-19T13:26:00+00:00"
+   },
+   {
+    "title": "El Fenerbahçe se quiere quitar de encima a Lukaku, que acaba siendo ofrecido al Celta",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/internacional/20261218/1004264784/fenerbahce-quiere-quitar-encima-lukaku-acaba-siendo-ofrecido-celta.html",
+    "published": "2026-12-18T21:11:41+00:00"
+   },
+   {
+    "title": "Lukaku, ofrecido al Celta",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/lukaku-ofrecido-al-celta-f202612-n/",
+    "published": "2026-12-18T20:33:04+00:00"
+   },
+   {
+    "title": "Enfrentamiento de baches entre Celta de Vigo y Atlético de Madrid en Balaídos",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261218/1004264740/enfrentamiento-baches-celta-vigo-atletico-madrid-balaidos.html",
+    "published": "2026-12-18T19:11:15+00:00"
+   },
+   {
+    "title": "Comida de Navidad en el Atleti con la plantilla, Gil Marín, Cerezo, Bucero, Mateu, Villa...",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/comida-de-navidad-en-el-atleti-con-la-plantilla-gil-marin-cerezo-bucero-mateu-villa-f202612-n/",
+    "published": "2026-12-18T16:50:40+00:00"
+   },
+   {
+    "title": "El Atlético de Madrid se medirá al Rayo Majdahonda en los octavos de la Copa",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261218/1004264601/atletico-madrid-medira-rayo-majdahonda-octavos-copa.html",
+    "published": "2026-12-18T12:36:18+00:00"
+   },
+   {
+    "title": "Dodô, da Fiorentina, entra na reta final de contrato e desperta interesse do Atlético de Madrid",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/18/dodo-entra-na-reta-final-de-contrato-com-a-fiorentina-e-desperta-interesse-do-atletico-de-madrid.ghtml",
+    "published": "2026-12-18T10:36:56+00:00"
+   },
+   {
+    "title": "El rompecabezas del poder: Sevilla-Celta; Tebas; Atlético-Madrid y el fair play",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/el-rompecabezas-del-poder-sevilla-celta-tebas-atletico-madrid-y-el-fair-play-f202612-n/",
+    "published": "2026-12-17T07:48:53+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1548948888934403,
+  "A": 1.5402441446179915
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 23,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Celta joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Ath Madrid (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Ath Madrid : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 51%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Ath Madrid : 3 blessés ou suspendus.",
+  "Celta joue le maintien (motivation forte).",
+  "Ath Madrid (favori) a peu d'enjeu au classement.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Ath Madrid est nettement mieux classé à l'Elo (+124 points, terrain compris).",
+  "Forme sur 5 matchs : Celta 2 pts, Ath Madrid 5 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.5.",
+  "Blessés ou suspendus : Celta 2, Ath Madrid 3.",
+  "Météo au coup d'envoi : Couvert, 12 °C, pluie 0 mm, vent 17 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NNDDD",
+    "points_sur_15": 2,
+    "matchs": [
+     "N 1-1 vs Espanol",
+     "N 1-1 vs Marseille",
+     "D 1-4 vs Barcelona",
+     "D 1-2 vs Villarreal",
+     "D 1-2 vs Bournemouth"
+    ]
+   },
+   "away": {
+    "serie": "NNDDV",
+    "points_sur_15": 5,
+    "matchs": [
+     "N 2-2 vs Valencia",
+     "N 1-1 vs PSV",
+     "D 5-6 vs Betis",
+     "D 1-2 vs Barcelona",
+     "V 3-2 vs Elche"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "I. Aspas",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Nunez",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Lookman",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Romero",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Sorloth",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 12.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 17.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 2,
+   "away_wins": 3,
+   "goals_avg": 1.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1548948888934403,
+    "A": 1.5402441446179915
+   },
+   "saison": {
+    "home": {
+     "pour": 1.15,
+     "contre": 1.51
+    },
+    "away": {
+     "pour": 1.79,
+     "contre": 1.2
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.96,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.42,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 3.6,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.89,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.68,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.26089375909596785,
+    "D": 0.28131153154695665,
+    "A": 0.4577947093570756
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.23580895971204818,
+    "D": 0.2516136358144126,
+    "A": 0.5125774044735393
+   },
+   "plus_de_2_5": 0.5051832104214802,
+   "les_deux_marquent": 0.5250257114382288,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Ath Madrid",
+   "prob": 0.513
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 23,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2358,
+   "label": "Victoire Celta"
+  },
+  "N": {
+   "p": 0.2516,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5126,
+   "label": "Victoire Ath Madrid"
+  },
+  "1N": {
+   "p": 0.4874,
+   "label": "Celta ou nul"
+  },
+  "N2": {
+   "p": 0.7642,
+   "label": "Nul ou Ath Madrid"
+  },
+  "12": {
+   "p": 0.7484,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9284,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7545,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5052,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2848,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2455,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4948,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7152,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8636,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.525,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.475,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6456,
+   "label": "Celta marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8078,
+   "label": "Ath Madrid marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-19T16:15:32+00:00",
+ "sha256": "f600088459519ef7ebdc1df037ade64209ff9c2a23cdf8ee882b28c054660fc4"
+}

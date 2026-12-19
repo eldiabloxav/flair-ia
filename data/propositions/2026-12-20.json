@@ -264,6 +264,30 @@
    "prob": 0.764,
    "price": null,
    "noted_at": "2026-12-19T15:11:16+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6649,
+   "match": "Union Berlin - Hoffenheim",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-20T16:30:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Hoffenheim (N2)",
+   "prob": 0.756,
+   "price": null,
+   "noted_at": "2026-12-19T16:13:24+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6420,
+   "match": "Torino - Cagliari",
+   "competition": "Serie A",
+   "utc_date": "2026-12-20T14:00:00+00:00",
+   "selection": "HD",
+   "label": "Torino ou nul (1N)",
+   "prob": 0.755,
+   "price": null,
+   "noted_at": "2026-12-19T16:13:24+00:00"
   }
  ],
  "combos": [

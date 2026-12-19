@@ -1,0 +1,627 @@
+{
+ "match_id": 6412,
+ "match": {
+  "id": 6412,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Milan",
+  "away": "Como",
+  "home_crest": "https://media.api-sports.io/football/teams/489.png",
+  "away_crest": "https://media.api-sports.io/football/teams/895.png",
+  "utc_date": "2026-12-19T17:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3773615473760019,
+  "D": 0.27463968736469246,
+  "A": 0.3479987652593055
+ },
+ "final_probs": {
+  "H": 0.372375,
+  "D": 0.274,
+  "A": 0.35362499999999997
+ },
+ "market_probs": {
+  "H": 0.3626824765637735,
+  "D": 0.273281754049454,
+  "A": 0.36403576938677257
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.368,
+   "D": 0.274,
+   "A": 0.358
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.368,
+     "D": 0.274,
+     "A": 0.358
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": -15,
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "L'avantage Elo à domicile est réduit (19.8 points), ce qui réduit l'écart entre Milan et Como."
+     },
+     {
+      "direction": "draw",
+      "points": 5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (41) et l'absence de favori net suggèrent un match équilibré."
+     },
+     {
+      "direction": "home",
+      "points": -10,
+      "data_ref": "absences",
+      "reason": "Milan compte 9 absents (blessures/suspensions), ce qui affaiblit significativement son potentiel offensif."
+     },
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "absences",
+      "reason": "Como compte 7 absents, mais l'impact est moins critique pour une équipe déjà en difficulté."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Milan, favori théorique, subit une vague d'absences majeures (9 joueurs) qui déséquilibre son effectif.",
+     "Como, malgré ses 7 absents, affiche une forme extérieure correcte avec 3 victoires en 5 matchs.",
+     "Les confrontations passées montrent un score moyen de 3 buts par match et 4 matchs sans BTTS, suggérant un match ouvert."
+    ],
+    "doubts": [
+     "L'impact réel des absences sur les compositions n'est pas précisé, ce qui pourrait fausser l'analyse.",
+     "La pluie faible pourrait perturber le jeu technique de Milan, mais aussi favoriser des transitions rapides pour Como.",
+     "Le contexte de faible enjeu pour Milan (3e à 23 matchs de la fin) pourrait influencer son intensité."
+    ],
+    "summary": "Milan, 3e de Serie A, affronte Como (5e) dans un match sans enjeu majeur pour les deux équipes. Les Rossoneri, privés de 9 joueurs dont des cadres comme Saelemaekers ou Rabiot, partent avec un désavantage structurel. Como, malgré 7 absents, mise sur une défense organisée et des transitions rapides. Les xG (1.16 vs 1.18) confirment un match équilibré. Le marché favorise Milan (36.3% vs 36.4% pour Como), mais l'analyse Elo et les absences réduisent cet écart. Verdict : match ouvert avec une légère tendance vers le nul (27.4%), mais un score probable autour de 1-1 avec plus de 1.5 buts probables (62%).",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.48,
+     "BTTS": 0.51
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.368,
+     "D": 0.274,
+     "A": 0.358
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": -15,
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "L'avantage Elo à domicile est réduit (19.8 points), ce qui réduit l'écart entre Milan et Como."
+     },
+     {
+      "direction": "draw",
+      "points": 5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (41) et l'absence de favori net suggèrent un match équilibré."
+     },
+     {
+      "direction": "home",
+      "points": -10,
+      "data_ref": "absences",
+      "reason": "Milan compte 9 absents (blessures/suspensions), ce qui affaiblit significativement son potentiel offensif."
+     },
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "absences",
+      "reason": "Como compte 7 absents, mais l'impact est moins critique pour une équipe déjà en difficulté."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Milan, favori théorique, subit une vague d'absences majeures (9 joueurs) qui déséquilibre son effectif.",
+     "Como, malgré ses 7 absents, affiche une forme extérieure correcte avec 3 victoires en 5 matchs.",
+     "Les confrontations passées montrent un score moyen de 3 buts par match et 4 matchs sans BTTS, suggérant un match ouvert."
+    ],
+    "doubts": [
+     "L'impact réel des absences sur les compositions n'est pas précisé, ce qui pourrait fausser l'analyse.",
+     "La pluie faible pourrait perturber le jeu technique de Milan, mais aussi favoriser des transitions rapides pour Como.",
+     "Le contexte de faible enjeu pour Milan (3e à 23 matchs de la fin) pourrait influencer son intensité."
+    ],
+    "summary": "Milan, 3e de Serie A, affronte Como (5e) dans un match sans enjeu majeur pour les deux équipes. Les Rossoneri, privés de 9 joueurs dont des cadres comme Saelemaekers ou Rabiot, partent avec un désavantage structurel. Como, malgré 7 absents, mise sur une défense organisée et des transitions rapides. Les xG (1.16 vs 1.18) confirment un match équilibré. Le marché favorise Milan (36.3% vs 36.4% pour Como), mais l'analyse Elo et les absences réduisent cet écart. Verdict : match ouvert avec une légère tendance vers le nul (27.4%), mais un score probable autour de 1-1 avec plus de 1.5 buts probables (62%).",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.48,
+     "BTTS": 0.51
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.368,
+   "D": 0.274,
+   "A": 0.358
+  },
+  "raw_average": {
+   "H": 0.368,
+   "D": 0.274,
+   "A": 0.358
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 75,
+    "away": 50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Entre egresados y nubes, cómo está el clima en Córdoba en la previa de River-Belgrano",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/river-plate/river-belgrano-trofeodecampeones-kempes-cordoba-serviciometeorologiconacional_0_hMKgkTq7SM.html",
+    "published": "2026-12-19T15:45:00+00:00"
+   },
+   {
+    "title": "Marcão poderá voltar ao posto de auxiliar em caso de insucesso como técnico do Fluminense; entenda",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/19/marcao-podera-voltar-ao-posto-de-auxiliar-em-caso-de-insucesso-como-tecnico-do-fluminense-veja-detalhes.ghtml",
+    "published": "2026-12-19T15:00:01+00:00"
+   },
+   {
+    "title": "Milan-Como, le formazioni ufficiali: Amorim punta su Cisse dal 1'. Panchina per Baturina",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-como-formazioni-ufficiali-amorim-punta-cisse-1-panchina-baturina-2305366",
+    "published": "2026-12-19T15:45:25+00:00"
+   },
+   {
+    "title": "Rivera makes peace with Milan and Cardinale after 125th anniversary snub",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/rivera-makes-peace-with-milan-and-cardinale/",
+    "published": "2026-12-19T14:59:20+00:00"
+   },
+   {
+    "title": "Mourinho: ‘Endrick door is closed, Milan are being unethical’ pursuing Real Madrid talent",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/mourinho-endrick-door-closed-milan-unethical/",
+    "published": "2026-12-19T15:36:54+00:00"
+   },
+   {
+    "title": "Serie A official line-ups: Milan vs. Como",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/serie-a-official-line-ups-milan-vs-como-wk16/",
+    "published": "2026-12-19T15:45:40+00:00"
+   },
+   {
+    "title": "Milan-Como, diretta: formazioni e risultato in tempo reale. Fabregas a casa Amorim per l’impresa",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/19-153403188/milan-como_diretta_formazioni_e_risultato_in_tempo_reale_fabregas_a_casa_amorim_per_limpresa/",
+    "published": "2026-12-19T15:31:49+00:00"
+   },
+   {
+    "title": "AC Milan - Como, en directo | Serie A",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/serie-a/20261219/1004263211/ac-milan-directo-serie.html",
+    "published": "2026-12-19T16:00:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1567222315081058,
+  "A": 1.1812389981388756
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 41,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Milan (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Milan : 9 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Como : 7 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Milan : 9 blessés ou suspendus.",
+  "Le favori du marché n'est pas celui du modèle.",
+  "Milan (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Milan 13 pts, Como 10 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.2.",
+  "Blessés ou suspendus : Milan 9, Como 7.",
+  "Météo au coup d'envoi : Pluie faible, 8 °C, pluie 0.6 mm, vent 4 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "N 1-1 vs Napoli",
+     "V 3-0 vs Sunderland",
+     "V 1-0 vs Parma",
+     "V 1-0 vs Cagliari",
+     "V 4-2 vs Olympiakos Piraeus"
+    ]
+   },
+   "away": {
+    "serie": "VNDVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 2-1 vs Bologna",
+     "N 0-0 vs Betis",
+     "D 0-2 vs Monza",
+     "V 3-0 vs Juventus",
+     "V 1-0 vs PAE AEK"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "W. Bondo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Chukwueze",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gabbia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gila",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Loftus-Cheek",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Perera",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "A. Rabiot",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Saelemaekers",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Terracciano",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "J. Addai",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Goldaniga",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Kambwala",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Kean",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Lahdo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Milla",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Rodriguez",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 7.6,
+   "pluie_mm": 0.6,
+   "vent_kmh": 3.9,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 3,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1567222315081058,
+    "A": 1.1812389981388756
+   },
+   "saison": {
+    "home": {
+     "pour": 1.64,
+     "contre": 1.2
+    },
+    "away": {
+     "pour": 1.55,
+     "contre": 1.26
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.53,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.45,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.67,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.65,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.93,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.3626824765637735,
+    "D": 0.273281754049454,
+    "A": 0.36403576938677257
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.372375,
+    "D": 0.274,
+    "A": 0.35362499999999997
+   },
+   "plus_de_2_5": 0.4140020644439543,
+   "les_deux_marquent": 0.47154253357703857,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Milan",
+   "prob": 0.372
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 41,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.586,
+    "best_price": 1.93,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.71,
+    "edge_pct": 13.1
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Milan, 3e de Serie A, affronte Como (5e) dans un match sans enjeu majeur pour les deux équipes. Les Rossoneri, privés de 9 joueurs dont des cadres comme Saelemaekers ou Rabiot, partent avec un désavantage structurel. Como, malgré 7 absents, mise sur une défense organisée et des transitions rapides. Les xG (1.16 vs 1.18) confirment un match équilibré. Le marché favorise Milan (36.3% vs 36.4% pour Como), mais l'analyse Elo et les absences réduisent cet écart. Verdict : match ouvert avec une légère tendance vers le nul (27.4%), mais un score probable autour de 1-1 avec plus de 1.5 buts probables (62%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3724,
+   "label": "Victoire Milan"
+  },
+  "N": {
+   "p": 0.274,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3536,
+   "label": "Victoire Como"
+  },
+  "1N": {
+   "p": 0.6464,
+   "label": "Milan ou nul"
+  },
+  "N2": {
+   "p": 0.6276,
+   "label": "Nul ou Como"
+  },
+  "12": {
+   "p": 0.726,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9064,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6748,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.414,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2084,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3252,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.586,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7916,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9117,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4715,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5285,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6983,
+   "label": "Milan marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6797,
+   "label": "Como marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.368,
+   "N": 0.274,
+   "2": 0.358,
+   "1N": 0.642,
+   "N2": 0.632,
+   "12": 0.726,
+   "+1.5": 0.62,
+   "-1.5": 0.38,
+   "-3.5": 0.48,
+   "+3.5": 0.52,
+   "BTTS_O": 0.51,
+   "BTTS_N": 0.49
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2026-12-19T16:14:31+00:00",
+ "sha256": "7532870d6bc0776882765422432190e7dcfd6aac44998078cb0b0eb7bfa8a1a5"
+}
