@@ -360,6 +360,42 @@
    "prob": 0.53,
    "price": 2.05,
    "noted_at": "2026-12-19T17:12:07+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6200,
+   "match": "La Coruna - Real Madrid",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-20T20:00:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.8185,
+   "price": null,
+   "noted_at": "2026-12-19T17:38:19+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5963,
+   "match": "Brighton - Ipswich",
+   "competition": "Premier League",
+   "utc_date": "2026-12-20T14:00:00+00:00",
+   "selection": "1",
+   "label": "Victoire Brighton",
+   "prob": 0.81,
+   "price": null,
+   "noted_at": "2026-12-19T17:38:19+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6646,
+   "match": "Freiburg - Stuttgart",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-20T14:30:00+00:00",
+   "selection": "HD",
+   "label": "Freiburg ou nul (1N)",
+   "prob": 0.76,
+   "price": null,
+   "noted_at": "2026-12-19T17:38:19+00:00"
   }
  ],
  "combos": [
@@ -689,6 +725,56 @@
    ],
    "prob": 0.377,
    "noted_at": "2026-12-19T17:12:07+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6200,
+     "12"
+    ],
+    [
+     6199,
+     "1N"
+    ],
+    [
+     5963,
+     "1"
+    ],
+    [
+     6420,
+     "-4.5"
+    ],
+    [
+     6418,
+     "-4.5"
+    ],
+    [
+     5964,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.411,
+   "noted_at": "2026-12-19T17:38:19+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     5963,
+     "HD"
+    ],
+    [
+     6199,
+     "HD"
+    ],
+    [
+     6198,
+     "DA"
+    ]
+   ],
+   "prob": 0.578,
+   "noted_at": "2026-12-19T17:38:19+00:00"
   }
  ]
 }

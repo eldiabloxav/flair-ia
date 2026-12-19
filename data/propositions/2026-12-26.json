@@ -24,6 +24,30 @@
    "prob": 0.576,
    "price": 1.91,
    "noted_at": "2026-12-19T15:11:16+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5977,
+   "match": "Hull - Liverpool",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T17:30:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.281,
+   "price": 4.2,
+   "noted_at": "2026-12-19T17:38:19+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5977,
+   "match": "Hull - Liverpool",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T17:30:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.551,
+   "price": 2.07,
+   "noted_at": "2026-12-19T17:38:19+00:00"
   }
  ],
  "combos": []

@@ -1,0 +1,403 @@
+{
+ "match_id": 5969,
+ "match": {
+  "id": 5969,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Arsenal",
+  "away": "Man United",
+  "home_crest": "https://media.api-sports.io/football/teams/42.png",
+  "away_crest": "https://media.api-sports.io/football/teams/33.png",
+  "utc_date": "2026-12-20T16:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7518287935542523,
+  "D": 0.1610980076152866,
+  "A": 0.08707319883046133
+ },
+ "final_probs": {
+  "H": 0.7430787935542521,
+  "D": 0.16109800761528656,
+  "A": 0.09582319883046131
+ },
+ "market_probs": {
+  "H": 0.6858738802290468,
+  "D": 0.1684812144813512,
+  "A": 0.14564490528960183
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -50,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Straffe transfer van Antwerp: linksachter Oleksandr Zinchenko (ex-Man City en Arsenal) tekent bij ‘Great Old’",
+    "source": "hln.be",
+    "link": "https://www.hln.be/antwerp/straffe-transfer-van-antwerp-linksachter-oleksandr-zinchenko-ex-man-city-en-arsenal-tekent-bij-great-old~a4f50f87/",
+    "published": "2026-12-19T15:05:00+00:00"
+   },
+   {
+    "title": "Cinq départs et un mercato XXL en préparation… Manchester United prépare une énorme révolution !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7914413743242122609-cinq-departs-et-un-mercato-xxl-en-preparation-manchester-united-prepare-une-enorme-revolution",
+    "published": "2026-12-19T12:59:35+00:00"
+   },
+   {
+    "title": "Arsenal concoct masterplan to sign Antonio Nusa as Romano ‘expects’ move",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-concoct-masterplan-sign-antonio-nusa-fabrizio-romano-expects-move",
+    "published": "2026-12-19T09:32:28+00:00"
+   },
+   {
+    "title": "Rupert Murdoch’s Manchester United? How BSkyB nearly bought the Red Devils",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/rupert-murdochs-manchester-united-how-bskyb-nearly-bought-the-red-devils",
+    "published": "2026-12-19T09:00:00+00:00"
+   },
+   {
+    "title": "Le Real Madrid devrait verser une indemnité de plusieurs millions à Manchester United pour le transfert de JJ Gabriel",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Le-real-madrid-devrait-verser-une-indemnite-de-plusieurs-millions-a-manchester-united-pour-le-transfert-de-jj-gabriel/1752017#at_medium=RSS_feeds",
+    "published": "2026-12-19T08:48:14+00:00"
+   },
+   {
+    "title": "Liverpool, Arsenal, Man Utd football fans have shown they have power",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-arsenal-man-utd-football-fans-power",
+    "published": "2026-12-19T08:01:52+00:00"
+   },
+   {
+    "title": "Amorim 'really happy' at AC Milan after 'difficult' time at Man United",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50819562/ruben-amorim-ac-milan-man-united",
+    "published": "2026-12-19T18:42:52+00:00"
+   },
+   {
+    "title": "Rashford reminded of 'rules' by Man United boss after night out",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50817132/man-united-marcus-rashford-premier-league",
+    "published": "2026-12-19T22:14:46+00:00"
+   }
+  ],
+  "applied_points_home": -0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.3781476621263,
+  "A": 0.8320091201382979
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 12,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Man United joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Man United : 7 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 75%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Man United joue le maintien (motivation forte).",
+  "Man United : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Arsenal est nettement mieux classé à l'Elo (+305 points, terrain compris).",
+  "Forme sur 5 matchs : Arsenal 6 pts, Man United 4 pts.",
+  "Buts attendus par le modèle : 2.4 – 0.8.",
+  "Blessés ou suspendus : Arsenal 2, Man United 7.",
+  "Météo au coup d'envoi : Ciel dégagé, 8 °C, pluie 0 mm, vent 15 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDNNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 4-1 vs Bournemouth",
+     "D 2-4 vs Real Madrid",
+     "N 1-1 vs Tottenham",
+     "N 1-1 vs Brentford",
+     "N 2-2 vs Man City"
+    ]
+   },
+   "away": {
+    "serie": "DNVDD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 1-2 vs Crystal Palace",
+     "N 1-1 vs RB Leipzig",
+     "V 3-1 vs Coventry",
+     "D 1-2 vs Newcastle",
+     "D 0-4 vs Brentford"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "B. Saka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Zubimendi",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Baleba",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Martinez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Rashford",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Sesko",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Tielemans",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Ugarte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Yoro",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Mainoo",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 8.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 14.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.3781476621263,
+    "A": 0.8320091201382979
+   },
+   "saison": {
+    "home": {
+     "pour": 1.81,
+     "contre": 1.0
+    },
+    "away": {
+     "pour": 1.79,
+     "contre": 1.97
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 6.75,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 5.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.36,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6858738802290468,
+    "D": 0.1684812144813512,
+    "A": 0.14564490528960183
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7430787935542521,
+    "D": 0.16109800761528656,
+    "A": 0.09582319883046131
+   },
+   "plus_de_2_5": 0.622189645785895,
+   "les_deux_marquent": 0.47715577934441156,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Arsenal",
+   "prob": 0.743
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 12,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7431,
+   "label": "Victoire Arsenal"
+  },
+  "N": {
+   "p": 0.1611,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0958,
+   "label": "Victoire Man United"
+  },
+  "1N": {
+   "p": 0.9042,
+   "label": "Arsenal ou nul"
+  },
+  "N2": {
+   "p": 0.2569,
+   "label": "Nul ou Man United"
+  },
+  "12": {
+   "p": 0.8389,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9561,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8337,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6222,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3997,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1663,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3778,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6003,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7788,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4772,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5228,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9158,
+   "label": "Arsenal marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5174,
+   "label": "Man United marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-19T17:38:42+00:00",
+ "sha256": "c454c603e2799e0f49bfd1099c97792e827bfe7c51d1549646f1cd9cd2e5eafe"
+}
