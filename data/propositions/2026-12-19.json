@@ -432,6 +432,18 @@
    "prob": 0.8985,
    "price": null,
    "noted_at": "2026-12-18T20:41:24+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5970,
+   "match": "Liverpool - Tottenham",
+   "competition": "Premier League",
+   "utc_date": "2026-12-19T17:30:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.486,
+   "price": 2.18,
+   "noted_at": "2026-12-19T02:11:23+00:00"
   }
  ],
  "combos": [
