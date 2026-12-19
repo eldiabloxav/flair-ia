@@ -1,0 +1,550 @@
+{
+ "match_id": 6201,
+ "match": {
+  "id": 6201,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Sevilla",
+  "away": "Santander",
+  "home_crest": "https://media.api-sports.io/football/teams/536.png",
+  "away_crest": "https://media.api-sports.io/football/teams/4665.png",
+  "utc_date": "2026-12-19T13:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5584055075597136,
+  "D": 0.20312505651060797,
+  "A": 0.23846943592967856
+ },
+ "final_probs": {
+  "H": 0.52,
+  "D": 0.22,
+  "A": 0.26
+ },
+ "market_probs": {
+  "H": 0.6607878208061229,
+  "D": 0.191589368162722,
+  "A": 0.1476228110311551
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.52,
+   "D": 0.22,
+   "A": 0.26
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.52,
+     "D": 0.22,
+     "A": 0.26
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 15,
+      "data_ref": "risque_surprise.score",
+      "reason": "Écart significatif entre le modèle statistique et le marché (10 pts), couplé à un nombre élevé d'absences chez les deux équipes."
+     },
+     {
+      "direction": "away",
+      "points": -5,
+      "data_ref": "elo.probs.A",
+      "reason": "Avantage Elo légèrement favorable à l'équipe à domicile malgré des absences similaires."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Sevilla affiche une forme irrégulière avec 3 matchs nuls en 5 rencontres, mais reste en course pour l'Europe.",
+     "Santander, 10e, vise le maintien avec une dynamique de 3 victoires en 5 matchs à l'extérieur.",
+     "Les deux équipes cumulent 12 absences majeures, ce qui pourrait réduire l'intensité offensive."
+    ],
+    "doubts": [
+     "L'impact réel des absences sur la performance des deux équipes reste incertain.",
+     "La forme récente de Sevilla (3 nuls en 5 matchs) pourrait limiter son avantage à domicile.",
+     "Santander a montré une résilience défensive en déplacement malgré ses absences."
+    ],
+    "summary": "Sevilla, 6e à 5 points de l'Europe, peine à confirmer malgré des performances offensives récentes (4-2 vs Sociedad). Santander, 10e, se déplace avec une dynamique positive (3 victoires en 5 matchs à l'extérieur). Les xG (2.37 vs 1.39) favorisent Sevilla, mais les 12 absences (7+5) pourraient réduire l'écart. Le marché (H: 0.66) surestime légèrement Sevilla. Verdict : victoire Sevilla avec 2-1 comme score probable, mais avec un niveau de confiance moyen en raison des incertitudes liées aux absences.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.55,
+     "BTTS": 0.48
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.52,
+     "D": 0.22,
+     "A": 0.26
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 15,
+      "data_ref": "risque_surprise.score",
+      "reason": "Écart significatif entre le modèle statistique et le marché (10 pts), couplé à un nombre élevé d'absences chez les deux équipes."
+     },
+     {
+      "direction": "away",
+      "points": -5,
+      "data_ref": "elo.probs.A",
+      "reason": "Avantage Elo légèrement favorable à l'équipe à domicile malgré des absences similaires."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Sevilla affiche une forme irrégulière avec 3 matchs nuls en 5 rencontres, mais reste en course pour l'Europe.",
+     "Santander, 10e, vise le maintien avec une dynamique de 3 victoires en 5 matchs à l'extérieur.",
+     "Les deux équipes cumulent 12 absences majeures, ce qui pourrait réduire l'intensité offensive."
+    ],
+    "doubts": [
+     "L'impact réel des absences sur la performance des deux équipes reste incertain.",
+     "La forme récente de Sevilla (3 nuls en 5 matchs) pourrait limiter son avantage à domicile.",
+     "Santander a montré une résilience défensive en déplacement malgré ses absences."
+    ],
+    "summary": "Sevilla, 6e à 5 points de l'Europe, peine à confirmer malgré des performances offensives récentes (4-2 vs Sociedad). Santander, 10e, se déplace avec une dynamique positive (3 victoires en 5 matchs à l'extérieur). Les xG (2.37 vs 1.39) favorisent Sevilla, mais les 12 absences (7+5) pourraient réduire l'écart. Le marché (H: 0.66) surestime légèrement Sevilla. Verdict : victoire Sevilla avec 2-1 comme score probable, mais avec un niveau de confiance moyen en raison des incertitudes liées aux absences.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.55,
+     "BTTS": 0.48
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.52,
+   "D": 0.22,
+   "A": 0.26
+  },
+  "raw_average": {
+   "H": 0.52,
+   "D": 0.22,
+   "A": 0.26
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Sevilla - Racing de Santander, en directo | Sigue el partido de LaLiga EA Sports, en vivo",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/laliga/20261219/1004262977/sevilla-racing-santander-directo-sigue-partido-laliga-ea-sports-vivo.html",
+    "published": "2026-12-19T12:30:07+00:00"
+   },
+   {
+    "title": "Sevilla - Racing, hoy en directo: última hora de LaLiga EA Sports en vivo",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/sevilla-racing-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
+    "published": "2026-12-19T12:08:49+00:00"
+   },
+   {
+    "title": "El Sevilla, a prolongar ante el Racing su mejor racha con García Plaza",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/sevilla/20261219/1004264871/sevilla-prolongar-racing-mejor-racha-garcia-plaza.html",
+    "published": "2026-12-19T09:47:58+00:00"
+   },
+   {
+    "title": "1-1: El Sevilla apea al Badalona de la Copa en los penaltis",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/femenino/copa-reina/20261218/1004264826/1-1-sevilla-apea-badalona-copa-penaltis.html",
+    "published": "2026-12-18T22:44:28+00:00"
+   },
+   {
+    "title": "Alineación posible del Racing contra el Sevilla en LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/alineacion-posible-del-racing-contra-el-sevilla-en-laliga-ea-sports-f202612-n/",
+    "published": "2026-12-18T19:42:59+00:00"
+   },
+   {
+    "title": "De Rusia y Sevilla a Córdoba: los reencuentros que esconde el Trofeo de Campeones",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/river-plate/river-belgrano-reencuentros-driussi-rigoni-trofeo-campeones_0_sJLQneFcvP.html",
+    "published": "2026-12-17T23:01:31+00:00"
+   },
+   {
+    "title": "El rompecabezas del poder: Sevilla-Celta; Tebas; Atlético-Madrid y el fair play",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/el-rompecabezas-del-poder-sevilla-celta-tebas-atletico-madrid-y-el-fair-play-f202612-n/",
+    "published": "2026-12-17T07:48:53+00:00"
+   },
+   {
+    "title": "Bekerblamages Málaga en Villarreal, Sevilla ontsnapt dankzij penaltykiller",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/bekerblamages-malaga-en-villarreal-sevilla-ontsnapt-dankzij-penaltykiller",
+    "published": "2026-12-15T23:08:51+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "2-1",
+ "expected_goals": {
+  "H": 2.366331514175963,
+  "A": 1.3875887336058705
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 23,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Sevilla : 7 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Santander : 5 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (10 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 56%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Sevilla : 7 blessés ou suspendus.",
+  "Écart notable avec le marché (10 pts).",
+  "Santander : 5 blessés ou suspendus."
+ ],
+ "why": [
+  "Sevilla est nettement mieux classé à l'Elo (+101 points, terrain compris).",
+  "Forme sur 5 matchs : Sevilla 9 pts, Santander 10 pts.",
+  "Buts attendus par le modèle : 2.4 – 1.4.",
+  "Blessés ou suspendus : Sevilla 7, Santander 5.",
+  "Météo au coup d'envoi : Couvert, 19 °C, pluie 0 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVNN",
+    "points_sur_15": 9,
+    "matchs": [
+     "N 0-0 vs Elche",
+     "V 6-1 vs Malaga",
+     "V 4-2 vs Sociedad",
+     "N 1-1 vs Betis",
+     "N 0-0 vs Alaves"
+    ]
+   },
+   "away": {
+    "serie": "NDVVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "N 1-1 vs Betis",
+     "D 1-2 vs La Coruna",
+     "V 3-1 vs Levante",
+     "V 3-2 vs Sociedad",
+     "V 2-1 vs Malaga"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "F. Cardoso",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Carmona",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Fernandez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Gonzalez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Guillen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Marcao",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Sierra",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "P. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gueye",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Mantilla",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Martin",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ramon",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 19.1,
+   "pluie_mm": 0.0,
+   "vent_kmh": 17.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.366331514175963,
+    "A": 1.3875887336058705
+   },
+   "saison": {
+    "home": {
+     "pour": 1.21,
+     "contre": 1.2
+    },
+    "away": {
+     "pour": 1.56,
+     "contre": 2.25
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.5,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.7,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.5,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6607878208061229,
+    "D": 0.191589368162722,
+    "A": 0.1476228110311551
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.52,
+    "D": 0.22,
+    "A": 0.26
+   },
+   "plus_de_2_5": 0.7235710483122203,
+   "les_deux_marquent": 0.6928372649733827,
+   "score_probable": "2-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Sevilla",
+   "prob": 0.52
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 23,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Sevilla, 6e à 5 points de l'Europe, peine à confirmer malgré des performances offensives récentes (4-2 vs Sociedad). Santander, 10e, se déplace avec une dynamique positive (3 victoires en 5 matchs à l'extérieur). Les xG (2.37 vs 1.39) favorisent Sevilla, mais les 12 absences (7+5) pourraient réduire l'écart. Le marché (H: 0.66) surestime légèrement Sevilla. Verdict : victoire Sevilla avec 2-1 comme score probable, mais avec un niveau de confiance moyen en raison des incertitudes liées aux absences."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.52,
+   "label": "Victoire Sevilla"
+  },
+  "N": {
+   "p": 0.22,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.26,
+   "label": "Victoire Santander"
+  },
+  "1N": {
+   "p": 0.74,
+   "label": "Sevilla ou nul"
+  },
+  "N2": {
+   "p": 0.48,
+   "label": "Nul ou Santander"
+  },
+  "12": {
+   "p": 0.78,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.974,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8912,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7236,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.517,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1088,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2764,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.483,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6768,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6928,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3072,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8985,
+   "label": "Sevilla marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7683,
+   "label": "Santander marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.52,
+   "N": 0.22,
+   "2": 0.26,
+   "1N": 0.74,
+   "N2": 0.48,
+   "12": 0.78,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.55,
+   "+3.5": 0.45,
+   "BTTS_O": 0.48,
+   "BTTS_N": 0.52
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-19T12:42:52+00:00",
+ "sha256": "fa4b1710972019e0d4b099d487907556708b2d3d0dc50a128f0ae75bbf81b6cb"
+}
