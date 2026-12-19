@@ -48,7 +48,155 @@
    "prob": 0.343,
    "price": 3.58,
    "noted_at": "2026-12-19T20:36:14+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5971,
+   "match": "Chelsea - Aston Villa",
+   "competition": "Premier League",
+   "utc_date": "2026-12-21T20:00:00+00:00",
+   "selection": "EXT_MARQUE",
+   "label": "Aston Villa marque",
+   "prob": 0.8148,
+   "price": null,
+   "noted_at": "2026-12-19T23:11:01+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6192,
+   "match": "Ath Bilbao - Betis",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-21T20:00:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8065,
+   "price": null,
+   "noted_at": "2026-12-19T23:11:01+00:00"
   }
  ],
- "combos": []
+ "combos": [
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5971,
+     "EXT_MARQUE"
+    ],
+    [
+     6192,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.657,
+   "noted_at": "2026-12-19T23:11:01+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "1. Le plus sûr",
+   "legs": [
+    [
+     5971,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.872,
+   "labels": [
+    "Plus de 1,5 buts (Chelsea - Aston Villa)"
+   ],
+   "dates": [
+    "2026-12-21T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-19T23:11:01+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "2. Doublé sûr",
+   "legs": [
+    [
+     5971,
+     "+1.5"
+    ],
+    [
+     6192,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.709,
+   "labels": [
+    "Plus de 1,5 buts (Chelsea - Aston Villa)",
+    "Moins de 4,5 buts (Ath Bilbao - Betis)"
+   ],
+   "dates": [
+    "2026-12-21T20:00:00+00:00",
+    "2026-12-21T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-19T23:11:01+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "4. Spécial buts",
+   "legs": [
+    [
+     5971,
+     "+1.5"
+    ],
+    [
+     6192,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.709,
+   "labels": [
+    "Plus de 1,5 buts (Chelsea - Aston Villa)",
+    "Moins de 4,5 buts (Ath Bilbao - Betis)"
+   ],
+   "dates": [
+    "2026-12-21T20:00:00+00:00",
+    "2026-12-21T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-19T23:11:01+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "6. Les deux marquent",
+   "legs": [
+    [
+     5971,
+     "BTTS_O"
+    ],
+    [
+     6192,
+     "BTTS_O"
+    ]
+   ],
+   "prob": 0.416,
+   "labels": [
+    "Les deux équipes marquent (Chelsea - Aston Villa)",
+    "Les deux équipes marquent (Ath Bilbao - Betis)"
+   ],
+   "dates": [
+    "2026-12-21T20:00:00+00:00",
+    "2026-12-21T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-19T23:11:01+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "9. Value bet",
+   "legs": [
+    [
+     5971,
+     "A"
+    ]
+   ],
+   "prob": 0.349,
+   "labels": [
+    "Victoire Aston Villa (Chelsea - Aston Villa)"
+   ],
+   "dates": [
+    "2026-12-21T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-19T23:11:01+00:00"
+  }
+ ]
 }
