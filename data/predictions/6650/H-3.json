@@ -1,0 +1,355 @@
+{
+ "match_id": 6650,
+ "match": {
+  "id": 6650,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Augsburg",
+  "away": "Paderborn",
+  "home_crest": "https://media.api-sports.io/football/teams/170.png",
+  "away_crest": "https://media.api-sports.io/football/teams/185.png",
+  "utc_date": "2026-12-19T14:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5590241713758621,
+  "D": 0.21161275487386347,
+  "A": 0.22936307375027434
+ },
+ "final_probs": {
+  "H": 0.5590241713758621,
+  "D": 0.21161275487386347,
+  "A": 0.22936307375027434
+ },
+ "market_probs": {
+  "H": 0.6122851618095977,
+  "D": 0.20238714553539003,
+  "A": 0.18532769265501234
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Zum Karriereende: Gouweleeuw kehrt in Augsburg-Kader zurück - Matsima fehlt",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/zum-karriereende-gouweleeuw-kehrt-in-augsburg-kader-zurueck-matsima-fehlt-1282007/artikel#omrss",
+    "published": "2026-12-17T14:16:32+00:00"
+   },
+   {
+    "title": "Augsburg-icoon Gouweleeuw (35) kondigt einde van carrière aan",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/gouweleeuw-35-kondigt-einde-van-carriere-aan",
+    "published": "2026-12-16T15:42:27+00:00"
+   },
+   {
+    "title": "FC Augsburg: Bundesliga-Rekordspieler Gouweleeuw beendet Karriere",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/rekordmann-gouweleeuw-beendet-karriere-verdient-platz-in-fca-geschichtsbuchern-quot-/view/news/492502",
+    "published": "2026-12-16T14:35:39+00:00"
+   },
+   {
+    "title": "RB Leipzig: Eintracht Frankfurt, FC Augsburg & Werder Bremen an Langsteiner dran",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/rb-talent-langsteiner-bei-bundesligisten-im-visier-in-leipzig-fehlt-der-zwischenschritt/view/news/492406",
+    "published": "2026-12-15T10:58:33+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 2.0192136986673965,
+  "A": 1.3737263288307948
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 10,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Augsburg (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 56%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Augsburg (favori) a peu d'enjeu au classement.",
+  "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Augsburg est nettement mieux classé à l'Elo (+136 points, terrain compris).",
+  "Forme sur 5 matchs : Augsburg 9 pts, Paderborn 4 pts.",
+  "Buts attendus par le modèle : 2.0 – 1.4.",
+  "Blessés ou suspendus : Augsburg 2, Paderborn 2.",
+  "Météo au coup d'envoi : Pluie faible, 4 °C, pluie 0 mm, vent 4 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 2-4 vs Dortmund",
+     "V 2-0 vs FC Koln",
+     "V 4-0 vs Hoffenheim",
+     "V 3-1 vs Mainz",
+     "D 2-5 vs RB Leipzig"
+    ]
+   },
+   "away": {
+    "serie": "DDVDN",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 1-4 vs Elversberg",
+     "D 0-1 vs Bayern Munich",
+     "V 8-1 vs Schalke 04",
+     "D 0-4 vs Leverkusen",
+     "N 2-2 vs Ein Frankfurt"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "C. Matsima",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Mounie",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "L. Curda",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Hansen",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 3.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 3.9,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.0192136986673965,
+    "A": 1.3737263288307948
+   },
+   "saison": {
+    "home": {
+     "pour": 2.09,
+     "contre": 2.1
+    },
+    "away": {
+     "pour": 1.46,
+     "contre": 1.98
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.7,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.5,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.55,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6122851618095977,
+    "D": 0.20238714553539003,
+    "A": 0.18532769265501234
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5590241713758621,
+    "D": 0.21161275487386347,
+    "A": 0.22936307375027434
+   },
+   "plus_de_2_5": 0.658891581721782,
+   "les_deux_marquent": 0.6369463463719103,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Augsburg",
+   "prob": 0.559
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 10,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.559,
+   "label": "Victoire Augsburg"
+  },
+  "N": {
+   "p": 0.2116,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2294,
+   "label": "Victoire Paderborn"
+  },
+  "1N": {
+   "p": 0.7706,
+   "label": "Augsburg ou nul"
+  },
+  "N2": {
+   "p": 0.441,
+   "label": "Nul ou Paderborn"
+  },
+  "12": {
+   "p": 0.7884,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9648,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.854,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6589,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4401,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.146,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3411,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5599,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7455,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6369,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3631,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8776,
+   "label": "Augsburg marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7241,
+   "label": "Paderborn marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-19T08:42:21+00:00",
+ "sha256": "be3d4822e6b6994be35c176caf7c60fb97919aaa69dd5024fc1aec89f85938d0"
+}
