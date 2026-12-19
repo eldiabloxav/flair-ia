@@ -1,0 +1,438 @@
+{
+ "match_id": 5971,
+ "match": {
+  "id": 5971,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Chelsea",
+  "away": "Aston Villa",
+  "home_crest": "https://media.api-sports.io/football/teams/49.png",
+  "away_crest": "https://media.api-sports.io/football/teams/66.png",
+  "utc_date": "2026-12-21T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.41813668583046515,
+  "D": 0.22869329729704052,
+  "A": 0.3531700168724943
+ },
+ "final_probs": {
+  "H": 0.42251168583046517,
+  "D": 0.22869329729704052,
+  "A": 0.34879501687249426
+ },
+ "market_probs": {
+  "H": 0.4617271887247352,
+  "D": 0.25054963729249197,
+  "A": 0.2877231739827727
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T18:37:44+00:00"
+   },
+   {
+    "title": "Chelsea edge past Brighton to extend WSL lead ahead of winter break",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/report/575839",
+    "published": "2026-12-19T14:00:00+00:00"
+   },
+   {
+    "title": "Brighton vs Chelsea LIVE!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/live/575839",
+    "published": "2026-12-18T12:10:00+00:00"
+   },
+   {
+    "title": "The 20 most expensive January signings ever, dominated by Chelsea and Manchester City",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/the-20-most-expensive-january-transfer-window-signings-ever",
+    "published": "2026-12-19T08:00:47+00:00"
+   },
+   {
+    "title": "Kirby: Would I celebrate against Chelsea? We've got to get past them first!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
+    "published": "2026-12-17T10:30:00+00:00"
+   },
+   {
+    "title": "Paris FC, Barcelone, Chelsea... le parcours possible d'OL Lyonnes en Ligue des champions",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Paris-fc-barcelone-chelsea-le-parcours-possible-d-ol-lyonnes-en-ligue-des-champions/1751826#at_medium=RSS_feeds",
+    "published": "2026-12-18T14:33:25+00:00"
+   },
+   {
+    "title": "El Chelsea está imparable: 30 partidos invicto en la Champions y establece un nuevo récord",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/femenino/20261218/1004264558/chelsea-imparable-alcanza-30-partidos-invicto-champions-establece-nuevo-record.html",
+    "published": "2026-12-18T10:48:48+00:00"
+   },
+   {
+    "title": "Brighton and Leeds double-up plus Chelsea star brought back in from the cold: The best FPL Free Hit XI for Gameweek 16",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/brighton-and-leeds-double-up-plus-chelsea-star-brought-back-in-from-the-cold-the-best-fpl-free-hit-xi-for-gameweek-16",
+    "published": "2026-12-18T08:00:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.9102583561766182,
+  "A": 1.6242473045762937
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 31,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Aston Villa est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Chelsea : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Aston Villa : 4 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Bruine forte) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Chelsea : 4 blessés ou suspendus.",
+  "Aston Villa est invaincu sur ses 4 derniers matchs.",
+  "Pas de favori net : résultat très ouvert.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Chelsea 7 pts, Aston Villa 9 pts.",
+  "Buts attendus par le modèle : 1.9 – 1.6.",
+  "Blessés ou suspendus : Chelsea 4, Aston Villa 4.",
+  "Météo au coup d'envoi : Bruine forte, 8 °C, pluie 1.0 mm, vent 16 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVDD",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 3-3 vs Man City",
+     "V 3-0 vs Liverpool",
+     "V 2-1 vs Crystal Palace",
+     "D 2-3 vs Nott'm Forest",
+     "D 1-4 vs Leeds"
+    ]
+   },
+   "away": {
+    "serie": "VNNVN",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 6-0 vs Coventry",
+     "N 1-1 vs Paris SG",
+     "N 3-3 vs Crystal Palace",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Ipswich"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Anselmino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Emegha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hato",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. James",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Nicoll-Jazuli",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "M. Cisse",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Madjo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Onana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Ruggeri",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Mings",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine forte",
+   "temp_c": 7.8,
+   "pluie_mm": 1.0,
+   "vent_kmh": 15.8,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 3.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.9102583561766182,
+    "A": 1.6242473045762937
+   },
+   "saison": {
+    "home": {
+     "pour": 1.43,
+     "contre": 1.61
+    },
+    "away": {
+     "pour": 1.6,
+     "contre": 1.56
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.25,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.7,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.95,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.45,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.28,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4617271887247352,
+    "D": 0.25054963729249197,
+    "A": 0.2877231739827727
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.42251168583046517,
+    "D": 0.22869329729704052,
+    "A": 0.34879501687249426
+   },
+   "plus_de_2_5": 0.6854859284237742,
+   "les_deux_marquent": 0.6900512208023097,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Chelsea",
+   "prob": 0.423
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 31,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Aston Villa",
+    "prob": 0.349,
+    "best_price": 3.25,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 2.87,
+    "edge_pct": 13.4
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4225,
+   "label": "Victoire Chelsea"
+  },
+  "N": {
+   "p": 0.2287,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3488,
+   "label": "Victoire Aston Villa"
+  },
+  "1N": {
+   "p": 0.6512,
+   "label": "Chelsea ou nul"
+  },
+  "N2": {
+   "p": 0.5775,
+   "label": "Nul ou Aston Villa"
+  },
+  "12": {
+   "p": 0.7713,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9668,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8717,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6855,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4708,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1283,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3145,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5292,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7189,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6901,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3099,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8421,
+   "label": "Chelsea marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8148,
+   "label": "Aston Villa marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-19T20:36:46+00:00",
+ "sha256": "3865b0d16b03613425e3e588046de4cfa053fd90db37eb79cfb98751dc6a0fdc"
+}
