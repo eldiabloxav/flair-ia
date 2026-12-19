@@ -1,0 +1,507 @@
+{
+ "match_id": 5964,
+ "match": {
+  "id": 5964,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Nott'm Forest",
+  "away": "Everton",
+  "home_crest": "https://media.api-sports.io/football/teams/65.png",
+  "away_crest": "https://media.api-sports.io/football/teams/45.png",
+  "utc_date": "2026-12-20T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.47062973033708344,
+  "D": 0.2740463072160274,
+  "A": 0.25532396244688904
+ },
+ "final_probs": {
+  "H": 0.445625,
+  "D": 0.28,
+  "A": 0.27437500000000004
+ },
+ "market_probs": {
+  "H": 0.4471207338332349,
+  "D": 0.287056802490568,
+  "A": 0.26582246367619716
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.45,
+   "D": 0.28,
+   "A": 0.27
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.45,
+     "D": 0.28,
+     "A": 0.27
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -4,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo favorise légèrement le home mais reste serré."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "forme_exterieur[4]",
+      "reason": "Dernière performance à l'extérieur très défavorable (0-4)."
+     }
+    ],
+    "arguments": [
+     "Nott'm Forest a une forme mitigée à domicile avec 2 nuls et 1 défaite sur les 3 derniers matchs.",
+     "Everton montre une instabilité à l'extérieur malgré des résultats récents en Coupe de la Ligue.",
+     "Les absences clés (Norgaard, Hackney) pourraient peser sur la solidité défensive des Toffees."
+    ],
+    "doubts": [
+     "La dynamique récente d'Everton en Coupe de la Ligue (4-0 contre Fleetwood) pourrait influencer leur mental.",
+     "Les absences non confirmées (Hackney) pourraient changer la donne tactique.",
+     "Les confrontations historiques (5 défaites à l'extérieur en 6 matchs) restent un frein."
+    ],
+    "summary": "Forest alterne entre résultats décevants (2 nuls, 1 défaite) et victoire surprise (3-2 vs Chelsea), tandis qu'Everton enchaîne les performances contrastées à l'extérieur (1 nul, 3 défaites dont 0-4). Les absences de Norgaard et Hackney fragilisent Everton, mais leur récente forme en Coupe pourrait les motiver. Les xG (1.47 vs 1.01) et les cotes (2.20 vs 3.40) suggèrent un match serré. Verdict : match équilibré avec une légère tendance à un score ouvert (1-1 ou 2-1), mais sans domination claire.",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.58,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.45,
+     "D": 0.28,
+     "A": 0.27
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -4,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo favorise légèrement le home mais reste serré."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "forme_exterieur[4]",
+      "reason": "Dernière performance à l'extérieur très défavorable (0-4)."
+     }
+    ],
+    "arguments": [
+     "Nott'm Forest a une forme mitigée à domicile avec 2 nuls et 1 défaite sur les 3 derniers matchs.",
+     "Everton montre une instabilité à l'extérieur malgré des résultats récents en Coupe de la Ligue.",
+     "Les absences clés (Norgaard, Hackney) pourraient peser sur la solidité défensive des Toffees."
+    ],
+    "doubts": [
+     "La dynamique récente d'Everton en Coupe de la Ligue (4-0 contre Fleetwood) pourrait influencer leur mental.",
+     "Les absences non confirmées (Hackney) pourraient changer la donne tactique.",
+     "Les confrontations historiques (5 défaites à l'extérieur en 6 matchs) restent un frein."
+    ],
+    "summary": "Forest alterne entre résultats décevants (2 nuls, 1 défaite) et victoire surprise (3-2 vs Chelsea), tandis qu'Everton enchaîne les performances contrastées à l'extérieur (1 nul, 3 défaites dont 0-4). Les absences de Norgaard et Hackney fragilisent Everton, mais leur récente forme en Coupe pourrait les motiver. Les xG (1.47 vs 1.01) et les cotes (2.20 vs 3.40) suggèrent un match serré. Verdict : match équilibré avec une légère tendance à un score ouvert (1-1 ou 2-1), mais sans domination claire.",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.58,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.45,
+   "D": 0.28,
+   "A": 0.27
+  },
+  "raw_average": {
+   "H": 0.45,
+   "D": 0.28,
+   "A": 0.27
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Everton to torpedo Man Utd move for John Stones as David Moyes approves transfer",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/john-stones-everton-return-man-utd-battle-david-moyes-approves-transfer",
+    "published": "2026-12-19T13:58:28+00:00"
+   },
+   {
+    "title": "Nottingham Forest vs Everton prediction: Liam Delap to secure all three points for Forest",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/nottingham-forest-vs-everton-prediction-liam-delap-to-secure-all-three-points-for-forest",
+    "published": "2026-12-18T17:45:22+00:00"
+   },
+   {
+    "title": "Everton latest: Hackney faces late fitness test before Forest trip",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "published": "2026-12-18T14:25:00+00:00"
+   },
+   {
+    "title": "OFICIAL: Everton Cebolinha renova com o Santos até 2029",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/brasil/internacional/oficial-everton-cebolinha-renova-com-o-santos-ate-2029",
+    "published": "2026-12-18T08:30:00+00:00"
+   },
+   {
+    "title": "Manchester United x Nottingham Forest - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/Manchesterunited-nottingham-forest.ghtml",
+    "published": "2026-12-18T01:48:48+00:00"
+   },
+   {
+    "title": "Everton goleia na Taça da Liga inglesa e pode haver dérbi na final",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/inglaterra/everton-goleia-na-taca-da-liga-inglesa-e-pode-haver-derbi-na-final",
+    "published": "2026-12-17T23:42:00+00:00"
+   },
+   {
+    "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T22:30:26+00:00"
+   },
+   {
+    "title": "Thierno Barry envoie Everton en demi-finales de la Coupe de la Ligue et met fin au rêve de Fleetwood Town",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Thierno-barry-envoie-everton-en-demi-finales-de-la-coupe-de-la-ligue-et-met-fin-au-reve-de-fleetwood-town/1751701#at_medium=RSS_feeds",
+    "published": "2026-12-17T22:01:03+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.4705074211946627,
+  "A": 1.0065526600930281
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 0,
+  "level": "normal",
+  "items": []
+ },
+ "devils_advocate": [
+  "Même à 47%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Confrontations directes : l'outsider a gagné 5 des 6 derniers duels."
+ ],
+ "why": [
+  "Nott'm Forest est nettement mieux classé à l'Elo (+75 points, terrain compris).",
+  "Forme sur 5 matchs : Nott'm Forest 6 pts, Everton 2 pts.",
+  "Buts attendus par le modèle : 1.5 – 1.0.",
+  "Blessés ou suspendus : Nott'm Forest 1, Everton 1.",
+  "Météo au coup d'envoi : Ciel dégagé, 8 °C, pluie 0 mm, vent 8 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NNNVD",
+    "points_sur_15": 6,
+    "matchs": [
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton",
+     "N 1-1 vs Hull",
+     "V 3-2 vs Chelsea",
+     "D 0-2 vs Bournemouth"
+    ]
+   },
+   "away": {
+    "serie": "DNDND",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 1-2 vs Brighton",
+     "N 2-2 vs Fulham",
+     "D 1-2 vs Aston Villa",
+     "N 1-1 vs Liverpool",
+     "D 0-4 vs Brentford"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Norgaard",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Hackney",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 8.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 8.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 0,
+   "away_wins": 5,
+   "goals_avg": 1.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.4705074211946627,
+    "A": 1.0065526600930281
+   },
+   "saison": {
+    "home": {
+     "pour": 1.59,
+     "contre": 1.39
+    },
+    "away": {
+     "pour": 1.34,
+     "contre": 1.61
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.45,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.1,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.92,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.66,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4471207338332349,
+    "D": 0.287056802490568,
+    "A": 0.26582246367619716
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.445625,
+    "D": 0.28,
+    "A": 0.27437500000000004
+   },
+   "plus_de_2_5": 0.45028883496172756,
+   "les_deux_marquent": 0.4948960564941053,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Nott'm Forest",
+   "prob": 0.446
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 0,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Forest alterne entre résultats décevants (2 nuls, 1 défaite) et victoire surprise (3-2 vs Chelsea), tandis qu'Everton enchaîne les performances contrastées à l'extérieur (1 nul, 3 défaites dont 0-4). Les absences de Norgaard et Hackney fragilisent Everton, mais leur récente forme en Coupe pourrait les motiver. Les xG (1.47 vs 1.01) et les cotes (2.20 vs 3.40) suggèrent un match serré. Verdict : match équilibré avec une légère tendance à un score ouvert (1-1 ou 2-1), mais sans domination claire."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4456,
+   "label": "Victoire Nott'm Forest"
+  },
+  "N": {
+   "p": 0.28,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2744,
+   "label": "Victoire Everton"
+  },
+  "1N": {
+   "p": 0.7256,
+   "label": "Nott'm Forest ou nul"
+  },
+  "N2": {
+   "p": 0.5544,
+   "label": "Nul ou Everton"
+  },
+  "12": {
+   "p": 0.72,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9105,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7135,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4503,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2375,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2865,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5497,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7625,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8942,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4949,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5051,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.769,
+   "label": "Nott'm Forest marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6363,
+   "label": "Everton marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.45,
+   "N": 0.28,
+   "2": 0.27,
+   "1N": 0.73,
+   "N2": 0.55,
+   "12": 0.72,
+   "+1.5": 0.62,
+   "-1.5": 0.38,
+   "-3.5": 0.58,
+   "+3.5": 0.42,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-19T17:13:52+00:00",
+ "sha256": "e17e7f984da8246fd26c081ecb36facade7422cb39a8cf2c588f0affaa633b65"
+}

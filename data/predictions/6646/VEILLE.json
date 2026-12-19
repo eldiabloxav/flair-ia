@@ -1,0 +1,534 @@
+{
+ "match_id": 6646,
+ "match": {
+  "id": 6646,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Freiburg",
+  "away": "Stuttgart",
+  "home_crest": "https://media.api-sports.io/football/teams/160.png",
+  "away_crest": "https://media.api-sports.io/football/teams/172.png",
+  "utc_date": "2026-12-20T14:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.524387933041267,
+  "D": 0.21896084963722756,
+  "A": 0.25665121732150553
+ },
+ "final_probs": {
+  "H": 0.54,
+  "D": 0.22,
+  "A": 0.24
+ },
+ "market_probs": {
+  "H": 0.47232947232947237,
+  "D": 0.26383526383526384,
+  "A": 0.26383526383526384
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.54,
+   "D": 0.22,
+   "A": 0.24
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.54,
+     "D": 0.22,
+     "A": 0.24
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 2,
+      "data_ref": "elo.probs.H",
+      "reason": "L'avantage Elo (1633 vs 1573) et la différence avec l'avantage domicile (120.1) soutiennent un léger avantage pour Freiburg."
+     },
+     {
+      "direction": "away",
+      "points": -1,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (28%) et les nombreuses absences à Stuttgart pourraient limiter leur capacité offensive."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Freiburg a un avantage Elo marqué et une forme récente solide (3 victoires, 2 nuls).",
+     "Stuttgart cumule 8 absences majeures et une forme en baisse (2 défaites, 2 nuls, 1 victoire).",
+     "Le contexte de fatigue pour Freiburg (2.8 jours de repos + match en coupe d'Europe) pourrait réduire leur efficacité."
+    ],
+    "doubts": [
+     "La fatigue de Freiburg après un match en coupe d'Europe pourrait impacter leur performance.",
+     "Stuttgart pourrait surprendre malgré ses absences si leur collectif compense.",
+     "Les confrontations récentes (4 victoires à l'extérieur pour Stuttgart) suggèrent une dynamique favorable à l'extérieur."
+    ],
+    "summary": "Freiburg arrive avec une forme récente solide (3V, 2N) et un avantage Elo (1633 vs 1573), mais une fatigue notable (2.8 jours de repos + match en coupe d'Europe). Stuttgart, 11e du championnat, cumule 8 absences et une forme en dents de scie (2D, 2N, 1V). Les confrontations récentes (4 victoires à l'extérieur pour Stuttgart) et le risque de surprise (28%) ajoutent une incertitude. Le xG (1.88 vs 1.47) et les cotes (1.85 vs 4.00) suggèrent une légère préférence pour Freiburg, mais la fatigue et les absences pourraient rendre le match plus ouvert. Verdict : Freiburg l'emporte probablement (54%), mais avec un score serré (2-1). Probabilité : moyen.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.72,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.54,
+     "D": 0.22,
+     "A": 0.24
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 2,
+      "data_ref": "elo.probs.H",
+      "reason": "L'avantage Elo (1633 vs 1573) et la différence avec l'avantage domicile (120.1) soutiennent un léger avantage pour Freiburg."
+     },
+     {
+      "direction": "away",
+      "points": -1,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (28%) et les nombreuses absences à Stuttgart pourraient limiter leur capacité offensive."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Freiburg a un avantage Elo marqué et une forme récente solide (3 victoires, 2 nuls).",
+     "Stuttgart cumule 8 absences majeures et une forme en baisse (2 défaites, 2 nuls, 1 victoire).",
+     "Le contexte de fatigue pour Freiburg (2.8 jours de repos + match en coupe d'Europe) pourrait réduire leur efficacité."
+    ],
+    "doubts": [
+     "La fatigue de Freiburg après un match en coupe d'Europe pourrait impacter leur performance.",
+     "Stuttgart pourrait surprendre malgré ses absences si leur collectif compense.",
+     "Les confrontations récentes (4 victoires à l'extérieur pour Stuttgart) suggèrent une dynamique favorable à l'extérieur."
+    ],
+    "summary": "Freiburg arrive avec une forme récente solide (3V, 2N) et un avantage Elo (1633 vs 1573), mais une fatigue notable (2.8 jours de repos + match en coupe d'Europe). Stuttgart, 11e du championnat, cumule 8 absences et une forme en dents de scie (2D, 2N, 1V). Les confrontations récentes (4 victoires à l'extérieur pour Stuttgart) et le risque de surprise (28%) ajoutent une incertitude. Le xG (1.88 vs 1.47) et les cotes (1.85 vs 4.00) suggèrent une légère préférence pour Freiburg, mais la fatigue et les absences pourraient rendre le match plus ouvert. Verdict : Freiburg l'emporte probablement (54%), mais avec un score serré (2-1). Probabilité : moyen.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.72,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.54,
+   "D": 0.22,
+   "A": 0.24
+  },
+  "raw_average": {
+   "H": 0.54,
+   "D": 0.22,
+   "A": 0.24
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Stuttgart-Sieg als Blaupause: Gladbach will die Schalke-Fans zum \"Granteln\" bringen",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/stuttgart-sieg-als-blaupause-gladbach-will-die-schalke-fans-zum-granteln-bringen-1282306/artikel#omrss",
+    "published": "2026-12-18T15:25:20+00:00"
+   },
+   {
+    "title": "SC Freiburg zieht direkt ins Conference-League-Achtelfinale – Vier Gegner möglich",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/freiburg-gelingt-direkter-achtelfinaleinzug-svedkauskas-entwarnung-nach-schockmoment/view/news/492597",
+    "published": "2026-12-18T07:46:16+00:00"
+   },
+   {
+    "title": "SC Freiburg zieht direkt ins Conference-League-Achtelfinale – Vier Gegner möglich",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/freiburg-sichert-sich-direkten-achtelfinaleinzug-diese-vier-gegner-konnten-warten/view/news/492597",
+    "published": "2026-12-17T22:03:05+00:00"
+   },
+   {
+    "title": "Nach Schockmoment: Freiburg sichert sich direkten Achtelfinaleinzug",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/nach-schockmoment-freiburg-sichert-sich-direkten-achtelfinaleinzug/view/news/492597",
+    "published": "2026-12-17T22:03:05+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.8785491428929515,
+  "A": 1.4687198409674624
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 28,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Freiburg : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Freiburg : a joué en coupe d'Europe il y a 2.8 j"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Stuttgart : 8 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Freiburg : seulement 2.8 jours de repos.",
+  "Freiburg : a joué en coupe d'Europe il y a 2.8 j.",
+  "Stuttgart : 8 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 4 des 6 derniers duels."
+ ],
+ "why": [
+  "Freiburg est nettement mieux classé à l'Elo (+120 points, terrain compris).",
+  "Forme sur 5 matchs : Freiburg 11 pts, Stuttgart 4 pts.",
+  "Attention : Freiburg : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Freiburg 1, Stuttgart 8.",
+  "Météo au coup d'envoi : Couvert, 11 °C, pluie 0 mm, vent 3 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVNN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 3-0 vs Kauno Žalgiris",
+     "V 4-1 vs Mainz",
+     "V 2-1 vs Panathinaikos",
+     "N 1-1 vs Hoffenheim",
+     "N 2-2 vs RB Leipzig"
+    ]
+   },
+   "away": {
+    "serie": "VDDND",
+    "points_sur_15": 4,
+    "matchs": [
+     "V 2-1 vs Union Berlin",
+     "D 0-1 vs Lille",
+     "D 2-5 vs Elversberg",
+     "N 2-2 vs Ein Frankfurt",
+     "D 0-2 vs Inter"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "I. Matanovic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Scherhant",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "J. Chabot",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Diehl",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Drljaca",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Jeltsch",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Mittelstadt",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Spalt",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Stergiou",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Zagadou",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Hendriks",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 11.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 2.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 0,
+   "away_wins": 4,
+   "goals_avg": 3.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.8785491428929515,
+    "A": 1.4687198409674624
+   },
+   "saison": {
+    "home": {
+     "pour": 1.75,
+     "contre": 1.17
+    },
+    "away": {
+     "pour": 2.05,
+     "contre": 2.17
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.32,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.65,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.98,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.47232947232947237,
+    "D": 0.26383526383526384,
+    "A": 0.26383526383526384
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.54,
+    "D": 0.22,
+    "A": 0.24
+   },
+   "plus_de_2_5": 0.6499747938539431,
+   "les_deux_marquent": 0.6397007442232909,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Freiburg",
+   "prob": 0.54
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 28,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Freiburg",
+    "prob": 0.54,
+    "best_price": 1.98,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.85,
+    "edge_pct": 6.9
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Freiburg arrive avec une forme récente solide (3V, 2N) et un avantage Elo (1633 vs 1573), mais une fatigue notable (2.8 jours de repos + match en coupe d'Europe). Stuttgart, 11e du championnat, cumule 8 absences et une forme en dents de scie (2D, 2N, 1V). Les confrontations récentes (4 victoires à l'extérieur pour Stuttgart) et le risque de surprise (28%) ajoutent une incertitude. Le xG (1.88 vs 1.47) et les cotes (1.85 vs 4.00) suggèrent une légère préférence pour Freiburg, mais la fatigue et les absences pourraient rendre le match plus ouvert. Verdict : Freiburg l'emporte probablement (54%), mais avec un score serré (2-1). Probabilité : moyen."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.54,
+   "label": "Victoire Freiburg"
+  },
+  "N": {
+   "p": 0.22,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.24,
+   "label": "Victoire Stuttgart"
+  },
+  "1N": {
+   "p": 0.76,
+   "label": "Freiburg ou nul"
+  },
+  "N2": {
+   "p": 0.46,
+   "label": "Nul ou Stuttgart"
+  },
+  "12": {
+   "p": 0.78,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9631,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8488,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.65,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4301,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1512,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.35,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5699,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7539,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6397,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3603,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8639,
+   "label": "Freiburg marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7389,
+   "label": "Stuttgart marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.54,
+   "N": 0.22,
+   "2": 0.24,
+   "1N": 0.76,
+   "N2": 0.46,
+   "12": 0.78,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.72,
+   "+3.5": 0.28,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-19T17:14:15+00:00",
+ "sha256": "91456610cb6a4fc32df6f6955b7b8fd5c47ee18b9914cae6e335ceba252785a7"
+}

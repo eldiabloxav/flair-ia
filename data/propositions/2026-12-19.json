@@ -600,6 +600,30 @@
    "prob": 0.8061,
    "price": null,
    "noted_at": "2026-12-19T16:13:24+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 6647,
+   "match": "RB Leipzig - Dortmund",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-19T17:30:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.25,
+   "price": 4.4,
+   "noted_at": "2026-12-19T17:12:07+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6647,
+   "match": "RB Leipzig - Dortmund",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-19T17:30:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.25,
+   "price": 4.4,
+   "noted_at": "2026-12-19T17:12:07+00:00"
   }
  ],
  "combos": [
@@ -1253,6 +1277,33 @@
    ],
    "prob": 0.375,
    "noted_at": "2026-12-19T16:13:24+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5970,
+     "1N"
+    ],
+    [
+     6197,
+     "1"
+    ],
+    [
+     6647,
+     "EXT_MARQUE"
+    ],
+    [
+     6196,
+     "EXT_MARQUE"
+    ],
+    [
+     6414,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.41,
+   "noted_at": "2026-12-19T17:12:07+00:00"
   }
  ]
 }

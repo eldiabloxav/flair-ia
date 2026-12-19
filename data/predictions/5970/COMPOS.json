@@ -1,0 +1,595 @@
+{
+ "match_id": 5970,
+ "match": {
+  "id": 5970,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Liverpool",
+  "away": "Tottenham",
+  "home_crest": "https://media.api-sports.io/football/teams/40.png",
+  "away_crest": "https://media.api-sports.io/football/teams/47.png",
+  "utc_date": "2026-12-19T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6233832697107794,
+  "D": 0.22398209595088742,
+  "A": 0.15263463433833313
+ },
+ "final_probs": {
+  "H": 0.614375,
+  "D": 0.23,
+  "A": 0.155625
+ },
+ "market_probs": {
+  "H": 0.5044783724986771,
+  "D": 0.24965211767242224,
+  "A": 0.24586950982890068
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.61,
+   "D": 0.23,
+   "A": 0.16
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.61,
+     "D": 0.23,
+     "A": 0.16
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 15,
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "Écart Elo significatif en faveur de Liverpool (212.8 points)"
+     },
+     {
+      "direction": "away",
+      "points": -10,
+      "data_ref": "absences",
+      "reason": "Absences majeures à Tottenham (6 joueurs clés blessés)"
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Liverpool domine les confrontations récentes (4 victoires, 1 nul, 1 défaite) avec une moyenne de 4.83 buts par match.",
+     "Tottenham affiche une forme irrégulière (2 nuls, 2 victoires, 1 défaite) mais avec des absences critiques.",
+     "L'écart Elo et le marché sans marge favorisent clairement Liverpool malgré les blessures."
+    ],
+    "doubts": [
+     "La série de Liverpool (2 défaites en 3 matchs) pourrait indiquer un manque de confiance.",
+     "Les absences à Tottenham pourraient déséquilibrer leur système tactique.",
+     "Le contexte de milieu de tableau réduit l'enjeu pour Liverpool."
+    ],
+    "summary": "Liverpool, malgré 7 absences et une forme en dents de scie (2D, 1V, 1N, 1N), conserve un avantage Elo marqué (1635 vs 1482) et une dynamique historique face à Tottenham. Les Spurs, privés de Mudryk et Adarabioyo, peinent à trouver leur rythme (2N, 2V en 5 matchs) et subissent des tensions internes. Les xG (1.77 vs 0.96) et les confrontations (6 matchs, 4 buts/match en moyenne) soutiennent une victoire des Reds, mais les absences pourraient limiter leur marge. Verdict : victoire Liverpool avec une probabilité de 61 %, score probable 2-1.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.42,
+     "BTTS": 0.64
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.61,
+     "D": 0.23,
+     "A": 0.16
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 15,
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "Écart Elo significatif en faveur de Liverpool (212.8 points)"
+     },
+     {
+      "direction": "away",
+      "points": -10,
+      "data_ref": "absences",
+      "reason": "Absences majeures à Tottenham (6 joueurs clés blessés)"
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Liverpool domine les confrontations récentes (4 victoires, 1 nul, 1 défaite) avec une moyenne de 4.83 buts par match.",
+     "Tottenham affiche une forme irrégulière (2 nuls, 2 victoires, 1 défaite) mais avec des absences critiques.",
+     "L'écart Elo et le marché sans marge favorisent clairement Liverpool malgré les blessures."
+    ],
+    "doubts": [
+     "La série de Liverpool (2 défaites en 3 matchs) pourrait indiquer un manque de confiance.",
+     "Les absences à Tottenham pourraient déséquilibrer leur système tactique.",
+     "Le contexte de milieu de tableau réduit l'enjeu pour Liverpool."
+    ],
+    "summary": "Liverpool, malgré 7 absences et une forme en dents de scie (2D, 1V, 1N, 1N), conserve un avantage Elo marqué (1635 vs 1482) et une dynamique historique face à Tottenham. Les Spurs, privés de Mudryk et Adarabioyo, peinent à trouver leur rythme (2N, 2V en 5 matchs) et subissent des tensions internes. Les xG (1.77 vs 0.96) et les confrontations (6 matchs, 4 buts/match en moyenne) soutiennent une victoire des Reds, mais les absences pourraient limiter leur marge. Verdict : victoire Liverpool avec une probabilité de 61 %, score probable 2-1.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.42,
+     "BTTS": 0.64
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.61,
+   "D": 0.23,
+   "A": 0.16
+  },
+  "raw_average": {
+   "H": 0.61,
+   "D": 0.23,
+   "A": 0.16
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Ollie Watkins told Tottenham transfer ‘perfect’ as Spurs ‘level’ warning sent",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/ollie-watkins-tottenham-transfer-perfect",
+    "published": "2026-12-19T14:58:16+00:00"
+   },
+   {
+    "title": "Watch Liverpool vs Tottenham Hotspur: FREE streams and TV channels",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-tottenham-hotspur-premier-league-2026-27",
+    "published": "2026-12-19T14:30:00+00:00"
+   },
+   {
+    "title": "Liverpool vs Tottenham team news LIVE!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
+    "published": "2026-12-19T15:30:00+00:00"
+   },
+   {
+    "title": "Tottenham : Roberto De Zerbi allume lourdement Richarlison",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a6302924585016358941-tottenham-roberto-de-zerbi-allume-lourdement-richarlison",
+    "published": "2026-12-19T14:22:27+00:00"
+   },
+   {
+    "title": "Liverpool : Federico Chiesa cherche désespérément une porte de sortie",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a1909853797102064832-liverpool-federico-chiesa-cherche-desesperement-une-porte-de-sortie",
+    "published": "2026-12-19T15:03:29+00:00"
+   },
+   {
+    "title": "Liverpool",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/liverpool_DN-202304160355.html",
+    "published": "2026-12-19T15:30:46+00:00"
+   },
+   {
+    "title": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
+    "published": "2026-12-19T13:07:39+00:00"
+   },
+   {
+    "title": "Man Utd reach decision on signing Richarlison with Tottenham sale now ‘advanced’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-reach-decision-signing-richarlison-tottenham-sale-advanced",
+    "published": "2026-12-19T13:38:05+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7661734962365965,
+  "A": 0.9645764904575428
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 39,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Liverpool (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Liverpool (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Liverpool : 7 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Tottenham : 6 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (12 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 62%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Liverpool : 7 blessés ou suspendus.",
+  "Liverpool (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Écart notable avec le marché (12 pts)."
+ ],
+ "why": [
+  "Liverpool est nettement mieux classé à l'Elo (+213 points, terrain compris).",
+  "Forme sur 5 matchs : Liverpool 5 pts, Tottenham 8 pts.",
+  "Buts attendus par le modèle : 1.8 – 1.0.",
+  "Blessés ou suspendus : Liverpool 7, Tottenham 6.",
+  "Météo au coup d'envoi : Couvert, 8 °C, pluie 0 mm, vent 9 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDDVN",
+    "points_sur_15": 5,
+    "matchs": [
+     "N 0-0 vs Leeds",
+     "D 1-2 vs FC Porto",
+     "D 0-3 vs Chelsea",
+     "V 2-1 vs Sunderland",
+     "N 1-1 vs Everton"
+    ]
+   },
+   "away": {
+    "serie": "DNNVV",
+    "points_sur_15": 8,
+    "matchs": [
+     "D 0-2 vs Hull",
+     "N 1-1 vs Arsenal",
+     "N 1-1 vs Fulham",
+     "V 2-0 vs Sunderland",
+     "V 2-0 vs Ipswich"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "C. Bradley",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Chiesa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Ekitike",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Endo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Gravenberch",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Leoni",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Nallo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Gakpo",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "T. Adarabioyo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Mudryk",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Odobert",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Savio",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "X. Simons",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Williams-Barnett",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 7.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 8.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 4.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.7661734962365965,
+    "A": 0.9645764904575428
+   },
+   "saison": {
+    "home": {
+     "pour": 1.83,
+     "contre": 1.28
+    },
+    "away": {
+     "pour": 1.34,
+     "contre": 1.09
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.0,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.8,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.88,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.5,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.18,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5044783724986771,
+    "D": 0.24965211767242224,
+    "A": 0.24586950982890068
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.614375,
+    "D": 0.23,
+    "A": 0.155625
+   },
+   "plus_de_2_5": 0.5138749355283042,
+   "les_deux_marquent": 0.4788524681157693,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Liverpool",
+   "prob": 0.614
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 39,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Liverpool",
+    "prob": 0.614,
+    "best_price": 1.88,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.63,
+    "edge_pct": 15.5
+   },
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.486,
+    "best_price": 2.18,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 2.06,
+    "edge_pct": 6.0
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Liverpool, malgré 7 absences et une forme en dents de scie (2D, 1V, 1N, 1N), conserve un avantage Elo marqué (1635 vs 1482) et une dynamique historique face à Tottenham. Les Spurs, privés de Mudryk et Adarabioyo, peinent à trouver leur rythme (2N, 2V en 5 matchs) et subissent des tensions internes. Les xG (1.77 vs 0.96) et les confrontations (6 matchs, 4 buts/match en moyenne) soutiennent une victoire des Reds, mais les absences pourraient limiter leur marge. Verdict : victoire Liverpool avec une probabilité de 61 %, score probable 2-1."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6144,
+   "label": "Victoire Liverpool"
+  },
+  "N": {
+   "p": 0.23,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1556,
+   "label": "Victoire Tottenham"
+  },
+  "1N": {
+   "p": 0.8444,
+   "label": "Liverpool ou nul"
+  },
+  "N2": {
+   "p": 0.3856,
+   "label": "Nul ou Tottenham"
+  },
+  "12": {
+   "p": 0.77,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9299,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7618,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5139,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2927,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2382,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4861,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7073,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8583,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4789,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5211,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8505,
+   "label": "Liverpool marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5582,
+   "label": "Tottenham marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.61,
+   "N": 0.23,
+   "2": 0.16,
+   "1N": 0.84,
+   "N2": 0.39,
+   "12": 0.77,
+   "+1.5": 0.78,
+   "-1.5": 0.22,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.64,
+   "BTTS_N": 0.36
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-19T17:13:28+00:00",
+ "sha256": "7dd69795f46c98f8a7e8c29d483fa485df4a3a0ab78a5576e8558e6b6e3e17bc"
+}

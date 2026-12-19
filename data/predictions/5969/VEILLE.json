@@ -1,0 +1,549 @@
+{
+ "match_id": 5969,
+ "match": {
+  "id": 5969,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Arsenal",
+  "away": "Man United",
+  "home_crest": "https://media.api-sports.io/football/teams/42.png",
+  "away_crest": "https://media.api-sports.io/football/teams/33.png",
+  "utc_date": "2026-12-20T16:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.751828658738963,
+  "D": 0.1610980521946014,
+  "A": 0.0870732890664355
+ },
+ "final_probs": {
+  "H": 0.7112499999999999,
+  "D": 0.17,
+  "A": 0.11875
+ },
+ "market_probs": {
+  "H": 0.6858738802290468,
+  "D": 0.1684812144813512,
+  "A": 0.14564490528960183
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.72,
+   "D": 0.17,
+   "A": 0.11
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.72,
+     "D": 0.17,
+     "A": 0.11
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -4,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (1763 vs 1518) et la différence de 304.8 points avec avantage domicile suggèrent un avantage marqué pour Arsenal."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Man United, en zone rouge avec 7 absences majeures, pourrait compenser par une forte motivation malgré un effectif affaibli."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "La forme récente d'Arsenal est irrégulière (2 nuls, 2 défaites en 5 matchs), malgré une victoire contre Bournemouth."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Arsenal, leader du championnat, bénéficie d'un avantage Elo significatif et d'un effectif globalement plus complet.",
+     "Man United, en difficulté sportive et avec de nombreuses absences, pourrait jouer un pressing intense pour éviter la relégation.",
+     "Les confrontations récentes (4 victoires pour Arsenal en 6 matchs) et une moyenne de 2.5 buts par match renforcent l'avantage des Gunners."
+    ],
+    "doubts": [
+     "La forme irrégulière d'Arsenal et ses matchs nuls contre des équipes comme Tottenham ou Brentford.",
+     "La motivation exceptionnelle de Man United, malgré un effectif réduit, pourrait créer des surprises.",
+     "L'absence de Saka et Zubimendi (Arsenal) pourrait affaiblir l'attaque à domicile."
+    ],
+    "summary": "Arsenal, leader avec 23 matchs restants, affronte Man United en crise (19e, 2 points du maintien). Malgré 7 absences majeures chez les Red Devils, l'avantage Elo (1763 vs 1518) et les confrontations passées (4 victoires en 6 matchs) favorisent les Gunners. Leur forme récente est mitigée (2 nuls, 2 défaites), mais leur effectif reste plus solide. Le xG (2.38 vs 0.83) et les cotes (1.40 vs 7.00 en marche sans marge) confirment cette tendance. Verdict : victoire probable d'Arsenal (probabilité estimée à 72%), avec un score probable de 2-1 et un match ouvert à plus de 1.5 buts (78%).",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.65,
+     "BTTS": 0.62
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.72,
+     "D": 0.17,
+     "A": 0.11
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -4,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (1763 vs 1518) et la différence de 304.8 points avec avantage domicile suggèrent un avantage marqué pour Arsenal."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Man United, en zone rouge avec 7 absences majeures, pourrait compenser par une forte motivation malgré un effectif affaibli."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "La forme récente d'Arsenal est irrégulière (2 nuls, 2 défaites en 5 matchs), malgré une victoire contre Bournemouth."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Arsenal, leader du championnat, bénéficie d'un avantage Elo significatif et d'un effectif globalement plus complet.",
+     "Man United, en difficulté sportive et avec de nombreuses absences, pourrait jouer un pressing intense pour éviter la relégation.",
+     "Les confrontations récentes (4 victoires pour Arsenal en 6 matchs) et une moyenne de 2.5 buts par match renforcent l'avantage des Gunners."
+    ],
+    "doubts": [
+     "La forme irrégulière d'Arsenal et ses matchs nuls contre des équipes comme Tottenham ou Brentford.",
+     "La motivation exceptionnelle de Man United, malgré un effectif réduit, pourrait créer des surprises.",
+     "L'absence de Saka et Zubimendi (Arsenal) pourrait affaiblir l'attaque à domicile."
+    ],
+    "summary": "Arsenal, leader avec 23 matchs restants, affronte Man United en crise (19e, 2 points du maintien). Malgré 7 absences majeures chez les Red Devils, l'avantage Elo (1763 vs 1518) et les confrontations passées (4 victoires en 6 matchs) favorisent les Gunners. Leur forme récente est mitigée (2 nuls, 2 défaites), mais leur effectif reste plus solide. Le xG (2.38 vs 0.83) et les cotes (1.40 vs 7.00 en marche sans marge) confirment cette tendance. Verdict : victoire probable d'Arsenal (probabilité estimée à 72%), avec un score probable de 2-1 et un match ouvert à plus de 1.5 buts (78%).",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.65,
+     "BTTS": 0.62
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.72,
+   "D": 0.17,
+   "A": 0.11
+  },
+  "raw_average": {
+   "H": 0.72,
+   "D": 0.17,
+   "A": 0.11
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -50,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Straffe transfer van Antwerp: linksachter Oleksandr Zinchenko (ex-Man City en Arsenal) tekent bij ‘Great Old’",
+    "source": "hln.be",
+    "link": "https://www.hln.be/antwerp/straffe-transfer-van-antwerp-linksachter-oleksandr-zinchenko-ex-man-city-en-arsenal-tekent-bij-great-old~a4f50f87/",
+    "published": "2026-12-19T15:05:00+00:00"
+   },
+   {
+    "title": "Cinq départs et un mercato XXL en préparation… Manchester United prépare une énorme révolution !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7914413743242122609-cinq-departs-et-un-mercato-xxl-en-preparation-manchester-united-prepare-une-enorme-revolution",
+    "published": "2026-12-19T12:59:35+00:00"
+   },
+   {
+    "title": "Arsenal concoct masterplan to sign Antonio Nusa as Romano ‘expects’ move",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-concoct-masterplan-sign-antonio-nusa-fabrizio-romano-expects-move",
+    "published": "2026-12-19T09:32:28+00:00"
+   },
+   {
+    "title": "Rupert Murdoch’s Manchester United? How BSkyB nearly bought the Red Devils",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/rupert-murdochs-manchester-united-how-bskyb-nearly-bought-the-red-devils",
+    "published": "2026-12-19T09:00:00+00:00"
+   },
+   {
+    "title": "Le Real Madrid devrait verser une indemnité de plusieurs millions à Manchester United pour le transfert de JJ Gabriel",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Le-real-madrid-devrait-verser-une-indemnite-de-plusieurs-millions-a-manchester-united-pour-le-transfert-de-jj-gabriel/1752017#at_medium=RSS_feeds",
+    "published": "2026-12-19T08:48:14+00:00"
+   },
+   {
+    "title": "Liverpool, Arsenal, Man Utd football fans have shown they have power",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-arsenal-man-utd-football-fans-power",
+    "published": "2026-12-19T08:01:52+00:00"
+   },
+   {
+    "title": "Amorim 'really happy' at AC Milan after 'difficult' time at Man United",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50819562/ruben-amorim-ac-milan-man-united",
+    "published": "2026-12-19T18:42:52+00:00"
+   },
+   {
+    "title": "Rashford reminded of 'rules' by Man United boss after night out",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50817132/man-united-marcus-rashford-premier-league",
+    "published": "2026-12-19T22:14:46+00:00"
+   }
+  ],
+  "applied_points_home": -0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.378146967582018,
+  "A": 0.8320101002260923
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 12,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Man United joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Man United : 7 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 75%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Man United joue le maintien (motivation forte).",
+  "Man United : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Arsenal est nettement mieux classé à l'Elo (+305 points, terrain compris).",
+  "Forme sur 5 matchs : Arsenal 6 pts, Man United 4 pts.",
+  "Buts attendus par le modèle : 2.4 – 0.8.",
+  "Blessés ou suspendus : Arsenal 2, Man United 7.",
+  "Météo au coup d'envoi : Ciel dégagé, 8 °C, pluie 0 mm, vent 15 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDNNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 4-1 vs Bournemouth",
+     "D 2-4 vs Real Madrid",
+     "N 1-1 vs Tottenham",
+     "N 1-1 vs Brentford",
+     "N 2-2 vs Man City"
+    ]
+   },
+   "away": {
+    "serie": "DNVDD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 1-2 vs Crystal Palace",
+     "N 1-1 vs RB Leipzig",
+     "V 3-1 vs Coventry",
+     "D 1-2 vs Newcastle",
+     "D 0-4 vs Brentford"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "B. Saka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Zubimendi",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Baleba",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Martinez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Rashford",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Sesko",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Tielemans",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Ugarte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Yoro",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Mainoo",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 8.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 14.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.378146967582018,
+    "A": 0.8320101002260923
+   },
+   "saison": {
+    "home": {
+     "pour": 1.81,
+     "contre": 1.0
+    },
+    "away": {
+     "pour": 1.79,
+     "contre": 1.97
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 6.75,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 5.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.36,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6858738802290468,
+    "D": 0.1684812144813512,
+    "A": 0.14564490528960183
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7112499999999999,
+    "D": 0.17,
+    "A": 0.11875
+   },
+   "plus_de_2_5": 0.6221897051611472,
+   "les_deux_marquent": 0.47715595362055685,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Arsenal",
+   "prob": 0.711
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 12,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Arsenal, leader avec 23 matchs restants, affronte Man United en crise (19e, 2 points du maintien). Malgré 7 absences majeures chez les Red Devils, l'avantage Elo (1763 vs 1518) et les confrontations passées (4 victoires en 6 matchs) favorisent les Gunners. Leur forme récente est mitigée (2 nuls, 2 défaites), mais leur effectif reste plus solide. Le xG (2.38 vs 0.83) et les cotes (1.40 vs 7.00 en marche sans marge) confirment cette tendance. Verdict : victoire probable d'Arsenal (probabilité estimée à 72%), avec un score probable de 2-1 et un match ouvert à plus de 1.5 buts (78%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7112,
+   "label": "Victoire Arsenal"
+  },
+  "N": {
+   "p": 0.17,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1187,
+   "label": "Victoire Man United"
+  },
+  "1N": {
+   "p": 0.8812,
+   "label": "Arsenal ou nul"
+  },
+  "N2": {
+   "p": 0.2888,
+   "label": "Nul ou Man United"
+  },
+  "12": {
+   "p": 0.83,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9561,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8337,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6222,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3997,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1663,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3778,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6003,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7788,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4772,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5228,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9158,
+   "label": "Arsenal marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5174,
+   "label": "Man United marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.72,
+   "N": 0.17,
+   "2": 0.11,
+   "1N": 0.89,
+   "N2": 0.28,
+   "12": 0.83,
+   "+1.5": 0.78,
+   "-1.5": 0.22,
+   "-3.5": 0.65,
+   "+3.5": 0.35,
+   "BTTS_O": 0.62,
+   "BTTS_N": 0.38
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-19T17:14:33+00:00",
+ "sha256": "730006304bc3127314ea3bedcaee6819a00d045ac8e804849da996e7d86f86e5"
+}

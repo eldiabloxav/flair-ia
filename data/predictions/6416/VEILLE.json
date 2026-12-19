@@ -1,0 +1,581 @@
+{
+ "match_id": 6416,
+ "match": {
+  "id": 6416,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Atalanta",
+  "away": "Napoli",
+  "home_crest": "https://media.api-sports.io/football/teams/499.png",
+  "away_crest": "https://media.api-sports.io/football/teams/492.png",
+  "utc_date": "2026-12-20T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.43495844745476875,
+  "D": 0.25096961781910615,
+  "A": 0.3140719347261251
+ },
+ "final_probs": {
+  "H": 0.46,
+  "D": 0.24,
+  "A": 0.3
+ },
+ "market_probs": {
+  "H": 0.3913210615805427,
+  "D": 0.24383824942707177,
+  "A": 0.3648406889923856
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.46,
+   "D": 0.24,
+   "A": 0.3
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.46,
+     "D": 0.24,
+     "A": 0.3
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": -4,
+      "data_ref": "risque_surprise.score",
+      "reason": "score élevé (48) reflétant un match très ouvert malgré les favoris"
+     },
+     {
+      "direction": "away",
+      "points": -3,
+      "data_ref": "elo.probs.A",
+      "reason": "écart Elo favorable à l'Atalanta mais contexte de blessures massives à Naples"
+     },
+     {
+      "direction": "home",
+      "points": 2,
+      "data_ref": "elo.rating_home",
+      "reason": "avantage Elo de 24 points malgré le repos réduit"
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Atalanta, malgré 3 jours de repos et 3 blessés, conserve un avantage Elo de 24 points.",
+     "Napoli, avec 7 absents et des tensions internes (Rrahmani), voit son effectif très affaibli.",
+     "Les confrontations directes (3 victoires à domicile pour chaque équipe) et une moyenne de 3.5 buts par match suggèrent un match ouvert."
+    ],
+    "doubts": [
+     "L'absence de Rrahmani (capitaine potentiellement en partance) et de Lucca pourrait fragiliser l'attaque napolitaine.",
+     "La fatigue accumulée par l'Atalanta après un match en coupe d'Europe 3 jours plus tôt.",
+     "Les tensions internes à Naples pourraient déstabiliser l'équipe malgré un effectif déjà réduit."
+    ],
+    "summary": "Atalanta (9e) arrive avec seulement 3 jours de repos après un match en coupe d'Europe, mais conserve un avantage Elo de 24 points. Napoli (10e), privé de 7 joueurs dont Rrahmani (en partance), affiche des tensions internes et une forme irrégulière (1N, 1D, 1N sur les 3 derniers matchs). Les confrontations directes (3 victoires pour chaque équipe) et une moyenne de 3.5 buts par match indiquent un duel ouvert. Le modèle Elo favorise légèrement l'Atalanta (49%), mais le risque de surprise (48%) et les absences massives à Naples rendent le pronostic incertain. Verdict : match équilibré avec une légère tendance pour un match serré (1-1) et une probabilité modérée de plus de 1.5 buts (68%).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.46,
+     "D": 0.24,
+     "A": 0.3
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": -4,
+      "data_ref": "risque_surprise.score",
+      "reason": "score élevé (48) reflétant un match très ouvert malgré les favoris"
+     },
+     {
+      "direction": "away",
+      "points": -3,
+      "data_ref": "elo.probs.A",
+      "reason": "écart Elo favorable à l'Atalanta mais contexte de blessures massives à Naples"
+     },
+     {
+      "direction": "home",
+      "points": 2,
+      "data_ref": "elo.rating_home",
+      "reason": "avantage Elo de 24 points malgré le repos réduit"
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Atalanta, malgré 3 jours de repos et 3 blessés, conserve un avantage Elo de 24 points.",
+     "Napoli, avec 7 absents et des tensions internes (Rrahmani), voit son effectif très affaibli.",
+     "Les confrontations directes (3 victoires à domicile pour chaque équipe) et une moyenne de 3.5 buts par match suggèrent un match ouvert."
+    ],
+    "doubts": [
+     "L'absence de Rrahmani (capitaine potentiellement en partance) et de Lucca pourrait fragiliser l'attaque napolitaine.",
+     "La fatigue accumulée par l'Atalanta après un match en coupe d'Europe 3 jours plus tôt.",
+     "Les tensions internes à Naples pourraient déstabiliser l'équipe malgré un effectif déjà réduit."
+    ],
+    "summary": "Atalanta (9e) arrive avec seulement 3 jours de repos après un match en coupe d'Europe, mais conserve un avantage Elo de 24 points. Napoli (10e), privé de 7 joueurs dont Rrahmani (en partance), affiche des tensions internes et une forme irrégulière (1N, 1D, 1N sur les 3 derniers matchs). Les confrontations directes (3 victoires pour chaque équipe) et une moyenne de 3.5 buts par match indiquent un duel ouvert. Le modèle Elo favorise légèrement l'Atalanta (49%), mais le risque de surprise (48%) et les absences massives à Naples rendent le pronostic incertain. Verdict : match équilibré avec une légère tendance pour un match serré (1-1) et une probabilité modérée de plus de 1.5 buts (68%).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.46,
+   "D": 0.24,
+   "A": 0.3
+  },
+  "raw_average": {
+   "H": 0.46,
+   "D": 0.24,
+   "A": 0.3
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Napoli, seduta pomeridiana: lavoro personalizzato per Kevin De Bruyne",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/napoli-seduta-pomeridiana-lavoro-personalizzato-kevin-de-bruyne-2305361",
+    "published": "2026-12-19T15:38:50+00:00"
+   },
+   {
+    "title": "Napoli, non scegliere è stata una scelta. E ha fatto male a tutti: ricordate che disse Rrahmani?",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/napoli-scegliere-scelta-tutti-ricordate-disse-rrahmani-2305302",
+    "published": "2026-12-19T12:30:09+00:00"
+   },
+   {
+    "title": "Report: Rrahmani asks to leave Napoli amidst interest from Besiktas",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/report-rrahmani-asks-to-leave-napoli/",
+    "published": "2026-12-19T11:49:08+00:00"
+   },
+   {
+    "title": "Napoli, il mercato apre le porte alle uscite: Rrahmani a sorpresa in Turchia, offerte per Lucca",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/napoli/2026/12/19-153400927/napoli_il_mercato_apre_le_porte_alle_uscite_rrahmani_a_sorpresa_in_turchia_offerte_per_lucca/",
+    "published": "2026-12-19T11:16:49+00:00"
+   },
+   {
+    "title": "Rrahmani forza la mano e non va in ritiro col Napoli! Vuole il Besiktas: il punto",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/rrahmani-mano-ritiro-napoli-vuole-besiktas-punto-2305261",
+    "published": "2026-12-19T09:58:00+00:00"
+   },
+   {
+    "title": "Napoli, esclusi Rrahmani e Lucca oltre a De Bruyne: sono tutti in partenza",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/napoli/2026/12/19-153398881/napoli_esclusi_rrahmani_e_lucca_oltre_a_de_bruyne_sono_tutti_in_partenza/",
+    "published": "2026-12-19T08:31:42+00:00"
+   },
+   {
+    "title": "Atalanta, Sarri insegue il decimo colpo e lo sgarbo da ex",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/19-153399089/atalanta_sarri_insegue_il_decimo_colpo_e_lo_sgarbo_da_ex/",
+    "published": "2026-12-19T08:52:34+00:00"
+   },
+   {
+    "title": "André, affare ai dettagli per il Napoli. In attacco piace sempre Varela",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/napoli/2026/12/19-153399193/andr_affare_ai_dettagli_per_il_napoli_in_attacco_piace_sempre_varela/",
+    "published": "2026-12-19T09:02:35+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2469696816453777,
+  "A": 1.3682760822108841
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 48,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Atalanta : seulement 3.0 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Atalanta : a joué en coupe d'Europe il y a 3.0 j"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Atalanta (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Atalanta : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Napoli : 7 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 43%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Atalanta : seulement 3.0 jours de repos.",
+  "Atalanta : a joué en coupe d'Europe il y a 3.0 j.",
+  "Atalanta : 3 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Atalanta est nettement mieux classé à l'Elo (+85 points, terrain compris).",
+  "Forme sur 5 matchs : Atalanta 13 pts, Napoli 6 pts.",
+  "Attention : Atalanta : seulement 3.0 jours de repos.",
+  "Blessés ou suspendus : Atalanta 3, Napoli 7.",
+  "Météo au coup d'envoi : Partiellement nuageux, 10 °C, pluie 0 mm, vent 5 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVNV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 4-0 vs Mjallby AIF",
+     "V 3-0 vs Genoa",
+     "V 6-1 vs Riga",
+     "N 2-2 vs Lazio",
+     "V 2-1 vs Lecce"
+    ]
+   },
+   "away": {
+    "serie": "NVDNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "N 1-1 vs Milan",
+     "V 2-1 vs Club Brugge KV",
+     "D 0-1 vs Lecce",
+     "N 0-0 vs Sassuolo",
+     "N 2-2 vs Man City"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Carnesecchi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Hien",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Raspadori",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "Alisson Santos",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Buongiorno",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "David Neres",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Lobotka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Marianucci",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Meret",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Vergara",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 9.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 4.7,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 0,
+   "away_wins": 3,
+   "goals_avg": 3.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2469696816453777,
+    "A": 1.3682760822108841
+   },
+   "saison": {
+    "home": {
+     "pour": 1.75,
+     "contre": 1.81
+    },
+    "away": {
+     "pour": 1.83,
+     "contre": 1.14
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.55,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.9,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.4,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.3913210615805427,
+    "D": 0.24383824942707177,
+    "A": 0.3648406889923856
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.46,
+    "D": 0.24,
+    "A": 0.3
+   },
+   "plus_de_2_5": 0.485390694853966,
+   "les_deux_marquent": 0.5180832628773469,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Atalanta",
+   "prob": 0.46
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 48,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Atalanta",
+    "prob": 0.46,
+    "best_price": 2.4,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.17,
+    "edge_pct": 10.4
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Atalanta (9e) arrive avec seulement 3 jours de repos après un match en coupe d'Europe, mais conserve un avantage Elo de 24 points. Napoli (10e), privé de 7 joueurs dont Rrahmani (en partance), affiche des tensions internes et une forme irrégulière (1N, 1D, 1N sur les 3 derniers matchs). Les confrontations directes (3 victoires pour chaque équipe) et une moyenne de 3.5 buts par match indiquent un duel ouvert. Le modèle Elo favorise légèrement l'Atalanta (49%), mais le risque de surprise (48%) et les absences massives à Naples rendent le pronostic incertain. Verdict : match équilibré avec une légère tendance pour un match serré (1-1) et une probabilité modérée de plus de 1.5 buts (68%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.46,
+   "label": "Victoire Atalanta"
+  },
+  "N": {
+   "p": 0.24,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3,
+   "label": "Victoire Napoli"
+  },
+  "1N": {
+   "p": 0.7,
+   "label": "Atalanta ou nul"
+  },
+  "N2": {
+   "p": 0.54,
+   "label": "Nul ou Napoli"
+  },
+  "12": {
+   "p": 0.76,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9297,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7327,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4854,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2673,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2673,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5146,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7327,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8753,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5181,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4819,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7598,
+   "label": "Atalanta marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.688,
+   "label": "Napoli marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.46,
+   "N": 0.24,
+   "2": 0.3,
+   "1N": 0.7,
+   "N2": 0.54,
+   "12": 0.76,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-19T17:15:03+00:00",
+ "sha256": "e2f7bd33ced12e39b010d93a24fa88ca2c9f78c77b4ba963a5d8c235c0a3404f"
+}

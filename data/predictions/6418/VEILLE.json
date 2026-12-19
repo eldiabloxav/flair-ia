@@ -1,0 +1,543 @@
+{
+ "match_id": 6418,
+ "match": {
+  "id": 6418,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Genoa",
+  "away": "Udinese",
+  "home_crest": "https://media.api-sports.io/football/teams/495.png",
+  "away_crest": "https://media.api-sports.io/football/teams/494.png",
+  "utc_date": "2026-12-20T17:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4799988485837926,
+  "D": 0.26186857965097865,
+  "A": 0.25813257176522864
+ },
+ "final_probs": {
+  "H": 0.474375,
+  "D": 0.28,
+  "A": 0.245625
+ },
+ "market_probs": {
+  "H": 0.41517483562462637,
+  "D": 0.3164524805738195,
+  "A": 0.26837268380155405
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.47,
+   "D": 0.28,
+   "A": 0.25
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.47,
+     "D": 0.28,
+     "A": 0.25
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "elo.probs.H",
+      "reason": "Le modèle Elo accorde un avantage net à Genoa (51.4%) malgré une forme récente contrastée."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "forme_exterieur",
+      "reason": "Udinese a une forme extérieure mitigée (1V, 3D) mais une motivation forte pour le maintien."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Les éléments contextuels (peu d'enjeu pour Genoa, Udinese en difficulté) favorisent un match équilibré."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Genoa, favori selon Elo (1460 vs 1416), a perdu 2 de ses 3 derniers matchs mais reste devant au classement.",
+     "Udinese, 20e et à 3 points du maintien, a une motivation élevée malgré une forme extérieure irrégulière.",
+     "Les confrontations récentes montrent un équilibre (4V Genoa, 1N, 1D) avec une moyenne de 2.33 buts par match."
+    ],
+    "doubts": [
+     "La forme récente de Genoa (2D, 1V, 1D, 1D) pourrait indiquer une instabilité défensive.",
+     "Les absences de Colombo et Nuredini (Genoa) affaiblissent potentiellement la défense locale.",
+     "Udinese, malgré ses difficultés, a battu la Fiorentina et tenu le Bologna à l'extérieur."
+    ],
+    "summary": "Genoa, malgré une forme récente en dents de scie (2D, 1V), reste favori selon Elo et le classement. Udinese, en zone rouge, a une motivation élevée mais une défense fragile (4 buts encaissés en 3 matchs extérieurs). Les confrontations récentes penchent pour Genoa (4V), mais les absences défensives locales et la forme mitigée de l'équipe invitent à la prudence. Les cotes sans marge (41.5% H, 31.6% D, 26.8% A) reflètent un match ouvert. Verdict : match serré avec une légère préférence pour le match nul (28%), mais un score de 1-1 reste le plus probable (confiance moyenne).",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.48,
+     "BTTS": 0.54
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.47,
+     "D": 0.28,
+     "A": 0.25
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "elo.probs.H",
+      "reason": "Le modèle Elo accorde un avantage net à Genoa (51.4%) malgré une forme récente contrastée."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "forme_exterieur",
+      "reason": "Udinese a une forme extérieure mitigée (1V, 3D) mais une motivation forte pour le maintien."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Les éléments contextuels (peu d'enjeu pour Genoa, Udinese en difficulté) favorisent un match équilibré."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Genoa, favori selon Elo (1460 vs 1416), a perdu 2 de ses 3 derniers matchs mais reste devant au classement.",
+     "Udinese, 20e et à 3 points du maintien, a une motivation élevée malgré une forme extérieure irrégulière.",
+     "Les confrontations récentes montrent un équilibre (4V Genoa, 1N, 1D) avec une moyenne de 2.33 buts par match."
+    ],
+    "doubts": [
+     "La forme récente de Genoa (2D, 1V, 1D, 1D) pourrait indiquer une instabilité défensive.",
+     "Les absences de Colombo et Nuredini (Genoa) affaiblissent potentiellement la défense locale.",
+     "Udinese, malgré ses difficultés, a battu la Fiorentina et tenu le Bologna à l'extérieur."
+    ],
+    "summary": "Genoa, malgré une forme récente en dents de scie (2D, 1V), reste favori selon Elo et le classement. Udinese, en zone rouge, a une motivation élevée mais une défense fragile (4 buts encaissés en 3 matchs extérieurs). Les confrontations récentes penchent pour Genoa (4V), mais les absences défensives locales et la forme mitigée de l'équipe invitent à la prudence. Les cotes sans marge (41.5% H, 31.6% D, 26.8% A) reflètent un match ouvert. Verdict : match serré avec une légère préférence pour le match nul (28%), mais un score de 1-1 reste le plus probable (confiance moyenne).",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.48,
+     "BTTS": 0.54
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.47,
+   "D": 0.28,
+   "A": 0.25
+  },
+  "raw_average": {
+   "H": 0.47,
+   "D": 0.28,
+   "A": 0.25
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "De Rossi: \"Le distrazioni del Genoa? Vi racconto di Chiellini...\". Poi dà il bentornato a Ostigard",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/genoa/2026/12/18-153382321/de_rossi_le_distrazioni_del_genoa_vi_racconto_di_chiellini_poi_d_il_bentornato_a_ostigaard/",
+    "published": "2026-12-18T15:19:46+00:00"
+   },
+   {
+    "title": "Genoa-Udinese, le probabili formazioni: Traore sicuro del posto. Zaniolo centravanti",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/probabili-formazioni/genoa-udinese-probabili-formazioni-traore-sicuro-posto-zaniolo-centravanti-2304987",
+    "published": "2026-12-18T13:00:08+00:00"
+   },
+   {
+    "title": "Genoa, De Rossi: \"Udinese squadra peggiore da affrontare. Ostigard va in panchina\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/genoa-domenica-marassi-arriva-udinese-conferenza-stampa-de-rossi-2304960",
+    "published": "2026-12-18T13:19:00+00:00"
+   },
+   {
+    "title": "Udinese, Zanetti su Solet: \"Il campo ha detto questo e anche lui deve accettare la critica\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/udinese-zanetti-solet-il-campo-accettare-critica-2304958",
+    "published": "2026-12-18T14:00:00+00:00"
+   },
+   {
+    "title": "Zanetti hails ‘world-class’ Zaniolo and reveals Alaba’s help amid Udinese crisis",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/zanetti-zaniolo-world-class-alaba-help/",
+    "published": "2026-12-18T12:49:56+00:00"
+   },
+   {
+    "title": "Genoa-Udinese: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/18-153376262/genoa-udinese_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2026-12-18T09:33:00+00:00"
+   },
+   {
+    "title": "Calendario Juve, date e orari dei turni 20 e 21 di Serie A: quando gioca contro Genoa e Cagliari",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/15-153327515/calendario_juve_date_e_orari_dei_turni_20_e_21_di_serie_a_quando_gioca_contro_genoa_e_cagliari/",
+    "published": "2026-12-15T16:46:38+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.3116282627430405,
+  "A": 1.0648535712024862
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Genoa (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Udinese joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Genoa (favori) a perdu 2 de ses 3 derniers matchs"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Genoa (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Udinese joue le maintien (motivation forte).",
+  "Genoa (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Genoa est nettement mieux classé à l'Elo (+104 points, terrain compris).",
+  "Forme sur 5 matchs : Genoa 4 pts, Udinese 4 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.1.",
+  "Blessés ou suspendus : Genoa 2, Udinese 2.",
+  "Météo au coup d'envoi : Couvert, 14 °C, pluie 0 mm, vent 13 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDVD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-3 vs Atalanta",
+     "N 2-2 vs Torino",
+     "D 0-4 vs Inter",
+     "V 2-0 vs Sassuolo",
+     "D 1-2 vs Milan"
+    ]
+   },
+   "away": {
+    "serie": "DDVND",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 2-3 vs Frosinone",
+     "D 0-4 vs Juventus",
+     "V 1-0 vs Fiorentina",
+     "N 1-1 vs Bologna",
+     "D 1-2 vs Venezia"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "L. Colombo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Nuredini",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "K. Davis",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Zanoli",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 14.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 13.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 2.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3116282627430405,
+    "A": 1.0648535712024862
+   },
+   "saison": {
+    "home": {
+     "pour": 1.02,
+     "contre": 1.47
+    },
+    "away": {
+     "pour": 1.15,
+     "contre": 1.98
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.25,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.02,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.28,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 2.17,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.51,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.41517483562462637,
+    "D": 0.3164524805738195,
+    "A": 0.26837268380155405
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.474375,
+    "D": 0.28,
+    "A": 0.245625
+   },
+   "plus_de_2_5": 0.4241346368782939,
+   "les_deux_marquent": 0.46173774063546247,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Genoa",
+   "prob": 0.474
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Genoa",
+    "prob": 0.474,
+    "best_price": 2.28,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.11,
+    "edge_pct": 8.2
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Genoa, malgré une forme récente en dents de scie (2D, 1V), reste favori selon Elo et le classement. Udinese, en zone rouge, a une motivation élevée mais une défense fragile (4 buts encaissés en 3 matchs extérieurs). Les confrontations récentes penchent pour Genoa (4V), mais les absences défensives locales et la forme mitigée de l'équipe invitent à la prudence. Les cotes sans marge (41.5% H, 31.6% D, 26.8% A) reflètent un match ouvert. Verdict : match serré avec une légère préférence pour le match nul (28%), mais un score de 1-1 reste le plus probable (confiance moyenne)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4744,
+   "label": "Victoire Genoa"
+  },
+  "N": {
+   "p": 0.28,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2456,
+   "label": "Victoire Udinese"
+  },
+  "1N": {
+   "p": 0.7544,
+   "label": "Genoa ou nul"
+  },
+  "N2": {
+   "p": 0.5256,
+   "label": "Nul ou Udinese"
+  },
+  "12": {
+   "p": 0.72,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.91,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6835,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4241,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2164,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3165,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5759,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7836,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9071,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4617,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5383,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7571,
+   "label": "Genoa marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6147,
+   "label": "Udinese marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.47,
+   "N": 0.28,
+   "2": 0.25,
+   "1N": 0.75,
+   "N2": 0.53,
+   "12": 0.72,
+   "+1.5": 0.62,
+   "-1.5": 0.38,
+   "-3.5": 0.48,
+   "+3.5": 0.52,
+   "BTTS_O": 0.54,
+   "BTTS_N": 0.46
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-19T17:14:39+00:00",
+ "sha256": "a6c7eebf71455afbb912275593bd6591941ea39cb47e5a31e8792ee884a90957"
+}

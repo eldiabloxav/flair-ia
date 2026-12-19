@@ -288,6 +288,78 @@
    "prob": 0.755,
    "price": null,
    "noted_at": "2026-12-19T16:13:24+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5963,
+   "match": "Brighton - Ipswich",
+   "competition": "Premier League",
+   "utc_date": "2026-12-20T14:00:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.85,
+   "price": null,
+   "noted_at": "2026-12-19T17:12:07+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5969,
+   "match": "Arsenal - Man United",
+   "competition": "Premier League",
+   "utc_date": "2026-12-20T16:30:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.83,
+   "price": null,
+   "noted_at": "2026-12-19T17:12:07+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6199,
+   "match": "Vallecano - Malaga",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-20T13:00:00+00:00",
+   "selection": "1N",
+   "label": "Vallecano ou nul",
+   "prob": 0.81,
+   "price": null,
+   "noted_at": "2026-12-19T17:12:07+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6200,
+   "match": "La Coruna - Real Madrid",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-20T20:00:00+00:00",
+   "selection": "2",
+   "label": "Victoire Real Madrid",
+   "prob": 0.8,
+   "price": null,
+   "noted_at": "2026-12-19T17:12:07+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6646,
+   "match": "Freiburg - Stuttgart",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-20T14:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Freiburg",
+   "prob": 0.54,
+   "price": 1.98,
+   "noted_at": "2026-12-19T17:12:07+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6198,
+   "match": "Celta - Ath Madrid",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-20T15:15:00+00:00",
+   "selection": "A",
+   "label": "Victoire Ath Madrid",
+   "prob": 0.53,
+   "price": 2.05,
+   "noted_at": "2026-12-19T17:12:07+00:00"
   }
  ],
  "combos": [
@@ -586,6 +658,37 @@
    ],
    "prob": 0.475,
    "noted_at": "2026-12-19T12:41:45+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5963,
+     "12"
+    ],
+    [
+     5969,
+     "12"
+    ],
+    [
+     6199,
+     "1N"
+    ],
+    [
+     6200,
+     "2"
+    ],
+    [
+     6420,
+     "-4.5"
+    ],
+    [
+     6418,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.377,
+   "noted_at": "2026-12-19T17:12:07+00:00"
   }
  ]
 }

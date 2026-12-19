@@ -1,0 +1,606 @@
+{
+ "match_id": 5967,
+ "match": {
+  "id": 5967,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Sunderland",
+  "away": "Crystal Palace",
+  "home_crest": "https://media.api-sports.io/football/teams/746.png",
+  "away_crest": "https://media.api-sports.io/football/teams/52.png",
+  "utc_date": "2026-12-20T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.45540105042154544,
+  "D": 0.26439159257172484,
+  "A": 0.28020735700672966
+ },
+ "final_probs": {
+  "H": 0.396875,
+  "D": 0.28,
+  "A": 0.323125
+ },
+ "market_probs": {
+  "H": 0.4077356114289183,
+  "D": 0.2871037737280549,
+  "A": 0.30516061484302687
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.41,
+   "D": 0.28,
+   "A": 0.31
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.41,
+     "D": 0.28,
+     "A": 0.31
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "risque_surprise.elements[0]",
+      "reason": "Crystal Palace joue le maintien avec une motivation forte"
+     },
+     {
+      "direction": "home",
+      "points": -10,
+      "data_ref": "absences.length",
+      "reason": "Sunderland compte 10 absences majeures (blessures/suspensions)"
+     },
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "risque_surprise.elements[2]",
+      "reason": "Crystal Palace compte 7 absences majeures mais avec un effectif réduit"
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Crystal Palace est en zone rouge et doit marquer pour espérer le maintien, ce qui peut motiver une performance offensive.",
+     "Sunderland, malgré ses absences, a une forme irrégulière mais a battu Newcastle récemment.",
+     "Les confrontations directes montrent une tendance aux matchs serrés (1 victoire, 1 nul, 0 défaite pour Crystal Palace)."
+    ],
+    "doubts": [
+     "La météo (bruine et vent fort) pourrait perturber le jeu des deux équipes, notamment Crystal Palace qui joue souvent des longs ballons.",
+     "Les absences massives des deux côtés pourraient rendre le match imprévisible."
+    ],
+    "summary": "Sunderland, 17e avec 23 matchs restants, affronte Crystal Palace, 20e à 2 points du maintien. Les deux équipes sont en difficulté physique (10 absences pour Sunderland, 7 pour Crystal Palace). Sunderland a une forme contrastée (1V, 3D sur 5 matchs) tandis que Crystal Palace alterne entre victoires et nuls. Les xG (1.55 vs 1.13) suggèrent un match équilibré. Verdict : match serré avec une légère tendance à un score nul (1-1), mais Crystal Palace pourrait en profiter pour marquer grâce à sa motivation. Probabilité : 41% pour Sunderland, 31% pour Crystal Palace.",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.78,
+     "BTTS": 0.51
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.41,
+     "D": 0.28,
+     "A": 0.31
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "risque_surprise.elements[0]",
+      "reason": "Crystal Palace joue le maintien avec une motivation forte"
+     },
+     {
+      "direction": "home",
+      "points": -10,
+      "data_ref": "absences.length",
+      "reason": "Sunderland compte 10 absences majeures (blessures/suspensions)"
+     },
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "risque_surprise.elements[2]",
+      "reason": "Crystal Palace compte 7 absences majeures mais avec un effectif réduit"
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Crystal Palace est en zone rouge et doit marquer pour espérer le maintien, ce qui peut motiver une performance offensive.",
+     "Sunderland, malgré ses absences, a une forme irrégulière mais a battu Newcastle récemment.",
+     "Les confrontations directes montrent une tendance aux matchs serrés (1 victoire, 1 nul, 0 défaite pour Crystal Palace)."
+    ],
+    "doubts": [
+     "La météo (bruine et vent fort) pourrait perturber le jeu des deux équipes, notamment Crystal Palace qui joue souvent des longs ballons.",
+     "Les absences massives des deux côtés pourraient rendre le match imprévisible."
+    ],
+    "summary": "Sunderland, 17e avec 23 matchs restants, affronte Crystal Palace, 20e à 2 points du maintien. Les deux équipes sont en difficulté physique (10 absences pour Sunderland, 7 pour Crystal Palace). Sunderland a une forme contrastée (1V, 3D sur 5 matchs) tandis que Crystal Palace alterne entre victoires et nuls. Les xG (1.55 vs 1.13) suggèrent un match équilibré. Verdict : match serré avec une légère tendance à un score nul (1-1), mais Crystal Palace pourrait en profiter pour marquer grâce à sa motivation. Probabilité : 41% pour Sunderland, 31% pour Crystal Palace.",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.78,
+     "BTTS": 0.51
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.41,
+   "D": 0.28,
+   "A": 0.31
+  },
+  "raw_average": {
+   "H": 0.41,
+   "D": 0.28,
+   "A": 0.31
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Sunderland vs Crystal Palace prediction: Mateta to secure all three points for the visitors",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/sunderland-vs-crystal-palace-prediction-mateta-to-secure-all-three-points-for-the-visitors",
+    "published": "2026-12-19T14:49:12+00:00"
+   },
+   {
+    "title": "14 matches en 45 jours pour Crystal Palace : Thomas Frank en colère contre le calendrier de son équipe",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/14-matches-en-45-jours-pour-crystal-palace-thomas-frank-en-colere-contre-le-calendrier-de-son-equipe/1752015#at_medium=RSS_feeds",
+    "published": "2026-12-19T08:27:18+00:00"
+   },
+   {
+    "title": "Man Utd transfer boost for Mateta as Crystal Palace ‘could go behind Frank’s back’ to sell",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-transfer-crystal-palace-behind-frank-back-mateta-transfer",
+    "published": "2026-12-18T18:51:11+00:00"
+   },
+   {
+    "title": "\"Sa plus mauvaise prestation\" : Malick Fofana vit des moments difficiles à Sunderland",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-18/sa-plus-mauvaise-prestation-malick-fofana-vit-des-moments-difficiles-a-sunderland",
+    "published": "2026-12-18T01:00:00+00:00"
+   },
+   {
+    "title": "Crystal Palace x Arsenal - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/crystal-palace-Arsenal.ghtml",
+    "published": "2026-12-18T01:49:27+00:00"
+   },
+   {
+    "title": "Everton-Manchester City et Liverpool-Crystal Palace en demi-finales de la League Cup",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Everton-manchester-city-et-liverpool-crystal-palace-en-demi-finales-de-la-league-cup/1751712#at_medium=RSS_feeds",
+    "published": "2026-12-17T22:44:39+00:00"
+   },
+   {
+    "title": "Sunderland : c’est de plus en plus catastrophique pour Malick Fofana",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8674494537430786853-sunderland-cest-de-plus-en-plus-catastrophique-pour-malick-fofana",
+    "published": "2026-12-17T17:01:05+00:00"
+   },
+   {
+    "title": "How bad are Man United? The damning stats after Crystal Palace defeat",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50772793/man-united-stats-crystal-palace-premier-league",
+    "published": "2026-12-17T16:22:32+00:00"
+   }
+  ],
+  "applied_points_home": -1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.5537198714091234,
+  "A": 1.1273543475421495
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 28,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Crystal Palace joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Sunderland : 10 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Crystal Palace : 7 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Bruine) : vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 46%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Sunderland : 10 blessés ou suspendus.",
+  "Crystal Palace joue le maintien (motivation forte).",
+  "Crystal Palace : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Sunderland est nettement mieux classé à l'Elo (+57 points, terrain compris).",
+  "Forme sur 5 matchs : Sunderland 4 pts, Crystal Palace 5 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.1.",
+  "Blessés ou suspendus : Sunderland 10, Crystal Palace 7.",
+  "Météo au coup d'envoi : Bruine, 7 °C, pluie 0.7 mm, vent 27 km/h. Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDVDD",
+    "points_sur_15": 4,
+    "matchs": [
+     "N 2-2 vs Nott'm Forest",
+     "D 0-3 vs Milan",
+     "V 1-0 vs Newcastle",
+     "D 1-2 vs Liverpool",
+     "D 0-2 vs Tottenham"
+    ]
+   },
+   "away": {
+    "serie": "VNNDD",
+    "points_sur_15": 5,
+    "matchs": [
+     "V 2-1 vs Man United",
+     "N 2-2 vs Jagiellonia",
+     "N 3-3 vs Aston Villa",
+     "D 1-2 vs Chelsea",
+     "D 2-3 vs Hull"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Angulo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Ballard",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Brobbey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Browne",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Diarra",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Ellborg",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Le Fee",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Mundle",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Ta Bi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Xhaka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Alderete",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Chilwell",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Doucoure",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Z. Gozo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Guessand",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Lerma",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Pino",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "C. Riad",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Mitchell",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "I. Sarr",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine",
+   "temp_c": 6.9,
+   "pluie_mm": 0.7,
+   "vent_kmh": 26.6,
+   "niveau": 1,
+   "effet": "Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.5537198714091234,
+    "A": 1.1273543475421495
+   },
+   "saison": {
+    "home": {
+     "pour": 1.37,
+     "contre": 1.66
+    },
+    "away": {
+     "pour": 1.35,
+     "contre": 2.12
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.02,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.28,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.25,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.83,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.73,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4077356114289183,
+    "D": 0.2871037737280549,
+    "A": 0.30516061484302687
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.396875,
+    "D": 0.28,
+    "A": 0.323125
+   },
+   "plus_de_2_5": 0.5017276982493217,
+   "les_deux_marquent": 0.5407821082748446,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Sunderland",
+   "prob": 0.397
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 28,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Sunderland, 17e avec 23 matchs restants, affronte Crystal Palace, 20e à 2 points du maintien. Les deux équipes sont en difficulté physique (10 absences pour Sunderland, 7 pour Crystal Palace). Sunderland a une forme contrastée (1V, 3D sur 5 matchs) tandis que Crystal Palace alterne entre victoires et nuls. Les xG (1.55 vs 1.13) suggèrent un match équilibré. Verdict : match serré avec une légère tendance à un score nul (1-1), mais Crystal Palace pourrait en profiter pour marquer grâce à sa motivation. Probabilité : 41% pour Sunderland, 31% pour Crystal Palace."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3969,
+   "label": "Victoire Sunderland"
+  },
+  "N": {
+   "p": 0.28,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3231,
+   "label": "Victoire Crystal Palace"
+  },
+  "1N": {
+   "p": 0.6769,
+   "label": "Sunderland ou nul"
+  },
+  "N2": {
+   "p": 0.6031,
+   "label": "Nul ou Crystal Palace"
+  },
+  "12": {
+   "p": 0.72,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9262,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7532,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5017,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2817,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2468,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4983,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7183,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8657,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5408,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4592,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7837,
+   "label": "Sunderland marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6833,
+   "label": "Crystal Palace marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.41,
+   "N": 0.28,
+   "2": 0.31,
+   "1N": 0.69,
+   "N2": 0.59,
+   "12": 0.72,
+   "+1.5": 0.62,
+   "-1.5": 0.38,
+   "-3.5": 0.78,
+   "+3.5": 0.22,
+   "BTTS_O": 0.51,
+   "BTTS_N": 0.49
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-19T17:13:47+00:00",
+ "sha256": "b69788a1be54f90de2b549b969ff014b89c6984b4a894a234630a1df7aa92c01"
+}
