@@ -516,6 +516,18 @@
    "prob": 0.8089,
    "price": null,
    "noted_at": "2026-12-20T14:41:29+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6649,
+   "match": "Union Berlin - Hoffenheim",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-20T16:30:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8031,
+   "price": null,
+   "noted_at": "2026-12-20T15:18:59+00:00"
   }
  ],
  "combos": [
@@ -1215,6 +1227,56 @@
    ],
    "prob": 0.459,
    "noted_at": "2026-12-20T14:41:29+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6418,
+     "-4.5"
+    ],
+    [
+     6642,
+     "-4.5"
+    ],
+    [
+     5969,
+     "+1.5"
+    ],
+    [
+     6200,
+     "12"
+    ],
+    [
+     6194,
+     "DOM_MARQUE"
+    ],
+    [
+     6649,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.354,
+   "noted_at": "2026-12-20T15:18:59+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     6194,
+     "HD"
+    ],
+    [
+     6649,
+     "DA"
+    ],
+    [
+     6418,
+     "H"
+    ]
+   ],
+   "prob": 0.278,
+   "noted_at": "2026-12-20T15:18:59+00:00"
   }
  ]
 }
