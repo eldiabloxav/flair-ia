@@ -1,0 +1,589 @@
+{
+ "match_id": 6417,
+ "match": {
+  "id": 6417,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Fiorentina",
+  "away": "Bologna",
+  "home_crest": "https://media.api-sports.io/football/teams/502.png",
+  "away_crest": "https://media.api-sports.io/football/teams/500.png",
+  "utc_date": "2026-12-20T11:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.332546200825634,
+  "D": 0.25609568677058087,
+  "A": 0.41135811240378506
+ },
+ "final_probs": {
+  "H": 0.375625,
+  "D": 0.27,
+  "A": 0.354375
+ },
+ "market_probs": {
+  "H": 0.4470044913598416,
+  "D": 0.2886904006698977,
+  "A": 0.2643051079702606
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.38,
+   "D": 0.27,
+   "A": 0.35
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.38,
+     "D": 0.27,
+     "A": 0.35
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 10,
+      "data_ref": "elo.rating_away",
+      "reason": "L'écart Elo en faveur de Bologna (1558 vs 1460) et son statut de favori au classement justifient un ajustement à la hausse pour l'équipe visiteuse."
+     },
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "risque_surprise.score",
+      "reason": "La motivation de la Fiorentina pour le maintien et l'absence de 1 joueur clé (Sottil) réduisent légèrement la probabilité de victoire à domicile."
+     },
+     {
+      "direction": "draw",
+      "points": 3,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Le marché voit le match très ouvert avec une probabilité de match nul proche de 29%, légèrement supérieure au modèle."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Bologna, favori au classement, a un avantage Elo marqué mais subit 7 absences majeures (dont Orsolini et Pobega).",
+     "La Fiorentina, en lutte pour le maintien, joue avec une motivation élevée et une forme irrégulière (2 victoires, 3 défaites sur 5 matchs).",
+     "Les confrontations récentes (3 victoires à domicile, 2 défaites à l'extérieur) et une moyenne de 3 buts par match suggèrent un match ouvert."
+    ],
+    "doubts": [
+     "L'impact des absences massives de Bologna (7 joueurs) pourrait déséquilibrer la rencontre malgré son avantage Elo.",
+     "La pluie faible annoncée pourrait favoriser un jeu plus direct ou des erreurs défensives, influençant le score final.",
+     "La motivation de la Fiorentina pour le maintien pourrait être contrebalancée par des joueurs en fin de contrat (ex. Dodô)."
+    ],
+    "summary": "La Fiorentina, 17e avec 23 matchs restants, affronte un Bologna 8e mais privé de 7 éléments clés. Le modèle Elo et le classement donnent un léger avantage aux visiteurs, mais les absences et la motivation des locaux rendent le match très ouvert. Les confrontations récentes (3 victoires à domicile, 2 défaites à l'extérieur) et une moyenne de 3 buts par match confirment cette tendance. La pluie faible pourrait perturber la fluidité du jeu. Verdict : match équilibré avec une légère préférence pour un match nul ou une victoire de Bologna, mais sans certitude sur le score exact.",
+    "goals": {
+     "O1.5": 0.65,
+     "U3.5": 0.42,
+     "BTTS": 0.58
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.38,
+     "D": 0.27,
+     "A": 0.35
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 10,
+      "data_ref": "elo.rating_away",
+      "reason": "L'écart Elo en faveur de Bologna (1558 vs 1460) et son statut de favori au classement justifient un ajustement à la hausse pour l'équipe visiteuse."
+     },
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "risque_surprise.score",
+      "reason": "La motivation de la Fiorentina pour le maintien et l'absence de 1 joueur clé (Sottil) réduisent légèrement la probabilité de victoire à domicile."
+     },
+     {
+      "direction": "draw",
+      "points": 3,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Le marché voit le match très ouvert avec une probabilité de match nul proche de 29%, légèrement supérieure au modèle."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Bologna, favori au classement, a un avantage Elo marqué mais subit 7 absences majeures (dont Orsolini et Pobega).",
+     "La Fiorentina, en lutte pour le maintien, joue avec une motivation élevée et une forme irrégulière (2 victoires, 3 défaites sur 5 matchs).",
+     "Les confrontations récentes (3 victoires à domicile, 2 défaites à l'extérieur) et une moyenne de 3 buts par match suggèrent un match ouvert."
+    ],
+    "doubts": [
+     "L'impact des absences massives de Bologna (7 joueurs) pourrait déséquilibrer la rencontre malgré son avantage Elo.",
+     "La pluie faible annoncée pourrait favoriser un jeu plus direct ou des erreurs défensives, influençant le score final.",
+     "La motivation de la Fiorentina pour le maintien pourrait être contrebalancée par des joueurs en fin de contrat (ex. Dodô)."
+    ],
+    "summary": "La Fiorentina, 17e avec 23 matchs restants, affronte un Bologna 8e mais privé de 7 éléments clés. Le modèle Elo et le classement donnent un léger avantage aux visiteurs, mais les absences et la motivation des locaux rendent le match très ouvert. Les confrontations récentes (3 victoires à domicile, 2 défaites à l'extérieur) et une moyenne de 3 buts par match confirment cette tendance. La pluie faible pourrait perturber la fluidité du jeu. Verdict : match équilibré avec une légère préférence pour un match nul ou une victoire de Bologna, mais sans certitude sur le score exact.",
+    "goals": {
+     "O1.5": 0.65,
+     "U3.5": 0.42,
+     "BTTS": 0.58
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.38,
+   "D": 0.27,
+   "A": 0.35
+  },
+  "raw_average": {
+   "H": 0.38,
+   "D": 0.27,
+   "A": 0.35
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Dove vedere Fiorentina-Bologna in tv? Dazn o Sky, orario",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153426490/dove_vedere_fiorentina-bologna_in_tv_dazn_o_sky_orario/",
+    "published": "2026-12-20T08:18:06+00:00"
+   },
+   {
+    "title": "A Bologna per ora lo stesso Piccoli della Fiorentina. Il riscatto è un obbligo, in ogni senso",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/bologna-piccoli-fiorentina-riscatto-obbligo-senso-2305525",
+    "published": "2026-12-20T07:55:00+00:00"
+   },
+   {
+    "title": "Diretta Juve Primavera-Fiorentina: formazioni e risultato in tempo reale. Padoin cerca riscatto",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/20-153424374/diretta_juve_primavera-fiorentina_formazioni_e_risultato_in_tempo_reale_padoin_cerca_riscatto/",
+    "published": "2026-12-20T07:23:53+00:00"
+   },
+   {
+    "title": "Oggi in TV, da Fiorentina-Bologna ad Atalanta-Napoli: dove vedere le partite",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/altre-notizie/i-oggi-tv-i-fiorentina-bologna-atalanta-napoli-vedere-partite-2305555",
+    "published": "2026-12-20T04:30:03+00:00"
+   },
+   {
+    "title": "Da Fiorentina-Bologna ad Atalanta-Napoli, le probabili formazioni della domenica di Serie A",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/fiorentina-bologna-atalanta-napoli-probabili-formazioni-gare-serie-domani-2305443",
+    "published": "2026-12-19T23:56:01+00:00"
+   },
+   {
+    "title": "Fiorentina, Njie non è grave: col Bologna vuole un posto da titolare",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/19-153399873/fiorentina_njie_non_grave_col_bologna_vuole_un_posto_da_titolare/",
+    "published": "2026-12-19T09:14:42+00:00"
+   },
+   {
+    "title": "Palladino ritrova la Fiorentina: \"Anni intensi a Firenze. Bernardeschi, problemi alla caviglia ma...\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/bologna/2026/12/18-153384073/palladino_ritrova_la_fiorentina_anni_intensi_a_firenze_bernardeschi_problemi_alla_caviglia_ma_/",
+    "published": "2026-12-18T17:06:16+00:00"
+   },
+   {
+    "title": "Valdepenas, l'infortunio è serio: la Fiorentina punta a scongiurare l'intervento",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/18-153382334/valdepenas_l_infortunio_serio_la_fiorentina_punta_a_scongiurare_l_intervento/",
+    "published": "2026-12-18T15:13:36+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2783800488444208,
+  "A": 1.353872896171313
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 60,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fiorentina joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Bologna (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Bologna : 7 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 15 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 41%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Le marché voit le match autrement (écart de 15 pts).",
+  "Bologna : 7 blessés ou suspendus.",
+  "Le favori du marché n'est pas celui du modèle.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Fiorentina 4 pts, Bologna 8 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.4.",
+  "Blessés ou suspendus : Fiorentina 1, Bologna 7.",
+  "Météo au coup d'envoi : Pluie faible, 16 °C, pluie 0.8 mm, vent 10 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVDDN",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-1 vs Parma",
+     "V 3-1 vs Cagliari",
+     "D 0-1 vs Udinese",
+     "D 0-3 vs Monza",
+     "N 2-2 vs Juventus"
+    ]
+   },
+   "away": {
+    "serie": "DVNNV",
+    "points_sur_15": 8,
+    "matchs": [
+     "D 1-2 vs Como",
+     "V 1-0 vs Roma",
+     "N 0-0 vs Venezia",
+     "N 1-1 vs Udinese",
+     "V 2-1 vs Parma"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "R. Sottil",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "R. Alhassane",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Dovbyk",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Enem",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Ferguson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Holm",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Orsolini",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Pobega",
+     "motif": "Suspension"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 15.5,
+   "pluie_mm": 0.8,
+   "vent_kmh": 10.2,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 1,
+   "away_wins": 2,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2783800488444208,
+    "A": 1.353872896171313
+   },
+   "saison": {
+    "home": {
+     "pour": 1.69,
+     "contre": 1.36
+    },
+    "away": {
+     "pour": 1.59,
+     "contre": 1.47
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.58,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.37,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.07,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.72,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.83,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4470044913598416,
+    "D": 0.2886904006698977,
+    "A": 0.2643051079702606
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.375625,
+    "D": 0.27,
+    "A": 0.354375
+   },
+   "plus_de_2_5": 0.4896366938278701,
+   "les_deux_marquent": 0.5309554093824789,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Fiorentina",
+   "prob": 0.376
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 60,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Bologna",
+    "prob": 0.354,
+    "best_price": 3.58,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.82,
+    "edge_pct": 26.9
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "La Fiorentina, 17e avec 23 matchs restants, affronte un Bologna 8e mais privé de 7 éléments clés. Le modèle Elo et le classement donnent un léger avantage aux visiteurs, mais les absences et la motivation des locaux rendent le match très ouvert. Les confrontations récentes (3 victoires à domicile, 2 défaites à l'extérieur) et une moyenne de 3 buts par match confirment cette tendance. La pluie faible pourrait perturber la fluidité du jeu. Verdict : match équilibré avec une légère préférence pour un match nul ou une victoire de Bologna, mais sans certitude sur le score exact."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3756,
+   "label": "Victoire Fiorentina"
+  },
+  "N": {
+   "p": 0.27,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3544,
+   "label": "Victoire Bologna"
+  },
+  "1N": {
+   "p": 0.6456,
+   "label": "Fiorentina ou nul"
+  },
+  "N2": {
+   "p": 0.6244,
+   "label": "Nul ou Bologna"
+  },
+  "12": {
+   "p": 0.73,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9304,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7365,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4896,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.271,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2635,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5104,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.729,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8728,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.531,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.469,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7079,
+   "label": "Fiorentina marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7534,
+   "label": "Bologna marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.38,
+   "N": 0.27,
+   "2": 0.35,
+   "1N": 0.65,
+   "N2": 0.62,
+   "12": 0.73,
+   "+1.5": 0.65,
+   "-1.5": 0.35,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.58,
+   "BTTS_N": 0.42
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2026-12-20T10:42:08+00:00",
+ "sha256": "94f3440c6157ee2799427902ce8022168980c24519f2d9933ad5c2974ef894f1"
+}

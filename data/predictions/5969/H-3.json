@@ -1,0 +1,403 @@
+{
+ "match_id": 5969,
+ "match": {
+  "id": 5969,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Arsenal",
+  "away": "Man United",
+  "home_crest": "https://media.api-sports.io/football/teams/42.png",
+  "away_crest": "https://media.api-sports.io/football/teams/33.png",
+  "utc_date": "2026-12-20T16:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7503031725718209,
+  "D": 0.1623536694088102,
+  "A": 0.08734315801936889
+ },
+ "final_probs": {
+  "H": 0.7503031725718209,
+  "D": 0.1623536694088102,
+  "A": 0.08734315801936889
+ },
+ "market_probs": {
+  "H": 0.6970435610883824,
+  "D": 0.1774524816690204,
+  "A": 0.12550395724259733
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Liverpool to beat Arsenal to win Premier League thanks to VAR amid real reason for PSG selling Barcola",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/mailbox-liverpool-beat-arsenal-win-premier-league-var-real-reason-psg-selling-barcola",
+    "published": "2026-12-20T09:10:05+00:00"
+   },
+   {
+    "title": "How Estudiantes used the dark arts to kick George Best and Manchester United off their perch",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/person/player/the-dirtiest-team-ive-played-against-how-estudiantes-used-the-dark-arts-to-kick-george-best-and-manchester-united-off-their-perch",
+    "published": "2026-12-20T09:00:00+00:00"
+   },
+   {
+    "title": "How to watch Charlton v Arsenal: Live streams and TV channels for WSL clash",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/how-to-watch-charlton-v-arsenal-wsl-2026-27",
+    "published": "2026-12-20T09:00:00+00:00"
+   },
+   {
+    "title": "« Manchester United est plus attractif que 90 % des clubs du monde » : la sortie forte de Pochettino",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a3040019678901790636-manchester-united-est-plus-attractif-que-90-des-clubs-du-monde-la-sortie-forte-de-pochettino",
+    "published": "2026-12-19T19:50:00+00:00"
+   },
+   {
+    "title": "« Ils auraient dû obtenir beaucoup mieux » : Mikel Arteta défend Manchester United",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a2164191589000367502-ils-auraient-du-obtenir-beaucoup-mieux-mikel-arteta-defend-manchester-united",
+    "published": "2026-12-20T08:42:39+00:00"
+   },
+   {
+    "title": "Arsenal tipped to sign Newcastle star as shock Antonio Nusa alternative with firm decision reached",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-tipped-sign-newcastle-star-shock-antonio-nusa-alternative-decision-reached",
+    "published": "2026-12-20T08:01:05+00:00"
+   },
+   {
+    "title": "VI Live: Man Utd op bezoek bij Arsenal, NEC tegen ADO en Groningen naar Cambuur",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/vi-live-man-utd-op-bezoek-bij-arsenal-nec-tegen-ado-en-groningen-naar-cambuur",
+    "published": "2026-12-20T07:48:12+00:00"
+   },
+   {
+    "title": "À quelle heure et sur quelle chaîne voir Arsenal-Manchester United en Premier League ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-arsenal-manchester-united-en-premier-league/1751351#at_medium=RSS_feeds",
+    "published": "2026-12-20T07:00:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.3620462644342544,
+  "A": 0.8331534024846251
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 12,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Man United joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Man United : 7 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 75%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Man United joue le maintien (motivation forte).",
+  "Man United : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Arsenal est nettement mieux classé à l'Elo (+305 points, terrain compris).",
+  "Forme sur 5 matchs : Arsenal 6 pts, Man United 4 pts.",
+  "Buts attendus par le modèle : 2.4 – 0.8.",
+  "Blessés ou suspendus : Arsenal 2, Man United 7.",
+  "Météo au coup d'envoi : Partiellement nuageux, 8 °C, pluie 0 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDNNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 4-1 vs Bournemouth",
+     "D 2-4 vs Real Madrid",
+     "N 1-1 vs Tottenham",
+     "N 1-1 vs Brentford",
+     "N 2-2 vs Man City"
+    ]
+   },
+   "away": {
+    "serie": "DNVDD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 1-2 vs Crystal Palace",
+     "N 1-1 vs RB Leipzig",
+     "V 3-1 vs Coventry",
+     "D 1-2 vs Newcastle",
+     "D 0-4 vs Brentford"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "B. Saka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Zubimendi",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Baleba",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Martinez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Rashford",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Sesko",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Tielemans",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Ugarte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Yoro",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Mainoo",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 7.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 17.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.3620462644342544,
+    "A": 0.8331534024846251
+   },
+   "saison": {
+    "home": {
+     "pour": 1.81,
+     "contre": 1.0
+    },
+    "away": {
+     "pour": 1.79,
+     "contre": 1.97
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 6.5,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 5.4,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.36,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6970435610883824,
+    "D": 0.1774524816690204,
+    "A": 0.12550395724259733
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7503031725718209,
+    "D": 0.1623536694088102,
+    "A": 0.08734315801936889
+   },
+   "plus_de_2_5": 0.6190718997728929,
+   "les_deux_marquent": 0.4754485838804517,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Arsenal",
+   "prob": 0.75
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 12,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7503,
+   "label": "Victoire Arsenal"
+  },
+  "N": {
+   "p": 0.1624,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0873,
+   "label": "Victoire Man United"
+  },
+  "1N": {
+   "p": 0.9127,
+   "label": "Arsenal ou nul"
+  },
+  "N2": {
+   "p": 0.2497,
+   "label": "Nul ou Man United"
+  },
+  "12": {
+   "p": 0.8376,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9553,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8319,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6191,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3964,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1681,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3809,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6036,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7815,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4754,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5246,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9148,
+   "label": "Arsenal marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.516,
+   "label": "Man United marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-20T10:42:11+00:00",
+ "sha256": "cc4350657313e72c5d0610814a4e8937ac244d31e9ea0a4c2528ca820fef0c2e"
+}
