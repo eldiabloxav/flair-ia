@@ -1,0 +1,543 @@
+{
+ "match_id": 6198,
+ "match": {
+  "id": 6198,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Celta",
+  "away": "Ath Madrid",
+  "home_crest": "https://media.api-sports.io/football/teams/538.png",
+  "away_crest": "https://media.api-sports.io/football/teams/530.png",
+  "utc_date": "2026-12-20T15:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.23526657815840102,
+  "D": 0.2512412405572868,
+  "A": 0.5134921812843121
+ },
+ "final_probs": {
+  "H": 0.21,
+  "D": 0.26,
+  "A": 0.53
+ },
+ "market_probs": {
+  "H": 0.24925816023738875,
+  "D": 0.28664688427299706,
+  "A": 0.46409495548961427
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.21,
+   "D": 0.26,
+   "A": 0.53
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.21,
+     "D": 0.26,
+     "A": 0.53
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3.5,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo en faveur de l'Athletic Madrid est significatif (-124.4) et les modèles statistiques le confirment."
+     },
+     {
+      "direction": "home",
+      "points": -2.1,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le Celta, en lutte pour le maintien, pourrait limiter la casse malgré des absences majeures."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "L'Athletic Madrid part favori avec un Elo supérieur (1657 vs 1472) et des xG attendus en sa faveur (1.55 vs 1.15).",
+     "Le Celta, malgré des absences clés (Aspas, Nunez), a montré une motivation forte en fin de saison précédente.",
+     "Les confrontations récentes (6 matchs) penchent en faveur de l'Athletic (3 victoires) avec une moyenne de 1.67 buts par match."
+    ],
+    "doubts": [
+     "L'absence de plusieurs attaquants majeurs (Lookman, Sorloth, Romero) pourrait déséquilibrer l'attaque de l'Athletic.",
+     "La forme mitigée du Celta (2 nuls, 3 défaites sur 5 matchs) et son statut de relégable pourraient influencer négativement son rendement."
+    ],
+    "summary": "L'Athletic Madrid, malgré des absences (Lookman, Romero, Sorloth), reste favori grâce à son Elo supérieur et ses xG attendus (1.55). Le Celta, en lutte pour le maintien, pourrait résister mais manque de joueurs clés (Aspas, Nunez). Les confrontations récentes (3 victoires pour l'Athletic en 6 matchs) et la motivation des deux équipes (l'Athletic sans enjeu, le Celta pour éviter la relégation) rendent ce match ouvert. Verdict : victoire probable de l'Athletic (probabilité estimée à 53%), avec un score probable de 1-2. Confiance moyenne en raison des incertitudes liées aux absences.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.72,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.21,
+     "D": 0.26,
+     "A": 0.53
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3.5,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo en faveur de l'Athletic Madrid est significatif (-124.4) et les modèles statistiques le confirment."
+     },
+     {
+      "direction": "home",
+      "points": -2.1,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le Celta, en lutte pour le maintien, pourrait limiter la casse malgré des absences majeures."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "L'Athletic Madrid part favori avec un Elo supérieur (1657 vs 1472) et des xG attendus en sa faveur (1.55 vs 1.15).",
+     "Le Celta, malgré des absences clés (Aspas, Nunez), a montré une motivation forte en fin de saison précédente.",
+     "Les confrontations récentes (6 matchs) penchent en faveur de l'Athletic (3 victoires) avec une moyenne de 1.67 buts par match."
+    ],
+    "doubts": [
+     "L'absence de plusieurs attaquants majeurs (Lookman, Sorloth, Romero) pourrait déséquilibrer l'attaque de l'Athletic.",
+     "La forme mitigée du Celta (2 nuls, 3 défaites sur 5 matchs) et son statut de relégable pourraient influencer négativement son rendement."
+    ],
+    "summary": "L'Athletic Madrid, malgré des absences (Lookman, Romero, Sorloth), reste favori grâce à son Elo supérieur et ses xG attendus (1.55). Le Celta, en lutte pour le maintien, pourrait résister mais manque de joueurs clés (Aspas, Nunez). Les confrontations récentes (3 victoires pour l'Athletic en 6 matchs) et la motivation des deux équipes (l'Athletic sans enjeu, le Celta pour éviter la relégation) rendent ce match ouvert. Verdict : victoire probable de l'Athletic (probabilité estimée à 53%), avec un score probable de 1-2. Confiance moyenne en raison des incertitudes liées aux absences.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.72,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.21,
+   "D": 0.26,
+   "A": 0.53
+  },
+  "raw_average": {
+   "H": 0.21,
+   "D": 0.26,
+   "A": 0.53
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "El posible once del Atlético de Madrid ante el Celta de Vigo",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261220/1004265177/posible-once-atletico-madrid-celta-vigo.html",
+    "published": "2026-12-20T08:35:14+00:00"
+   },
+   {
+    "title": "Los 10 datos clave del Celta-Atlético de Madrid",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261220/1004265190/10-datos-clave-celta-atletico-madrid.html",
+    "published": "2026-12-20T09:21:30+00:00"
+   },
+   {
+    "title": "Celta de Vigo - Atlético de Madrid Madrid, en directo: LaLiga EA Sports, hoy en vivo",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/celta-de-vigo-atletico-de-madrid-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+    "published": "2026-12-20T09:15:48+00:00"
+   },
+   {
+    "title": "Celta Vigo - Atlético Madrid en direct : à quelle heure et sur quelle chaîne suivre le match de Liga ?",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/liga/celta-vigo-atletico-madrid-en-direct-a-quelle-heure-et-sur-quelle-chaine-suivre-le-match-de-liga_AN-202612200010.html",
+    "published": "2026-12-20T05:00:00+00:00"
+   },
+   {
+    "title": "Posible once del Atlético ante el Celta",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/posible-once-del-atletico-ante-el-celta-f202612-n/",
+    "published": "2026-12-19T23:10:29+00:00"
+   },
+   {
+    "title": "Alineación posible del Celta ante el Atlético en LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/alineacion-posible-del-celta-ante-el-atletico-en-laliga-ea-sports-f202612-n/",
+    "published": "2026-12-19T23:53:03+00:00"
+   },
+   {
+    "title": "Atletico Madrid, Simeone: \"Per il 2027 chiedo salute e un titolo. David? Si è adattato bene\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/atletico-madrid-simeone-per-2027-chiedo-salute-titolo-david-adattato-bene-2305314",
+    "published": "2026-12-19T13:26:00+00:00"
+   },
+   {
+    "title": "El Fenerbahçe se quiere quitar de encima a Lukaku, que acaba siendo ofrecido al Celta",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/internacional/20261218/1004264784/fenerbahce-quiere-quitar-encima-lukaku-acaba-siendo-ofrecido-celta.html",
+    "published": "2026-12-18T21:11:41+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1543146626335317,
+  "A": 1.5481876949036129
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 23,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Celta joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Ath Madrid (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Ath Madrid : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 51%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Ath Madrid : 3 blessés ou suspendus.",
+  "Celta joue le maintien (motivation forte).",
+  "Ath Madrid (favori) a peu d'enjeu au classement.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Ath Madrid est nettement mieux classé à l'Elo (+124 points, terrain compris).",
+  "Forme sur 5 matchs : Celta 2 pts, Ath Madrid 5 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.5.",
+  "Blessés ou suspendus : Celta 2, Ath Madrid 3.",
+  "Météo au coup d'envoi : Partiellement nuageux, 13 °C, pluie 0 mm, vent 16 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NNDDD",
+    "points_sur_15": 2,
+    "matchs": [
+     "N 1-1 vs Espanol",
+     "N 1-1 vs Marseille",
+     "D 1-4 vs Barcelona",
+     "D 1-2 vs Villarreal",
+     "D 1-2 vs Bournemouth"
+    ]
+   },
+   "away": {
+    "serie": "NNDDV",
+    "points_sur_15": 5,
+    "matchs": [
+     "N 2-2 vs Valencia",
+     "N 1-1 vs PSV",
+     "D 5-6 vs Betis",
+     "D 1-2 vs Barcelona",
+     "V 3-2 vs Elche"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "I. Aspas",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Nunez",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Lookman",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Romero",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Sorloth",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 12.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 15.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 2,
+   "away_wins": 3,
+   "goals_avg": 1.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1543146626335317,
+    "A": 1.5481876949036129
+   },
+   "saison": {
+    "home": {
+     "pour": 1.15,
+     "contre": 1.51
+    },
+    "away": {
+     "pour": 1.79,
+     "contre": 1.2
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.07,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.28,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 3.68,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.93,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.64,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.24925816023738875,
+    "D": 0.28664688427299706,
+    "A": 0.46409495548961427
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.21,
+    "D": 0.26,
+    "A": 0.53
+   },
+   "plus_de_2_5": 0.5069874920659223,
+   "les_deux_marquent": 0.5263661306839235,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Ath Madrid",
+   "prob": 0.53
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 23,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Ath Madrid",
+    "prob": 0.53,
+    "best_price": 2.07,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.89,
+    "edge_pct": 9.7
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "L'Athletic Madrid, malgré des absences (Lookman, Romero, Sorloth), reste favori grâce à son Elo supérieur et ses xG attendus (1.55). Le Celta, en lutte pour le maintien, pourrait résister mais manque de joueurs clés (Aspas, Nunez). Les confrontations récentes (3 victoires pour l'Athletic en 6 matchs) et la motivation des deux équipes (l'Athletic sans enjeu, le Celta pour éviter la relégation) rendent ce match ouvert. Verdict : victoire probable de l'Athletic (probabilité estimée à 53%), avec un score probable de 1-2. Confiance moyenne en raison des incertitudes liées aux absences."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.21,
+   "label": "Victoire Celta"
+  },
+  "N": {
+   "p": 0.26,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.53,
+   "label": "Victoire Ath Madrid"
+  },
+  "1N": {
+   "p": 0.47,
+   "label": "Celta ou nul"
+  },
+  "N2": {
+   "p": 0.79,
+   "label": "Nul ou Ath Madrid"
+  },
+  "12": {
+   "p": 0.74,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9288,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7559,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.507,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2865,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2441,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.493,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7135,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8625,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5264,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4736,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6463,
+   "label": "Celta marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8089,
+   "label": "Ath Madrid marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.21,
+   "N": 0.26,
+   "2": 0.53,
+   "1N": 0.47,
+   "N2": 0.79,
+   "12": 0.74,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.72,
+   "+3.5": 0.28,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2026-12-20T14:42:35+00:00",
+ "sha256": "f82e579285b7a8c08b4830e500908f4eaa3f95eb5f313a526bd151f7530bccef"
+}

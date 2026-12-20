@@ -480,6 +480,42 @@
    "prob": 0.514,
    "price": 2.07,
    "noted_at": "2026-12-20T13:43:15+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5969,
+   "match": "Arsenal - Man United",
+   "competition": "Premier League",
+   "utc_date": "2026-12-20T16:30:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8319,
+   "price": null,
+   "noted_at": "2026-12-20T14:41:29+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6194,
+   "match": "Alaves - Elche",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-20T17:30:00+00:00",
+   "selection": "DOM_MARQUE",
+   "label": "Alaves marque",
+   "prob": 0.8125,
+   "price": null,
+   "noted_at": "2026-12-20T14:41:29+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6198,
+   "match": "Celta - Ath Madrid",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-20T15:15:00+00:00",
+   "selection": "EXT_MARQUE",
+   "label": "Ath Madrid marque",
+   "prob": 0.8089,
+   "price": null,
+   "noted_at": "2026-12-20T14:41:29+00:00"
   }
  ],
  "combos": [
@@ -1129,6 +1165,56 @@
    ],
    "prob": 0.55,
    "noted_at": "2026-12-20T13:43:15+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6418,
+     "-4.5"
+    ],
+    [
+     6642,
+     "-4.5"
+    ],
+    [
+     5969,
+     "+1.5"
+    ],
+    [
+     6200,
+     "12"
+    ],
+    [
+     6194,
+     "DOM_MARQUE"
+    ],
+    [
+     6198,
+     "EXT_MARQUE"
+    ]
+   ],
+   "prob": 0.357,
+   "noted_at": "2026-12-20T14:41:29+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     6198,
+     "DA"
+    ],
+    [
+     6194,
+     "HD"
+    ],
+    [
+     6649,
+     "DA"
+    ]
+   ],
+   "prob": 0.459,
+   "noted_at": "2026-12-20T14:41:29+00:00"
   }
  ]
 }
