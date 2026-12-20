@@ -432,6 +432,18 @@
    "prob": 0.671,
    "price": 1.57,
    "noted_at": "2026-12-20T06:13:21+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6646,
+   "match": "Freiburg - Stuttgart",
+   "competition": "Bundesliga",
+   "utc_date": "2026-12-20T14:30:00+00:00",
+   "selection": "DOM_MARQUE",
+   "label": "Freiburg marque",
+   "prob": 0.8646,
+   "price": null,
+   "noted_at": "2026-12-20T08:11:05+00:00"
   }
  ],
  "combos": [
@@ -919,6 +931,37 @@
    ],
    "prob": 0.453,
    "noted_at": "2026-12-20T07:11:49+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6418,
+     "-4.5"
+    ],
+    [
+     6420,
+     "+0.5"
+    ],
+    [
+     5964,
+     "-4.5"
+    ],
+    [
+     6642,
+     "-4.5"
+    ],
+    [
+     5967,
+     "-4.5"
+    ],
+    [
+     6646,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.485,
+   "noted_at": "2026-12-20T08:11:05+00:00"
   }
  ]
 }

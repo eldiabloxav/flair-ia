@@ -1,0 +1,405 @@
+{
+ "match_id": 6421,
+ "match": {
+  "id": 6421,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Venezia",
+  "away": "Monza",
+  "home_crest": "https://media.api-sports.io/football/teams/517.png",
+  "away_crest": "https://media.api-sports.io/football/teams/1579.png",
+  "utc_date": "2026-12-20T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4050357602923026,
+  "D": 0.24439103430776124,
+  "A": 0.35057320539993614
+ },
+ "final_probs": {
+  "H": 0.4050357602923026,
+  "D": 0.24439103430776124,
+  "A": 0.35057320539993614
+ },
+ "market_probs": {
+  "H": 0.409251116363595,
+  "D": 0.2895298942632,
+  "A": 0.301218989373205
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Juve, che risposta dopo il Monza! Spalletti si gode la vittoria",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/juve-risposta-monza-spalletti-gode-vittoria-2305562",
+    "published": "2026-12-20T05:45:47+00:00"
+   },
+   {
+    "title": "Spalletti spiega: \"Ecco come abbiamo reagito dopo il Monza\". E sulla Roma...",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/19-153420072/spalletti_spiega_ecco_come_abbiamo_reagito_dopo_il_monza_e_sulla_roma_/",
+    "published": "2026-12-19T22:41:04+00:00"
+   },
+   {
+    "title": "Monza, Varela show: \"Ricevo più messaggi dai fantallenatori che da Juric. Mi chiamano bomber\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/monza-varela-show-ricevo-messaggi-fantallenatori-juric-chiamano-bomber-piace-2305264",
+    "published": "2026-12-19T10:14:02+00:00"
+   },
+   {
+    "title": "Monza, Juric: \"Ci davano per spacciati? Non ho visto le quote, è tutto uno show\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/monza-juric-ci-davano-spacciati-quote-show-2305074",
+    "published": "2026-12-18T20:45:03+00:00"
+   },
+   {
+    "title": "Kolo Muani sfida la Roma: \"Che occasione! Juve, col Monza un grande errore\"",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/18-153382327/kolo_muani_sfida_la_roma_che_occasione_juve_col_monza_un_grande_errore/",
+    "published": "2026-12-18T15:12:48+00:00"
+   },
+   {
+    "title": "Il riscatto di Juric: \"Sorpresa Monza? A inizio anno ci davano per retrocessi...\". E su Varela si scatena",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/monza/2026/12/18-153382626/il_riscatto_di_juric_sorpresa_monza_a_inizio_anno_ci_davano_per_retrocessi_e_su_varela_si_scatena/",
+    "published": "2026-12-18T15:40:39+00:00"
+   },
+   {
+    "title": "Venezia-Monza: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/18-153375117/venezia-monza_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2026-12-18T08:58:28+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3198006482590734,
+  "A": 1.5059320676281631
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 13,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Monza : 4 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 41%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Pas de favori net : résultat très ouvert.",
+  "Monza : 4 blessés ou suspendus.",
+  "Météo (Pluie) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Venezia est nettement mieux classé à l'Elo (+51 points, terrain compris).",
+  "Forme sur 5 matchs : Venezia 8 pts, Monza 9 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.5.",
+  "Blessés ou suspendus : Venezia 2, Monza 4.",
+  "Météo au coup d'envoi : Pluie, 12 °C, pluie 4.0 mm, vent 22 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVNDV",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 0-0 vs Cagliari",
+     "V 2-1 vs Sassuolo",
+     "N 0-0 vs Bologna",
+     "D 0-4 vs Juventus",
+     "V 2-1 vs Udinese"
+    ]
+   },
+   "away": {
+    "serie": "VVDVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 2-1 vs Juventus",
+     "V 2-0 vs Como",
+     "D 0-4 vs Roma",
+     "V 3-0 vs Fiorentina",
+     "D 0-1 vs Atalanta"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "B. Franjic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Sverko",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "S. Birindelli",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ciurria",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Folorunsho",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Ngonge",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie",
+   "temp_c": 11.7,
+   "pluie_mm": 4.0,
+   "vent_kmh": 21.8,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3198006482590734,
+    "A": 1.5059320676281631
+   },
+   "saison": {
+    "home": {
+     "pour": 1.51,
+     "contre": 1.74
+    },
+    "away": {
+     "pour": 1.43,
+     "contre": 1.56
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.03,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.3,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.23,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.67,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.89,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.409251116363595,
+    "D": 0.2895298942632,
+    "A": 0.301218989373205
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4050357602923026,
+    "D": 0.24439103430776124,
+    "A": 0.35057320539993614
+   },
+   "plus_de_2_5": 0.536657290828258,
+   "les_deux_marquent": 0.5654642259412296,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Venezia",
+   "prob": 0.405
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 13,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Monza",
+    "prob": 0.351,
+    "best_price": 3.03,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.85,
+    "edge_pct": 6.2
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.405,
+   "label": "Victoire Venezia"
+  },
+  "N": {
+   "p": 0.2444,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3506,
+   "label": "Victoire Monza"
+  },
+  "1N": {
+   "p": 0.6494,
+   "label": "Venezia ou nul"
+  },
+  "N2": {
+   "p": 0.595,
+   "label": "Nul ou Monza"
+  },
+  "12": {
+   "p": 0.7556,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9429,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7711,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5367,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3138,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2289,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4633,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6862,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8436,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5655,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4345,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.769,
+   "label": "Venezia marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7393,
+   "label": "Monza marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-20T08:11:27+00:00",
+ "sha256": "93c86cd6353d989d4d6ab2c0c80a896a87277a1b884f2a5c4ee0d3f024568b23"
+}
