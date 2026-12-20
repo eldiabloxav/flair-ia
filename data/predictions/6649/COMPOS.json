@@ -1,0 +1,564 @@
+{
+ "match_id": 6649,
+ "match": {
+  "id": 6649,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Union Berlin",
+  "away": "Hoffenheim",
+  "home_crest": "https://media.api-sports.io/football/teams/182.png",
+  "away_crest": "https://media.api-sports.io/football/teams/167.png",
+  "utc_date": "2026-12-20T16:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.2438197048068062,
+  "D": 0.23029945034665464,
+  "A": 0.5258808448465393
+ },
+ "final_probs": {
+  "H": 0.23,
+  "D": 0.22,
+  "A": 0.55
+ },
+ "market_probs": {
+  "H": 0.2394793233252662,
+  "D": 0.22202297173891425,
+  "A": 0.5384977049358196
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.23,
+   "D": 0.22,
+   "A": 0.55
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.23,
+     "D": 0.22,
+     "A": 0.55
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 2.4,
+      "data_ref": "elo.probs.A",
+      "reason": "Avantage Elo marqué pour Hoffenheim (1559 vs 1384) malgré la différence de repos."
+     },
+     {
+      "direction": "away",
+      "points": 1.8,
+      "data_ref": "buts_attendus.A",
+      "reason": "Hoffenheim génère 42% de buts attendus en plus qu'Union Berlin."
+     },
+     {
+      "direction": "home",
+      "points": -1.2,
+      "data_ref": "forme_domicile",
+      "reason": "Union Berlin en série de 5 défaites à domicile, avec des écarts importants."
+     },
+     {
+      "direction": "away",
+      "points": 1.5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Hoffenheim en transition financière et motivation réduite, mais Union Berlin très motivé pour le maintien."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Hoffenheim, favori Elo, a un avantage statistique clair malgré des absences majeures.",
+     "Union Berlin, en zone rouge, joue avec une motivation exceptionnelle pour éviter la relégation.",
+     "Les confrontations récentes montrent un équilibre (3 victoires chacun), mais Hoffenheim domine en buts attendus."
+    ],
+    "doubts": [
+     "L'incertitude financière et sportive de Hoffenheim pourrait réduire leur intensité malgré leur avantage Elo.",
+     "Les absences chez les deux équipes pourraient favoriser un match tactique et moins spectaculaire que prévu.",
+     "La forme récente d'Union Berlin à domicile (5 défaites) suggère une difficulté à marquer, même en étant motivé."
+    ],
+    "summary": "Union Berlin, dernier de Bundesliga avec 24 points, enchaîne 5 défaites à domicile (dont 5-1 contre Leipzig). Hoffenheim, 14e, est en pleine transition financière avec le départ de son mécène, mais reste favori Elo (1559 vs 1384). Les deux équipes comptent 7 absences majeures, mais Hoffenheim conserve un avantage offensif (1.80 xG vs 1.27). Le match s'annonce serré, avec une légère préférence pour une victoire de Hoffenheim (1-2), mais le risque de surprise existe en raison de la motivation d'Union Berlin et des incertitudes chez Hoffenheim. Probabilité estimée : 55% pour l'extérieur.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.48,
+     "BTTS": 0.54
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.23,
+     "D": 0.22,
+     "A": 0.55
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 2.4,
+      "data_ref": "elo.probs.A",
+      "reason": "Avantage Elo marqué pour Hoffenheim (1559 vs 1384) malgré la différence de repos."
+     },
+     {
+      "direction": "away",
+      "points": 1.8,
+      "data_ref": "buts_attendus.A",
+      "reason": "Hoffenheim génère 42% de buts attendus en plus qu'Union Berlin."
+     },
+     {
+      "direction": "home",
+      "points": -1.2,
+      "data_ref": "forme_domicile",
+      "reason": "Union Berlin en série de 5 défaites à domicile, avec des écarts importants."
+     },
+     {
+      "direction": "away",
+      "points": 1.5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Hoffenheim en transition financière et motivation réduite, mais Union Berlin très motivé pour le maintien."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Hoffenheim, favori Elo, a un avantage statistique clair malgré des absences majeures.",
+     "Union Berlin, en zone rouge, joue avec une motivation exceptionnelle pour éviter la relégation.",
+     "Les confrontations récentes montrent un équilibre (3 victoires chacun), mais Hoffenheim domine en buts attendus."
+    ],
+    "doubts": [
+     "L'incertitude financière et sportive de Hoffenheim pourrait réduire leur intensité malgré leur avantage Elo.",
+     "Les absences chez les deux équipes pourraient favoriser un match tactique et moins spectaculaire que prévu.",
+     "La forme récente d'Union Berlin à domicile (5 défaites) suggère une difficulté à marquer, même en étant motivé."
+    ],
+    "summary": "Union Berlin, dernier de Bundesliga avec 24 points, enchaîne 5 défaites à domicile (dont 5-1 contre Leipzig). Hoffenheim, 14e, est en pleine transition financière avec le départ de son mécène, mais reste favori Elo (1559 vs 1384). Les deux équipes comptent 7 absences majeures, mais Hoffenheim conserve un avantage offensif (1.80 xG vs 1.27). Le match s'annonce serré, avec une légère préférence pour une victoire de Hoffenheim (1-2), mais le risque de surprise existe en raison de la motivation d'Union Berlin et des incertitudes chez Hoffenheim. Probabilité estimée : 55% pour l'extérieur.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.48,
+     "BTTS": 0.54
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.23,
+   "D": 0.22,
+   "A": 0.55
+  },
+  "raw_average": {
+   "H": 0.23,
+   "D": 0.22,
+   "A": 0.55
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Hoffenheim moet bewijzen dat zijn anti-Abramovich gelijk had",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/pro/hoffenheim-krijgt-voor-het-laatst-zakgeld-van-zijn-anti-abramovich",
+    "published": "2026-12-18T12:30:30+00:00"
+   },
+   {
+    "title": "Hopp gibt TSG Hoffenheim Anteile zurück – Letzte Millionen-Finanzspritze",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/hopp-gibt-hoffenheim-verbliebene-anteile-zuruck-letzte-millionen-finanzspritze/view/news/492591",
+    "published": "2026-12-17T18:41:08+00:00"
+   },
+   {
+    "title": "Hoffenheim ziet suikeroom vertrekken na investeren honderden miljoenen euro's",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/hoffenheim-ziet-suikeroom-vertrekken-na-investeren-honderden-miljoenen-euro-s",
+    "published": "2026-12-17T18:15:00+00:00"
+   },
+   {
+    "title": "Mäzen Hopp gibt seine Anteile an der TSG Hoffenheim zurück",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/maezen-hopp-gibt-seine-anteile-an-der-tsg-hoffenheim-zurueck-1282086/artikel#omrss",
+    "published": "2026-12-17T17:14:05+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.270282077137125,
+  "A": 1.8012468031247493
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 30,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Union Berlin joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Hoffenheim (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Union Berlin : 7 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Hoffenheim : 7 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 53%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Hoffenheim : 7 blessés ou suspendus.",
+  "Union Berlin joue le maintien (motivation forte).",
+  "Hoffenheim (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Hoffenheim est nettement mieux classé à l'Elo (+114 points, terrain compris).",
+  "Forme sur 5 matchs : Union Berlin 0 pts, Hoffenheim 10 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.8.",
+  "Blessés ou suspendus : Union Berlin 7, Hoffenheim 7.",
+  "Météo au coup d'envoi : Couvert, 6 °C, pluie 0 mm, vent 2 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDDDD",
+    "points_sur_15": 0,
+    "matchs": [
+     "D 1-2 vs Stuttgart",
+     "D 1-2 vs Hamburg",
+     "D 1-2 vs Mainz",
+     "D 1-5 vs RB Leipzig",
+     "D 0-2 vs Freiburg"
+    ]
+   },
+   "away": {
+    "serie": "VVNDV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 3-1 vs Bayern Munich",
+     "V 4-1 vs Anderlecht",
+     "N 1-1 vs Freiburg",
+     "D 0-4 vs Augsburg",
+     "V 3-1 vs Sturm Graz"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Juranovic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Khedira",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Kohn",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "A. Markgraf",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Nsoki",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Skov",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Uduokhai",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "Bernardo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. De Cat",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Engelns",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Gendrey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Gjasula",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Hajdari",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Kramaric",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 6.1,
+   "pluie_mm": 0.0,
+   "vent_kmh": 1.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 0,
+   "away_wins": 3,
+   "goals_avg": 3.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.270282077137125,
+    "A": 1.8012468031247493
+   },
+   "saison": {
+    "home": {
+     "pour": 1.0,
+     "contre": 2.36
+    },
+    "away": {
+     "pour": 2.01,
+     "contre": 1.58
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.77,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.35,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 3.78,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.2394793233252662,
+    "D": 0.22202297173891425,
+    "A": 0.5384977049358196
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.23,
+    "D": 0.22,
+    "A": 0.55
+   },
+   "plus_de_2_5": 0.5926410334064324,
+   "les_deux_marquent": 0.5937033231080647,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Hoffenheim",
+   "prob": 0.55
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 30,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Union Berlin, dernier de Bundesliga avec 24 points, enchaîne 5 défaites à domicile (dont 5-1 contre Leipzig). Hoffenheim, 14e, est en pleine transition financière avec le départ de son mécène, mais reste favori Elo (1559 vs 1384). Les deux équipes comptent 7 absences majeures, mais Hoffenheim conserve un avantage offensif (1.80 xG vs 1.27). Le match s'annonce serré, avec une légère préférence pour une victoire de Hoffenheim (1-2), mais le risque de surprise existe en raison de la motivation d'Union Berlin et des incertitudes chez Hoffenheim. Probabilité estimée : 55% pour l'extérieur."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.23,
+   "label": "Victoire Union Berlin"
+  },
+  "N": {
+   "p": 0.22,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.55,
+   "label": "Victoire Hoffenheim"
+  },
+  "1N": {
+   "p": 0.45,
+   "label": "Union Berlin ou nul"
+  },
+  "N2": {
+   "p": 0.77,
+   "label": "Nul ou Hoffenheim"
+  },
+  "12": {
+   "p": 0.78,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9514,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8135,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5926,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3688,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1865,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4074,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6312,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8031,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5937,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4063,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7002,
+   "label": "Union Berlin marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.845,
+   "label": "Hoffenheim marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.23,
+   "N": 0.22,
+   "2": 0.55,
+   "1N": 0.45,
+   "N2": 0.77,
+   "12": 0.78,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.48,
+   "+3.5": 0.52,
+   "BTTS_O": 0.54,
+   "BTTS_N": 0.46
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-20T16:13:15+00:00",
+ "sha256": "1ebfd93a4caacfb1007dd0e70957f6894de9f2f33d156726d6f3d8877041abbc"
+}
