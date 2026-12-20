@@ -1,0 +1,563 @@
+{
+ "match_id": 6192,
+ "match": {
+  "id": 6192,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Ath Bilbao",
+  "away": "Betis",
+  "home_crest": "https://media.api-sports.io/football/teams/531.png",
+  "away_crest": "https://media.api-sports.io/football/teams/543.png",
+  "utc_date": "2026-12-21T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.41152432632331026,
+  "D": 0.24545231080240465,
+  "A": 0.3430233628742851
+ },
+ "final_probs": {
+  "H": 0.42,
+  "D": 0.25,
+  "A": 0.33
+ },
+ "market_probs": {
+  "H": 0.5048025613660619,
+  "D": 0.2447527570259694,
+  "A": 0.2504446816079687
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.42,
+   "D": 0.25,
+   "A": 0.33
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.42,
+     "D": 0.25,
+     "A": 0.33
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 0.5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Ouverture du marché et contexte de surprise élevé (25/100) avec plusieurs absences et un écart notable."
+     },
+     {
+      "direction": "away",
+      "points": -0.3,
+      "data_ref": "elo.probs.A",
+      "reason": "Avantage Elo net pour l'équipe à l'extérieur (1630 vs 1555) malgré la forme récente."
+     },
+     {
+      "direction": "home",
+      "points": 0.2,
+      "data_ref": "forme_domicile.2",
+      "reason": "Performance récente à domicile avec un match nul contre le Real Madrid, un favori."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Ath Bilbao a une forme récente solide (4V-2N en 6 matchs) mais avec des absences majeures (Guruzeta, Egiluz, Alvarez).",
+     "Betis, malgré des absences (Bellerin, Lo Celso, Losada), affiche une dynamique contrastée (2N-1V-1D en 4 matchs) et un historique défavorable à San Mamés.",
+     "Les xG (1.78 vs 1.24) et l'écart Elo suggèrent un match équilibré, mais le risque de surprise et les absences pourraient brouiller les pronostics."
+    ],
+    "doubts": [
+     "L'impact réel des absences (surtout Guruzeta pour Ath Bilbao) sur la performance offensive.",
+     "La capacité du Betis à exploiter son avantage Elo malgré une forme moins régulière.",
+     "L'influence de la bruine (12.7°C, 0.2mm) sur le jeu des deux équipes."
+    ],
+    "summary": "Ath Bilbao, malgré 3 absences majeures, montre une forme récente solide (4V-2N) avec un match nul contre le Real Madrid. Betis, en difficulté défensive (3 absences), a un historique désastreux à San Mamés (3D en 6 matchs). Les xG (1.78 vs 1.24) et l'écart Elo (1630 vs 1555) penchent légèrement pour l'extérieur, mais le risque de surprise (25/100) et les absences rendent le match très ouvert. Verdict : match serré avec une probabilité élevée de buts (68% pour +1.5) et une tendance au match nul (25% ajusté).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.45,
+     "BTTS": 0.62
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.42,
+     "D": 0.25,
+     "A": 0.33
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 0.5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Ouverture du marché et contexte de surprise élevé (25/100) avec plusieurs absences et un écart notable."
+     },
+     {
+      "direction": "away",
+      "points": -0.3,
+      "data_ref": "elo.probs.A",
+      "reason": "Avantage Elo net pour l'équipe à l'extérieur (1630 vs 1555) malgré la forme récente."
+     },
+     {
+      "direction": "home",
+      "points": 0.2,
+      "data_ref": "forme_domicile.2",
+      "reason": "Performance récente à domicile avec un match nul contre le Real Madrid, un favori."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Ath Bilbao a une forme récente solide (4V-2N en 6 matchs) mais avec des absences majeures (Guruzeta, Egiluz, Alvarez).",
+     "Betis, malgré des absences (Bellerin, Lo Celso, Losada), affiche une dynamique contrastée (2N-1V-1D en 4 matchs) et un historique défavorable à San Mamés.",
+     "Les xG (1.78 vs 1.24) et l'écart Elo suggèrent un match équilibré, mais le risque de surprise et les absences pourraient brouiller les pronostics."
+    ],
+    "doubts": [
+     "L'impact réel des absences (surtout Guruzeta pour Ath Bilbao) sur la performance offensive.",
+     "La capacité du Betis à exploiter son avantage Elo malgré une forme moins régulière.",
+     "L'influence de la bruine (12.7°C, 0.2mm) sur le jeu des deux équipes."
+    ],
+    "summary": "Ath Bilbao, malgré 3 absences majeures, montre une forme récente solide (4V-2N) avec un match nul contre le Real Madrid. Betis, en difficulté défensive (3 absences), a un historique désastreux à San Mamés (3D en 6 matchs). Les xG (1.78 vs 1.24) et l'écart Elo (1630 vs 1555) penchent légèrement pour l'extérieur, mais le risque de surprise (25/100) et les absences rendent le match très ouvert. Verdict : match serré avec une probabilité élevée de buts (68% pour +1.5) et une tendance au match nul (25% ajusté).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.45,
+     "BTTS": 0.62
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.42,
+   "D": 0.25,
+   "A": 0.33
+  },
+  "raw_average": {
+   "H": 0.42,
+   "D": 0.25,
+   "A": 0.33
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Athletic - Betis: TV, horario y cómo ver LaLiga EA Sports online hoy",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/athletic-betis-tv-horario-y-como-ver-laliga-ea-sports-online-hoy-f202612-n/",
+    "published": "2026-12-20T16:00:00+00:00"
+   },
+   {
+    "title": "El Betis acostumbra a perder ante el Athletic en San Mamés",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261220/1004265069/betis-acostumbra-perder-athletic-san-mames.html",
+    "published": "2026-12-20T07:00:00+00:00"
+   },
+   {
+    "title": "El Athletic tiene la flecha hacia arriba: cuatro victorias y dos empates en seis partidos",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261220/1004265067/athletic-flecha-cuatro-victorias-dos-empates-seis-partidos.html",
+    "published": "2026-12-20T06:00:00+00:00"
+   },
+   {
+    "title": "No habrá revancha particular de Iñigo Vicente contra ‘su’ Athletic",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/no-habra-revancha-particular-de-inigo-vicente-contra-su-athletic-f202612-n/",
+    "published": "2026-12-19T17:14:32+00:00"
+   },
+   {
+    "title": "San Mamés, ese infierno para el Betis",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/san-mames-ese-infierno-para-el-betis-f202612-n/",
+    "published": "2026-12-19T17:28:39+00:00"
+   },
+   {
+    "title": "0-0: El Bilbao Athletic se tiene que conformar con un punto jugando con uno más",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261219/1004264908/cronica.html",
+    "published": "2026-12-19T14:18:16+00:00"
+   },
+   {
+    "title": "Real Betis : Antony fait face à de nouvelles accusations accablantes !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a3695261982521826095-real-betis-antony-fait-face-a-de-nouvelles-accusations-accablantes",
+    "published": "2026-12-19T12:35:44+00:00"
+   },
+   {
+    "title": "Roberto Martinez va devenir sélectionneur des États-Unis, selon The Athletic",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Roberto-martinez-va-devenir-selectionneur-des-etats-unis-selon-the-athletic/1751880#at_medium=RSS_feeds",
+    "published": "2026-12-18T16:44:43+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.783128398536004,
+  "A": 1.2379788264316476
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 25,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Ath Bilbao : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Betis : 3 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (9 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 41%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Ath Bilbao : 3 blessés ou suspendus.",
+  "Écart notable avec le marché (9 pts).",
+  "Pas de favori net : résultat très ouvert.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Ath Bilbao 8 pts, Betis 8 pts.",
+  "Buts attendus par le modèle : 1.8 – 1.2.",
+  "Blessés ou suspendus : Ath Bilbao 3, Betis 3.",
+  "Météo au coup d'envoi : Bruine, 13 °C, pluie 0.2 mm, vent 14 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVNVD",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs La Coruna",
+     "V 5-0 vs Vallecano",
+     "N 1-1 vs Real Madrid",
+     "V 4-3 vs Malaga",
+     "D 0-1 vs Espanol"
+    ]
+   },
+   "away": {
+    "serie": "NNVDV",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs Santander",
+     "N 0-0 vs Como",
+     "V 6-5 vs Ath Madrid",
+     "D 0-1 vs Vallecano",
+     "V 2-0 vs Slovan Bratislava"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "Y. Alvarez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "U. Egiluz",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Guruzeta",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "H. Bellerin",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Lo Celso",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Losada",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine",
+   "temp_c": 12.7,
+   "pluie_mm": 0.2,
+   "vent_kmh": 13.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 2,
+   "away_wins": 1,
+   "goals_avg": 3.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.783128398536004,
+    "A": 1.2379788264316476
+   },
+   "saison": {
+    "home": {
+     "pour": 1.72,
+     "contre": 1.07
+    },
+    "away": {
+     "pour": 1.6,
+     "contre": 1.81
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.68,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.68,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.86,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.56,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.05,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5048025613660619,
+    "D": 0.2447527570259694,
+    "A": 0.2504446816079687
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.42,
+    "D": 0.25,
+    "A": 0.33
+   },
+   "plus_de_2_5": 0.5815213432675871,
+   "les_deux_marquent": 0.6039558589789511,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Ath Bilbao",
+   "prob": 0.42
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 25,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Betis",
+    "prob": 0.33,
+    "best_price": 3.68,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 3.03,
+    "edge_pct": 21.4
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Ath Bilbao, malgré 3 absences majeures, montre une forme récente solide (4V-2N) avec un match nul contre le Real Madrid. Betis, en difficulté défensive (3 absences), a un historique désastreux à San Mamés (3D en 6 matchs). Les xG (1.78 vs 1.24) et l'écart Elo (1630 vs 1555) penchent légèrement pour l'extérieur, mais le risque de surprise (25/100) et les absences rendent le match très ouvert. Verdict : match serré avec une probabilité élevée de buts (68% pour +1.5) et une tendance au match nul (25% ajusté)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.42,
+   "label": "Victoire Ath Bilbao"
+  },
+  "N": {
+   "p": 0.25,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.33,
+   "label": "Victoire Betis"
+  },
+  "1N": {
+   "p": 0.67,
+   "label": "Ath Bilbao ou nul"
+  },
+  "N2": {
+   "p": 0.58,
+   "label": "Nul ou Betis"
+  },
+  "12": {
+   "p": 0.75,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9475,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8077,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5815,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3575,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1923,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4185,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6425,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8117,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.604,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.396,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7936,
+   "label": "Ath Bilbao marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7579,
+   "label": "Betis marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.42,
+   "N": 0.25,
+   "2": 0.33,
+   "1N": 0.67,
+   "N2": 0.58,
+   "12": 0.75,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.62,
+   "BTTS_N": 0.38
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-20T17:14:33+00:00",
+ "sha256": "02e273cf808f79ef316e78933354f2ed1d4ac508ce49cdefed8664f835483a18"
+}

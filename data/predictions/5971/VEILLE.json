@@ -1,0 +1,581 @@
+{
+ "match_id": 5971,
+ "match": {
+  "id": 5971,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Chelsea",
+  "away": "Aston Villa",
+  "home_crest": "https://media.api-sports.io/football/teams/49.png",
+  "away_crest": "https://media.api-sports.io/football/teams/66.png",
+  "utc_date": "2026-12-21T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4162088280724187,
+  "D": 0.22966083066501924,
+  "A": 0.35413034126256204
+ },
+ "final_probs": {
+  "H": 0.384375,
+  "D": 0.32,
+  "A": 0.29562499999999997
+ },
+ "market_probs": {
+  "H": 0.4620255400945562,
+  "D": 0.25006536963880627,
+  "A": 0.2879090902666374
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.38,
+   "D": 0.32,
+   "A": 0.3
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.38,
+     "D": 0.32,
+     "A": 0.3
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 9,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Risque de match très ouvert avec plusieurs absences et une dynamique équilibrée."
+     },
+     {
+      "direction": "away",
+      "points": -5,
+      "data_ref": "elo.probs.A",
+      "reason": "Avantage Elo légèrement en faveur de l'Aston Villa malgré un rating inférieur."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "forme_domicile[1]",
+      "reason": "Chelsea a remporté son dernier match 3-0 contre Liverpool, un résultat encourageant."
+     }
+    ],
+    "arguments": [
+     "Chelsea et Aston Villa ont des effectifs très réduits avec 4 absences majeures chacun.",
+     "Les confrontations récentes montrent une tendance à des scores serrés (3,17 buts en moyenne).",
+     "Aston Villa est invaincu sur ses 4 derniers matchs, mais Chelsea reste solide à domicile."
+    ],
+    "doubts": [
+     "L'impact des absences massives sur la qualité du jeu et la capacité offensive des deux équipes.",
+     "La fatigue accumulée après une période de matchs intenses pour les deux clubs.",
+     "L'absence de données sur les compositions officielles pourrait masquer des ajustements tactiques."
+    ],
+    "summary": "Chelsea affiche une forme irrégulière avec 2 victoires et 2 défaites en 5 matchs, mais reste dangereux à domicile. Aston Villa, invaincu sur ses 4 derniers matchs, peine à s'imposer face à des équipes de haut niveau. Les absences (notamment Onana et Cisse) réduisent la profondeur de banc des deux équipes. Les xG (1.89 vs 1.63) suggèrent un match équilibré. Verdict : un match serré avec une légère tendance vers le nul, mais le risque de surprise est élevé en raison des incertitudes tactiques.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.45,
+     "BTTS": 0.52
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.38,
+     "D": 0.32,
+     "A": 0.3
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 9,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Risque de match très ouvert avec plusieurs absences et une dynamique équilibrée."
+     },
+     {
+      "direction": "away",
+      "points": -5,
+      "data_ref": "elo.probs.A",
+      "reason": "Avantage Elo légèrement en faveur de l'Aston Villa malgré un rating inférieur."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "forme_domicile[1]",
+      "reason": "Chelsea a remporté son dernier match 3-0 contre Liverpool, un résultat encourageant."
+     }
+    ],
+    "arguments": [
+     "Chelsea et Aston Villa ont des effectifs très réduits avec 4 absences majeures chacun.",
+     "Les confrontations récentes montrent une tendance à des scores serrés (3,17 buts en moyenne).",
+     "Aston Villa est invaincu sur ses 4 derniers matchs, mais Chelsea reste solide à domicile."
+    ],
+    "doubts": [
+     "L'impact des absences massives sur la qualité du jeu et la capacité offensive des deux équipes.",
+     "La fatigue accumulée après une période de matchs intenses pour les deux clubs.",
+     "L'absence de données sur les compositions officielles pourrait masquer des ajustements tactiques."
+    ],
+    "summary": "Chelsea affiche une forme irrégulière avec 2 victoires et 2 défaites en 5 matchs, mais reste dangereux à domicile. Aston Villa, invaincu sur ses 4 derniers matchs, peine à s'imposer face à des équipes de haut niveau. Les absences (notamment Onana et Cisse) réduisent la profondeur de banc des deux équipes. Les xG (1.89 vs 1.63) suggèrent un match équilibré. Verdict : un match serré avec une légère tendance vers le nul, mais le risque de surprise est élevé en raison des incertitudes tactiques.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.45,
+     "BTTS": 0.52
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.38,
+   "D": 0.32,
+   "A": 0.3
+  },
+  "raw_average": {
+   "H": 0.38,
+   "D": 0.32,
+   "A": 0.3
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Chelsea vs Aston Villa prediction: Strike duo can net in high-scoring Stamford Bridge draw",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/chelsea-vs-aston-villa-prediction-strike-duo-can-net-in-high-scoring-stamford-bridge-draw",
+    "published": "2026-12-20T07:36:27+00:00"
+   },
+   {
+    "title": "Chelsea reach decision on selling Estevao to Arsenal for £90m in January",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-chelsea-estevao-january-transfer-decision-reached",
+    "published": "2026-12-19T21:16:09+00:00"
+   },
+   {
+    "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T18:37:44+00:00"
+   },
+   {
+    "title": "Chelsea edge past Brighton to extend WSL lead ahead of winter break",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/report/575839",
+    "published": "2026-12-19T14:00:00+00:00"
+   },
+   {
+    "title": "Brighton vs Chelsea LIVE!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/live/575839",
+    "published": "2026-12-18T12:10:00+00:00"
+   },
+   {
+    "title": "The 20 most expensive January signings ever, dominated by Chelsea and Manchester City",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/the-20-most-expensive-january-transfer-window-signings-ever",
+    "published": "2026-12-19T08:00:47+00:00"
+   },
+   {
+    "title": "Kirby: Would I celebrate against Chelsea? We've got to get past them first!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
+    "published": "2026-12-17T10:30:00+00:00"
+   },
+   {
+    "title": "Paris FC, Barcelone, Chelsea... le parcours possible d'OL Lyonnes en Ligue des champions",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Paris-fc-barcelone-chelsea-le-parcours-possible-d-ol-lyonnes-en-ligue-des-champions/1751826#at_medium=RSS_feeds",
+    "published": "2026-12-18T14:33:25+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.8946119227384892,
+  "A": 1.6268786665780743
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 27,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Aston Villa est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Chelsea : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Aston Villa : 4 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Chelsea : 4 blessés ou suspendus.",
+  "Aston Villa est invaincu sur ses 4 derniers matchs.",
+  "Pas de favori net : résultat très ouvert.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Chelsea 7 pts, Aston Villa 9 pts.",
+  "Buts attendus par le modèle : 1.9 – 1.6.",
+  "Blessés ou suspendus : Chelsea 4, Aston Villa 4.",
+  "Météo au coup d'envoi : Couvert, 8 °C, pluie 0 mm, vent 14 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVDD",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 3-3 vs Man City",
+     "V 3-0 vs Liverpool",
+     "V 2-1 vs Crystal Palace",
+     "D 2-3 vs Nott'm Forest",
+     "D 1-4 vs Leeds"
+    ]
+   },
+   "away": {
+    "serie": "VNNVN",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 6-0 vs Coventry",
+     "N 1-1 vs Paris SG",
+     "N 3-3 vs Crystal Palace",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Ipswich"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Anselmino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Emegha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hato",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. James",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Nicoll-Jazuli",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "M. Cisse",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Madjo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Onana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Ruggeri",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Mings",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 8.3,
+   "pluie_mm": 0.0,
+   "vent_kmh": 13.7,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 3.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.8946119227384892,
+    "A": 1.6268786665780743
+   },
+   "saison": {
+    "home": {
+     "pour": 1.43,
+     "contre": 1.61
+    },
+    "away": {
+     "pour": 1.6,
+     "contre": 1.56
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.25,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.73,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.0,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.45,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.28,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4620255400945562,
+    "D": 0.25006536963880627,
+    "A": 0.2879090902666374
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.384375,
+    "D": 0.32,
+    "A": 0.29562499999999997
+   },
+   "plus_de_2_5": 0.6831076066034504,
+   "les_deux_marquent": 0.6885734805295203,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Chelsea",
+   "prob": 0.384
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 27,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "D",
+    "label": "Match nul",
+    "prob": 0.32,
+    "best_price": 3.73,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 3.12,
+    "edge_pct": 19.4
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Chelsea affiche une forme irrégulière avec 2 victoires et 2 défaites en 5 matchs, mais reste dangereux à domicile. Aston Villa, invaincu sur ses 4 derniers matchs, peine à s'imposer face à des équipes de haut niveau. Les absences (notamment Onana et Cisse) réduisent la profondeur de banc des deux équipes. Les xG (1.89 vs 1.63) suggèrent un match équilibré. Verdict : un match serré avec une légère tendance vers le nul, mais le risque de surprise est élevé en raison des incertitudes tactiques."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3844,
+   "label": "Victoire Chelsea"
+  },
+  "N": {
+   "p": 0.32,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2956,
+   "label": "Victoire Aston Villa"
+  },
+  "1N": {
+   "p": 0.7044,
+   "label": "Chelsea ou nul"
+  },
+  "N2": {
+   "p": 0.6156,
+   "label": "Nul ou Aston Villa"
+  },
+  "12": {
+   "p": 0.68,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9662,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8706,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6831,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.468,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1294,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3169,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.532,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7214,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6886,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3114,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8405,
+   "label": "Chelsea marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8143,
+   "label": "Aston Villa marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.38,
+   "N": 0.32,
+   "2": 0.3,
+   "1N": 0.7,
+   "N2": 0.62,
+   "12": 0.68,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.52,
+   "BTTS_N": 0.48
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-20T17:15:06+00:00",
+ "sha256": "7faf2bcb3cc38187353b6eaa187e8eec4b36cfba2315d1205a0e668ceaf6b390"
+}

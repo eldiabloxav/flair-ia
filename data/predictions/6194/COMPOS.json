@@ -1,0 +1,575 @@
+{
+ "match_id": 6194,
+ "match": {
+  "id": 6194,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Alaves",
+  "away": "Elche",
+  "home_crest": "https://media.api-sports.io/football/teams/542.png",
+  "away_crest": "https://media.api-sports.io/football/teams/797.png",
+  "utc_date": "2026-12-20T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5186578582732825,
+  "D": 0.25060156983201676,
+  "A": 0.23074057189470074
+ },
+ "final_probs": {
+  "H": 0.54,
+  "D": 0.25,
+  "A": 0.21
+ },
+ "market_probs": {
+  "H": 0.5264858336577455,
+  "D": 0.2653947662852396,
+  "A": 0.20811940005701485
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.54,
+   "D": 0.25,
+   "A": 0.21
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.54,
+     "D": 0.25,
+     "A": 0.21
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 2.5,
+      "data_ref": "elo.rating_home",
+      "reason": "L'écart Elo (1490 vs 1438) favorise légèrement le Alavés."
+     },
+     {
+      "direction": "away",
+      "points": 1.5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "La motivation forte d'Elche pour le maintien pourrait perturber l'avantage théorique d'Alavés."
+     },
+     {
+      "direction": "home",
+      "points": -1.0,
+      "data_ref": "absences",
+      "reason": "Alavés perd 5 joueurs clés (dont 2 ACL), ce qui réduit sa capacité offensive."
+     },
+     {
+      "direction": "away",
+      "points": 0.8,
+      "data_ref": "absences",
+      "reason": "Elche perd 4 joueurs, mais son effectif est moins impacté que celui d'Alavés."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Alavés, favori théorique, a un avantage Elo modéré mais souffre de nombreuses absences.",
+     "Elche, en lutte pour le maintien, pourrait jouer avec une intensité défensive élevée.",
+     "Les confrontations récentes montrent une tendance aux matchs serrés (2 nuls en 2 matchs)."
+    ],
+    "doubts": [
+     "L'impact réel des absences sur Alavés est difficile à quantifier sans données sur les remplaçants.",
+     "La motivation d'Elche pourrait compenser partiellement son infériorité statistique.",
+     "La météo (bruine) pourrait favoriser un jeu plus lent et moins spectaculaire."
+    ],
+    "summary": "Alavés, en milieu de tableau, affronte Elche, lanterne rouge avec un enjeu vital. Les absences massives (5 joueurs) chez les locaux réduisent leur potentiel offensif, mais leur avantage Elo (1490 vs 1438) et leur forme récente (2 victoires) restent des atouts. Elche, malgré 4 absences, mise sur sa motivation pour le maintien et une défense organisée. Les xG (1.63 vs 1.08) penchent pour une victoire d'Alavés, mais les ajustements (absences, motivation) rendent le pronostic moins tranché. Le score probable se situerait autour de 2-1, avec une probabilité modérée de buts (plus de 1.5 buts).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.72,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.54,
+     "D": 0.25,
+     "A": 0.21
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 2.5,
+      "data_ref": "elo.rating_home",
+      "reason": "L'écart Elo (1490 vs 1438) favorise légèrement le Alavés."
+     },
+     {
+      "direction": "away",
+      "points": 1.5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "La motivation forte d'Elche pour le maintien pourrait perturber l'avantage théorique d'Alavés."
+     },
+     {
+      "direction": "home",
+      "points": -1.0,
+      "data_ref": "absences",
+      "reason": "Alavés perd 5 joueurs clés (dont 2 ACL), ce qui réduit sa capacité offensive."
+     },
+     {
+      "direction": "away",
+      "points": 0.8,
+      "data_ref": "absences",
+      "reason": "Elche perd 4 joueurs, mais son effectif est moins impacté que celui d'Alavés."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Alavés, favori théorique, a un avantage Elo modéré mais souffre de nombreuses absences.",
+     "Elche, en lutte pour le maintien, pourrait jouer avec une intensité défensive élevée.",
+     "Les confrontations récentes montrent une tendance aux matchs serrés (2 nuls en 2 matchs)."
+    ],
+    "doubts": [
+     "L'impact réel des absences sur Alavés est difficile à quantifier sans données sur les remplaçants.",
+     "La motivation d'Elche pourrait compenser partiellement son infériorité statistique.",
+     "La météo (bruine) pourrait favoriser un jeu plus lent et moins spectaculaire."
+    ],
+    "summary": "Alavés, en milieu de tableau, affronte Elche, lanterne rouge avec un enjeu vital. Les absences massives (5 joueurs) chez les locaux réduisent leur potentiel offensif, mais leur avantage Elo (1490 vs 1438) et leur forme récente (2 victoires) restent des atouts. Elche, malgré 4 absences, mise sur sa motivation pour le maintien et une défense organisée. Les xG (1.63 vs 1.08) penchent pour une victoire d'Alavés, mais les ajustements (absences, motivation) rendent le pronostic moins tranché. Le score probable se situerait autour de 2-1, avec une probabilité modérée de buts (plus de 1.5 buts).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.72,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.54,
+   "D": 0.25,
+   "A": 0.21
+  },
+  "raw_average": {
+   "H": 0.54,
+   "D": 0.25,
+   "A": 0.21
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Alavés - Elche, en directo | Sigue LaLiga EA Sports, en vivo",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/laliga/20261220/1004263617/alaves-elche-directo-sigue-laliga-ea-sports-vivo.html",
+    "published": "2026-12-20T16:55:00+00:00"
+   },
+   {
+    "title": "Alavés - Elche, en directo: LaLiga EA Sports, hoy en vivo",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/alaves-elche-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+    "published": "2026-12-20T16:55:01+00:00"
+   },
+   {
+    "title": "El Alavés mira a Europa y el Elche, tras anunciar a Coudet como nuevo técnico, a la permanencia",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/laliga/20261220/1004264962/alaves-mira-europa-elche-permanencia-ultimo-partido-ano.html",
+    "published": "2026-12-20T06:00:00+00:00"
+   },
+   {
+    "title": "Alineación posible del Alavés ante el Elche en LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/alineacion-posible-del-alaves-ante-el-elche-en-laliga-ea-sports-f202612-n/",
+    "published": "2026-12-19T23:56:59+00:00"
+   },
+   {
+    "title": "Alineación posible del Elche ante el Alavés en LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/alineacion-posible-del-elche-ante-el-alaves-en-laliga-ea-sports-f202612-n/",
+    "published": "2026-12-19T23:57:32+00:00"
+   },
+   {
+    "title": "OFICIAL: Eduardo Coudet é o sucessor de Anselmi no Elche",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/espanha/oficial-eduardo-coudet-e-o-sucessor-de-anselmi-no-elche",
+    "published": "2026-12-19T22:50:38+00:00"
+   },
+   {
+    "title": "Coudet vuelve a dirigir tras su paso por River: reemplazará a Martín Anselmi en Elche",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/espana/coudet-vuelve-dirigir-elche-espana_0_mHWfhOamK7.html",
+    "published": "2026-12-19T20:57:34+00:00"
+   },
+   {
+    "title": "Chacho Coudet, nuevo entrenador del Elche",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/elche-cf/20261219/1004265092/chacho-coudet-nuevo-entrenador-elche.html",
+    "published": "2026-12-19T21:02:22+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.6337911781140466,
+  "A": 1.0781526022510137
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 30,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Alaves (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Elche joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Alaves : 5 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Elche : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Alaves : 5 blessés ou suspendus.",
+  "Elche joue le maintien (motivation forte).",
+  "Alaves (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Alaves est nettement mieux classé à l'Elo (+112 points, terrain compris).",
+  "Forme sur 5 matchs : Alaves 9 pts, Elche 2 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.1.",
+  "Blessés ou suspendus : Alaves 5, Elche 4.",
+  "Météo au coup d'envoi : Bruine, 7 °C, pluie 0.9 mm, vent 16 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NNVVN",
+    "points_sur_15": 9,
+    "matchs": [
+     "N 3-3 vs Levante",
+     "N 2-2 vs Espanol",
+     "V 2-1 vs Real Madrid",
+     "V 3-1 vs La Coruna",
+     "N 0-0 vs Sevilla"
+    ]
+   },
+   "away": {
+    "serie": "NDDND",
+    "points_sur_15": 2,
+    "matchs": [
+     "N 0-0 vs Sevilla",
+     "D 0-2 vs Osasuna",
+     "D 2-3 vs Ath Madrid",
+     "N 1-1 vs Levante",
+     "D 0-2 vs Betis"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "F. Garces",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Guevara",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Novoa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Rodriguez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Sivera",
+     "motif": "Suspension"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "F. Buonanotte",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "T. Lemar",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Redondo Solari",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "Y. Santiago",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine",
+   "temp_c": 7.1,
+   "pluie_mm": 0.9,
+   "vent_kmh": 15.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.6337911781140466,
+    "A": 1.0781526022510137
+   },
+   "saison": {
+    "home": {
+     "pour": 1.51,
+     "contre": 1.39
+    },
+    "away": {
+     "pour": 1.11,
+     "contre": 1.65
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.35,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.65,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.79,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.81,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.75,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5264858336577455,
+    "D": 0.2653947662852396,
+    "A": 0.20811940005701485
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.54,
+    "D": 0.25,
+    "A": 0.21
+   },
+   "plus_de_2_5": 0.5092959676069362,
+   "les_deux_marquent": 0.5283981907632426,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Alaves",
+   "prob": 0.54
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 30,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Alavés, en milieu de tableau, affronte Elche, lanterne rouge avec un enjeu vital. Les absences massives (5 joueurs) chez les locaux réduisent leur potentiel offensif, mais leur avantage Elo (1490 vs 1438) et leur forme récente (2 victoires) restent des atouts. Elche, malgré 4 absences, mise sur sa motivation pour le maintien et une défense organisée. Les xG (1.63 vs 1.08) penchent pour une victoire d'Alavés, mais les ajustements (absences, motivation) rendent le pronostic moins tranché. Le score probable se situerait autour de 2-1, avec une probabilité modérée de buts (plus de 1.5 buts)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.54,
+   "label": "Victoire Alaves"
+  },
+  "N": {
+   "p": 0.25,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.21,
+   "label": "Victoire Elche"
+  },
+  "1N": {
+   "p": 0.79,
+   "label": "Alaves ou nul"
+  },
+  "N2": {
+   "p": 0.46,
+   "label": "Nul ou Elche"
+  },
+  "12": {
+   "p": 0.75,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9296,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7575,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5093,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2885,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2425,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4907,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7115,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8611,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5284,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4716,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8125,
+   "label": "Alaves marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6455,
+   "label": "Elche marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.54,
+   "N": 0.25,
+   "2": 0.21,
+   "1N": 0.79,
+   "N2": 0.46,
+   "12": 0.75,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.72,
+   "+3.5": 0.28,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-20T17:13:23+00:00",
+ "sha256": "c93746476d7775cdb7088e16b7ec73ae7e83e65fcd6909f1c53a2b59ca3e6f61"
+}

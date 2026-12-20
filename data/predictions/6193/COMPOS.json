@@ -1,0 +1,594 @@
+{
+ "match_id": 6193,
+ "match": {
+  "id": 6193,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Getafe",
+  "away": "Levante",
+  "home_crest": "https://media.api-sports.io/football/teams/546.png",
+  "away_crest": "https://media.api-sports.io/football/teams/539.png",
+  "utc_date": "2026-12-20T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.38887612154370477,
+  "D": 0.3126872888240959,
+  "A": 0.2984365896321993
+ },
+ "final_probs": {
+  "H": 0.36,
+  "D": 0.33,
+  "A": 0.31
+ },
+ "market_probs": {
+  "H": 0.39803211557055374,
+  "D": 0.3000549794301098,
+  "A": 0.3019129049993365
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.36,
+   "D": 0.33,
+   "A": 0.31
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.36,
+     "D": 0.33,
+     "A": 0.31
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "Levante en lutte pour le maintien avec motivation forte et plus de repos."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Getafe affaibli par 7 absences et seulement 2.9 jours de repos."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Match très ouvert avec peu de buts attendus et contexte de maintien pour les deux équipes."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Getafe, 18e avec 0 point d'avance, affronte Levante 17e avec une motivation similaire pour éviter la relégation.",
+     "Les deux équipes ont des effectifs réduits (7 absences pour Getafe, 4 pour Levante) et un match attendu très serré (2.0 buts attendus).",
+     "Levante a plus de repos (8.2 jours) et joue à domicile sans pression européenne récente, contrairement à Getafe."
+    ],
+    "doubts": [
+     "Une victoire de Getafe pourrait être compromise par leur fatigue accumulée (coupe d'Europe + 2.9 jours de repos).",
+     "Levante pourrait profiter d'un Getafe désorganisé défensivement à cause des absences en défense."
+    ],
+    "summary": "Getafe, en difficulté (18e, 0 pt d'avance), affronte Levante (17e) dans un match crucial pour le maintien. Les deux équipes sont affaiblies (7 absences côté Getafe, 4 côté Levante) et le match est attendu très serré (2.0 buts attendus). Levante a l'avantage du repos (8.2 jours) et une motivation forte, tandis que Getafe cumule fatigue (coupe d'Europe récente) et effectif réduit. Le pronostic suggère un match équilibré avec une légère préférence pour un match nul (1-1), mais le risque de surprise reste élevé en raison du contexte serré.",
+    "goals": {
+     "O1.5": 0.52,
+     "U3.5": 0.78,
+     "BTTS": 0.48
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.36,
+     "D": 0.33,
+     "A": 0.31
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "Levante en lutte pour le maintien avec motivation forte et plus de repos."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Getafe affaibli par 7 absences et seulement 2.9 jours de repos."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Match très ouvert avec peu de buts attendus et contexte de maintien pour les deux équipes."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Getafe, 18e avec 0 point d'avance, affronte Levante 17e avec une motivation similaire pour éviter la relégation.",
+     "Les deux équipes ont des effectifs réduits (7 absences pour Getafe, 4 pour Levante) et un match attendu très serré (2.0 buts attendus).",
+     "Levante a plus de repos (8.2 jours) et joue à domicile sans pression européenne récente, contrairement à Getafe."
+    ],
+    "doubts": [
+     "Une victoire de Getafe pourrait être compromise par leur fatigue accumulée (coupe d'Europe + 2.9 jours de repos).",
+     "Levante pourrait profiter d'un Getafe désorganisé défensivement à cause des absences en défense."
+    ],
+    "summary": "Getafe, en difficulté (18e, 0 pt d'avance), affronte Levante (17e) dans un match crucial pour le maintien. Les deux équipes sont affaiblies (7 absences côté Getafe, 4 côté Levante) et le match est attendu très serré (2.0 buts attendus). Levante a l'avantage du repos (8.2 jours) et une motivation forte, tandis que Getafe cumule fatigue (coupe d'Europe récente) et effectif réduit. Le pronostic suggère un match équilibré avec une légère préférence pour un match nul (1-1), mais le risque de surprise reste élevé en raison du contexte serré.",
+    "goals": {
+     "O1.5": 0.52,
+     "U3.5": 0.78,
+     "BTTS": 0.48
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.36,
+   "D": 0.33,
+   "A": 0.31
+  },
+  "raw_average": {
+   "H": 0.36,
+   "D": 0.33,
+   "A": 0.31
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Getafe - Levante, en directo | Sigue el partido de LaLiga EA Sports, en vivo",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/laliga/20261220/1004263620/getafe-levante-directo-sigue-partido-laliga-ea-sports-vivo.html",
+    "published": "2026-12-20T17:00:01+00:00"
+   },
+   {
+    "title": "Getafe - Levante en directo: LaLiga EA Sports hoy en vivo",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/getafe-levante-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+    "published": "2026-12-20T16:57:00+00:00"
+   },
+   {
+    "title": "Getafe-Levante, duelo directo para evitar una pesadilla antes de Navidad",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/laliga/20261220/1004264955/getafe-levante-duelo-directo-evitar-pesadilla-navidad.html",
+    "published": "2026-12-20T06:00:00+00:00"
+   },
+   {
+    "title": "Alineación posible del Levante ante el Getafe en LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/alineacion-posible-del-levante-ante-el-getafe-en-laliga-ea-sports-f202612-n/",
+    "published": "2026-12-19T23:58:07+00:00"
+   },
+   {
+    "title": "Luís Castro sopla las velas de su primer aniversario en Getafe",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/luis-castro-sopla-las-velas-de-su-primer-aniversario-en-getafe-f202612-n/",
+    "published": "2026-12-20T00:05:29+00:00"
+   },
+   {
+    "title": "Luis Castro, un año en el Levante: \"Me gusta estar aquí, pero no puedo prometer nada\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/levante/20261219/1004264887/luis-castro-ano-levante-me-gusta-no-prometer.html",
+    "published": "2026-12-19T11:15:39+00:00"
+   },
+   {
+    "title": "Tolu trapt in Getafe-val: 'Dit was echt een Mario Balotelli-moment'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/tolu-trapt-in-getafe-val-dit-was-echt-een-mario-balotelli-moment",
+    "published": "2026-12-18T15:25:00+00:00"
+   },
+   {
+    "title": "“Ik wil zulke acties nooit meer zien”: Ajax-trainer Míchel Sánchez is scherp voor Tolu (ex-Genk) na rode kaart en nederlaag tegen Getafe",
+    "source": "hln.be",
+    "link": "https://www.hln.be/buitenlands-voetbal/ik-wil-zulke-acties-nooit-meer-zien-ajax-trainer-michel-sanchez-is-scherp-voor-tolu-ex-genk-na-rode-kaart-en-nederlaag-tegen-getafe~a98b2f86b/",
+    "published": "2026-12-18T06:43:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 0.9854762163938937,
+  "A": 1.0338671306599083
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 61,
+  "level": "match piégeux",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Getafe : seulement 2.9 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Getafe : a joué en coupe d'Europe il y a 2.9 j"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Levante joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Getafe : 7 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Levante : 4 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.0 buts attendus) : un seul but peut tout changer"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 39%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Getafe : seulement 2.9 jours de repos.",
+  "Getafe : a joué en coupe d'Europe il y a 2.9 j.",
+  "Getafe : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Getafe est nettement mieux classé à l'Elo (+59 points, terrain compris).",
+  "Forme sur 5 matchs : Getafe 7 pts, Levante 3 pts.",
+  "Attention : Getafe : seulement 2.9 jours de repos.",
+  "Blessés ou suspendus : Getafe 7, Levante 4.",
+  "Météo au coup d'envoi : Couvert, 10 °C, pluie 0 mm, vent 11 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDVDN",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 2-1 vs Ajax",
+     "D 0-2 vs Sociedad",
+     "V 4-1 vs Inter Club d'Escaldes",
+     "D 0-3 vs Valencia",
+     "N 0-0 vs Espanol"
+    ]
+   },
+   "away": {
+    "serie": "NDDNN",
+    "points_sur_15": 3,
+    "matchs": [
+     "N 3-3 vs Alaves",
+     "D 1-2 vs Vallecano",
+     "D 1-3 vs Santander",
+     "N 1-1 vs Elche",
+     "N 0-0 vs Celta"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "D. Carvajal",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Dakonam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Davinchi",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "Juanmi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Mangala",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Terrats",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Uche",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "D. Requena",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "O. Rey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Sanchez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Toljan",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 9.6,
+   "pluie_mm": 0.0,
+   "vent_kmh": 11.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 0,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.9854762163938937,
+    "A": 1.0338671306599083
+   },
+   "saison": {
+    "home": {
+     "pour": 0.74,
+     "contre": 1.64
+    },
+    "away": {
+     "pour": 1.27,
+     "contre": 1.98
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.97,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.12,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.48,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 2.02,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.57,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.39803211557055374,
+    "D": 0.3000549794301098,
+    "A": 0.3019129049993365
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.36,
+    "D": 0.33,
+    "A": 0.31
+   },
+   "plus_de_2_5": 0.3285590695148238,
+   "les_deux_marquent": 0.40293625700763147,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Getafe",
+   "prob": 0.36
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 61,
+   "niveau": "match piégeux"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.671,
+    "best_price": 1.57,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.49,
+    "edge_pct": 5.4
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Getafe, en difficulté (18e, 0 pt d'avance), affronte Levante (17e) dans un match crucial pour le maintien. Les deux équipes sont affaiblies (7 absences côté Getafe, 4 côté Levante) et le match est attendu très serré (2.0 buts attendus). Levante a l'avantage du repos (8.2 jours) et une motivation forte, tandis que Getafe cumule fatigue (coupe d'Europe récente) et effectif réduit. Le pronostic suggère un match équilibré avec une légère préférence pour un match nul (1-1), mais le risque de surprise reste élevé en raison du contexte serré."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.36,
+   "label": "Victoire Getafe"
+  },
+  "N": {
+   "p": 0.33,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.31,
+   "label": "Victoire Levante"
+  },
+  "1N": {
+   "p": 0.69,
+   "label": "Getafe ou nul"
+  },
+  "N2": {
+   "p": 0.64,
+   "label": "Nul ou Levante"
+  },
+  "12": {
+   "p": 0.67,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8626,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6039,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3286,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1464,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3961,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6714,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8536,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9456,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4029,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5971,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6647,
+   "label": "Getafe marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6009,
+   "label": "Levante marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.36,
+   "N": 0.33,
+   "2": 0.31,
+   "1N": 0.69,
+   "N2": 0.64,
+   "12": 0.67,
+   "+1.5": 0.52,
+   "-1.5": 0.48,
+   "-3.5": 0.78,
+   "+3.5": 0.22,
+   "BTTS_O": 0.48,
+   "BTTS_N": 0.52
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-20T17:13:29+00:00",
+ "sha256": "5310f166d8a82a4e51b632abf9fcfe823becbf4216c11aaa722b84e5caa1eed8"
+}

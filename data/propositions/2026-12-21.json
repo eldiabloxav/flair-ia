@@ -72,6 +72,42 @@
    "prob": 0.8065,
    "price": null,
    "noted_at": "2026-12-19T23:11:01+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6192,
+   "match": "Ath Bilbao - Betis",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-21T20:00:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8117,
+   "price": null,
+   "noted_at": "2026-12-20T17:12:09+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 5971,
+   "match": "Chelsea - Aston Villa",
+   "competition": "Premier League",
+   "utc_date": "2026-12-21T20:00:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.32,
+   "price": 3.73,
+   "noted_at": "2026-12-20T17:12:09+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5971,
+   "match": "Chelsea - Aston Villa",
+   "competition": "Premier League",
+   "utc_date": "2026-12-21T20:00:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.32,
+   "price": 3.73,
+   "noted_at": "2026-12-20T17:12:09+00:00"
   }
  ],
  "combos": [
@@ -197,6 +233,21 @@
     "2026-12-21T20:00:00+00:00"
    ],
    "noted_at": "2026-12-19T23:11:01+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5971,
+     "EXT_MARQUE"
+    ],
+    [
+     6192,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.661,
+   "noted_at": "2026-12-20T17:12:09+00:00"
   }
  ]
 }
