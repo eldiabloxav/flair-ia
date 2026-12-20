@@ -1,0 +1,397 @@
+{
+ "match_id": 6418,
+ "match": {
+  "id": 6418,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Genoa",
+  "away": "Udinese",
+  "home_crest": "https://media.api-sports.io/football/teams/495.png",
+  "away_crest": "https://media.api-sports.io/football/teams/494.png",
+  "utc_date": "2026-12-20T17:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4791432822103294,
+  "D": 0.2634325650328635,
+  "A": 0.25742415275680686
+ },
+ "final_probs": {
+  "H": 0.47914328221032954,
+  "D": 0.26343256503286355,
+  "A": 0.2574241527568069
+ },
+ "market_probs": {
+  "H": 0.4327109959361565,
+  "D": 0.30673184522056657,
+  "A": 0.260557158843277
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Dove vedere Genoa-Udinese in tv? Dazn o Sky, orario",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153428001/dove_vedere_genoa-udinese_in_tv_dazn_o_sky_orario/",
+    "published": "2026-12-20T08:50:02+00:00"
+   },
+   {
+    "title": "Genoa, De Rossi non si fida dell'Udinese: chiudere il 2026 col sorriso davanti a Sucu",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/genoa-de-rossi-fida-udinese-chiudere-2026-sorriso-sucu-2305542",
+    "published": "2026-12-20T05:53:00+00:00"
+   },
+   {
+    "title": "De Rossi: \"Le distrazioni del Genoa? Vi racconto di Chiellini...\". Poi dà il bentornato a Ostigard",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/genoa/2026/12/18-153382321/de_rossi_le_distrazioni_del_genoa_vi_racconto_di_chiellini_poi_d_il_bentornato_a_ostigaard/",
+    "published": "2026-12-18T15:19:46+00:00"
+   },
+   {
+    "title": "Genoa-Udinese, le probabili formazioni: Traore sicuro del posto. Zaniolo centravanti",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/probabili-formazioni/genoa-udinese-probabili-formazioni-traore-sicuro-posto-zaniolo-centravanti-2304987",
+    "published": "2026-12-18T13:00:08+00:00"
+   },
+   {
+    "title": "Genoa, De Rossi: \"Udinese squadra peggiore da affrontare. Ostigard va in panchina\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/genoa-domenica-marassi-arriva-udinese-conferenza-stampa-de-rossi-2304960",
+    "published": "2026-12-18T13:19:00+00:00"
+   },
+   {
+    "title": "Zanetti hails ‘world-class’ Zaniolo and reveals Alaba’s help amid Udinese crisis",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/zanetti-zaniolo-world-class-alaba-help/",
+    "published": "2026-12-18T12:49:56+00:00"
+   },
+   {
+    "title": "Genoa-Udinese: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/18-153376262/genoa-udinese_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2026-12-18T09:33:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.3073204261612368,
+  "A": 1.0616417279576031
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Genoa (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Udinese joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Genoa (favori) a perdu 2 de ses 3 derniers matchs"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Genoa (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Udinese joue le maintien (motivation forte).",
+  "Genoa (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Genoa est nettement mieux classé à l'Elo (+104 points, terrain compris).",
+  "Forme sur 5 matchs : Genoa 4 pts, Udinese 4 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.1.",
+  "Blessés ou suspendus : Genoa 2, Udinese 2.",
+  "Météo au coup d'envoi : Couvert, 14 °C, pluie 0 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDVD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-3 vs Atalanta",
+     "N 2-2 vs Torino",
+     "D 0-4 vs Inter",
+     "V 2-0 vs Sassuolo",
+     "D 1-2 vs Milan"
+    ]
+   },
+   "away": {
+    "serie": "DDVND",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 2-3 vs Frosinone",
+     "D 0-4 vs Juventus",
+     "V 1-0 vs Fiorentina",
+     "N 1-1 vs Bologna",
+     "D 1-2 vs Venezia"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "L. Colombo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Nuredini",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "K. Davis",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Zanoli",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 13.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 11.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 2.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3073204261612368,
+    "A": 1.0616417279576031
+   },
+   "saison": {
+    "home": {
+     "pour": 1.02,
+     "contre": 1.47
+    },
+    "away": {
+     "pour": 1.15,
+     "contre": 1.98
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.45,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 3.13,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.22,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 2.17,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.51,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4327109959361565,
+    "D": 0.30673184522056657,
+    "A": 0.260557158843277
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.47914328221032954,
+    "D": 0.26343256503286355,
+    "A": 0.2574241527568069
+   },
+   "plus_de_2_5": 0.4221612988435707,
+   "les_deux_marquent": 0.4606589321248077,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Genoa",
+   "prob": 0.479
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Genoa",
+    "prob": 0.479,
+    "best_price": 2.22,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.09,
+    "edge_pct": 6.4
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4791,
+   "label": "Victoire Genoa"
+  },
+  "N": {
+   "p": 0.2634,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2574,
+   "label": "Victoire Udinese"
+  },
+  "1N": {
+   "p": 0.7426,
+   "label": "Genoa ou nul"
+  },
+  "N2": {
+   "p": 0.5209,
+   "label": "Nul ou Udinese"
+  },
+  "12": {
+   "p": 0.7366,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9088,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6823,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4222,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2148,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3177,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5778,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7852,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.908,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4607,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5393,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7561,
+   "label": "Genoa marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6134,
+   "label": "Udinese marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-20T11:43:53+00:00",
+ "sha256": "f899c67316193f3389edd4625141cd494e57ceae19c35bc2878a30be1db618c6"
+}

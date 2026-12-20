@@ -1,0 +1,422 @@
+{
+ "match_id": 6194,
+ "match": {
+  "id": 6194,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Alaves",
+  "away": "Elche",
+  "home_crest": "https://media.api-sports.io/football/teams/542.png",
+  "away_crest": "https://media.api-sports.io/football/teams/797.png",
+  "utc_date": "2026-12-20T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5186551296823732,
+  "D": 0.25060280147863234,
+  "A": 0.2307420688389944
+ },
+ "final_probs": {
+  "H": 0.5186551296823733,
+  "D": 0.2506028014786324,
+  "A": 0.23074206883899442
+ },
+ "market_probs": {
+  "H": 0.528725255904112,
+  "D": 0.2636422938159469,
+  "A": 0.207632450279941
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "El Alavés mira a Europa y el Elche, tras anunciar a Coudet como nuevo técnico, a la permanencia",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/laliga/20261220/1004264962/alaves-mira-europa-elche-permanencia-ultimo-partido-ano.html",
+    "published": "2026-12-20T06:00:00+00:00"
+   },
+   {
+    "title": "Alineación posible del Alavés ante el Elche en LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/alineacion-posible-del-alaves-ante-el-elche-en-laliga-ea-sports-f202612-n/",
+    "published": "2026-12-19T23:56:59+00:00"
+   },
+   {
+    "title": "Alineación posible del Elche ante el Alavés en LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/alineacion-posible-del-elche-ante-el-alaves-en-laliga-ea-sports-f202612-n/",
+    "published": "2026-12-19T23:57:32+00:00"
+   },
+   {
+    "title": "OFICIAL: Eduardo Coudet é o sucessor de Anselmi no Elche",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/espanha/oficial-eduardo-coudet-e-o-sucessor-de-anselmi-no-elche",
+    "published": "2026-12-19T22:50:38+00:00"
+   },
+   {
+    "title": "Coudet, nuevo entrenador del Elche",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/coudet-nuevo-entrenador-del-elche-f202612-n/",
+    "published": "2026-12-19T20:36:57+00:00"
+   },
+   {
+    "title": "Coudet vuelve a dirigir tras su paso por River: reemplazará a Martín Anselmi en Elche",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/espana/coudet-vuelve-dirigir-elche-espana_0_mHWfhOamK7.html",
+    "published": "2026-12-19T20:57:34+00:00"
+   },
+   {
+    "title": "Chacho Coudet, nuevo entrenador del Elche",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/elche-cf/20261219/1004265092/chacho-coudet-nuevo-entrenador-elche.html",
+    "published": "2026-12-19T21:02:22+00:00"
+   },
+   {
+    "title": "Sánchez Flores: \"El Elche es mucho mejor de lo que parece en la clasificación\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/alaves/20261218/1004264675/sanchez-flores-elche-mejor-parece-clasificacion.html",
+    "published": "2026-12-18T15:49:54+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.633771701521098,
+  "A": 1.07815825342662
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 30,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Alaves (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Elche joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Alaves : 5 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Elche : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Alaves : 5 blessés ou suspendus.",
+  "Elche joue le maintien (motivation forte).",
+  "Alaves (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Alaves est nettement mieux classé à l'Elo (+112 points, terrain compris).",
+  "Forme sur 5 matchs : Alaves 9 pts, Elche 2 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.1.",
+  "Blessés ou suspendus : Alaves 5, Elche 4.",
+  "Météo au coup d'envoi : Bruine légère, 8 °C, pluie 0.1 mm, vent 24 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NNVVN",
+    "points_sur_15": 9,
+    "matchs": [
+     "N 3-3 vs Levante",
+     "N 2-2 vs Espanol",
+     "V 2-1 vs Real Madrid",
+     "V 3-1 vs La Coruna",
+     "N 0-0 vs Sevilla"
+    ]
+   },
+   "away": {
+    "serie": "NDDND",
+    "points_sur_15": 2,
+    "matchs": [
+     "N 0-0 vs Sevilla",
+     "D 0-2 vs Osasuna",
+     "D 2-3 vs Ath Madrid",
+     "N 1-1 vs Levante",
+     "D 0-2 vs Betis"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "F. Garces",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Guevara",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Novoa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Rodriguez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Sivera",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "L. Boye",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "F. Buonanotte",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "T. Lemar",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Redondo Solari",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "Y. Santiago",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 7.9,
+   "pluie_mm": 0.1,
+   "vent_kmh": 23.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.633771701521098,
+    "A": 1.07815825342662
+   },
+   "saison": {
+    "home": {
+     "pour": 1.51,
+     "contre": 1.39
+    },
+    "away": {
+     "pour": 1.11,
+     "contre": 1.65
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.35,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.65,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.79,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.81,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.75,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.528725255904112,
+    "D": 0.2636422938159469,
+    "A": 0.207632450279941
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5186551296823733,
+    "D": 0.2506028014786324,
+    "A": 0.23074206883899442
+   },
+   "plus_de_2_5": 0.509292591452309,
+   "les_deux_marquent": 0.5283962341432407,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Alaves",
+   "prob": 0.519
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 30,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5187,
+   "label": "Victoire Alaves"
+  },
+  "N": {
+   "p": 0.2506,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2307,
+   "label": "Victoire Elche"
+  },
+  "1N": {
+   "p": 0.7693,
+   "label": "Alaves ou nul"
+  },
+  "N2": {
+   "p": 0.4813,
+   "label": "Nul ou Elche"
+  },
+  "12": {
+   "p": 0.7494,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9296,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7575,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5093,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2885,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2425,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4907,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7115,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8611,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5284,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4716,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8125,
+   "label": "Alaves marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6455,
+   "label": "Elche marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-20T11:43:53+00:00",
+ "sha256": "818287864da79a2a03c6c5cd044c70b2074328a0394057d329cd532551948579"
+}
