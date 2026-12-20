@@ -1,0 +1,529 @@
+{
+ "match_id": 6420,
+ "match": {
+  "id": 6420,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Torino",
+  "away": "Cagliari",
+  "home_crest": "https://media.api-sports.io/football/teams/503.png",
+  "away_crest": "https://media.api-sports.io/football/teams/490.png",
+  "utc_date": "2026-12-20T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.487746801715864,
+  "D": 0.2631971663131395,
+  "A": 0.24905603197099646
+ },
+ "final_probs": {
+  "H": 0.514375,
+  "D": 0.26,
+  "A": 0.22562500000000002
+ },
+ "market_probs": {
+  "H": 0.4618106753170156,
+  "D": 0.29932173400176937,
+  "A": 0.238867590681215
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.51,
+   "D": 0.26,
+   "A": 0.23
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.51,
+     "D": 0.26,
+     "A": 0.23
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 2.2,
+      "data_ref": "elo.probs.H",
+      "reason": "L'avantage Elo (1461 vs 1417) et la différence de 104 points suggèrent une légère surperformance du Torino à domicile."
+     },
+     {
+      "direction": "draw",
+      "points": 0.5,
+      "data_ref": "confrontations.draws",
+      "reason": "Les confrontations récentes montrent une tendance aux matchs serrés (1 nul en 6 matchs)."
+     },
+     {
+      "direction": "away",
+      "points": -1.1,
+      "data_ref": "forme_exterieur",
+      "reason": "La forme à l'extérieur de Cagliari est très faible (0V, 4D en 5 matchs)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Torino a un avantage Elo net et évolue à domicile avec un effectif proche de l'optimal (retour de Mina).",
+     "Cagliari affiche une forme désastreuse à l'extérieur (0 point en 5 matchs) et perd deux attaquants clés (Idrissi, Pellegri).",
+     "Les confrontations récentes penchent vers des matchs serrés (1 nul, 2.67 buts/match en moyenne)."
+    ],
+    "doubts": [
+     "La forme récente de Torino à domicile est irrégulière (2 nuls, 2 défaites en 5 matchs).",
+     "Le contexte de milieu de tableau réduit l'enjeu pour les deux équipes, pouvant favoriser un match ouvert.",
+     "La météo partiellement nuageuse pourrait influencer le rythme du match."
+    ],
+    "summary": "Torino, malgré une forme à domicile mitigée (2 nuls, 2 défaites en 5 matchs), bénéficie d'un avantage Elo et d'un retour de joueur clé (Mina). Cagliari, en crise à l'extérieur (0V en 5 matchs) et privé de deux attaquants, part largement favori des pronostics. Les confrontations récentes (1 nul, 2.67 buts/match) suggèrent un match serré, mais l'absence de pression au classement pourrait ouvrir le score. Le modèle Elo (51.4% pour Torino) et les ajustements (2.2 points pour l'avantage Elo) donnent un léger avantage aux Granata, avec une probabilité de 51% pour la victoire à domicile. La tendance aux matchs serrés (1-1 probable) et la forme défensive de Cagliari (4 matchs sans victoire) renforcent cette hypothèse.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.51,
+     "D": 0.26,
+     "A": 0.23
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 2.2,
+      "data_ref": "elo.probs.H",
+      "reason": "L'avantage Elo (1461 vs 1417) et la différence de 104 points suggèrent une légère surperformance du Torino à domicile."
+     },
+     {
+      "direction": "draw",
+      "points": 0.5,
+      "data_ref": "confrontations.draws",
+      "reason": "Les confrontations récentes montrent une tendance aux matchs serrés (1 nul en 6 matchs)."
+     },
+     {
+      "direction": "away",
+      "points": -1.1,
+      "data_ref": "forme_exterieur",
+      "reason": "La forme à l'extérieur de Cagliari est très faible (0V, 4D en 5 matchs)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Torino a un avantage Elo net et évolue à domicile avec un effectif proche de l'optimal (retour de Mina).",
+     "Cagliari affiche une forme désastreuse à l'extérieur (0 point en 5 matchs) et perd deux attaquants clés (Idrissi, Pellegri).",
+     "Les confrontations récentes penchent vers des matchs serrés (1 nul, 2.67 buts/match en moyenne)."
+    ],
+    "doubts": [
+     "La forme récente de Torino à domicile est irrégulière (2 nuls, 2 défaites en 5 matchs).",
+     "Le contexte de milieu de tableau réduit l'enjeu pour les deux équipes, pouvant favoriser un match ouvert.",
+     "La météo partiellement nuageuse pourrait influencer le rythme du match."
+    ],
+    "summary": "Torino, malgré une forme à domicile mitigée (2 nuls, 2 défaites en 5 matchs), bénéficie d'un avantage Elo et d'un retour de joueur clé (Mina). Cagliari, en crise à l'extérieur (0V en 5 matchs) et privé de deux attaquants, part largement favori des pronostics. Les confrontations récentes (1 nul, 2.67 buts/match) suggèrent un match serré, mais l'absence de pression au classement pourrait ouvrir le score. Le modèle Elo (51.4% pour Torino) et les ajustements (2.2 points pour l'avantage Elo) donnent un léger avantage aux Granata, avec une probabilité de 51% pour la victoire à domicile. La tendance aux matchs serrés (1-1 probable) et la forme défensive de Cagliari (4 matchs sans victoire) renforcent cette hypothèse.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.51,
+   "D": 0.26,
+   "A": 0.23
+  },
+  "raw_average": {
+   "H": 0.51,
+   "D": 0.26,
+   "A": 0.23
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 75,
+    "away": 50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Torino-Cagliari, le formazioni ufficiali: Simeone guida l'attacco granata. Pisacane ritrova Mina",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/torino-cagliari-formazioni-ufficiali-simeone-guida-attacco-granata-pisacane-ritrova-mina-2305659",
+    "published": "2026-12-20T13:07:33+00:00"
+   },
+   {
+    "title": "Torino - Cagliari, en directo | Serie A",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/serie-a/20261220/1004263452/torino-cagliari-directo-serie.html",
+    "published": "2026-12-20T13:00:00+00:00"
+   },
+   {
+    "title": "Serie A Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/serie-a-liveblog-atalanta-napoli-fiorentina-bo/",
+    "published": "2026-12-20T11:26:28+00:00"
+   },
+   {
+    "title": "Dove vedere Torino-Cagliari in tv? Dazn o Sky, orario",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153428094/dove_vedere_torino-cagliari_in_tv_dazn_o_sky_orario/",
+    "published": "2026-12-20T09:02:10+00:00"
+   },
+   {
+    "title": "Torino-Cagliari, i convocati di Pisacane: torna Mina, assente Kevin Carlos",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/torino-cagliari-convocati-pisacane-torna-mina-assente-kevin-carlos-2305446",
+    "published": "2026-12-19T20:22:01+00:00"
+   },
+   {
+    "title": "Torino, Abate: \"Sappiamo quanto Vlasic sia importante e quanto ci serva la sua miglior versione\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/torino-abate-sappiamo-vlasic-importante-serva-miglior-versione-2305350",
+    "published": "2026-12-19T15:15:09+00:00"
+   },
+   {
+    "title": "Il romanzo di Spalletti: Roma sapeva accenderlo, a Torino ancora anonimo",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/19-153398064/il_romanzo_di_spalletti_roma_sapeva_accenderlo_a_torino_ancora_anonimo/",
+    "published": "2026-12-19T07:34:15+00:00"
+   },
+   {
+    "title": "Cairo: \"Torino mi sposo, regalami tre punti contro il Cagliari\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/19-153391188/cairo_torino_mi_sposo_regalami_tre_punti_contro_il_cagliari/",
+    "published": "2026-12-19T05:30:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.3450441470743821,
+  "A": 1.0144725856418633
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 6,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Torino (favori) a peu d'enjeu au classement"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 49%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Torino (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Torino est nettement mieux classé à l'Elo (+104 points, terrain compris).",
+  "Forme sur 5 matchs : Torino 3 pts, Cagliari 4 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.0.",
+  "Blessés ou suspendus : Torino 1, Cagliari 1.",
+  "Météo au coup d'envoi : Partiellement nuageux, 9 °C, pluie 0 mm, vent 4 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NNDDN",
+    "points_sur_15": 3,
+    "matchs": [
+     "N 3-3 vs Inter",
+     "N 2-2 vs Genoa",
+     "D 1-2 vs Lazio",
+     "D 0-1 vs Napoli",
+     "N 1-1 vs Lecce"
+    ]
+   },
+   "away": {
+    "serie": "NDDDV",
+    "points_sur_15": 4,
+    "matchs": [
+     "N 0-0 vs Venezia",
+     "D 1-3 vs Fiorentina",
+     "D 0-1 vs Milan",
+     "D 0-2 vs Como",
+     "V 1-0 vs Frosinone"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "P. Pellegri",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "Riyad Idrissi",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 8.6,
+   "pluie_mm": 0.0,
+   "vent_kmh": 4.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 2.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3450441470743821,
+    "A": 1.0144725856418633
+   },
+   "saison": {
+    "home": {
+     "pour": 1.12,
+     "contre": 1.55
+    },
+    "away": {
+     "pour": 1.05,
+     "contre": 1.72
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.78,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.2,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.07,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.94,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.64,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4618106753170156,
+    "D": 0.29932173400176937,
+    "A": 0.238867590681215
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.514375,
+    "D": 0.26,
+    "A": 0.22562500000000002
+   },
+   "plus_de_2_5": 0.4196793176878688,
+   "les_deux_marquent": 0.4570324561081206,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Torino",
+   "prob": 0.514
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 6,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Torino",
+    "prob": 0.514,
+    "best_price": 2.07,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.94,
+    "edge_pct": 6.5
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Torino, malgré une forme à domicile mitigée (2 nuls, 2 défaites en 5 matchs), bénéficie d'un avantage Elo et d'un retour de joueur clé (Mina). Cagliari, en crise à l'extérieur (0V en 5 matchs) et privé de deux attaquants, part largement favori des pronostics. Les confrontations récentes (1 nul, 2.67 buts/match) suggèrent un match serré, mais l'absence de pression au classement pourrait ouvrir le score. Le modèle Elo (51.4% pour Torino) et les ajustements (2.2 points pour l'avantage Elo) donnent un léger avantage aux Granata, avec une probabilité de 51% pour la victoire à domicile. La tendance aux matchs serrés (1-1 probable) et la forme défensive de Cagliari (4 matchs sans victoire) renforcent cette hypothèse."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5144,
+   "label": "Victoire Torino"
+  },
+  "N": {
+   "p": 0.26,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2256,
+   "label": "Victoire Cagliari"
+  },
+  "1N": {
+   "p": 0.7744,
+   "label": "Torino ou nul"
+  },
+  "N2": {
+   "p": 0.4856,
+   "label": "Nul ou Cagliari"
+  },
+  "12": {
+   "p": 0.74,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9079,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6803,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4197,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2129,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3197,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5803,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7871,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9091,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.457,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.543,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7595,
+   "label": "Torino marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6055,
+   "label": "Cagliari marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.51,
+   "N": 0.26,
+   "2": 0.23,
+   "1N": 0.77,
+   "N2": 0.49,
+   "12": 0.74,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-20T13:44:38+00:00",
+ "sha256": "f594c5c4e7a89b4d2076f0f343d298d0319b1a80bf01e71d9b643645f8f4c4de"
+}

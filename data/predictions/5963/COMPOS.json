@@ -1,0 +1,531 @@
+{
+ "match_id": 5963,
+ "match": {
+  "id": 5963,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Brighton",
+  "away": "Ipswich",
+  "home_crest": "https://media.api-sports.io/football/teams/51.png",
+  "away_crest": "https://media.api-sports.io/football/teams/57.png",
+  "utc_date": "2026-12-20T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.8036214990271846,
+  "D": 0.13477139520669548,
+  "A": 0.061607105766119885
+ },
+ "final_probs": {
+  "H": 0.784375,
+  "D": 0.14,
+  "A": 0.075625
+ },
+ "market_probs": {
+  "H": 0.7450714248853588,
+  "D": 0.16116353616488632,
+  "A": 0.09376503894975476
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.78,
+   "D": 0.14,
+   "A": 0.08
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.78,
+     "D": 0.14,
+     "A": 0.08
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 0.03,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (373.8) et la probabilité Elo (0.839) suggèrent un avantage encore plus marqué pour Brighton."
+     },
+     {
+      "direction": "away",
+      "points": -0.02,
+      "data_ref": "modele_statistique.A",
+      "reason": "Les confrontations historiques (0 victoire à l'extérieur pour Ipswich) et la forme très défensive de Brighton à domicile réduisent légèrement la probabilité d'une victoire d'Ipswich."
+     },
+     {
+      "direction": "home",
+      "points": 0.02,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise (38%) lié à la fatigue de Brighton et à la motivation d'Ipswich justifie un ajustement à la hausse de la probabilité de victoire à domicile."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Brighton, favori logique, dispose d'un avantage Elo significatif (1633 vs 1319) et d'une probabilité statistique élevée (0.804).",
+     "Ipswich, en zone rouge, a une forme très irrégulière (4 défaites en 5 matchs) et des absences majeures (Furlong, Palacios).",
+     "Brighton a marqué au moins 1 but dans 4 de ses 5 derniers matchs, malgré une défense parfois fragile."
+    ],
+    "doubts": [
+     "La fatigue de Brighton (2.8 jours de repos + match en coupe d'Europe) pourrait limiter son efficacité offensive.",
+     "Ipswich, malgré son classement, a montré des signes de résistance (2 matchs nuls en 5).",
+     "Les conditions météo (vent à 20.9 km/h) pourraient perturber le jeu aérien, souvent utilisé par Brighton."
+    ],
+    "summary": "Brighton arrive avec une dynamique offensive correcte (2 buts marqués en 3 matchs) mais une défense fragile (3 buts encaissés en 5 matchs). Ipswich, dernier du classement, a perdu 4 de ses 5 derniers matchs mais a tenu en échec Aston Villa. Les absences clés (Furlong, Palacios) affaiblissent encore l'équipe visiteuse. Le modèle Elo et les stats de buts attendus (2.55 vs 0.77) penchent clairement pour une victoire des Seagulls. Verdict : Brighton l'emporte probablement (probabilité ~78%), avec un score probable de 2-0.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.55,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.78,
+     "D": 0.14,
+     "A": 0.08
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 0.03,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (373.8) et la probabilité Elo (0.839) suggèrent un avantage encore plus marqué pour Brighton."
+     },
+     {
+      "direction": "away",
+      "points": -0.02,
+      "data_ref": "modele_statistique.A",
+      "reason": "Les confrontations historiques (0 victoire à l'extérieur pour Ipswich) et la forme très défensive de Brighton à domicile réduisent légèrement la probabilité d'une victoire d'Ipswich."
+     },
+     {
+      "direction": "home",
+      "points": 0.02,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise (38%) lié à la fatigue de Brighton et à la motivation d'Ipswich justifie un ajustement à la hausse de la probabilité de victoire à domicile."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Brighton, favori logique, dispose d'un avantage Elo significatif (1633 vs 1319) et d'une probabilité statistique élevée (0.804).",
+     "Ipswich, en zone rouge, a une forme très irrégulière (4 défaites en 5 matchs) et des absences majeures (Furlong, Palacios).",
+     "Brighton a marqué au moins 1 but dans 4 de ses 5 derniers matchs, malgré une défense parfois fragile."
+    ],
+    "doubts": [
+     "La fatigue de Brighton (2.8 jours de repos + match en coupe d'Europe) pourrait limiter son efficacité offensive.",
+     "Ipswich, malgré son classement, a montré des signes de résistance (2 matchs nuls en 5).",
+     "Les conditions météo (vent à 20.9 km/h) pourraient perturber le jeu aérien, souvent utilisé par Brighton."
+    ],
+    "summary": "Brighton arrive avec une dynamique offensive correcte (2 buts marqués en 3 matchs) mais une défense fragile (3 buts encaissés en 5 matchs). Ipswich, dernier du classement, a perdu 4 de ses 5 derniers matchs mais a tenu en échec Aston Villa. Les absences clés (Furlong, Palacios) affaiblissent encore l'équipe visiteuse. Le modèle Elo et les stats de buts attendus (2.55 vs 0.77) penchent clairement pour une victoire des Seagulls. Verdict : Brighton l'emporte probablement (probabilité ~78%), avec un score probable de 2-0.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.55,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.78,
+   "D": 0.14,
+   "A": 0.08
+  },
+  "raw_average": {
+   "H": 0.78,
+   "D": 0.14,
+   "A": 0.08
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Brighton and Hove Albion - Ipswich Town, en directo | Premier League",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261220/1004263440/brighton-and-hove-albion-ipswich-town-directo-premier-league.html",
+    "published": "2026-12-20T13:00:00+00:00"
+   },
+   {
+    "title": "Ipswich change three at Brighton as Flemming and Maeda start LIVE!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/live/559597",
+    "published": "2026-12-20T12:23:00+00:00"
+   },
+   {
+    "title": "Watch Brighton vs Ipswich Town: FREE streams and TV channels",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-brighton-vs-ipswich-town-premier-league-2026-27-free",
+    "published": "2026-12-20T11:30:00+00:00"
+   },
+   {
+    "title": "Spicca Arsenal-Man United, Brighton per il podio: il programma di Premier League",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/spicca-arsenal-man-united-brighton-podio-programma-premier-league-2305613",
+    "published": "2026-12-20T10:56:45+00:00"
+   },
+   {
+    "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T18:37:44+00:00"
+   },
+   {
+    "title": "Chelsea edge past Brighton to extend WSL lead ahead of winter break",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/report/575839",
+    "published": "2026-12-19T14:00:00+00:00"
+   },
+   {
+    "title": "Brighton vs Chelsea LIVE!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/live/575839",
+    "published": "2026-12-18T12:10:00+00:00"
+   },
+   {
+    "title": "PSV gaat samenwerken met Bayern, Brighton, Kopenhagen, Sporting en Club Brugge",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/psv-gaat-samenwerken-met-bayern-brighton-kopenhagen-sporting-en-club-brugge",
+    "published": "2026-12-19T07:44:53+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.5546663188717926,
+  "A": 0.7739234577896248
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 38,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Brighton : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Brighton : a joué en coupe d'Europe il y a 2.8 j"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Brighton (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Ipswich joue le maintien (motivation forte)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 80%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Brighton : seulement 2.8 jours de repos.",
+  "Brighton : a joué en coupe d'Europe il y a 2.8 j.",
+  "Ipswich joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Brighton est nettement mieux classé à l'Elo (+374 points, terrain compris).",
+  "Forme sur 5 matchs : Brighton 7 pts, Ipswich 1 pts.",
+  "Attention : Brighton : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Brighton 1, Ipswich 2.",
+  "Météo au coup d'envoi : Couvert, 7 °C, pluie 0 mm, vent 21 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVNNN",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 1-1 vs Panathinaikos",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Monaco",
+     "N 0-0 vs Nott'm Forest",
+     "N 0-0 vs Bournemouth"
+    ]
+   },
+   "away": {
+    "serie": "DDDND",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-3 vs Newcastle",
+     "D 1-2 vs Leeds",
+     "D 0-2 vs Coventry",
+     "N 2-2 vs Aston Villa",
+     "D 0-2 vs Tottenham"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Tzimas",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "D. Furlong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Palacios",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 7.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 20.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 1.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.5546663188717926,
+    "A": 0.7739234577896248
+   },
+   "saison": {
+    "home": {
+     "pour": 1.87,
+     "contre": 1.35
+    },
+    "away": {
+     "pour": 1.13,
+     "contre": 1.91
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 9.25,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 5.9,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.29,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7450714248853588,
+    "D": 0.16116353616488632,
+    "A": 0.09376503894975476
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.784375,
+    "D": 0.14,
+    "A": 0.075625
+   },
+   "plus_de_2_5": 0.6462383633212354,
+   "les_deux_marquent": 0.4358924196828908,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Brighton",
+   "prob": 0.784
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 38,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Brighton arrive avec une dynamique offensive correcte (2 buts marqués en 3 matchs) mais une défense fragile (3 buts encaissés en 5 matchs). Ipswich, dernier du classement, a perdu 4 de ses 5 derniers matchs mais a tenu en échec Aston Villa. Les absences clés (Furlong, Palacios) affaiblissent encore l'équipe visiteuse. Le modèle Elo et les stats de buts attendus (2.55 vs 0.77) penchent clairement pour une victoire des Seagulls. Verdict : Brighton l'emporte probablement (probabilité ~78%), avec un score probable de 2-0."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7844,
+   "label": "Victoire Brighton"
+  },
+  "N": {
+   "p": 0.14,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0756,
+   "label": "Victoire Ipswich"
+  },
+  "1N": {
+   "p": 0.9244,
+   "label": "Brighton ou nul"
+  },
+  "N2": {
+   "p": 0.2156,
+   "label": "Nul ou Ipswich"
+  },
+  "12": {
+   "p": 0.86,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9609,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8481,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6462,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4259,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1519,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3538,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5741,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7575,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4359,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5641,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9321,
+   "label": "Brighton marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.4646,
+   "label": "Ipswich marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.78,
+   "N": 0.14,
+   "2": 0.08,
+   "1N": 0.92,
+   "N2": 0.22,
+   "12": 0.86,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.55,
+   "+3.5": 0.45,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-20T13:44:26+00:00",
+ "sha256": "f118d3940aa97501082e628076caa84b2533c09f9f71a86a2c6a92ab8a2fd7e3"
+}

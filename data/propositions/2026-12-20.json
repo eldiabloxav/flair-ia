@@ -456,6 +456,30 @@
    "prob": 0.526,
    "price": 1.94,
    "noted_at": "2026-12-20T08:47:11+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5963,
+   "match": "Brighton - Ipswich",
+   "competition": "Premier League",
+   "utc_date": "2026-12-20T14:00:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8481,
+   "price": null,
+   "noted_at": "2026-12-20T13:43:15+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6420,
+   "match": "Torino - Cagliari",
+   "competition": "Serie A",
+   "utc_date": "2026-12-20T14:00:00+00:00",
+   "selection": "H",
+   "label": "Victoire Torino",
+   "prob": 0.514,
+   "price": 2.07,
+   "noted_at": "2026-12-20T13:43:15+00:00"
   }
  ],
  "combos": [
@@ -1055,6 +1079,56 @@
    ],
    "prob": 0.465,
    "noted_at": "2026-12-20T12:41:32+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5963,
+     "+1.5"
+    ],
+    [
+     6418,
+     "-4.5"
+    ],
+    [
+     6420,
+     "+0.5"
+    ],
+    [
+     5964,
+     "-4.5"
+    ],
+    [
+     6642,
+     "-4.5"
+    ],
+    [
+     5967,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.475,
+   "noted_at": "2026-12-20T13:43:15+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     5963,
+     "HD"
+    ],
+    [
+     6420,
+     "HD"
+    ],
+    [
+     6194,
+     "HD"
+    ]
+   ],
+   "prob": 0.55,
+   "noted_at": "2026-12-20T13:43:15+00:00"
   }
  ]
 }
