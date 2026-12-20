@@ -1,0 +1,584 @@
+{
+ "match_id": 6199,
+ "match": {
+  "id": 6199,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Vallecano",
+  "away": "Malaga",
+  "home_crest": "https://media.api-sports.io/football/teams/728.png",
+  "away_crest": "https://media.api-sports.io/football/teams/535.png",
+  "utc_date": "2026-12-20T13:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6202619660331157,
+  "D": 0.2203600286552056,
+  "A": 0.15937800531167873
+ },
+ "final_probs": {
+  "H": 0.61,
+  "D": 0.22,
+  "A": 0.17
+ },
+ "market_probs": {
+  "H": 0.640856287793466,
+  "D": 0.20858705726896537,
+  "A": 0.1505566549375685
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.61,
+   "D": 0.22,
+   "A": 0.17
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.61,
+     "D": 0.22,
+     "A": 0.17
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "elo.rating_home",
+      "reason": "Écart Elo favorable à Vallecano (1464 vs 1357) et différence avec avantage domicile significative."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Malaga, en zone rouge, a une motivation accrue pour éviter la relégation."
+     },
+     {
+      "direction": "home",
+      "points": -1,
+      "data_ref": "forme_domicile",
+      "reason": "Vallecano a perdu 2 de ses 3 derniers matchs à domicile, malgré des victoires contre des équipes en difficulté."
+     },
+     {
+      "direction": "away",
+      "points": 2,
+      "data_ref": "absences",
+      "reason": "Malaga compte 8 absences majeures (blessures/suspensions), ce qui pourrait affaiblir leur défense."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Vallecano part favori grâce à un Elo supérieur et un avantage à domicile.",
+     "Malaga, en crise sportive et avec de nombreux absents, pourrait jouer un match défensif mais motivé.",
+     "Les confrontations passées (aucune) ne permettent pas de tirer de tendance claire."
+    ],
+    "doubts": [
+     "La forme récente de Vallecano à domicile (2 défaites en 3 matchs) pourrait influencer le résultat.",
+     "L'absence de plusieurs joueurs clés chez les deux équipes pourrait perturber les plans tactiques.",
+     "Le contexte institutionnel (désenchantement des supporters) pourrait impacter la dynamique collective."
+    ],
+    "summary": "Vallecano, malgré une forme à domicile irrégulière (2 défaites en 3 matchs), part favori grâce à un Elo supérieur (1464 vs 1357) et un avantage à domicile. Malaga, en zone rouge et avec 8 absences majeures, pourrait jouer un match défensif mais motivé pour éviter la relégation. Les xG (1.97 vs 0.85) et les cotes sans marge (0.64 pour Vallecano) confirment cette tendance. Verdict : victoire probable de Vallecano (2-1) avec une probabilité moyenne, mais avec des doutes liés à la forme récente et aux absences.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.45,
+     "BTTS": 0.52
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.61,
+     "D": 0.22,
+     "A": 0.17
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "elo.rating_home",
+      "reason": "Écart Elo favorable à Vallecano (1464 vs 1357) et différence avec avantage domicile significative."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Malaga, en zone rouge, a une motivation accrue pour éviter la relégation."
+     },
+     {
+      "direction": "home",
+      "points": -1,
+      "data_ref": "forme_domicile",
+      "reason": "Vallecano a perdu 2 de ses 3 derniers matchs à domicile, malgré des victoires contre des équipes en difficulté."
+     },
+     {
+      "direction": "away",
+      "points": 2,
+      "data_ref": "absences",
+      "reason": "Malaga compte 8 absences majeures (blessures/suspensions), ce qui pourrait affaiblir leur défense."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Vallecano part favori grâce à un Elo supérieur et un avantage à domicile.",
+     "Malaga, en crise sportive et avec de nombreux absents, pourrait jouer un match défensif mais motivé.",
+     "Les confrontations passées (aucune) ne permettent pas de tirer de tendance claire."
+    ],
+    "doubts": [
+     "La forme récente de Vallecano à domicile (2 défaites en 3 matchs) pourrait influencer le résultat.",
+     "L'absence de plusieurs joueurs clés chez les deux équipes pourrait perturber les plans tactiques.",
+     "Le contexte institutionnel (désenchantement des supporters) pourrait impacter la dynamique collective."
+    ],
+    "summary": "Vallecano, malgré une forme à domicile irrégulière (2 défaites en 3 matchs), part favori grâce à un Elo supérieur (1464 vs 1357) et un avantage à domicile. Malaga, en zone rouge et avec 8 absences majeures, pourrait jouer un match défensif mais motivé pour éviter la relégation. Les xG (1.97 vs 0.85) et les cotes sans marge (0.64 pour Vallecano) confirment cette tendance. Verdict : victoire probable de Vallecano (2-1) avec une probabilité moyenne, mais avec des doutes liés à la forme récente et aux absences.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.45,
+     "BTTS": 0.52
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.61,
+   "D": 0.22,
+   "A": 0.17
+  },
+  "raw_average": {
+   "H": 0.61,
+   "D": 0.22,
+   "A": 0.17
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Rayo Vallecano - Málaga, en directo: LaLiga EA Sports hoy, en vivo",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/rayo-vallecano-malaga-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+    "published": "2026-12-20T11:10:01+00:00"
+   },
+   {
+    "title": "El Málaga busca una reacción en Vallecas en el debut de Paco López",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/malaga/20261220/1004265016/malaga-busca-reaccion-vallecas-debut-paco-lopez.html",
+    "published": "2026-12-20T06:00:00+00:00"
+   },
+   {
+    "title": "Rayo y Málaga, dos aficiones sacudidas por el desencanto institucional",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/rayo-y-malaga-dos-aficiones-sacudidas-por-el-desencanto-institucional-f202612-n/",
+    "published": "2026-12-20T00:02:28+00:00"
+   },
+   {
+    "title": "Movilla, el futbolista que pasó a la historia de Rayo y Málaga por el boca a boca",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/movilla-el-futbolista-que-paso-a-la-historia-de-rayo-y-malaga-por-el-boca-a-boca-f202612-n/",
+    "published": "2026-12-19T16:40:52+00:00"
+   },
+   {
+    "title": "La plantilla del Málaga se enteró del fichaje de Paco López “por redes sociales”",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/malaga/20261216/1004263944/plantilla-malaga-entero-fichaje-paco-lopez-redes-sociales.html",
+    "published": "2026-12-16T19:19:16+00:00"
+   },
+   {
+    "title": "Paco López se pone ya a los mandos del Málaga",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/malaga/20261216/1004263848/paco-lopez-pone-mandos-malaga.html",
+    "published": "2026-12-16T15:01:22+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 1.9713347394469256,
+  "A": 0.847242685919332
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 37,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Vallecano (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Malaga joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Vallecano (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Vallecano : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Malaga : 8 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 62%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Vallecano (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Vallecano : 3 blessés ou suspendus.",
+  "Malaga joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Vallecano est nettement mieux classé à l'Elo (+167 points, terrain compris).",
+  "Forme sur 5 matchs : Vallecano 6 pts, Malaga 0 pts.",
+  "Buts attendus par le modèle : 2.0 – 0.8.",
+  "Blessés ou suspendus : Vallecano 3, Malaga 8.",
+  "Météo au coup d'envoi : Plutôt dégagé, 12 °C, pluie 0 mm, vent 17 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVVD",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 0-2 vs Villarreal",
+     "D 0-5 vs Ath Bilbao",
+     "V 2-1 vs Levante",
+     "V 1-0 vs Betis",
+     "D 0-1 vs Valencia"
+    ]
+   },
+   "away": {
+    "serie": "DDDDD",
+    "points_sur_15": 0,
+    "matchs": [
+     "D 0-6 vs Barcelona",
+     "D 1-6 vs Sevilla",
+     "D 3-4 vs Ath Bilbao",
+     "D 0-1 vs Osasuna",
+     "D 1-2 vs Santander"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Batalla",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Diaz",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "Luiz Felipe",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Alemao",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "J. Vertrouwd",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "H. Abaida",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Dotor",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Garrido",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Lobete",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Lorenzo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Ochoa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Puga",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "J. Salinas",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 11.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 17.0,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.9713347394469256,
+    "A": 0.847242685919332
+   },
+   "saison": {
+    "home": {
+     "pour": 1.37,
+     "contre": 1.54
+    },
+    "away": {
+     "pour": 0.99,
+     "contre": 2.01
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.9,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.55,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.49,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.57,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.04,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.640856287793466,
+    "D": 0.20858705726896537,
+    "A": 0.1505566549375685
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.61,
+    "D": 0.22,
+    "A": 0.17
+   },
+   "plus_de_2_5": 0.5349599466701058,
+   "les_deux_marquent": 0.5031061775332366,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Vallecano",
+   "prob": 0.61
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 37,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Vallecano, malgré une forme à domicile irrégulière (2 défaites en 3 matchs), part favori grâce à un Elo supérieur (1464 vs 1357) et un avantage à domicile. Malaga, en zone rouge et avec 8 absences majeures, pourrait jouer un match défensif mais motivé pour éviter la relégation. Les xG (1.97 vs 0.85) et les cotes sans marge (0.64 pour Vallecano) confirment cette tendance. Verdict : victoire probable de Vallecano (2-1) avec une probabilité moyenne, mais avec des doutes liés à la forme récente et aux absences."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.61,
+   "label": "Victoire Vallecano"
+  },
+  "N": {
+   "p": 0.22,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.17,
+   "label": "Victoire Malaga"
+  },
+  "1N": {
+   "p": 0.83,
+   "label": "Vallecano ou nul"
+  },
+  "N2": {
+   "p": 0.39,
+   "label": "Nul ou Malaga"
+  },
+  "12": {
+   "p": 0.78,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9369,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7755,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.535,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3122,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2245,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.465,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6878,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8448,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5031,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4969,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8567,
+   "label": "Vallecano marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5833,
+   "label": "Malaga marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.61,
+   "N": 0.22,
+   "2": 0.17,
+   "1N": 0.83,
+   "N2": 0.39,
+   "12": 0.78,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.52,
+   "BTTS_N": 0.48
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-20T12:42:41+00:00",
+ "sha256": "736d8f92ffef747676a0537c86fc899ece6d370b09fad9bdc5e60ca02db61564"
+}
