@@ -420,6 +420,18 @@
    "prob": 0.9079,
    "price": null,
    "noted_at": "2026-12-20T00:13:02+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6193,
+   "match": "Getafe - Levante",
+   "competition": "LaLiga",
+   "utc_date": "2026-12-20T17:30:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.671,
+   "price": 1.57,
+   "noted_at": "2026-12-20T06:13:21+00:00"
   }
  ],
  "combos": [
