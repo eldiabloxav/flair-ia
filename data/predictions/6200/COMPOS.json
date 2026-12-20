@@ -1,0 +1,570 @@
+{
+ "match_id": 6200,
+ "match": {
+  "id": 6200,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "La Coruna",
+  "away": "Real Madrid",
+  "home_crest": "https://media.api-sports.io/football/teams/544.png",
+  "away_crest": "https://media.api-sports.io/football/teams/541.png",
+  "utc_date": "2026-12-20T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.09292066414191028,
+  "D": 0.18062254786210946,
+  "A": 0.7264567879959802
+ },
+ "final_probs": {
+  "H": 0.07437500000000001,
+  "D": 0.13,
+  "A": 0.795625
+ },
+ "market_probs": {
+  "H": 0.07646432992080675,
+  "D": 0.1281812875422771,
+  "A": 0.795354382536916
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.07,
+   "D": 0.13,
+   "A": 0.8
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.07,
+     "D": 0.13,
+     "A": 0.8
+    },
+    "likely_score": "0-2",
+    "confidence": "élevé",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "aucune victoire à domicile depuis 5 matchs et défense fragile"
+     },
+     {
+      "direction": "away",
+      "points": 4,
+      "data_ref": "forme_exterieur",
+      "reason": "5 victoires en 5 matchs à l'extérieur cette saison"
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "away",
+      "points": 8,
+      "data_ref": "elo/diff_with_home_advantage",
+      "reason": "écart Elo de près de 300 points en faveur du Real Madrid"
+     },
+     {
+      "direction": "away",
+      "points": 7,
+      "data_ref": "risque_surprise/score",
+      "reason": "score de risque de surprise très bas malgré les absences"
+     },
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "marche_sans_marge/A",
+      "reason": "cote marché sans marge à 0.795, confirmant la domination attendue"
+     }
+    ],
+    "arguments": [
+     "Le Real Madrid affiche une forme exceptionnelle à l'extérieur avec 5 victoires consécutives.",
+     "La Coruna, en milieu de tableau, cumule des absences majeures (3 blessés/suspendus) et une défense perméable.",
+     "L'écart Elo de près de 300 points en faveur du Real Madrid suggère une domination statistique écrasante."
+    ],
+    "doubts": [
+     "La présence de Vinicius sur le banc (selon l'actualité) pourrait limiter l'impact offensif madrilène.",
+     "Les blessures récentes du Real Madrid (3 absences) pourraient fragiliser leur collectif malgré leur statut de favori."
+    ],
+    "summary": "La Coruna enchaîne 3 matchs sans victoire à domicile (2 nuls, 1 défaite) avec une défense perméable (10 buts encaissés en 5 matchs). Le Real Madrid, malgré 3 absences, reste favori grâce à son Elo (1817 vs 1457) et sa forme à l'extérieur (5 victoires). Les compositions officielles confirment l'absence de Rodrygo et Asencio, mais Vinicius est sur le banc. Le modèle statistique et Elo convergent vers une large victoire madrilène (0-2), avec une probabilité élevée de plus de 1.5 buts (82%). Le doute principal réside dans l'état de forme réel du Real Madrid après une hémorragie de blessures récente.",
+    "goals": {
+     "O1.5": 0.82,
+     "U3.5": 0.78,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.07,
+     "D": 0.13,
+     "A": 0.8
+    },
+    "likely_score": "0-2",
+    "confidence": "élevé",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "aucune victoire à domicile depuis 5 matchs et défense fragile"
+     },
+     {
+      "direction": "away",
+      "points": 4,
+      "data_ref": "forme_exterieur",
+      "reason": "5 victoires en 5 matchs à l'extérieur cette saison"
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "away",
+      "points": 8,
+      "data_ref": "elo/diff_with_home_advantage",
+      "reason": "écart Elo de près de 300 points en faveur du Real Madrid"
+     },
+     {
+      "direction": "away",
+      "points": 7,
+      "data_ref": "risque_surprise/score",
+      "reason": "score de risque de surprise très bas malgré les absences"
+     },
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "marche_sans_marge/A",
+      "reason": "cote marché sans marge à 0.795, confirmant la domination attendue"
+     }
+    ],
+    "arguments": [
+     "Le Real Madrid affiche une forme exceptionnelle à l'extérieur avec 5 victoires consécutives.",
+     "La Coruna, en milieu de tableau, cumule des absences majeures (3 blessés/suspendus) et une défense perméable.",
+     "L'écart Elo de près de 300 points en faveur du Real Madrid suggère une domination statistique écrasante."
+    ],
+    "doubts": [
+     "La présence de Vinicius sur le banc (selon l'actualité) pourrait limiter l'impact offensif madrilène.",
+     "Les blessures récentes du Real Madrid (3 absences) pourraient fragiliser leur collectif malgré leur statut de favori."
+    ],
+    "summary": "La Coruna enchaîne 3 matchs sans victoire à domicile (2 nuls, 1 défaite) avec une défense perméable (10 buts encaissés en 5 matchs). Le Real Madrid, malgré 3 absences, reste favori grâce à son Elo (1817 vs 1457) et sa forme à l'extérieur (5 victoires). Les compositions officielles confirment l'absence de Rodrygo et Asencio, mais Vinicius est sur le banc. Le modèle statistique et Elo convergent vers une large victoire madrilène (0-2), avec une probabilité élevée de plus de 1.5 buts (82%). Le doute principal réside dans l'état de forme réel du Real Madrid après une hémorragie de blessures récente.",
+    "goals": {
+     "O1.5": 0.82,
+     "U3.5": 0.78,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.07,
+   "D": 0.13,
+   "A": 0.8
+  },
+  "raw_average": {
+   "H": 0.07,
+   "D": 0.13,
+   "A": 0.8
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Mundial 2030: las dudas del Real Madrid con el Bernabéu y Marruecos acelera con su gran estadio",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/mundial/mundial2030-estadios-final-dudas-bernaebu-realmadrid-marruecos-avanza_0_Pj1F5BFapx.html",
+    "published": "2026-12-20T18:05:36+00:00"
+   },
+   {
+    "title": "Milan segue interessado em Endrick, mas evita nova proposta por respeito ao Real Madrid",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/20/milan-segue-interessado-em-endrick-mas-evita-nova-proposta-por-respeito-ao-real-madrid.ghtml",
+    "published": "2026-12-20T17:21:21+00:00"
+   },
+   {
+    "title": "Mourinho lascia fuori Dumfries e Vinicius: Deportivo-Real Madrid, le formazioni ufficiali",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/mourinho-lascia-dumfries-vinicius-mbappe-deportivo-real-madrid-formazioni-ufficiali-2305812",
+    "published": "2026-12-20T19:05:27+00:00"
+   },
+   {
+    "title": "1-3: El Real Madrid Castilla acaba 2026 ganando en Huesca",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265335/1-3-real-madrid-castilla-acaba-2026-ganando-huesca.html",
+    "published": "2026-12-20T17:32:27+00:00"
+   },
+   {
+    "title": "Deportivo de A Coruña - Real Madrid, en directo",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004263623/deportivo-coruna-real-madrid-directo-laliga-ea-sports-ext-pau.html",
+    "published": "2026-12-20T18:23:58+00:00"
+   },
+   {
+    "title": "Vinicius, al banquillo del Real Madrid en Riazor",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265360/vinicius-banquillo-real-madrid-riazor.html",
+    "published": "2026-12-20T18:49:31+00:00"
+   },
+   {
+    "title": "Polémica, análisis y reacciones del Deportivo - Real Madrid de LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/polemica-analisis-y-reacciones-del-deportivo-real-madrid-de-laliga-ea-sports-f202612-d/",
+    "published": "2026-12-20T18:53:15+00:00"
+   },
+   {
+    "title": "Deportivo la Corogne-Real Madrid : les compositions officielles",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a5565440006975286314-deportivo-la-corogne-real-madrid-les-compositions-officielles",
+    "published": "2026-12-20T19:06:33+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "0-2",
+ "expected_goals": {
+  "H": 0.783877427491305,
+  "A": 2.055843222084849
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 19,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Real Madrid (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "La Coruna : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Real Madrid : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 73%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Real Madrid : 3 blessés ou suspendus.",
+  "Real Madrid (favori) a peu d'enjeu au classement.",
+  "La Coruna : 3 blessés ou suspendus."
+ ],
+ "why": [
+  "Real Madrid est nettement mieux classé à l'Elo (+300 points, terrain compris).",
+  "Forme sur 5 matchs : La Coruna 5 pts, Real Madrid 10 pts.",
+  "Buts attendus par le modèle : 0.8 – 2.1.",
+  "Blessés ou suspendus : La Coruna 3, Real Madrid 3.",
+  "Météo au coup d'envoi : Couvert, 12 °C, pluie 0 mm, vent 10 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVDDN",
+    "points_sur_15": 5,
+    "matchs": [
+     "N 1-1 vs Ath Bilbao",
+     "V 2-1 vs Santander",
+     "D 1-5 vs Barcelona",
+     "D 1-3 vs Alaves",
+     "N 0-0 vs Espanol"
+    ]
+   },
+   "away": {
+    "serie": "VVNVD",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 5-0 vs Osasuna",
+     "V 4-2 vs Arsenal",
+     "N 1-1 vs Ath Bilbao",
+     "V 4-0 vs Sociedad",
+     "D 1-2 vs Alaves"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "N. Carrillo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Ede",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Gimenez",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "P. Aubameyang",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "R. Asencio",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Mendy",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Rodrygo",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 11.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.783877427491305,
+    "A": 2.055843222084849
+   },
+   "saison": {
+    "home": {
+     "pour": 1.11,
+     "contre": 1.44
+    },
+    "away": {
+     "pour": 2.44,
+     "contre": 0.96
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.19,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 7.5,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 13.0,
+     "book": "Unibet (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.07646432992080675,
+    "D": 0.1281812875422771,
+    "A": 0.795354382536916
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.07437500000000001,
+    "D": 0.13,
+    "A": 0.795625
+   },
+   "plus_de_2_5": 0.5399507072558397,
+   "les_deux_marquent": 0.41997841074005027,
+   "score_probable": "0-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Real Madrid",
+   "prob": 0.796
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 19,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "La Coruna enchaîne 3 matchs sans victoire à domicile (2 nuls, 1 défaite) avec une défense perméable (10 buts encaissés en 5 matchs). Le Real Madrid, malgré 3 absences, reste favori grâce à son Elo (1817 vs 1457) et sa forme à l'extérieur (5 victoires). Les compositions officielles confirment l'absence de Rodrygo et Asencio, mais Vinicius est sur le banc. Le modèle statistique et Elo convergent vers une large victoire madrilène (0-2), avec une probabilité élevée de plus de 1.5 buts (82%). Le doute principal réside dans l'état de forme réel du Real Madrid après une hémorragie de blessures récente."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.0744,
+   "label": "Victoire La Coruna"
+  },
+  "N": {
+   "p": 0.13,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.7956,
+   "label": "Victoire Real Madrid"
+  },
+  "1N": {
+   "p": 0.2044,
+   "label": "La Coruna ou nul"
+  },
+  "N2": {
+   "p": 0.9256,
+   "label": "Nul ou Real Madrid"
+  },
+  "12": {
+   "p": 0.87,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9383,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7788,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.54,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3169,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2212,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.46,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6831,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8415,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.42,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.58,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.4701,
+   "label": "La Coruna marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8882,
+   "label": "Real Madrid marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.07,
+   "N": 0.13,
+   "2": 0.8,
+   "1N": 0.2,
+   "N2": 0.93,
+   "12": 0.87,
+   "+1.5": 0.82,
+   "-1.5": 0.18,
+   "-3.5": 0.78,
+   "+3.5": 0.22,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2026-12-20T19:14:19+00:00",
+ "sha256": "3c5448497671af335e8daeddc0b3bd5b8271a26501db7e96fb197c7cd3402b0c"
+}
