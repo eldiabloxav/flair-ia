@@ -1,0 +1,540 @@
+{
+ "match_id": 6642,
+ "match": {
+  "id": 6642,
+  "competition": "Bundesliga",
+  "competition_id": "BL1",
+  "home": "Schalke 04",
+  "away": "M'gladbach",
+  "home_crest": "https://media.api-sports.io/football/teams/174.png",
+  "away_crest": "https://media.api-sports.io/football/teams/163.png",
+  "utc_date": "2026-12-20T18:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4175214537070723,
+  "D": 0.2640282407584893,
+  "A": 0.3184503055344383
+ },
+ "final_probs": {
+  "H": 0.425625,
+  "D": 0.26,
+  "A": 0.314375
+ },
+ "market_probs": {
+  "H": 0.40834349371291767,
+  "D": 0.26305685983123267,
+  "A": 0.32859964645584955
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.43,
+   "D": 0.26,
+   "A": 0.31
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.43,
+     "D": 0.26,
+     "A": 0.31
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "M'gladbach joue le maintien avec une motivation forte malgré des absences."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "Schalke 04 a perdu 2 de ses 3 derniers matchs et compte 3 absences majeures."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Les deux équipes sont en lutte pour le maintien, ce qui peut rendre le match très ouvert.",
+     "Les absences multiples (6 joueurs clés) réduisent la qualité des effectifs disponibles.",
+     "Les statistiques Elo et xG favorisent légèrement Schalke 04, mais la forme récente et le contexte atténuent cet avantage."
+    ],
+    "doubts": [
+     "La motivation extrême de M'gladbach pourrait compenser les absences et créer un match plus déséquilibré que prévu.",
+     "Les confrontations historiques (aucune) ne permettent pas d'évaluer une dynamique entre les deux équipes."
+    ],
+    "summary": "Schalke 04 (16e) et M'gladbach (18e) sont en difficulté, avec des absences majeures (6 joueurs clés). Les deux équipes ont une forme irrégulière, mais la motivation pour le maintien pourrait rendre le match tendu. Les xG (1.24 vs 1.37) suggèrent un match équilibré, mais le risque de surprise est élevé (36%). Le score le plus probable est 1-1, avec une probabilité de 26%.",
+    "goals": {
+     "O1.5": 0.58,
+     "U3.5": 0.45,
+     "BTTS": 0.42
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.43,
+     "D": 0.26,
+     "A": 0.31
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "M'gladbach joue le maintien avec une motivation forte malgré des absences."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "Schalke 04 a perdu 2 de ses 3 derniers matchs et compte 3 absences majeures."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Les deux équipes sont en lutte pour le maintien, ce qui peut rendre le match très ouvert.",
+     "Les absences multiples (6 joueurs clés) réduisent la qualité des effectifs disponibles.",
+     "Les statistiques Elo et xG favorisent légèrement Schalke 04, mais la forme récente et le contexte atténuent cet avantage."
+    ],
+    "doubts": [
+     "La motivation extrême de M'gladbach pourrait compenser les absences et créer un match plus déséquilibré que prévu.",
+     "Les confrontations historiques (aucune) ne permettent pas d'évaluer une dynamique entre les deux équipes."
+    ],
+    "summary": "Schalke 04 (16e) et M'gladbach (18e) sont en difficulté, avec des absences majeures (6 joueurs clés). Les deux équipes ont une forme irrégulière, mais la motivation pour le maintien pourrait rendre le match tendu. Les xG (1.24 vs 1.37) suggèrent un match équilibré, mais le risque de surprise est élevé (36%). Le score le plus probable est 1-1, avec une probabilité de 26%.",
+    "goals": {
+     "O1.5": 0.58,
+     "U3.5": 0.45,
+     "BTTS": 0.42
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.43,
+   "D": 0.26,
+   "A": 0.31
+  },
+  "raw_average": {
+   "H": 0.43,
+   "D": 0.26,
+   "A": 0.31
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Wer überträgt Schalke 04 gegen Borussia Mönchengladbach live im TV und Stream?",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/wer-uebertraegt-schalke-04-gegen-borussia-moenchengladbach-live-im-tv-und-stream-1281780/artikel#omrss",
+    "published": "2026-12-20T06:00:00+00:00"
+   },
+   {
+    "title": "Blessins Devise gegen Schalke: \"Kühler Kopf und heißes Herz\"",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/blessins-devise-gegen-schalke-kuehler-kopf-und-heisses-herz-1282363/video#omrss",
+    "published": "2026-12-18T16:46:59+00:00"
+   },
+   {
+    "title": "Stuttgart-Sieg als Blaupause: Gladbach will die Schalke-Fans zum \"Granteln\" bringen",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/stuttgart-sieg-als-blaupause-gladbach-will-die-schalke-fans-zum-granteln-bringen-1282306/artikel#omrss",
+    "published": "2026-12-18T15:25:20+00:00"
+   },
+   {
+    "title": "Bundesliga-Ansetzungen: Rheinderby steigt sonntags – Schalke dreimal abends",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/ansetzungen-veroffentlicht-rheinderby-steigt-sonntags-schalke-dreimal-abends-gefordert/view/news/492637",
+    "published": "2026-12-18T12:10:58+00:00"
+   },
+   {
+    "title": "Ritter-Wechsel vom BVB zu Schalke konkreter – Noch keine Ablöse-Einigung",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/ritter-wechsel-vom-bvb-zu-schalke-immer-konkreter-noch-keine-einigung-bei-ablose/view/news/492589",
+    "published": "2026-12-17T19:28:40+00:00"
+   },
+   {
+    "title": "Barbarez ständig in Kontakt mit Dzeko – Stürmer will bei Schalke kämpfen",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/barbarez-standig-in-kontakt-mit-dzeko-er-will-kampfen-naturlich-und-er-will-dabei-bleiben-quot-/view/news/492554",
+    "published": "2026-12-17T12:33:31+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2352762633942624,
+  "A": 1.3681095871166853
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 36,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "M'gladbach joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Schalke 04 (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Schalke 04 : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "M'gladbach : 3 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Schalke 04 (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Schalke 04 : 3 blessés ou suspendus.",
+  "M'gladbach joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Schalke 04 est nettement mieux classé à l'Elo (+73 points, terrain compris).",
+  "Forme sur 5 matchs : Schalke 04 4 pts, M'gladbach 2 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.4.",
+  "Blessés ou suspendus : Schalke 04 3, M'gladbach 3.",
+  "Météo au coup d'envoi : Couvert, 8 °C, pluie 0 mm, vent 6 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDDND",
+    "points_sur_15": 4,
+    "matchs": [
+     "V 3-1 vs Hamburg",
+     "D 0-1 vs Dortmund",
+     "D 1-8 vs Paderborn",
+     "N 0-0 vs Stuttgart",
+     "D 1-2 vs Hoffenheim"
+    ]
+   },
+   "away": {
+    "serie": "NDNDD",
+    "points_sur_15": 2,
+    "matchs": [
+     "N 2-2 vs Ein Frankfurt",
+     "D 1-3 vs Leverkusen",
+     "N 3-3 vs Werder Bremen",
+     "D 0-1 vs Dortmund",
+     "D 1-3 vs Hamburg"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Dina Ebimbe",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Lasme",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Wober",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "D. Hashioka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Leopold",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Ullrich",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 8.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 5.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2352762633942624,
+    "A": 1.3681095871166853
+   },
+   "saison": {
+    "home": {
+     "pour": 1.23,
+     "contre": 2.23
+    },
+    "away": {
+     "pour": 1.54,
+     "contre": 2.27
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.77,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.68,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.35,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.51,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.14,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.40834349371291767,
+    "D": 0.26305685983123267,
+    "A": 0.32859964645584955
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.425625,
+    "D": 0.26,
+    "A": 0.314375
+   },
+   "plus_de_2_5": 0.48241982097663233,
+   "les_deux_marquent": 0.5238978817756857,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Schalke 04",
+   "prob": 0.426
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 36,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.518,
+    "best_price": 2.14,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.93,
+    "edge_pct": 10.8
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Schalke 04 (16e) et M'gladbach (18e) sont en difficulté, avec des absences majeures (6 joueurs clés). Les deux équipes ont une forme irrégulière, mais la motivation pour le maintien pourrait rendre le match tendu. Les xG (1.24 vs 1.37) suggèrent un match équilibré, mais le risque de surprise est élevé (36%). Le score le plus probable est 1-1, avec une probabilité de 26%."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4256,
+   "label": "Victoire Schalke 04"
+  },
+  "N": {
+   "p": 0.26,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3144,
+   "label": "Victoire M'gladbach"
+  },
+  "1N": {
+   "p": 0.6856,
+   "label": "Schalke 04 ou nul"
+  },
+  "N2": {
+   "p": 0.5744,
+   "label": "Nul ou M'gladbach"
+  },
+  "12": {
+   "p": 0.74,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9234,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7359,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4824,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2647,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2641,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5176,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7353,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8769,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5239,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4761,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.753,
+   "label": "Schalke 04 marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6943,
+   "label": "M'gladbach marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.43,
+   "N": 0.26,
+   "2": 0.31,
+   "1N": 0.69,
+   "N2": 0.57,
+   "12": 0.74,
+   "+1.5": 0.58,
+   "-1.5": 0.42,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.42,
+   "BTTS_N": 0.58
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-20T18:11:47+00:00",
+ "sha256": "fb1bae6e40df3deb7fc4a5af7cb08e49a11b4490485f80a435a801eb4eedcd36"
+}
