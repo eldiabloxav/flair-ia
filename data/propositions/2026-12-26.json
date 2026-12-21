@@ -48,6 +48,18 @@
    "prob": 0.551,
    "price": 2.07,
    "noted_at": "2026-12-19T17:38:19+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5975,
+   "match": "Tottenham - Bournemouth",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T15:00:00+00:00",
+   "selection": "A",
+   "label": "Victoire Bournemouth",
+   "prob": 0.413,
+   "price": 3.05,
+   "noted_at": "2026-12-21T03:41:25+00:00"
   }
  ],
  "combos": []
