@@ -1,0 +1,438 @@
+{
+ "match_id": 5971,
+ "match": {
+  "id": 5971,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Chelsea",
+  "away": "Aston Villa",
+  "home_crest": "https://media.api-sports.io/football/teams/49.png",
+  "away_crest": "https://media.api-sports.io/football/teams/66.png",
+  "utc_date": "2026-12-21T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4166013064152049,
+  "D": 0.23043059881027156,
+  "A": 0.3529680947745235
+ },
+ "final_probs": {
+  "H": 0.4209763064152049,
+  "D": 0.23043059881027156,
+  "A": 0.3485930947745235
+ },
+ "market_probs": {
+  "H": 0.46673094796347797,
+  "D": 0.2553580317391803,
+  "A": 0.27791102029734155
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Toptalent Veerle Buurman (20) verlengt bij Chelsea na jaar vol lof en individuele prijzen",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/toptalent-veerle-buurman-20-verlengt-bij-chelsea-na-jaar-vol-lof-en-individuele-prijzen~a9dd02e3/",
+    "published": "2026-12-21T14:21:40+00:00"
+   },
+   {
+    "title": "Aston Villa : l’éclatante revanche de Nicolas Jackson sur Chelsea",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4856831665552235322-aston-villa-leclatante-revanche-de-nicolas-jackson-sur-chelsea",
+    "published": "2026-12-21T13:14:26+00:00"
+   },
+   {
+    "title": "Aston Villa, Emery: \"Siamo ambiziosi e puntiamo a traguardi più alti. Stiamo crescendo\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/aston-villa-emery-siamo-ambiziosi-puntiamo-traguardi-alti-crescendo-2306010",
+    "published": "2026-12-21T11:57:00+00:00"
+   },
+   {
+    "title": "Aston Villa, Emery: \"Chelsea favorito per arrivare fra le prime cinque in Premier League\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/aston-villa-emery-chelsea-favorito-arrivare-prime-premier-league-2305966",
+    "published": "2026-12-21T09:41:00+00:00"
+   },
+   {
+    "title": "Chelsea, Xabi Alonso: \"Con l'Aston Villa una battaglia. Hato e James pronti dopo Natale\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/chelsea-xabi-alonso-con-aston-villa-battaglia-hato-james-pronti-natale-2305978",
+    "published": "2026-12-21T10:11:00+00:00"
+   },
+   {
+    "title": "À quelle heure et sur quelle chaîne voir Chelsea - Aston Villa en Premier League ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-chelsea-aston-villa-en-premier-league/1751570#at_medium=RSS_feeds",
+    "published": "2026-12-21T07:00:00+00:00"
+   },
+   {
+    "title": "Chelsea, Villa and the sad case of Alejandro Garnacho",
+    "source": "nytimes.com",
+    "link": "https://www.nytimes.com/athletic/7870150/2026/12/21/alejandro-garnacho-villa-chelsea-transfer/",
+    "published": "2026-12-21T05:12:04+00:00"
+   },
+   {
+    "title": "Juventus response to Chelsea €100m Kenan Yildiz transfer plans revealed",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/juventus-response-100m-kenan-yildiz-chelsea-plan",
+    "published": "2026-12-20T17:47:12+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.8856237602965538,
+  "A": 1.6092744538554096
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 34,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Aston Villa est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Chelsea : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Aston Villa : 4 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Chelsea : 4 blessés ou suspendus.",
+  "Écart notable avec le marché (8 pts).",
+  "Aston Villa est invaincu sur ses 4 derniers matchs.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Chelsea 7 pts, Aston Villa 9 pts.",
+  "Buts attendus par le modèle : 1.9 – 1.6.",
+  "Blessés ou suspendus : Chelsea 4, Aston Villa 4.",
+  "Météo au coup d'envoi : Couvert, 9 °C, pluie 0 mm, vent 16 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVDD",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 3-3 vs Man City",
+     "V 3-0 vs Liverpool",
+     "V 2-1 vs Crystal Palace",
+     "D 2-3 vs Nott'm Forest",
+     "D 1-4 vs Leeds"
+    ]
+   },
+   "away": {
+    "serie": "VNNVN",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 6-0 vs Coventry",
+     "N 1-1 vs Paris SG",
+     "N 3-3 vs Crystal Palace",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Ipswich"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Anselmino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Emegha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hato",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. James",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Gittens",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "M. Cisse",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Madjo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Onana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Ruggeri",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Mings",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 8.6,
+   "pluie_mm": 0.0,
+   "vent_kmh": 16.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 3.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.8856237602965538,
+    "A": 1.6092744538554096
+   },
+   "saison": {
+    "home": {
+     "pour": 1.43,
+     "contre": 1.61
+    },
+    "away": {
+     "pour": 1.6,
+     "contre": 1.56
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.3,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.8,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.96,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.45,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.28,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.46673094796347797,
+    "D": 0.2553580317391803,
+    "A": 0.27791102029734155
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4209763064152049,
+    "D": 0.23043059881027156,
+    "A": 0.3485930947745235
+   },
+   "plus_de_2_5": 0.6782064590788409,
+   "les_deux_marquent": 0.684613514330072,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Chelsea",
+   "prob": 0.421
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 34,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Aston Villa",
+    "prob": 0.349,
+    "best_price": 3.3,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 2.87,
+    "edge_pct": 15.0
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.421,
+   "label": "Victoire Chelsea"
+  },
+  "N": {
+   "p": 0.2304,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3486,
+   "label": "Victoire Aston Villa"
+  },
+  "1N": {
+   "p": 0.6514,
+   "label": "Chelsea ou nul"
+  },
+  "N2": {
+   "p": 0.579,
+   "label": "Nul ou Aston Villa"
+  },
+  "12": {
+   "p": 0.7696,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9655,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8677,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6782,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4623,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1323,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3218,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5377,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7264,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6846,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3154,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8386,
+   "label": "Chelsea marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8115,
+   "label": "Aston Villa marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-21T14:43:26+00:00",
+ "sha256": "2fd4ac449e9374c5b674a5b7b47eeefd3650d8fccbeb9cfadedf45e7e520ece5"
+}

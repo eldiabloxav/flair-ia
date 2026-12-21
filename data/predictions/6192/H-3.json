@@ -1,0 +1,417 @@
+{
+ "match_id": 6192,
+ "match": {
+  "id": 6192,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Ath Bilbao",
+  "away": "Betis",
+  "home_crest": "https://media.api-sports.io/football/teams/531.png",
+  "away_crest": "https://media.api-sports.io/football/teams/543.png",
+  "utc_date": "2026-12-21T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4117924564781169,
+  "D": 0.24493553817300123,
+  "A": 0.34327200534888197
+ },
+ "final_probs": {
+  "H": 0.4117924564781169,
+  "D": 0.24493553817300123,
+  "A": 0.34327200534888197
+ },
+ "market_probs": {
+  "H": 0.5018993804440972,
+  "D": 0.24650248052191095,
+  "A": 0.2515981390339918
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "The Athletic FC: Ask David Ornstein your questions",
+    "source": "nytimes.com",
+    "link": "https://www.nytimes.com/athletic/7880211/2026/12/21/the-athletic-fc-ask-david-ornstein-your-questions-9/",
+    "published": "2026-12-21T14:00:14+00:00"
+   },
+   {
+    "title": "Terzic repite convocatoria en el Athletic",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261221/1004265508/terzic-repite-convocatoria-athletic.html",
+    "published": "2026-12-21T09:22:50+00:00"
+   },
+   {
+    "title": "Terzic repite plan ante el Betis para sellar 2026",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/terzic-repite-plan-ante-el-betis-para-sellar-2026-f202612-n/",
+    "published": "2026-12-21T09:25:22+00:00"
+   },
+   {
+    "title": "Pellegrini sabe que el Athletic \"se hace respetar\" en San Mamés",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261221/1004265333/pellegrini-athletic-respetar-san-mames.html",
+    "published": "2026-12-21T08:30:00+00:00"
+   },
+   {
+    "title": "El Betis quiere poner el broche a un gran año en San Mamés",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/betis/20261221/1004265295/betis-quiere-poner-broche-gran-ano-san-mames.html",
+    "published": "2026-12-21T06:00:00+00:00"
+   },
+   {
+    "title": "Alineación posible del Athletic ante el Betis de LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/alineacion-posible-del-athletic-ante-el-betis-de-laliga-ea-sports-f202612-n/",
+    "published": "2026-12-20T23:05:38+00:00"
+   },
+   {
+    "title": "Alineación posible del Betis ante el Athletic en LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/alineacion-posible-del-betis-ante-el-athletic-en-laliga-ea-sports-f202612-n/",
+    "published": "2026-12-20T23:06:14+00:00"
+   },
+   {
+    "title": "Atletico show, Celta ko: David entra e serve l'assist, Llorente-Hancko gol. Simeone 3° a +7 sul Betis",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calcio-estero/liga/2026/12/20-153443780/atletico_show_celta_ko_david_entra_e_serve_l_assist_llorente-hancko_gol_simeone_3_a_7_sul_betis/",
+    "published": "2026-12-20T17:19:46+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.781263126407648,
+  "A": 1.2362880512894432
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 25,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Ath Bilbao : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Betis : 3 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (9 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 41%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Ath Bilbao : 3 blessés ou suspendus.",
+  "Écart notable avec le marché (9 pts).",
+  "Pas de favori net : résultat très ouvert.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Ath Bilbao 8 pts, Betis 8 pts.",
+  "Buts attendus par le modèle : 1.8 – 1.2.",
+  "Blessés ou suspendus : Ath Bilbao 3, Betis 3.",
+  "Météo au coup d'envoi : Bruine légère, 13 °C, pluie 0.1 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVNVD",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs La Coruna",
+     "V 5-0 vs Vallecano",
+     "N 1-1 vs Real Madrid",
+     "V 4-3 vs Malaga",
+     "D 0-1 vs Espanol"
+    ]
+   },
+   "away": {
+    "serie": "NNVDV",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs Santander",
+     "N 0-0 vs Como",
+     "V 6-5 vs Ath Madrid",
+     "D 0-1 vs Vallecano",
+     "V 2-0 vs Slovan Bratislava"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "Y. Alvarez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "U. Egiluz",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Guruzeta",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "H. Bellerin",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Lo Celso",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Losada",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 12.6,
+   "pluie_mm": 0.1,
+   "vent_kmh": 12.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 2,
+   "away_wins": 1,
+   "goals_avg": 3.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.781263126407648,
+    "A": 1.2362880512894432
+   },
+   "saison": {
+    "home": {
+     "pour": 1.72,
+     "contre": 1.07
+    },
+    "away": {
+     "pour": 1.6,
+     "contre": 1.81
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.55,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.8,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.9,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.55,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.1,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5018993804440972,
+    "D": 0.24650248052191095,
+    "A": 0.2515981390339918
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4117924564781169,
+    "D": 0.24493553817300123,
+    "A": 0.34327200534888197
+   },
+   "plus_de_2_5": 0.5807297963214941,
+   "les_deux_marquent": 0.6029981351253255,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Ath Bilbao",
+   "prob": 0.412
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 25,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Betis",
+    "prob": 0.343,
+    "best_price": 3.55,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.91,
+    "edge_pct": 21.9
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4118,
+   "label": "Victoire Ath Bilbao"
+  },
+  "N": {
+   "p": 0.2449,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3433,
+   "label": "Victoire Betis"
+  },
+  "1N": {
+   "p": 0.6567,
+   "label": "Ath Bilbao ou nul"
+  },
+  "N2": {
+   "p": 0.5882,
+   "label": "Nul ou Betis"
+  },
+  "12": {
+   "p": 0.7551,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9477,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8068,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5807,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3567,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1932,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4193,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6433,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8123,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.603,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.397,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7932,
+   "label": "Ath Bilbao marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7575,
+   "label": "Betis marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-21T14:43:26+00:00",
+ "sha256": "ab3ff0e5a3ef3ca4cde43b5d8c88533f3c03a0da3d168fb15555c81dc4cefbd6"
+}
