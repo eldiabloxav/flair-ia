@@ -1,0 +1,54 @@
+{
+ "day": "2026-12-29",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 5982,
+   "match": "Hull - Leeds",
+   "competition": "Premier League",
+   "utc_date": "2026-12-29T19:30:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.313,
+   "price": 3.5,
+   "noted_at": "2026-12-22T19:41:10+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5982,
+   "match": "Hull - Leeds",
+   "competition": "Premier League",
+   "utc_date": "2026-12-29T19:30:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.655,
+   "price": 1.67,
+   "noted_at": "2026-12-22T19:41:10+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5983,
+   "match": "Tottenham - Brighton",
+   "competition": "Premier League",
+   "utc_date": "2026-12-29T19:30:00+00:00",
+   "selection": "A",
+   "label": "Victoire Brighton",
+   "prob": 0.476,
+   "price": 2.5,
+   "noted_at": "2026-12-22T19:41:10+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5983,
+   "match": "Tottenham - Brighton",
+   "competition": "Premier League",
+   "utc_date": "2026-12-29T19:30:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.56,
+   "price": 1.92,
+   "noted_at": "2026-12-22T19:41:10+00:00"
+  }
+ ],
+ "combos": []
+}
