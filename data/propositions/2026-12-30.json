@@ -1,0 +1,18 @@
+{
+ "day": "2026-12-30",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 5985,
+   "match": "Fulham - Arsenal",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.566,
+   "price": 1.92,
+   "noted_at": "2026-12-23T19:42:48+00:00"
+  }
+ ],
+ "combos": []
+}
