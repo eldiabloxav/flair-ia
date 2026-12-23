@@ -1,0 +1,418 @@
+{
+ "match_id": 5974,
+ "match": {
+  "id": 5974,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Fulham",
+  "away": "Brighton",
+  "home_crest": "https://media.api-sports.io/football/teams/36.png",
+  "away_crest": "https://media.api-sports.io/football/teams/51.png",
+  "utc_date": "2026-12-26T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.23277303607346156,
+  "D": 0.27160090013978727,
+  "A": 0.4956260637867511
+ },
+ "final_probs": {
+  "H": 0.23714803607346158,
+  "D": 0.2716009001397873,
+  "A": 0.49125106378675115
+ },
+ "market_probs": {
+  "H": 0.23483173988673667,
+  "D": 0.25595417151676064,
+  "A": 0.5092140885965026
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Ruiz leaves Brighton after only four months",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T18:54:36+00:00"
+   },
+   {
+    "title": "Forest click, Brighton soar and nobody can stop Harvey Barnes. Who won the Premier League weekend?",
+    "source": "nytimes.com",
+    "link": "https://www.nytimes.com/athletic/7880429/2026/12/22/premier-league-rankings-performance-table/",
+    "published": "2026-12-22T05:13:22+00:00"
+   },
+   {
+    "title": "Maxim De Cuyper, il vice Theo Hernandez che non è mai arrivato. E il Brighton se lo gode",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/nato-oggi/maxim-de-cuyper-vice-theo-hernandez-arrivato-brighton-gode-2305992",
+    "published": "2026-12-22T04:00:25+00:00"
+   },
+   {
+    "title": "Verbruggen schrijft Premier League-geschiedenis bij galavoorstelling Brighton",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/verbruggen-schrijft-premier-league-geschiedenis-bij-galavoorstelling-brighton",
+    "published": "2026-12-21T13:02:54+00:00"
+   },
+   {
+    "title": "Ipswich trennt sich von Trainer O’Neil – Siebte Niederlage in zehn Spielen gegen Brighton",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/ipswich-trennt-sich-von-trainer-oneil-gegen-brighton-siebte-niederlage-in-zehn-spielen/view/news/492745",
+    "published": "2026-12-20T19:44:43+00:00"
+   },
+   {
+    "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-20T20:02:26+00:00"
+   },
+   {
+    "title": "Gary O’Neil sack surely on as sorry Ipswich are shown no mercy at Brighton",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/brighton-ipswich-premier-league-thrashing-oneil-sack",
+    "published": "2026-12-20T16:05:15+00:00"
+   },
+   {
+    "title": "Inglaterra: Brighton de Costinha goleia e passa Natal no pódio",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/inglaterra/inglaterra-brighton-de-costinha-goleia-e-passa-natal-no-podio",
+    "published": "2026-12-20T16:28:22+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 0.97783416669856,
+  "A": 1.4738757734922563
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 18,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fulham joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Brighton (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Fulham : 6 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 50%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Fulham joue le maintien (motivation forte).",
+  "Brighton (favori) a peu d'enjeu au classement.",
+  "Fulham : 6 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Brighton est nettement mieux classé à l'Elo (+100 points, terrain compris).",
+  "Forme sur 5 matchs : Fulham 2 pts, Brighton 9 pts.",
+  "Buts attendus par le modèle : 1.0 – 1.5.",
+  "Blessés ou suspendus : Fulham 6, Brighton 1.",
+  "Météo au coup d'envoi : Bruine, 10 °C, pluie 0.6 mm, vent 21 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNND",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 0-3 vs Leeds",
+     "D 0-2 vs Brentford",
+     "N 2-2 vs Everton",
+     "N 1-1 vs Tottenham",
+     "D 1-2 vs Bournemouth"
+    ]
+   },
+   "away": {
+    "serie": "VNVNN",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 4-0 vs Ipswich",
+     "N 1-1 vs Panathinaikos",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Monaco",
+     "N 0-0 vs Nott'm Forest"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "O. Bobb",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. King",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Larsson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Lecomte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Sessegnon",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Smith Rowe",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "S. Tzimas",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine",
+   "temp_c": 10.1,
+   "pluie_mm": 0.6,
+   "vent_kmh": 20.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 2,
+   "away_wins": 1,
+   "goals_avg": 2.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.97783416669856,
+    "A": 1.4738757734922563
+   },
+   "saison": {
+    "home": {
+     "pour": 1.35,
+     "contre": 1.62
+    },
+    "away": {
+     "pour": 1.96,
+     "contre": 1.34
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.86,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.7,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.62,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.96,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.23483173988673667,
+    "D": 0.25595417151676064,
+    "A": 0.5092140885965026
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.23714803607346158,
+    "D": 0.2716009001397873,
+    "A": 0.49125106378675115
+   },
+   "plus_de_2_5": 0.44374096594699197,
+   "les_deux_marquent": 0.4819233394984085,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Brighton",
+   "prob": 0.491
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 18,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.556,
+    "best_price": 1.96,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.8,
+    "edge_pct": 9.0
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2371,
+   "label": "Victoire Fulham"
+  },
+  "N": {
+   "p": 0.2716,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4913,
+   "label": "Victoire Brighton"
+  },
+  "1N": {
+   "p": 0.5087,
+   "label": "Fulham ou nul"
+  },
+  "N2": {
+   "p": 0.7629,
+   "label": "Nul ou Brighton"
+  },
+  "12": {
+   "p": 0.7284,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9082,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7083,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4437,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2322,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2917,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5563,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7678,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8975,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4819,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5181,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6126,
+   "label": "Fulham marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7775,
+   "label": "Brighton marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-23T03:43:30+00:00",
+ "sha256": "bd1f7f10ee7a0a37b1d774100dbe65b6cc829858529239c926206e206582d3a3"
+}

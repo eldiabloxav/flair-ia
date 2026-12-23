@@ -1,0 +1,421 @@
+{
+ "match_id": 5976,
+ "match": {
+  "id": 5976,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Ipswich",
+  "away": "Brentford",
+  "home_crest": "https://media.api-sports.io/football/teams/57.png",
+  "away_crest": "https://media.api-sports.io/football/teams/55.png",
+  "utc_date": "2026-12-26T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.15077155573519196,
+  "D": 0.19206699259505022,
+  "A": 0.6571614516697578
+ },
+ "final_probs": {
+  "H": 0.12889655573519196,
+  "D": 0.19206699259505022,
+  "A": 0.6790364516697578
+ },
+ "market_probs": {
+  "H": 0.217252218012344,
+  "D": 0.2290649863676251,
+  "A": 0.553682795620031
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -75,
+   "away": 50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -75,
+    "away": 50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Ipswich close to appointing England assistant Barry",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T20:19:51+00:00"
+   },
+   {
+    "title": "England assistant Barry on Ipswich job shortlist",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T12:35:27+00:00"
+   },
+   {
+    "title": "O'Neil sacked by Ipswich as fear of Premier League relegation hots up",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
+    "published": "2026-12-21T15:00:06+00:00"
+   },
+   {
+    "title": "O'Neil sacked by Ipswich as fear of Premier League relegation hots up",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
+    "published": "2026-12-21T00:05:14+00:00"
+   },
+   {
+    "title": "Ipswich Town ontslaat trainer O’Neil, al zeven Serie A-coaches die de kerst niet haalden",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/ipswich-town-ontslaat-trainer-oneil-al-zeven-serie-a-coaches-die-de-kerst-niet-haalden~abfbf81f/",
+    "published": "2026-12-20T20:26:00+00:00"
+   },
+   {
+    "title": "Gary O’Neil sacked with Ipswich 19th as favourite to take over revealed",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/gary-o-neil-sacked-ipswich-19th-vitor-pereira",
+    "published": "2026-12-20T20:07:14+00:00"
+   },
+   {
+    "title": "Man United-concurrent Ipswich zet manager op straat",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/manchester-united-concurrent-ipswich-town-zet-trainer-op-straat",
+    "published": "2026-12-20T20:30:36+00:00"
+   },
+   {
+    "title": "Ipswich Town ontslaat trainer O’Neil, Steve McClaren voor even weer clubtrainer",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/ipswich-town-ontslaat-trainer-oneil-steve-mcclaren-voor-even-weer-clubtrainer~abfbf81f/",
+    "published": "2026-12-20T20:26:00+00:00"
+   }
+  ],
+  "applied_points_home": -2.2
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -75,
+   "away": 50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-2",
+ "expected_goals": {
+  "H": 1.1076430349625328,
+  "A": 2.2539016036973103
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 27,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Ipswich joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Brentford : 6 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (10 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 66%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Brentford : 6 blessés ou suspendus.",
+  "Ipswich joue le maintien (motivation forte).",
+  "Écart notable avec le marché (10 pts)."
+ ],
+ "why": [
+  "Brentford est nettement mieux classé à l'Elo (+210 points, terrain compris).",
+  "Forme sur 5 matchs : Ipswich 1 pts, Brentford 8 pts.",
+  "Buts attendus par le modèle : 1.1 – 2.3.",
+  "Blessés ou suspendus : Ipswich 2, Brentford 6.",
+  "Météo au coup d'envoi : Bruine, 10 °C, pluie 0.6 mm, vent 24 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDDDN",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-4 vs Brighton",
+     "D 0-3 vs Newcastle",
+     "D 1-2 vs Leeds",
+     "D 0-2 vs Coventry",
+     "N 2-2 vs Aston Villa"
+    ]
+   },
+   "away": {
+    "serie": "DVNNV",
+    "points_sur_15": 8,
+    "matchs": [
+     "D 1-4 vs Newcastle",
+     "V 2-0 vs Fulham",
+     "N 1-1 vs Man City",
+     "N 1-1 vs Arsenal",
+     "V 4-0 vs Man United"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "D. Furlong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Palacios",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "N. Collins",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Furo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Henry",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Hickey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Schuster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Wilson",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine",
+   "temp_c": 9.6,
+   "pluie_mm": 0.6,
+   "vent_kmh": 24.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 2,
+   "goals_avg": 4.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1076430349625328,
+    "A": 2.2539016036973103
+   },
+   "saison": {
+    "home": {
+     "pour": 1.12,
+     "contre": 1.99
+    },
+    "away": {
+     "pour": 1.67,
+     "contre": 1.64
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.68,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.95,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.15,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.51,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.14,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.217252218012344,
+    "D": 0.2290649863676251,
+    "A": 0.553682795620031
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.12889655573519196,
+    "D": 0.19206699259505022,
+    "A": 0.6790364516697578
+   },
+   "plus_de_2_5": 0.6527719494259726,
+   "les_deux_marquent": 0.5854993641665671,
+   "score_probable": "1-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Brentford",
+   "prob": 0.679
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 27,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Brentford",
+    "prob": 0.679,
+    "best_price": 1.68,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 1.47,
+    "edge_pct": 14.1
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1289,
+   "label": "Victoire Ipswich"
+  },
+  "N": {
+   "p": 0.1921,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.679,
+   "label": "Victoire Brentford"
+  },
+  "1N": {
+   "p": 0.321,
+   "label": "Ipswich ou nul"
+  },
+  "N2": {
+   "p": 0.8711,
+   "label": "Nul ou Brentford"
+  },
+  "12": {
+   "p": 0.8079,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9614,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8527,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6528,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4332,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1473,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3472,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5668,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7513,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5855,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4145,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6448,
+   "label": "Ipswich marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.902,
+   "label": "Brentford marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-23T03:43:30+00:00",
+ "sha256": "82a686e2b6bb30128cf8083876f99d76c921553119f22d3f352ff5efcd0347c6"
+}
