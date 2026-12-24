@@ -1,0 +1,381 @@
+{
+ "match_id": 5978,
+ "match": {
+  "id": 5978,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Newcastle",
+  "away": "Man City",
+  "home_crest": "https://media.api-sports.io/football/teams/34.png",
+  "away_crest": "https://media.api-sports.io/football/teams/50.png",
+  "utc_date": "2026-12-26T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.2642887360897116,
+  "D": 0.2414848281031272,
+  "A": 0.4942264358071611
+ },
+ "final_probs": {
+  "H": 0.26428873608971165,
+  "D": 0.24148482810312724,
+  "A": 0.49422643580716114
+ },
+ "market_probs": {
+  "H": 0.25213987321433784,
+  "D": 0.2355759399374835,
+  "A": 0.5122841868481786
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Man City FFP: Appeal conclusion to take ‘quite a bit’ longer as ‘more complicated’ decision revealed",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-city-ffp-appeal-decision-quite-a-bit-time",
+    "published": "2026-12-24T19:41:06+00:00"
+   },
+   {
+    "title": "‘Kerstbehandeling’ voor Erling Haaland: Noorse goaltjesdief van Manchester City onder handen genomen door zes (!) man tegelijk",
+    "source": "hln.be",
+    "link": "https://www.hln.be/sport/kerstbehandeling-voor-erling-haaland-noorse-goaltjesdief-van-manchester-city-onder-handen-genomen-door-zes-man-tegelijk~aea3dedc/",
+    "published": "2026-12-24T19:21:00+00:00"
+   },
+   {
+    "title": "Man City FFP: Expert gives appeal decision update after incredible City punishment claim is made",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-city-ffp-appeal-decision-update-punishment-claim",
+    "published": "2026-12-24T11:08:49+00:00"
+   },
+   {
+    "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027/",
+    "published": "2026-12-24T12:36:22+00:00"
+   },
+   {
+    "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
+    "published": "2026-12-24T09:00:00+00:00"
+   },
+   {
+    "title": "Man City : Donnarumma recalé par le Bayern Munich",
+    "source": "livefoot.fr",
+    "link": "https://www.livefoot.fr/actualite/mercato-apres-le-psg-le-cauchemar-de-donnarumma-continue.html",
+    "published": "2026-12-24T06:00:59+00:00"
+   },
+   {
+    "title": "Zero minuti col Man City, Ait-Nouri è un'occasione: l'Atletico Madrid sfida tre club italiani",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/zero-minuti-man-city-ait-nouri-occasione-atletico-madrid-sfida-club-italiani-2306785",
+    "published": "2026-12-23T20:41:23+00:00"
+   },
+   {
+    "title": "Newcastle vs Man City prediction: Barnes and Doku to shine in score draw",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/newcastle-vs-man-city-prediction-barnes-and-doku-to-shine-in-score-draw",
+    "published": "2026-12-23T19:28:50+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2918332097483545,
+  "A": 1.757790650287264
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 4,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Newcastle : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 49%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Newcastle : 3 blessés ou suspendus."
+ ],
+ "why": [
+  "Man City est nettement mieux classé à l'Elo (+88 points, terrain compris).",
+  "Forme sur 5 matchs : Newcastle 12 pts, Man City 8 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.8.",
+  "Blessés ou suspendus : Newcastle 3, Man City 0.",
+  "Météo au coup d'envoi : Couvert, 6 °C, pluie 0 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVDVV",
+    "points_sur_15": 12,
+    "matchs": [
+     "V 4-1 vs Brentford",
+     "V 3-0 vs Ipswich",
+     "D 0-1 vs Sunderland",
+     "V 2-1 vs Man United",
+     "V 1-0 vs Brighton"
+    ]
+   },
+   "away": {
+    "serie": "VNDNV",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 2-1 vs Hull",
+     "N 3-3 vs Chelsea",
+     "D 1-2 vs Barcelona",
+     "N 1-1 vs Brentford",
+     "V 2-0 vs Leeds"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "E. Jaouen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Livramento",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Wissa",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "D. Burn",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "A. Dedic",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "R. Cherki",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 6.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 18.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 4,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2918332097483545,
+    "A": 1.757790650287264
+   },
+   "saison": {
+    "home": {
+     "pour": 1.28,
+     "contre": 1.52
+    },
+    "away": {
+     "pour": 2.0,
+     "contre": 1.24
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.79,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.95,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.6,
+     "book": "Unibet (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.25213987321433784,
+    "D": 0.2355759399374835,
+    "A": 0.5122841868481786
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.26428873608971165,
+    "D": 0.24148482810312724,
+    "A": 0.49422643580716114
+   },
+   "plus_de_2_5": 0.5878340164101766,
+   "les_deux_marquent": 0.6012674266014797,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Man City",
+   "prob": 0.494
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 4,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2643,
+   "label": "Victoire Newcastle"
+  },
+  "N": {
+   "p": 0.2415,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4942,
+   "label": "Victoire Man City"
+  },
+  "1N": {
+   "p": 0.5058,
+   "label": "Newcastle ou nul"
+  },
+  "N2": {
+   "p": 0.7357,
+   "label": "Nul ou Man City"
+  },
+  "12": {
+   "p": 0.7585,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9477,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8131,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5878,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3639,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1869,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4122,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6361,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8069,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6013,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3987,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7158,
+   "label": "Newcastle marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8332,
+   "label": "Man City marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-24T20:43:01+00:00",
+ "sha256": "226679c425c4a90cf194528fe5e5d06d481270ba3219ce55fe448ddbabab58f2"
+}
