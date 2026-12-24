@@ -1,0 +1,426 @@
+{
+ "match_id": 5979,
+ "match": {
+  "id": 5979,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Coventry",
+  "away": "Chelsea",
+  "home_crest": "https://media.api-sports.io/football/teams/1346.png",
+  "away_crest": "https://media.api-sports.io/football/teams/49.png",
+  "utc_date": "2026-12-27T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.27510034058164534,
+  "D": 0.2264475079763764,
+  "A": 0.4984521514419783
+ },
+ "final_probs": {
+  "H": 0.2576003405816453,
+  "D": 0.2264475079763764,
+  "A": 0.5159521514419783
+ },
+ "market_probs": {
+  "H": 0.20106999554168525,
+  "D": 0.2139991083370486,
+  "A": 0.5849308961212661
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 100
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 100
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Sources: Palmer's home burgled during Chelsea defeat to Aston Villa",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50866307/cole-palmer-burglary-chelsea-aston-villa",
+    "published": "2026-12-24T13:49:32+00:00"
+   },
+   {
+    "title": "Sources: Palmer's home burgled during Chelsea defeat to Aston Villa",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50866307/cole-palmer-burglary-chelsea-aston-villa",
+    "published": "2026-12-23T20:19:57+00:00"
+   },
+   {
+    "title": "Kerstperiode wordt belangrijk bij 'ambitieus' Chelsea",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/kerstperiode-wordt-belangrijk-bij-ambitieus-chelsea",
+    "published": "2026-12-23T19:27:00+00:00"
+   },
+   {
+    "title": "Xabi Alonso, sin excusas por el presente del Chelsea: \"Nos habría gustado ser más regulares\"",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/xabialonso-dt-chelsea-inglaterra-declaraciones_0_h9rdvgTb57.html",
+    "published": "2026-12-23T15:52:57+00:00"
+   },
+   {
+    "title": "Chelsea in crisi, Xabi Alonso si arrabbia con la squadra \"Si raccoglie ciò che si semina\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/chelsea-crisi-xabi-alonso-arrabbia-squadra-si-raccoglie-semina-2306696",
+    "published": "2026-12-23T17:27:24+00:00"
+   },
+   {
+    "title": "Chelsea : Xabi Alonso commence à en avoir marre",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7800870163815435241-chelsea-xabi-alonso-commence-a-en-avoir-marre",
+    "published": "2026-12-23T15:06:25+00:00"
+   },
+   {
+    "title": "Six mois après son départ, l'Australienne Samantha Kerr de retour à Chelsea",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Six-mois-apres-son-depart-l-australienne-samantha-kerr-de-retour-a-chelsea/1752757#at_medium=RSS_feeds",
+    "published": "2026-12-22T17:38:08+00:00"
+   },
+   {
+    "title": "Strasbourg : Jacobo Ortega pense déjà à Chelsea",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4393570950901888565-strasbourg-jacobo-ortega-pense-deja-a-chelsea",
+    "published": "2026-12-23T12:51:24+00:00"
+   }
+  ],
+  "applied_points_home": -1.8
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 100
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3264797985612795,
+  "A": 2.0633118213462676
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 31,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Coventry joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Coventry : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Chelsea : 4 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (9 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 50%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Chelsea : 4 blessés ou suspendus.",
+  "Coventry joue le maintien (motivation forte).",
+  "Écart notable avec le marché (9 pts)."
+ ],
+ "why": [
+  "Chelsea est nettement mieux classé à l'Elo (+60 points, terrain compris).",
+  "Forme sur 5 matchs : Coventry 4 pts, Chelsea 7 pts.",
+  "Buts attendus par le modèle : 1.3 – 2.1.",
+  "Blessés ou suspendus : Coventry 3, Chelsea 4.",
+  "Météo au coup d'envoi : Partiellement nuageux, 7 °C, pluie 0 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDDVD",
+    "points_sur_15": 4,
+    "matchs": [
+     "N 1-1 vs Bournemouth",
+     "D 0-6 vs Aston Villa",
+     "D 1-3 vs Man United",
+     "V 2-0 vs Ipswich",
+     "D 0-3 vs Leeds"
+    ]
+   },
+   "away": {
+    "serie": "DNVVD",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-2 vs Aston Villa",
+     "N 3-3 vs Man City",
+     "V 3-0 vs Liverpool",
+     "V 2-1 vs Crystal Palace",
+     "D 2-3 vs Nott'm Forest"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "T. Awoniyi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Eccles",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Wright",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Anselmino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Emegha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hato",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. James",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Gittens",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 7.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 11.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3264797985612795,
+    "A": 2.0633118213462676
+   },
+   "saison": {
+    "home": {
+     "pour": 1.1,
+     "contre": 1.76
+    },
+    "away": {
+     "pour": 1.41,
+     "contre": 1.6
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.58,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 4.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.55,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.43,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.35,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.20106999554168525,
+    "D": 0.2139991083370486,
+    "A": 0.5849308961212661
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.2576003405816453,
+    "D": 0.2264475079763764,
+    "A": 0.5159521514419783
+   },
+   "plus_de_2_5": 0.6582840906740526,
+   "les_deux_marquent": 0.655842679445353,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Chelsea",
+   "prob": 0.516
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 31,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Coventry",
+    "prob": 0.258,
+    "best_price": 4.55,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 3.88,
+    "edge_pct": 17.2
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2576,
+   "label": "Victoire Coventry"
+  },
+  "N": {
+   "p": 0.2264,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.516,
+   "label": "Victoire Chelsea"
+  },
+  "1N": {
+   "p": 0.484,
+   "label": "Coventry ou nul"
+  },
+  "N2": {
+   "p": 0.7424,
+   "label": "Nul ou Chelsea"
+  },
+  "12": {
+   "p": 0.7736,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9621,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8562,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6583,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4394,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1438,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3417,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5606,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7461,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6558,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3442,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7582,
+   "label": "Coventry marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8597,
+   "label": "Chelsea marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-24T02:42:52+00:00",
+ "sha256": "345a6629536f8c0cd0a0ffce8c95ea6131c545fcce5be29f3336cb587a59a670"
+}
