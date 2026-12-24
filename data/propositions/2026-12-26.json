@@ -96,6 +96,30 @@
    "prob": 0.413,
    "price": 2.92,
    "noted_at": "2026-12-24T15:41:17+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5973,
+   "match": "Everton - Sunderland",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T15:00:00+00:00",
+   "selection": "HD",
+   "label": "Everton ou nul (1N)",
+   "prob": 0.756,
+   "price": null,
+   "noted_at": "2026-12-24T17:42:19+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 5977,
+   "match": "Hull - Liverpool",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T17:30:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.279,
+   "price": 4.4,
+   "noted_at": "2026-12-24T17:42:19+00:00"
   }
  ],
  "combos": [
@@ -113,6 +137,25 @@
    ],
    "prob": 0.655,
    "noted_at": "2026-12-24T15:41:17+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     5976,
+     "DA"
+    ],
+    [
+     5974,
+     "DA"
+    ],
+    [
+     5973,
+     "HD"
+    ]
+   ],
+   "prob": 0.498,
+   "noted_at": "2026-12-24T17:42:19+00:00"
   }
  ]
 }

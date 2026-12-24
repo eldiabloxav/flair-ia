@@ -1,0 +1,470 @@
+{
+ "match_id": 5977,
+ "match": {
+  "id": 5977,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Hull",
+  "away": "Liverpool",
+  "home_crest": "https://media.api-sports.io/football/teams/64.png",
+  "away_crest": "https://media.api-sports.io/football/teams/40.png",
+  "utc_date": "2026-12-26T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.302140599974486,
+  "D": 0.27938331583078,
+  "A": 0.41847608419473403
+ },
+ "final_probs": {
+  "H": 0.289015599974486,
+  "D": 0.27938331583078,
+  "A": 0.43160108419473403
+ },
+ "market_probs": {
+  "H": 0.16211499305129115,
+  "D": 0.21153162470508388,
+  "A": 0.6263533822436249
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Liverpool : Andoni Iraola se prononce sur l’avenir de Rio Ngumoha",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a6400571988800037798-liverpool-andoni-iraola-se-prononce-sur-lavenir-de-rio-ngumoha",
+    "published": "2026-12-24T15:55:00+00:00"
+   },
+   {
+    "title": "Liverpool : comment Jürgen Klopp a reboosté Florian Wirtz",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8029306213378719173-liverpool-comment-jurgen-klopp-a-rebooste-florian-wirtz",
+    "published": "2026-12-24T16:30:00+00:00"
+   },
+   {
+    "title": "Chiesa lascerà il Liverpool a gennaio. Non solo Fiorentina, in Inghilterra parlano di altre 3 di Serie A",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/chiesa-lascera-liverpool-gennaio-fiorentina-inghilterra-parlano-3-serie-2306945",
+    "published": "2026-12-24T15:45:36+00:00"
+   },
+   {
+    "title": "Liverpool or Man Utd? La Liga star ‘chooses’ between PL duo after ‘offer’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-man-utd-balde-barcelona-chooses-offer",
+    "published": "2026-12-24T14:09:22+00:00"
+   },
+   {
+    "title": "Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
+    "published": "2026-12-24T14:09:30+00:00"
+   },
+   {
+    "title": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
+    "published": "2026-12-24T11:40:10+00:00"
+   },
+   {
+    "title": "'Liverpool hoopt op Spaanse sportief directeur', Chelsea kondigt verlenging aan",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/liverpool-hoopt-op-spaanse-sportief-directeur-chelsea-kondigt-verlenging-aan",
+    "published": "2026-12-24T11:30:46+00:00"
+   },
+   {
+    "title": "Liverpool, sorpasso sul Chelsea per il centrocampista Camara del Monaco",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/liverpool-sorpasso-chelsea-centrocampista-camara-monaco-2306910",
+    "published": "2026-12-24T11:27:42+00:00"
+   }
+  ],
+  "applied_points_home": -1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2151702470582835,
+  "A": 1.2677226470377974
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 42,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Liverpool (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Hull : 8 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Liverpool : 7 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 21 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Le marché voit le match autrement (écart de 21 pts).",
+  "Liverpool : 7 blessés ou suspendus.",
+  "Liverpool (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Liverpool est nettement mieux classé à l'Elo (+62 points, terrain compris).",
+  "Forme sur 5 matchs : Hull 10 pts, Liverpool 7 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.3.",
+  "Blessés ou suspendus : Hull 8, Liverpool 7.",
+  "Météo au coup d'envoi : Bruine, 9 °C, pluie 0.9 mm, vent 21 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVNV",
+    "points_sur_15": 10,
+    "matchs": [
+     "D 1-2 vs Man City",
+     "V 2-0 vs Tottenham",
+     "V 2-0 vs Bournemouth",
+     "N 1-1 vs Nott'm Forest",
+     "V 3-2 vs Crystal Palace"
+    ]
+   },
+   "away": {
+    "serie": "VNDDV",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 2-1 vs Tottenham",
+     "N 0-0 vs Leeds",
+     "D 1-2 vs FC Porto",
+     "D 0-3 vs Chelsea",
+     "V 2-1 vs Sunderland"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "L. Coyle",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Giles",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Iroegbunam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Matazo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. McBurnie",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Morita",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Stroud",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Targett",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Bradley",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Chiesa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Ekitike",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Endo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Gravenberch",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Leoni",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Nallo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Gakpo",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine",
+   "temp_c": 8.7,
+   "pluie_mm": 0.9,
+   "vent_kmh": 21.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2151702470582835,
+    "A": 1.2677226470377974
+   },
+   "saison": {
+    "home": {
+     "pour": 1.07,
+     "contre": 1.52
+    },
+    "away": {
+     "pour": 1.82,
+     "contre": 1.28
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.49,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 4.4,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 5.4,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.53,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.14,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.16211499305129115,
+    "D": 0.21153162470508388,
+    "A": 0.6263533822436249
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.289015599974486,
+    "D": 0.27938331583078,
+    "A": 0.43160108419473403
+   },
+   "plus_de_2_5": 0.45179104029180456,
+   "les_deux_marquent": 0.5053180364291208,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Liverpool",
+   "prob": 0.432
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 42,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "D",
+    "label": "Match nul",
+    "prob": 0.279,
+    "best_price": 4.4,
+    "bookmaker": "Winamax (FR)",
+    "fair_price": 3.58,
+    "edge_pct": 22.9
+   },
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.548,
+    "best_price": 2.14,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.82,
+    "edge_pct": 17.3
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.289,
+   "label": "Victoire Hull"
+  },
+  "N": {
+   "p": 0.2794,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4316,
+   "label": "Victoire Liverpool"
+  },
+  "1N": {
+   "p": 0.5684,
+   "label": "Hull ou nul"
+  },
+  "N2": {
+   "p": 0.711,
+   "label": "Nul ou Liverpool"
+  },
+  "12": {
+   "p": 0.7206,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9106,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.715,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4518,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2388,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.285,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5482,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7612,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8935,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5053,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4947,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6724,
+   "label": "Hull marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7435,
+   "label": "Liverpool marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-24T17:42:48+00:00",
+ "sha256": "0bb3f5f2ee5bb824e2b6e6a877036aee54548f916eb405c3414cbd329b909e89"
+}
