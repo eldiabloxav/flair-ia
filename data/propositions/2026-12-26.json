@@ -132,6 +132,78 @@
    "prob": 0.494,
    "price": 1.79,
    "noted_at": "2026-12-24T20:42:38+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5974,
+   "match": "Fulham - Brighton",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T15:00:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8975,
+   "price": null,
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5973,
+   "match": "Everton - Sunderland",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T15:00:00+00:00",
+   "selection": "+0.5",
+   "label": "Plus de 0,5 buts",
+   "prob": 0.8962,
+   "price": null,
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5977,
+   "match": "Hull - Liverpool",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T17:30:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8935,
+   "price": null,
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5972,
+   "match": "Aston Villa - Leeds",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T12:30:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.874,
+   "price": null,
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5976,
+   "match": "Ipswich - Brentford",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T15:00:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.8079,
+   "price": null,
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5978,
+   "match": "Newcastle - Man City",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T20:00:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8069,
+   "price": null,
+   "noted_at": "2026-12-24T23:11:57+00:00"
   }
  ],
  "combos": [
@@ -168,6 +240,247 @@
    ],
    "prob": 0.498,
    "noted_at": "2026-12-24T17:42:19+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5974,
+     "-4.5"
+    ],
+    [
+     5973,
+     "+0.5"
+    ],
+    [
+     5977,
+     "-4.5"
+    ],
+    [
+     5972,
+     "-4.5"
+    ],
+    [
+     5976,
+     "12"
+    ],
+    [
+     5978,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.409,
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "1. Le plus sûr",
+   "legs": [
+    [
+     5978,
+     "EXT_MARQUE"
+    ]
+   ],
+   "prob": 0.833,
+   "labels": [
+    "Man City marque (Newcastle - Man City)"
+   ],
+   "dates": [
+    "2026-12-26T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "2. Doublé sûr",
+   "legs": [
+    [
+     5972,
+     "+0.5"
+    ],
+    [
+     5975,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.845,
+   "labels": [
+    "Plus de 0,5 buts (Aston Villa - Leeds)",
+    "Plus de 0,5 buts (Tottenham - Bournemouth)"
+   ],
+   "dates": [
+    "2026-12-26T12:30:00+00:00",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "3. Triplé",
+   "legs": [
+    [
+     5972,
+     "+0.5"
+    ],
+    [
+     5975,
+     "+0.5"
+    ],
+    [
+     5973,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.772,
+   "labels": [
+    "Plus de 0,5 buts (Aston Villa - Leeds)",
+    "Plus de 0,5 buts (Tottenham - Bournemouth)",
+    "Moins de 4,5 buts (Everton - Sunderland)"
+   ],
+   "dates": [
+    "2026-12-26T12:30:00+00:00",
+    "2026-12-26T15:00:00+00:00",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "4. Spécial buts",
+   "legs": [
+    [
+     5972,
+     "+0.5"
+    ],
+    [
+     5975,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.845,
+   "labels": [
+    "Plus de 0,5 buts (Aston Villa - Leeds)",
+    "Plus de 0,5 buts (Tottenham - Bournemouth)"
+   ],
+   "dates": [
+    "2026-12-26T12:30:00+00:00",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "5. Double chance x3",
+   "legs": [
+    [
+     5976,
+     "N2"
+    ],
+    [
+     5974,
+     "N2"
+    ],
+    [
+     5978,
+     "12"
+    ]
+   ],
+   "prob": 0.499,
+   "labels": [
+    "Nul ou Brentford (Ipswich - Brentford)",
+    "Nul ou Brighton (Fulham - Brighton)",
+    "Pas de match nul (Newcastle - Man City)"
+   ],
+   "dates": [
+    "2026-12-26T15:00:00+00:00",
+    "2026-12-26T15:00:00+00:00",
+    "2026-12-26T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "6. Les deux marquent",
+   "legs": [
+    [
+     5978,
+     "BTTS_O"
+    ],
+    [
+     5976,
+     "BTTS_O"
+    ]
+   ],
+   "prob": 0.352,
+   "labels": [
+    "Les deux équipes marquent (Newcastle - Man City)",
+    "Les deux équipes marquent (Ipswich - Brentford)"
+   ],
+   "dates": [
+    "2026-12-26T20:00:00+00:00",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "7. Favori du jour",
+   "legs": [
+    [
+     5976,
+     "2"
+    ]
+   ],
+   "prob": 0.666,
+   "labels": [
+    "Victoire Brentford (Ipswich - Brentford)"
+   ],
+   "dates": [
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "9. Value bet",
+   "legs": [
+    [
+     5976,
+     "A"
+    ]
+   ],
+   "prob": 0.666,
+   "labels": [
+    "Victoire Brentford (Ipswich - Brentford)"
+   ],
+   "dates": [
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "10. Accord des IA",
+   "legs": [
+    [
+     5977,
+     "+0.5"
+    ],
+    [
+     5974,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.827,
+   "labels": [
+    "Plus de 0,5 buts (Hull - Liverpool)",
+    "Plus de 0,5 buts (Fulham - Brighton)"
+   ],
+   "dates": [
+    "2026-12-26T17:30:00+00:00",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "noted_at": "2026-12-24T23:11:57+00:00"
   }
  ]
 }
