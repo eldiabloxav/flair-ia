@@ -1,0 +1,420 @@
+{
+ "match_id": 5974,
+ "match": {
+  "id": 5974,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Fulham",
+  "away": "Brighton",
+  "home_crest": "https://media.api-sports.io/football/teams/36.png",
+  "away_crest": "https://media.api-sports.io/football/teams/51.png",
+  "utc_date": "2026-12-26T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.23276408654270506,
+  "D": 0.27159231144722956,
+  "A": 0.4956436020100654
+ },
+ "final_probs": {
+  "H": 0.23713908654270505,
+  "D": 0.27159231144722956,
+  "A": 0.4912686020100654
+ },
+ "market_probs": {
+  "H": 0.23262267785432109,
+  "D": 0.25805609063306023,
+  "A": 0.5093212315126188
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Dunk sempre più una bandiera del Brighton: dal 2003 nel club, c'è il rinnovo fino al 2028",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/dunk-bandiera-brighton-2003-club-rinnovo-2028-2306779",
+    "published": "2026-12-23T20:26:00+00:00"
+   },
+   {
+    "title": "El Brighton despide a Arturo Ruiz cuatro meses después de su salida de la Real Sociedad",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-sociedad/20261223/1004266254/brighton-despide-arturo-ruiz-cuatro-meses-salida-real-sociedad.html",
+    "published": "2026-12-23T04:30:00+00:00"
+   },
+   {
+    "title": "Ruiz leaves Brighton after only four months",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T18:54:36+00:00"
+   },
+   {
+    "title": "Forest click, Brighton soar and nobody can stop Harvey Barnes. Who won the Premier League weekend?",
+    "source": "nytimes.com",
+    "link": "https://www.nytimes.com/athletic/7880429/2026/12/22/premier-league-rankings-performance-table/",
+    "published": "2026-12-22T05:13:22+00:00"
+   },
+   {
+    "title": "Maxim De Cuyper, il vice Theo Hernandez che non è mai arrivato. E il Brighton se lo gode",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/nato-oggi/maxim-de-cuyper-vice-theo-hernandez-arrivato-brighton-gode-2305992",
+    "published": "2026-12-22T04:00:25+00:00"
+   },
+   {
+    "title": "Verbruggen schrijft Premier League-geschiedenis bij galavoorstelling Brighton",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/verbruggen-schrijft-premier-league-geschiedenis-bij-galavoorstelling-brighton",
+    "published": "2026-12-21T13:02:54+00:00"
+   },
+   {
+    "title": "Ipswich trennt sich von Trainer O’Neil – Siebte Niederlage in zehn Spielen gegen Brighton",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/ipswich-trennt-sich-von-trainer-oneil-gegen-brighton-siebte-niederlage-in-zehn-spielen/view/news/492745",
+    "published": "2026-12-20T19:44:43+00:00"
+   },
+   {
+    "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-20T20:02:26+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 0.977809250626663,
+  "A": 1.4740021278018764
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 22,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fulham joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Brighton (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Fulham : 6 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Couvert) : vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 50%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Fulham joue le maintien (motivation forte).",
+  "Brighton (favori) a peu d'enjeu au classement.",
+  "Fulham : 6 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Brighton est nettement mieux classé à l'Elo (+100 points, terrain compris).",
+  "Forme sur 5 matchs : Fulham 2 pts, Brighton 9 pts.",
+  "Buts attendus par le modèle : 1.0 – 1.5.",
+  "Blessés ou suspendus : Fulham 6, Brighton 1.",
+  "Météo au coup d'envoi : Couvert, 11 °C, pluie 0 mm, vent 26 km/h. Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNND",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 0-3 vs Leeds",
+     "D 0-2 vs Brentford",
+     "N 2-2 vs Everton",
+     "N 1-1 vs Tottenham",
+     "D 1-2 vs Bournemouth"
+    ]
+   },
+   "away": {
+    "serie": "VNVNN",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 4-0 vs Ipswich",
+     "N 1-1 vs Panathinaikos",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Monaco",
+     "N 0-0 vs Nott'm Forest"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "O. Bobb",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Charles",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "J. King",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Lecomte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Robinson",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "R. Sessegnon",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Larsson",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "E. Smith Rowe",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "S. Tzimas",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 11.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 25.8,
+   "niveau": 1,
+   "effet": "Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 2,
+   "away_wins": 1,
+   "goals_avg": 2.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.977809250626663,
+    "A": 1.4740021278018764
+   },
+   "saison": {
+    "home": {
+     "pour": 1.35,
+     "contre": 1.62
+    },
+    "away": {
+     "pour": 1.96,
+     "contre": 1.34
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.82,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 3.65,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.78,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.68,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.88,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.23262267785432109,
+    "D": 0.25805609063306023,
+    "A": 0.5093212315126188
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.23713908654270505,
+    "D": 0.27159231144722956,
+    "A": 0.4912686020100654
+   },
+   "plus_de_2_5": 0.4437672286424322,
+   "les_deux_marquent": 0.48194061995870563,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Brighton",
+   "prob": 0.491
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 22,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2371,
+   "label": "Victoire Fulham"
+  },
+  "N": {
+   "p": 0.2716,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4913,
+   "label": "Victoire Brighton"
+  },
+  "1N": {
+   "p": 0.5087,
+   "label": "Fulham ou nul"
+  },
+  "N2": {
+   "p": 0.7629,
+   "label": "Nul ou Brighton"
+  },
+  "12": {
+   "p": 0.7284,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9082,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7083,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4438,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2322,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2917,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5562,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7678,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8975,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4819,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5181,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6126,
+   "label": "Fulham marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7775,
+   "label": "Brighton marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-24T15:41:38+00:00",
+ "sha256": "7e7dc3df5555f0839d8f05e238c3c70bc745d024d30bcc7b98292e312978db2f"
+}

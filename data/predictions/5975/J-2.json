@@ -1,0 +1,470 @@
+{
+ "match_id": 5975,
+ "match": {
+  "id": 5975,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Tottenham",
+  "away": "Bournemouth",
+  "home_crest": "https://media.api-sports.io/football/teams/47.png",
+  "away_crest": "https://media.api-sports.io/football/teams/35.png",
+  "utc_date": "2026-12-26T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3000686300672408,
+  "D": 0.27358088701506716,
+  "A": 0.42635048291769195
+ },
+ "final_probs": {
+  "H": 0.3131936300672408,
+  "D": 0.27358088701506716,
+  "A": 0.41322548291769196
+ },
+ "market_probs": {
+  "H": 0.4217937002293877,
+  "D": 0.2702299472221704,
+  "A": 0.3079763525484418
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "De goleador del Tottenham a compañero de Salah: nuevo equipo para Richarlison",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/richarlison-tottenham-nuevo-companero-salah-traspaso-tottenham-trabzonspor-turquia-mercado-pases_0_MNTndhgr4r.html",
+    "published": "2026-12-24T14:23:48+00:00"
+   },
+   {
+    "title": "OFICIAL: Trabzonspor anuncia acordo com Richarlison e Tottenham",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/transferencias/oficial/oficial-trabzonspor-anuncia-acordo-com-richarlison-e-tottenham",
+    "published": "2026-12-24T14:06:00+00:00"
+   },
+   {
+    "title": "Transferts : Richarlison quitte Tottenham et s'engage avec le Trabzonspor de Mohamed Salah",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Transferts-richarlison-quitte-tottenham-et-s-engage-avec-le-trabzonspor-de-mohamed-salah/1753061#at_medium=RSS_feeds",
+    "published": "2026-12-24T12:42:38+00:00"
+   },
+   {
+    "title": "Tottenham vend Richarlison à Trabzonspor",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a6584003491683179194-tottenham-vend-richarlison-a-trabzonspor",
+    "published": "2026-12-24T12:15:29+00:00"
+   },
+   {
+    "title": "Tottenham confirm Richarlison's Trabzonspor €12m transfer: How will his Spurs spell be remembered?",
+    "source": "nytimes.com",
+    "link": "https://www.nytimes.com/athletic/7887408/2026/12/24/richarlison-trabzonspor-tottenham-transfer-news/",
+    "published": "2026-12-24T12:09:43+00:00"
+   },
+   {
+    "title": "Tottenham, è addio con Richarlison: c'è l'accordo con il Trabzonspor per la cessione",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/tottenham-addio-richarlison-accordo-trabzonspor-cessione-2306948",
+    "published": "2026-12-24T12:27:40+00:00"
+   },
+   {
+    "title": "Bournemouth de António Silva visita hospital pediátrico nesta quadra natalícia",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/inglaterra/plantel-do-bournemouth-aproveita-quadra-natalicia-para-visitar-hospital-pediatrico",
+    "published": "2026-12-24T10:47:00+00:00"
+   },
+   {
+    "title": "Tottenham verkauft Richarlison an Trabzonspor – Hohe Ablöse trotz Perspektivlosigkeit",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/tottenham-verkauft-richarlison-an-trabzonspor-hohe-ablose-trotz-perspektivlosigkeit/view/news/492819",
+    "published": "2026-12-24T12:18:16+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2596927159314266,
+  "A": 1.300550773785888
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 66,
+  "level": "match piégeux",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Bournemouth (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Bournemouth (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Tottenham : 5 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Bournemouth : 9 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Couvert) : vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 12 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 43%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Le marché voit le match autrement (écart de 12 pts).",
+  "Bournemouth : 9 blessés ou suspendus.",
+  "Bournemouth (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Bournemouth est nettement mieux classé à l'Elo (+70 points, terrain compris).",
+  "Forme sur 5 matchs : Tottenham 5 pts, Bournemouth 2 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.3.",
+  "Blessés ou suspendus : Tottenham 5, Bournemouth 9.",
+  "Météo au coup d'envoi : Couvert, 11 °C, pluie 0 mm, vent 26 km/h. Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNNV",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 1-2 vs Liverpool",
+     "D 0-2 vs Hull",
+     "N 1-1 vs Arsenal",
+     "N 1-1 vs Fulham",
+     "V 2-0 vs Sunderland"
+    ]
+   },
+   "away": {
+    "serie": "NDDDN",
+    "points_sur_15": 2,
+    "matchs": [
+     "N 1-1 vs Coventry",
+     "D 1-4 vs Arsenal",
+     "D 2-3 vs Plzen",
+     "D 0-2 vs Hull",
+     "N 0-0 vs Brighton"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "T. Adarabioyo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Mudryk",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Odobert",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Savio",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "X. Simons",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "M. Aarons",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Araujo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Diakite",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "F. Forster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Gannon-Doak",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Jebbison",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Milosavljevic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Sanchez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Toth",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 11.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 25.8,
+   "niveau": 1,
+   "effet": "Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 2.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2596927159314266,
+    "A": 1.300550773785888
+   },
+   "saison": {
+    "home": {
+     "pour": 1.34,
+     "contre": 1.12
+    },
+    "away": {
+     "pour": 1.82,
+     "contre": 1.37
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.92,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.55,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.15,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.68,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.88,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4217937002293877,
+    "D": 0.2702299472221704,
+    "A": 0.3079763525484418
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.3131936300672408,
+    "D": 0.27358088701506716,
+    "A": 0.41322548291769196
+   },
+   "plus_de_2_5": 0.47154440592450897,
+   "les_deux_marquent": 0.5195519427629947,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Bournemouth",
+   "prob": 0.413
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 66,
+   "niveau": "match piégeux"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Bournemouth",
+    "prob": 0.413,
+    "best_price": 2.92,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.42,
+    "edge_pct": 20.7
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3132,
+   "label": "Victoire Tottenham"
+  },
+  "N": {
+   "p": 0.2736,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4132,
+   "label": "Victoire Bournemouth"
+  },
+  "1N": {
+   "p": 0.5868,
+   "label": "Tottenham ou nul"
+  },
+  "N2": {
+   "p": 0.6868,
+   "label": "Nul ou Bournemouth"
+  },
+  "12": {
+   "p": 0.7264,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9169,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7306,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4715,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2554,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2694,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5285,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7446,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.883,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5196,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4804,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6805,
+   "label": "Tottenham marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.756,
+   "label": "Bournemouth marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-24T15:41:38+00:00",
+ "sha256": "0add680521148d80085bcde419f7e5a0f1b60c489d5248aaa596a844fe979cfd"
+}

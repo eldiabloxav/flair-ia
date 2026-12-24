@@ -60,7 +60,59 @@
    "prob": 0.413,
    "price": 3.05,
    "noted_at": "2026-12-21T03:41:25+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5976,
+   "match": "Ipswich - Brentford",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T15:00:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Brentford (N2)",
+   "prob": 0.858,
+   "price": null,
+   "noted_at": "2026-12-24T15:41:17+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5974,
+   "match": "Fulham - Brighton",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T15:00:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Brighton (N2)",
+   "prob": 0.763,
+   "price": null,
+   "noted_at": "2026-12-24T15:41:17+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 5975,
+   "match": "Tottenham - Bournemouth",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T15:00:00+00:00",
+   "selection": "A",
+   "label": "Bournemouth gagne",
+   "prob": 0.413,
+   "price": 2.92,
+   "noted_at": "2026-12-24T15:41:17+00:00"
   }
  ],
- "combos": []
+ "combos": [
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     5976,
+     "DA"
+    ],
+    [
+     5974,
+     "DA"
+    ]
+   ],
+   "prob": 0.655,
+   "noted_at": "2026-12-24T15:41:17+00:00"
+  }
+ ]
 }
