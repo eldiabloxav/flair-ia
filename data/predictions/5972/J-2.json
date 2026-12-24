@@ -1,0 +1,422 @@
+{
+ "match_id": 5972,
+ "match": {
+  "id": 5972,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Aston Villa",
+  "away": "Leeds",
+  "home_crest": "https://media.api-sports.io/football/teams/66.png",
+  "away_crest": "https://media.api-sports.io/football/teams/63.png",
+  "utc_date": "2026-12-26T12:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.47284305965827955,
+  "D": 0.2635457015410938,
+  "A": 0.26361123880062676
+ },
+ "final_probs": {
+  "H": 0.46409305965827957,
+  "D": 0.2635457015410938,
+  "A": 0.27236123880062674
+ },
+ "market_probs": {
+  "H": 0.4426176754527104,
+  "D": 0.27228446888804375,
+  "A": 0.28509785565924584
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -75,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -75,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Arsenal cruise to Premier League calendar year title as Blooming Leeds join B teams",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-cruise-premier-league-cale",
+    "published": "2026-12-24T06:51:42+00:00"
+   },
+   {
+    "title": "The Expected Premier League Table: Aston Villa’s signings thrive. Man Utd's... not so much",
+    "source": "nytimes.com",
+    "link": "https://www.nytimes.com/athletic/7885258/2026/12/24/expected-premier-league-table-new-signings/",
+    "published": "2026-12-24T05:00:40+00:00"
+   },
+   {
+    "title": "Sources: Palmer's home burgled during Chelsea defeat to Aston Villa",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50866307/cole-palmer-burglary-chelsea-aston-villa",
+    "published": "2026-12-24T13:49:32+00:00"
+   },
+   {
+    "title": "Sources: Palmer's home burgled during Chelsea defeat to Aston Villa",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50866307/cole-palmer-burglary-chelsea-aston-villa",
+    "published": "2026-12-23T20:19:57+00:00"
+   },
+   {
+    "title": "Aston Villa v Leeds prediction: Euro hopefuls to play out low-scoring draw",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/aston-villa-v-leeds-prediction-euro-hopefuls-to-play-out-low-scoring-draw",
+    "published": "2026-12-23T14:59:45+00:00"
+   },
+   {
+    "title": "Fan de Neymar, protégé d'Unai Emery et redoutable d'efficacité avec Aston Villa : qui est Alysson, meilleur buteur de Premier League depuis le 1er novembre ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/Fan-de-neymar-protege-d-unai-emery-et-redoutable-d-efficacite-avec-aston-villa-qui-est-alysson-meilleur-buteur-de-premier-league-depuis-le-1er-novembre/1752756#at_medium=RSS_feeds",
+    "published": "2026-12-22T21:33:00+00:00"
+   },
+   {
+    "title": "Aston Villa star drops ‘didn’t know’ claim as PSG and Barcelona look to steal in",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/aston-villa-star-johan-manzambi-didnt-know-psg-barcelona",
+    "published": "2026-12-23T13:08:29+00:00"
+   },
+   {
+    "title": "Asaltaron la casa de una estrella del Chelsea mientras enfrentaban al Aston Villa: su pareja estaba dentro",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/colepalmer-chelsea-astonvilla-oliviaholder-asaltaron_0_Ub3SZHXWVV.html",
+    "published": "2026-12-23T12:47:18+00:00"
+   }
+  ],
+  "applied_points_home": -0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -75,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3852922228257083,
+  "A": 1.2384444742822187
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 20,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Aston Villa : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Leeds : 3 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Couvert) : vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 47%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Aston Villa : 4 blessés ou suspendus.",
+  "Leeds : 3 blessés ou suspendus.",
+  "Météo (Couvert) : vent notable : peut gêner les longs ballons et les coups de pied arrêtés.."
+ ],
+ "why": [
+  "Aston Villa est nettement mieux classé à l'Elo (+109 points, terrain compris).",
+  "Forme sur 5 matchs : Aston Villa 11 pts, Leeds 10 pts.",
+  "Buts attendus par le modèle : 1.4 – 1.2.",
+  "Blessés ou suspendus : Aston Villa 4, Leeds 3.",
+  "Météo au coup d'envoi : Couvert, 11 °C, pluie 0.08 mm, vent 25 km/h. Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVNNV",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-0 vs Chelsea",
+     "V 6-0 vs Coventry",
+     "N 1-1 vs Paris SG",
+     "N 3-3 vs Crystal Palace",
+     "V 2-1 vs Everton"
+    ]
+   },
+   "away": {
+    "serie": "VNVDV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 3-0 vs Fulham",
+     "N 0-0 vs Liverpool",
+     "V 2-1 vs Ipswich",
+     "D 0-2 vs Man City",
+     "V 3-0 vs Coventry"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Cisse",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Madjo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Onana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Ruggeri",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Mings",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Aaronson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Ampadu",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Joseph",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Bahoya",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "G. Gudmundsson",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "A. Stach",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 10.7,
+   "pluie_mm": 0.08,
+   "vent_kmh": 25.2,
+   "niveau": 1,
+   "effet": "Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3852922228257083,
+    "A": 1.2384444742822187
+   },
+   "saison": {
+    "home": {
+     "pour": 1.59,
+     "contre": 1.53
+    },
+    "away": {
+     "pour": 1.59,
+     "contre": 1.11
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.1,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 3.4,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.12,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.79,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.77,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4426176754527104,
+    "D": 0.27228446888804375,
+    "A": 0.28509785565924584
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.46409305965827957,
+    "D": 0.2635457015410938,
+    "A": 0.27236123880062674
+   },
+   "plus_de_2_5": 0.4875124636705844,
+   "les_deux_marquent": 0.5211577601857296,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Aston Villa",
+   "prob": 0.464
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 20,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4641,
+   "label": "Victoire Aston Villa"
+  },
+  "N": {
+   "p": 0.2635,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2724,
+   "label": "Victoire Leeds"
+  },
+  "1N": {
+   "p": 0.7276,
+   "label": "Aston Villa ou nul"
+  },
+  "N2": {
+   "p": 0.5359,
+   "label": "Nul ou Leeds"
+  },
+  "12": {
+   "p": 0.7365,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9218,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7428,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4875,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2692,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2572,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5125,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7308,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.874,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5212,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4788,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7838,
+   "label": "Aston Villa marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6591,
+   "label": "Leeds marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-24T12:42:22+00:00",
+ "sha256": "3b3f929c736b900c39e6e5268a76870f0e58c6edf4d3d1543b8b012ac1bcb205"
+}
