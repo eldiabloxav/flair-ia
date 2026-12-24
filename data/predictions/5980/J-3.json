@@ -1,0 +1,421 @@
+{
+ "match_id": 5980,
+ "match": {
+  "id": 5980,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Man United",
+  "away": "Nott'm Forest",
+  "home_crest": "https://media.api-sports.io/football/teams/33.png",
+  "away_crest": "https://media.api-sports.io/football/teams/65.png",
+  "utc_date": "2026-12-27T16:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4380004962514693,
+  "D": 0.24388589027753427,
+  "A": 0.31811361347099654
+ },
+ "final_probs": {
+  "H": 0.4380004962514693,
+  "D": 0.24388589027753427,
+  "A": 0.31811361347099654
+ },
+ "market_probs": {
+  "H": 0.47468177757927643,
+  "D": 0.2548291648057168,
+  "A": 0.2704890576150067
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "\"Comme le match le plus important de notre vie\" : Senne Lammens mesure l'urgence à Manchester United",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-23/comme-le-match-le-plus-important-de-notre-vie-senne-lammens-mesure-lurgence-a-manchester-united",
+    "published": "2026-12-23T10:00:00+00:00"
+   },
+   {
+    "title": "Transfer rumors, news: Monaco open to January exit for Man United target Balogun",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
+    "published": "2026-12-24T01:28:24+00:00"
+   },
+   {
+    "title": "Man United fans plan another protest before Forest match",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50859804/manchester-united-fans-plan-protest-nottingham-forest",
+    "published": "2026-12-24T13:49:32+00:00"
+   },
+   {
+    "title": "Man United should have been handed penalty in Crystal Palace defeat - KMI panel",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50865886/manchester-united-crystal-palace-penalty-premier-league",
+    "published": "2026-12-24T13:49:32+00:00"
+   },
+   {
+    "title": "Transfer rumors, news: Monaco open to January exit for Man United target Balogun",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
+    "published": "2026-12-23T17:26:05+00:00"
+   },
+   {
+    "title": "Scholes: Man United should sign Lewandowski to avoid relegation",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
+    "published": "2026-12-23T20:19:57+00:00"
+   },
+   {
+    "title": "Crystal Palace, Mateta si ferma per infortunio. E Frank esclude la cessione al Man United",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/crystal-palace-mateta-ferma-infortunio-frank-esclude-cessione-man-united-2306787",
+    "published": "2026-12-23T22:56:28+00:00"
+   },
+   {
+    "title": "Atalanta, Ederson può partire a gennaio: il Nottingham Forest ci sta provando",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/atalanta-ederson-partire-gennaio-nottingham-forest-provando-2306804",
+    "published": "2026-12-23T23:08:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.6504242940243876,
+  "A": 1.488142156229997
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 33,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Man United (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Nott'm Forest est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Man United : 7 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 44%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Man United : 7 blessés ou suspendus.",
+  "Man United (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Nott'm Forest est invaincu sur ses 4 derniers matchs.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Man United est nettement mieux classé à l'Elo (+54 points, terrain compris).",
+  "Forme sur 5 matchs : Man United 4 pts, Nott'm Forest 9 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.5.",
+  "Blessés ou suspendus : Man United 7, Nott'm Forest 1.",
+  "Météo au coup d'envoi : Bruine légère, 8 °C, pluie 0.1 mm, vent 13 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNVD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 2-3 vs Arsenal",
+     "D 1-2 vs Crystal Palace",
+     "N 1-1 vs RB Leipzig",
+     "V 3-1 vs Coventry",
+     "D 1-2 vs Newcastle"
+    ]
+   },
+   "away": {
+    "serie": "VNNNV",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 2-1 vs Everton",
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton",
+     "N 1-1 vs Hull",
+     "V 3-2 vs Chelsea"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "C. Baleba",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Martinez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Rashford",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Sesko",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Tielemans",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Ugarte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Yoro",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Mainoo",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 8.0,
+   "pluie_mm": 0.1,
+   "vent_kmh": 13.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 3.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.6504242940243876,
+    "A": 1.488142156229997
+   },
+   "saison": {
+    "home": {
+     "pour": 1.85,
+     "contre": 1.92
+    },
+    "away": {
+     "pour": 1.66,
+     "contre": 1.36
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.3,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.0,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.56,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.08,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.47468177757927643,
+    "D": 0.2548291648057168,
+    "A": 0.2704890576150067
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4380004962514693,
+    "D": 0.24388589027753427,
+    "A": 0.31811361347099654
+   },
+   "plus_de_2_5": 0.6071267974587202,
+   "les_deux_marquent": 0.6272695310750067,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Man United",
+   "prob": 0.438
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 33,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.438,
+   "label": "Victoire Man United"
+  },
+  "N": {
+   "p": 0.2439,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3181,
+   "label": "Victoire Nott'm Forest"
+  },
+  "1N": {
+   "p": 0.6819,
+   "label": "Man United ou nul"
+  },
+  "N2": {
+   "p": 0.562,
+   "label": "Nul ou Nott'm Forest"
+  },
+  "12": {
+   "p": 0.7561,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9518,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8255,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6071,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3838,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1745,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3929,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6162,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7915,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6273,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3727,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8187,
+   "label": "Man United marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7603,
+   "label": "Nott'm Forest marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-24T04:42:30+00:00",
+ "sha256": "1b960ea5e047f2add8fec5e2bc5a95c6e9edf962950da978ac0941d2cd0903c3"
+}
