@@ -204,6 +204,54 @@
    "prob": 0.8069,
    "price": null,
    "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5978,
+   "match": "Newcastle - Man City",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T20:00:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Man City (N2)",
+   "prob": 0.76,
+   "price": null,
+   "noted_at": "2026-12-25T17:12:20+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5977,
+   "match": "Hull - Liverpool",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T17:30:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Liverpool (N2)",
+   "prob": 0.754,
+   "price": null,
+   "noted_at": "2026-12-25T17:12:20+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5972,
+   "match": "Aston Villa - Leeds",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T12:30:00+00:00",
+   "selection": "HD",
+   "label": "Aston Villa ou nul (1N)",
+   "prob": 0.751,
+   "price": null,
+   "noted_at": "2026-12-25T17:12:20+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5972,
+   "match": "Aston Villa - Leeds",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T12:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Aston Villa",
+   "prob": 0.501,
+   "price": 2.1,
+   "noted_at": "2026-12-25T17:12:20+00:00"
   }
  ],
  "combos": [
@@ -481,6 +529,30 @@
     "2026-12-26T15:00:00+00:00"
    ],
    "noted_at": "2026-12-24T23:11:57+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "8. Combiné favoris",
+   "legs": [
+    [
+     5976,
+     "2"
+    ],
+    [
+     5978,
+     "2"
+    ]
+   ],
+   "prob": 0.371,
+   "labels": [
+    "Victoire Brentford (Ipswich - Brentford)",
+    "Victoire Man City (Newcastle - Man City)"
+   ],
+   "dates": [
+    "2026-12-26T15:00:00+00:00",
+    "2026-12-26T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-25T17:12:20+00:00"
   }
  ]
 }

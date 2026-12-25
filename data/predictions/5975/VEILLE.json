@@ -1,0 +1,605 @@
+{
+ "match_id": 5975,
+ "match": {
+  "id": 5975,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Tottenham",
+  "away": "Bournemouth",
+  "home_crest": "https://media.api-sports.io/football/teams/47.png",
+  "away_crest": "https://media.api-sports.io/football/teams/35.png",
+  "utc_date": "2026-12-26T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.30017476795659903,
+  "D": 0.2735860818055019,
+  "A": 0.4262391502378988
+ },
+ "final_probs": {
+  "H": 0.393125,
+  "D": 0.28,
+  "A": 0.326875
+ },
+ "market_probs": {
+  "H": 0.43088602907138224,
+  "D": 0.2708082584945838,
+  "A": 0.2983057124340339
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.38,
+   "D": 0.28,
+   "A": 0.34
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.38,
+     "D": 0.28,
+     "A": 0.34
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 8,
+      "data_ref": "elo.probs.A",
+      "reason": "Le modèle Elo favorise clairement Bournemouth (46.9%), avec un écart de +69.6 points en faveur de l'extérieur."
+     },
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Le marché sans marge donne Tottenham à 43.1%, soit un écart de 13 points par rapport au modèle statistique initial."
+     },
+     {
+      "direction": "draw",
+      "points": 1,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise est élevé (66), indiquant un match très ouvert où le nul reste plausible."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Tottenham perd son buteur Richarlison (transfert officiel), ce qui affaiblit son attaque malgré une forme récente correcte (2V, 2N, 1D).",
+     "Bournemouth, malgré 9 absences, reste favori selon Elo et le marché, avec une dynamique défensive fragile (3 défaites en 5 matchs).",
+     "Les confrontations récentes montrent une moyenne de 2.83 buts par match et 3 matchs avec plus de 2.5 buts, suggérant un match ouvert."
+    ],
+    "doubts": [
+     "L'absence massive à Tottenham (5 joueurs clés) pourrait déséquilibrer l'équipe, surtout en attaque.",
+     "La météo (vent à 25.6 km/h) pourrait perturber les centres et les coups de pied arrêtés, avantageux pour Bournemouth.",
+     "Le contexte de transfert de Richarlison pourrait perturber la concentration des Spurs."
+    ],
+    "summary": "Tottenham arrive en légère baisse après le départ de Richarlison, mais conserve une forme correcte (2V, 2N en 5 matchs). Bournemouth, malgré 9 absences, reste favori selon Elo (46.9%) et le marché (29.8% vs 43.1% pour Tottenham). Les confrontations récentes (2.83 buts/match en moyenne) et le risque de surprise élevé (66) indiquent un match ouvert. Le nul (1-1) est le score le plus probable, avec une probabilité de 28% et une confiance moyenne. Les xG (1.26 vs 1.30) confirment l'équilibre, mais les absences massives pourraient tout changer.",
+    "goals": {
+     "O1.5": 0.65,
+     "U3.5": 0.45,
+     "BTTS": 0.52
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.38,
+     "D": 0.28,
+     "A": 0.34
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 8,
+      "data_ref": "elo.probs.A",
+      "reason": "Le modèle Elo favorise clairement Bournemouth (46.9%), avec un écart de +69.6 points en faveur de l'extérieur."
+     },
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Le marché sans marge donne Tottenham à 43.1%, soit un écart de 13 points par rapport au modèle statistique initial."
+     },
+     {
+      "direction": "draw",
+      "points": 1,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise est élevé (66), indiquant un match très ouvert où le nul reste plausible."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Tottenham perd son buteur Richarlison (transfert officiel), ce qui affaiblit son attaque malgré une forme récente correcte (2V, 2N, 1D).",
+     "Bournemouth, malgré 9 absences, reste favori selon Elo et le marché, avec une dynamique défensive fragile (3 défaites en 5 matchs).",
+     "Les confrontations récentes montrent une moyenne de 2.83 buts par match et 3 matchs avec plus de 2.5 buts, suggérant un match ouvert."
+    ],
+    "doubts": [
+     "L'absence massive à Tottenham (5 joueurs clés) pourrait déséquilibrer l'équipe, surtout en attaque.",
+     "La météo (vent à 25.6 km/h) pourrait perturber les centres et les coups de pied arrêtés, avantageux pour Bournemouth.",
+     "Le contexte de transfert de Richarlison pourrait perturber la concentration des Spurs."
+    ],
+    "summary": "Tottenham arrive en légère baisse après le départ de Richarlison, mais conserve une forme correcte (2V, 2N en 5 matchs). Bournemouth, malgré 9 absences, reste favori selon Elo (46.9%) et le marché (29.8% vs 43.1% pour Tottenham). Les confrontations récentes (2.83 buts/match en moyenne) et le risque de surprise élevé (66) indiquent un match ouvert. Le nul (1-1) est le score le plus probable, avec une probabilité de 28% et une confiance moyenne. Les xG (1.26 vs 1.30) confirment l'équilibre, mais les absences massives pourraient tout changer.",
+    "goals": {
+     "O1.5": 0.65,
+     "U3.5": 0.45,
+     "BTTS": 0.52
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.38,
+   "D": 0.28,
+   "A": 0.34
+  },
+  "raw_average": {
+   "H": 0.38,
+   "D": 0.28,
+   "A": 0.34
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": -50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": -50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Tottenham : le message d’adieu de Richarlison",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a2525854329363818949-tottenham-le-message-dadieu-de-richarlison",
+    "published": "2026-12-25T08:51:56+00:00"
+   },
+   {
+    "title": "Tottenham told January loan move could be perfect as Redknapp warns De Zerbi",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/tottenham-told-january-loan-move-perfect-harry-redknapp-roberto-de-zerbi",
+    "published": "2026-12-24T18:58:34+00:00"
+   },
+   {
+    "title": "Villarreal ok, Tottenham -420 milioni in 7 anni. Bruges miracolo, francesi a rischio",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/villarreal-ok-tottenham-420-7-anni-bruges-miracolo-francesi-rischio-2306988",
+    "published": "2026-12-24T19:45:27+00:00"
+   },
+   {
+    "title": "Capocannoniere al Tottenham? Via l'anno dopo: Richarlison come Kane, Johnson e Son",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/capocannoniere-tottenham-via-dopo-richarlison-kane-johnson-son-2307053",
+    "published": "2026-12-24T17:42:00+00:00"
+   },
+   {
+    "title": "Tottenham linked with Varela, but two Serie A clubs lead race",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race/",
+    "published": "2026-12-24T17:00:00+00:00"
+   },
+   {
+    "title": "De goleador del Tottenham a compañero de Salah: nuevo equipo para Richarlison",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/richarlison-tottenham-nuevo-companero-salah-traspaso-tottenham-trabzonspor-turquia-mercado-pases_0_MNTndhgr4r.html",
+    "published": "2026-12-24T14:23:48+00:00"
+   },
+   {
+    "title": "OFICIAL: Trabzonspor anuncia acordo com Richarlison e Tottenham",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/transferencias/oficial/oficial-trabzonspor-anuncia-acordo-com-richarlison-e-tottenham",
+    "published": "2026-12-24T14:06:00+00:00"
+   },
+   {
+    "title": "Transferts : Richarlison quitte Tottenham et s'engage avec le Trabzonspor de Mohamed Salah",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Transferts-richarlison-quitte-tottenham-et-s-engage-avec-le-trabzonspor-de-mohamed-salah/1753061#at_medium=RSS_feeds",
+    "published": "2026-12-24T12:42:38+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": -50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.260272434735991,
+  "A": 1.2999777683829032
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 66,
+  "level": "match piégeux",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Bournemouth (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Bournemouth (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Tottenham : 5 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Bournemouth : 9 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Couvert) : vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 13 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 43%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Le marché voit le match autrement (écart de 13 pts).",
+  "Bournemouth : 9 blessés ou suspendus.",
+  "Bournemouth (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Bournemouth est nettement mieux classé à l'Elo (+70 points, terrain compris).",
+  "Forme sur 5 matchs : Tottenham 5 pts, Bournemouth 2 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.3.",
+  "Blessés ou suspendus : Tottenham 5, Bournemouth 9.",
+  "Météo au coup d'envoi : Couvert, 12 °C, pluie 0 mm, vent 26 km/h. Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNNV",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 1-2 vs Liverpool",
+     "D 0-2 vs Hull",
+     "N 1-1 vs Arsenal",
+     "N 1-1 vs Fulham",
+     "V 2-0 vs Sunderland"
+    ]
+   },
+   "away": {
+    "serie": "NDDDN",
+    "points_sur_15": 2,
+    "matchs": [
+     "N 1-1 vs Coventry",
+     "D 1-4 vs Arsenal",
+     "D 2-3 vs Plzen",
+     "D 0-2 vs Hull",
+     "N 0-0 vs Brighton"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "T. Adarabioyo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Mudryk",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Odobert",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Savio",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "X. Simons",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "M. Aarons",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Araujo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Diakite",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "F. Forster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Gannon-Doak",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Jebbison",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Milosavljevic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Sanchez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Toth",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 12.3,
+   "pluie_mm": 0.0,
+   "vent_kmh": 25.6,
+   "niveau": 1,
+   "effet": "Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 2.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.260272434735991,
+    "A": 1.2999777683829032
+   },
+   "saison": {
+    "home": {
+     "pour": 1.34,
+     "contre": 1.12
+    },
+    "away": {
+     "pour": 1.82,
+     "contre": 1.37
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.98,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.55,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.17,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.68,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.88,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.43088602907138224,
+    "D": 0.2708082584945838,
+    "A": 0.2983057124340339
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.393125,
+    "D": 0.28,
+    "A": 0.326875
+   },
+   "plus_de_2_5": 0.4715461064447264,
+   "les_deux_marquent": 0.519557934818481,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Tottenham",
+   "prob": 0.393
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 66,
+   "niveau": "match piégeux"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Tottenham arrive en légère baisse après le départ de Richarlison, mais conserve une forme correcte (2V, 2N en 5 matchs). Bournemouth, malgré 9 absences, reste favori selon Elo (46.9%) et le marché (29.8% vs 43.1% pour Tottenham). Les confrontations récentes (2.83 buts/match en moyenne) et le risque de surprise élevé (66) indiquent un match ouvert. Le nul (1-1) est le score le plus probable, avec une probabilité de 28% et une confiance moyenne. Les xG (1.26 vs 1.30) confirment l'équilibre, mais les absences massives pourraient tout changer."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3931,
+   "label": "Victoire Tottenham"
+  },
+  "N": {
+   "p": 0.28,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3269,
+   "label": "Victoire Bournemouth"
+  },
+  "1N": {
+   "p": 0.6731,
+   "label": "Tottenham ou nul"
+  },
+  "N2": {
+   "p": 0.6069,
+   "label": "Nul ou Bournemouth"
+  },
+  "12": {
+   "p": 0.72,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9169,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7306,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4715,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2554,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2694,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5285,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7446,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.883,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5196,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4804,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6806,
+   "label": "Tottenham marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7559,
+   "label": "Bournemouth marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.38,
+   "N": 0.28,
+   "2": 0.34,
+   "1N": 0.66,
+   "N2": 0.62,
+   "12": 0.72,
+   "+1.5": 0.65,
+   "-1.5": 0.35,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.52,
+   "BTTS_N": 0.48
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-25T17:13:39+00:00",
+ "sha256": "8bbbcd3a4ba9e88c5efd23e5b9ce7abb06b8eef1481c9d46d2e35c8c20e17a47"
+}
