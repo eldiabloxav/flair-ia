@@ -36,6 +36,18 @@
    "prob": 0.266,
    "price": 4.65,
    "noted_at": "2026-12-25T14:42:46+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 5981,
+   "match": "Crystal Palace - Arsenal",
+   "competition": "Premier League",
+   "utc_date": "2026-12-27T19:00:00+00:00",
+   "selection": "A",
+   "label": "Arsenal gagne",
+   "prob": 0.681,
+   "price": 1.4,
+   "noted_at": "2026-12-25T19:10:20+00:00"
   }
  ],
  "combos": []
