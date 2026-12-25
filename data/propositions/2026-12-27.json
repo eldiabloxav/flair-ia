@@ -48,7 +48,273 @@
    "prob": 0.681,
    "price": 1.4,
    "noted_at": "2026-12-25T19:10:20+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5979,
+   "match": "Coventry - Chelsea",
+   "competition": "Premier League",
+   "utc_date": "2026-12-27T14:00:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8562,
+   "price": null,
+   "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5980,
+   "match": "Man United - Nott'm Forest",
+   "competition": "Premier League",
+   "utc_date": "2026-12-27T16:30:00+00:00",
+   "selection": "DOM_MARQUE",
+   "label": "Man United marque",
+   "prob": 0.8186,
+   "price": null,
+   "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5981,
+   "match": "Crystal Palace - Arsenal",
+   "competition": "Premier League",
+   "utc_date": "2026-12-27T19:00:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8018,
+   "price": null,
+   "noted_at": "2026-12-25T23:10:24+00:00"
   }
  ],
- "combos": []
+ "combos": [
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5979,
+     "+1.5"
+    ],
+    [
+     5980,
+     "DOM_MARQUE"
+    ],
+    [
+     5981,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.562,
+   "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "1. Le plus sûr",
+   "legs": [
+    [
+     5981,
+     "EXT_MARQUE"
+    ]
+   ],
+   "prob": 0.888,
+   "labels": [
+    "Arsenal marque (Crystal Palace - Arsenal)"
+   ],
+   "dates": [
+    "2026-12-27T19:00:00+00:00"
+   ],
+   "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "2. Doublé sûr",
+   "legs": [
+    [
+     5981,
+     "EXT_MARQUE"
+    ],
+    [
+     5979,
+     "EXT_MARQUE"
+    ]
+   ],
+   "prob": 0.764,
+   "labels": [
+    "Arsenal marque (Crystal Palace - Arsenal)",
+    "Chelsea marque (Coventry - Chelsea)"
+   ],
+   "dates": [
+    "2026-12-27T19:00:00+00:00",
+    "2026-12-27T14:00:00+00:00"
+   ],
+   "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "3. Triplé",
+   "legs": [
+    [
+     5981,
+     "EXT_MARQUE"
+    ],
+    [
+     5979,
+     "EXT_MARQUE"
+    ],
+    [
+     5980,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.63,
+   "labels": [
+    "Arsenal marque (Crystal Palace - Arsenal)",
+    "Chelsea marque (Coventry - Chelsea)",
+    "Plus de 1,5 buts (Man United - Nott'm Forest)"
+   ],
+   "dates": [
+    "2026-12-27T19:00:00+00:00",
+    "2026-12-27T14:00:00+00:00",
+    "2026-12-27T16:30:00+00:00"
+   ],
+   "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "4. Spécial buts",
+   "legs": [
+    [
+     5979,
+     "+1.5"
+    ],
+    [
+     5980,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.706,
+   "labels": [
+    "Plus de 1,5 buts (Coventry - Chelsea)",
+    "Plus de 1,5 buts (Man United - Nott'm Forest)"
+   ],
+   "dates": [
+    "2026-12-27T14:00:00+00:00",
+    "2026-12-27T16:30:00+00:00"
+   ],
+   "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "5. Double chance x3",
+   "legs": [
+    [
+     5981,
+     "N2"
+    ],
+    [
+     5979,
+     "12"
+    ],
+    [
+     5980,
+     "12"
+    ]
+   ],
+   "prob": 0.516,
+   "labels": [
+    "Nul ou Arsenal (Crystal Palace - Arsenal)",
+    "Pas de match nul (Coventry - Chelsea)",
+    "Pas de match nul (Man United - Nott'm Forest)"
+   ],
+   "dates": [
+    "2026-12-27T19:00:00+00:00",
+    "2026-12-27T14:00:00+00:00",
+    "2026-12-27T16:30:00+00:00"
+   ],
+   "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "6. Les deux marquent",
+   "legs": [
+    [
+     5979,
+     "BTTS_O"
+    ],
+    [
+     5980,
+     "BTTS_O"
+    ]
+   ],
+   "prob": 0.411,
+   "labels": [
+    "Les deux équipes marquent (Coventry - Chelsea)",
+    "Les deux équipes marquent (Man United - Nott'm Forest)"
+   ],
+   "dates": [
+    "2026-12-27T14:00:00+00:00",
+    "2026-12-27T16:30:00+00:00"
+   ],
+   "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "7. Favori du jour",
+   "legs": [
+    [
+     5981,
+     "2"
+    ]
+   ],
+   "prob": 0.689,
+   "labels": [
+    "Victoire Arsenal (Crystal Palace - Arsenal)"
+   ],
+   "dates": [
+    "2026-12-27T19:00:00+00:00"
+   ],
+   "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "8. Combiné favoris",
+   "legs": [
+    [
+     5981,
+     "2"
+    ],
+    [
+     5979,
+     "2"
+    ]
+   ],
+   "prob": 0.349,
+   "labels": [
+    "Victoire Arsenal (Crystal Palace - Arsenal)",
+    "Victoire Chelsea (Coventry - Chelsea)"
+   ],
+   "dates": [
+    "2026-12-27T19:00:00+00:00",
+    "2026-12-27T14:00:00+00:00"
+   ],
+   "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "9. Value bet",
+   "legs": [
+    [
+     5979,
+     "H"
+    ]
+   ],
+   "prob": 0.266,
+   "labels": [
+    "Victoire Coventry (Coventry - Chelsea)"
+   ],
+   "dates": [
+    "2026-12-27T14:00:00+00:00"
+   ],
+   "noted_at": "2026-12-25T23:10:24+00:00"
+  }
+ ]
 }
