@@ -1,0 +1,434 @@
+{
+ "match_id": 5973,
+ "match": {
+  "id": 5973,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Everton",
+  "away": "Sunderland",
+  "home_crest": "https://media.api-sports.io/football/teams/45.png",
+  "away_crest": "https://media.api-sports.io/football/teams/746.png",
+  "utc_date": "2026-12-26T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.47233168696223105,
+  "D": 0.2833034117495232,
+  "A": 0.24436490128824578
+ },
+ "final_probs": {
+  "H": 0.47233168696223105,
+  "D": 0.2833034117495232,
+  "A": 0.24436490128824578
+ },
+ "market_probs": {
+  "H": 0.509040763986442,
+  "D": 0.2779245550500689,
+  "A": 0.21303468096348896
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Angleterre – Jules Ahoka (Joueur Sunderland) : « Évoluer à Sunderland en Premier League, c’est spécial »",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football/angleterre-jules-ahoka-joueur-sunderland-evoluer-a-sunderland-en-premier-league-cest-special/",
+    "published": "2026-12-25T13:10:08+00:00"
+   },
+   {
+    "title": "L'entraîneur de Thierno Barry à Everton, David Moyes, met les choses au clair après l'avoir critiqué publiquement : « J'ai eu une conversation en privé avec lui »",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/L-entraineur-de-thierno-barry-a-everton-david-moyes-met-les-choses-au-clair-apres-l-avoir-critique-publiquement-j-ai-eu-une-conversation-en-prive-avec-lui/1753082#at_medium=RSS_feeds",
+    "published": "2026-12-24T14:15:58+00:00"
+   },
+   {
+    "title": "Everton, Moyes spera in arrivi dal mercato. Il club prova ad accontentarlo con Suarez",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/everton-moyes-spera-arriva-mercato-club-prova-accontentarlo-suarez-2306924",
+    "published": "2026-12-24T13:57:26+00:00"
+   },
+   {
+    "title": "Man Utd in talks to sign centre-back as Jacobs reveals why Everton could sanction shock January sale",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-talks-sign-centre-back-jacobs-everton-sanction-january-exit",
+    "published": "2026-12-23T21:39:51+00:00"
+   },
+   {
+    "title": "Slecht nieuws uit Sunderland: terugslag houdt Brobbey langer aan de kant",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/slecht-nieuws-uit-sunderland-terugslag-houdt-brobbey-langer-aan-de-kant",
+    "published": "2026-12-23T14:43:26+00:00"
+   },
+   {
+    "title": "Brian Brobbey langere tijd aan de kant bij Sunderland: ‘Het gaat om een serieuze blessure’",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/brian-brobbey-langere-tijd-aan-de-kant-bij-sunderland-het-gaat-om-een-serieuze-blessure~a74e03c8/",
+    "published": "2026-12-23T15:38:11+00:00"
+   },
+   {
+    "title": "Sunderland want Amad return - Wednesday's gossip",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T21:18:22+00:00"
+   },
+   {
+    "title": "Everton Ribeiro diz que voltaria ao Flamengo em 2027: \"Seria um sonho poder terminar ali\"",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/21/everton-ribeiro-diz-que-voltaria-ao-flamengo-em-2027-seria-um-sonho-poder-terminar-ali.ghtml",
+    "published": "2026-12-21T15:29:17+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3227232458312643,
+  "A": 1.001845069831313
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 28,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Everton (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Sunderland joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Everton (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Sunderland : 10 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 47%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Everton (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Sunderland joue le maintien (motivation forte).",
+  "Everton (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Everton est nettement mieux classé à l'Elo (+98 points, terrain compris).",
+  "Forme sur 5 matchs : Everton 2 pts, Sunderland 5 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.0.",
+  "Blessés ou suspendus : Everton 2, Sunderland 10.",
+  "Météo au coup d'envoi : Bruine, 7 °C, pluie 0.5 mm, vent 19 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNDN",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 1-2 vs Nott'm Forest",
+     "D 1-2 vs Brighton",
+     "N 2-2 vs Fulham",
+     "D 1-2 vs Aston Villa",
+     "N 1-1 vs Liverpool"
+    ]
+   },
+   "away": {
+    "serie": "NNDVD",
+    "points_sur_15": 5,
+    "matchs": [
+     "N 2-2 vs Crystal Palace",
+     "N 2-2 vs Nott'm Forest",
+     "D 0-3 vs Milan",
+     "V 1-0 vs Newcastle",
+     "D 1-2 vs Liverpool"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Garner",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "C. Norgaard",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "J. Angulo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Ballard",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Brobbey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Browne",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Diarra",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Ellborg",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Le Fee",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Mundle",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Ta Bi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Xhaka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Alderete",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine",
+   "temp_c": 7.4,
+   "pluie_mm": 0.5,
+   "vent_kmh": 19.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 0,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3227232458312643,
+    "A": 1.001845069831313
+   },
+   "saison": {
+    "home": {
+     "pour": 1.3,
+     "contre": 1.68
+    },
+    "away": {
+     "pour": 1.36,
+     "contre": 1.61
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.35,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.48,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.82,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.97,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.62,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.509040763986442,
+    "D": 0.2779245550500689,
+    "A": 0.21303468096348896
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.47233168696223105,
+    "D": 0.2833034117495232,
+    "A": 0.24436490128824578
+   },
+   "plus_de_2_5": 0.41046546139043294,
+   "les_deux_marquent": 0.4597418420571676,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Everton",
+   "prob": 0.472
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 28,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4723,
+   "label": "Victoire Everton"
+  },
+  "N": {
+   "p": 0.2833,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2444,
+   "label": "Victoire Sunderland"
+  },
+  "1N": {
+   "p": 0.7556,
+   "label": "Everton ou nul"
+  },
+  "N2": {
+   "p": 0.5277,
+   "label": "Nul ou Sunderland"
+  },
+  "12": {
+   "p": 0.7167,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8963,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6807,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4105,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2057,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3193,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5895,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7943,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9134,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4597,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5403,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7522,
+   "label": "Everton marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6038,
+   "label": "Sunderland marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-25T15:41:25+00:00",
+ "sha256": "b2c6566a2a0201d1630ef1dbd22e8035c8cb1cb454ab0049a77ecec5ff9bbf8e"
+}

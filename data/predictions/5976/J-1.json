@@ -1,0 +1,418 @@
+{
+ "match_id": 5976,
+ "match": {
+  "id": 5976,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Ipswich",
+  "away": "Brentford",
+  "home_crest": "https://media.api-sports.io/football/teams/57.png",
+  "away_crest": "https://media.api-sports.io/football/teams/55.png",
+  "utc_date": "2026-12-26T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.1507928976577826,
+  "D": 0.19207033241261334,
+  "A": 0.657136769929604
+ },
+ "final_probs": {
+  "H": 0.1507928976577826,
+  "D": 0.19207033241261334,
+  "A": 0.657136769929604
+ },
+ "market_probs": {
+  "H": 0.20534973561378664,
+  "D": 0.222344196492169,
+  "A": 0.5723060678940444
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Ipswich Town, non sarà Barry il nuovo allenatore. Pesa l'impegno con l'Inghilterra",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/ipswich-town-barry-allenatore-pesa-impegno-inghilterra-2306968",
+    "published": "2026-12-24T17:12:50+00:00"
+   },
+   {
+    "title": "Barry to remain with England as Ipswich move off",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T12:59:24+00:00"
+   },
+   {
+    "title": "Anthony Barry privilégie son poste d'entraîneur adjoint de Thomas Tuchel avec l'Angleterre et ne rejoindra finalement pas Ipswich Town",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Anthony-barry-privilegie-son-poste-d-entraineur-adjoint-de-thomas-tuchel-avec-l-angleterre-et-ne-rejoindra-finalement-pas-ipswich-town/1753059#at_medium=RSS_feeds",
+    "published": "2026-12-24T12:23:32+00:00"
+   },
+   {
+    "title": "Ipswich fail to reach agreement with England assistant Barry",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
+    "published": "2026-12-24T11:55:00+00:00"
+   },
+   {
+    "title": "Ipswich Town’s Anthony Barry appointment is no surprise to anyone in Ipswich",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/ipswich-towns-anthony-barry-appointment-is-no-surprise-to-anyone-in-ipswich",
+    "published": "2026-12-23T09:28:54+00:00"
+   },
+   {
+    "title": "Ipswich senza allenatore, vuole sfilare a Tuchel il suo vice: accelerata per Barry",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/ipswich-allenatore-vuole-sfilare-tuchel-vice-accelerata-barry-2306586",
+    "published": "2026-12-23T09:26:30+00:00"
+   },
+   {
+    "title": "Ipswich close to appointing England assistant Barry",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T20:19:51+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-2",
+ "expected_goals": {
+  "H": 1.1078902814176375,
+  "A": 2.2538637473989374
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 31,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Ipswich joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Brentford : 6 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Couvert) : vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 66%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Brentford : 6 blessés ou suspendus.",
+  "Ipswich joue le maintien (motivation forte).",
+  "Écart notable avec le marché (8 pts)."
+ ],
+ "why": [
+  "Brentford est nettement mieux classé à l'Elo (+210 points, terrain compris).",
+  "Forme sur 5 matchs : Ipswich 1 pts, Brentford 8 pts.",
+  "Buts attendus par le modèle : 1.1 – 2.3.",
+  "Blessés ou suspendus : Ipswich 2, Brentford 6.",
+  "Météo au coup d'envoi : Couvert, 12 °C, pluie 0 mm, vent 30 km/h. Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDDDN",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-4 vs Brighton",
+     "D 0-3 vs Newcastle",
+     "D 1-2 vs Leeds",
+     "D 0-2 vs Coventry",
+     "N 2-2 vs Aston Villa"
+    ]
+   },
+   "away": {
+    "serie": "DVNNV",
+    "points_sur_15": 8,
+    "matchs": [
+     "D 1-4 vs Newcastle",
+     "V 2-0 vs Fulham",
+     "N 1-1 vs Man City",
+     "N 1-1 vs Arsenal",
+     "V 4-0 vs Man United"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "D. Furlong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Palacios",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "N. Collins",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Henry",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Hickey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Kelleher",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "J. Schuster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Wilson",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 11.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 30.2,
+   "niveau": 1,
+   "effet": "Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 2,
+   "goals_avg": 4.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1078902814176375,
+    "A": 2.2538637473989374
+   },
+   "saison": {
+    "home": {
+     "pour": 1.12,
+     "contre": 1.99
+    },
+    "away": {
+     "pour": 1.67,
+     "contre": 1.64
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.62,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 4.2,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.65,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.54,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.12,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.20534973561378664,
+    "D": 0.222344196492169,
+    "A": 0.5723060678940444
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.1507928976577826,
+    "D": 0.19207033241261334,
+    "A": 0.657136769929604
+   },
+   "plus_de_2_5": 0.6528129759852025,
+   "les_deux_marquent": 0.5855503976570965,
+   "score_probable": "1-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Brentford",
+   "prob": 0.657
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 31,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Brentford",
+    "prob": 0.657,
+    "best_price": 1.62,
+    "bookmaker": "Winamax (FR)",
+    "fair_price": 1.52,
+    "edge_pct": 6.5
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1508,
+   "label": "Victoire Ipswich"
+  },
+  "N": {
+   "p": 0.1921,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.6571,
+   "label": "Victoire Brentford"
+  },
+  "1N": {
+   "p": 0.3429,
+   "label": "Ipswich ou nul"
+  },
+  "N2": {
+   "p": 0.8492,
+   "label": "Nul ou Brentford"
+  },
+  "12": {
+   "p": 0.8079,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9614,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8527,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6528,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4332,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1473,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3472,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5668,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7513,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5856,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4144,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6449,
+   "label": "Ipswich marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.902,
+   "label": "Brentford marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-25T15:41:25+00:00",
+ "sha256": "426eb2f3d13015caac82ccf4ece09e724524bff4180942bc9407a57ff35526e4"
+}
