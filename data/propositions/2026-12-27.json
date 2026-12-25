@@ -12,6 +12,30 @@
    "prob": 0.272,
    "price": 4.5,
    "noted_at": "2026-12-21T22:43:19+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5979,
+   "match": "Coventry - Chelsea",
+   "competition": "Premier League",
+   "utc_date": "2026-12-27T14:00:00+00:00",
+   "selection": "A",
+   "label": "Chelsea gagne",
+   "prob": 0.507,
+   "price": 1.59,
+   "noted_at": "2026-12-25T14:42:46+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 5979,
+   "match": "Coventry - Chelsea",
+   "competition": "Premier League",
+   "utc_date": "2026-12-27T14:00:00+00:00",
+   "selection": "H",
+   "label": "Coventry gagne",
+   "prob": 0.266,
+   "price": 4.65,
+   "noted_at": "2026-12-25T14:42:46+00:00"
   }
  ],
  "combos": []
