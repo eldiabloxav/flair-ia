@@ -1,0 +1,474 @@
+{
+ "match_id": 5982,
+ "match": {
+  "id": 5982,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Hull",
+  "away": "Leeds",
+  "home_crest": "https://media.api-sports.io/football/teams/64.png",
+  "away_crest": "https://media.api-sports.io/football/teams/63.png",
+  "utc_date": "2026-12-29T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3542587526291525,
+  "D": 0.31337626139151986,
+  "A": 0.3323649859793274
+ },
+ "final_probs": {
+  "H": 0.3542587526291526,
+  "D": 0.3133762613915199,
+  "A": 0.33236498597932745
+ },
+ "market_probs": {
+  "H": 0.19110307674752414,
+  "D": 0.2566979166041067,
+  "A": 0.5521990066483692
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Leeds United haalt het beste in Calvert-Lewin naar boven",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/leeds-united-haalt-het-beste-in-calvert-lewin-naar-boven",
+    "published": "2026-12-26T06:30:00+00:00"
+   },
+   {
+    "title": "À quelle heure et sur quelle chaîne voir Aston Villa-Leeds en Premier League ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-aston-villa-leeds-en-premier-league/1752713#at_medium=RSS_feeds",
+    "published": "2026-12-26T07:00:00+00:00"
+   },
+   {
+    "title": "À quelle heure et sur quelle chaîne voir Hull City-Liverpool en Premier League ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-hull-city-liverpool-en-premier-league/1752715#at_medium=RSS_feeds",
+    "published": "2026-12-26T07:25:00+00:00"
+   },
+   {
+    "title": "'Aston Villa en Leeds mogen dromen van een plek in de topvijf'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/aston-villa-en-leeds-mogen-dromen-van-een-plek-in-de-top-vijf",
+    "published": "2026-12-25T13:17:21+00:00"
+   },
+   {
+    "title": "Man Utd win league, Hull obviously doomed: Revisiting our pre-season Premier League predictions",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-win-league-hull-doomed-26-27-premier-league-pre-season-predictions-revisited",
+    "published": "2026-12-25T08:10:20+00:00"
+   },
+   {
+    "title": "Leeds droomt van de Champions League: 'Maar als je één wedstrijd verliest...'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/leeds-droomt-van-de-champions-league-maar-als-je-een-wedstrijd-verliest",
+    "published": "2026-12-24T17:13:00+00:00"
+   },
+   {
+    "title": "Arsenal cruise to Premier League calendar year title as Blooming Leeds join B teams",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-cruise-premier-league-cale",
+    "published": "2026-12-24T06:51:42+00:00"
+   },
+   {
+    "title": "Hull vs Liverpool prediction: McBurnie absence throws up big-value scorer bet",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet",
+    "published": "2026-12-23T18:28:11+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.05347353698243,
+  "A": 1.0282335417378867
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 58,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Hull : 8 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Leeds : 3 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 22 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 35%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Le marché voit le match autrement (écart de 22 pts).",
+  "Hull : 8 blessés ou suspendus.",
+  "Le favori du marché n'est pas celui du modèle."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Hull 10 pts, Leeds 10 pts.",
+  "Buts attendus par le modèle : 1.1 – 1.0.",
+  "Blessés ou suspendus : Hull 8, Leeds 3.",
+  "Météo au coup d'envoi : Pluie faible, 8 °C, pluie 1.6 mm, vent 22 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVNV",
+    "points_sur_15": 10,
+    "matchs": [
+     "D 1-2 vs Man City",
+     "V 2-0 vs Tottenham",
+     "V 2-0 vs Bournemouth",
+     "N 1-1 vs Nott'm Forest",
+     "V 3-2 vs Crystal Palace"
+    ]
+   },
+   "away": {
+    "serie": "VNVDV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 3-0 vs Fulham",
+     "N 0-0 vs Liverpool",
+     "V 2-1 vs Ipswich",
+     "D 0-2 vs Man City",
+     "V 3-0 vs Coventry"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "L. Coyle",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Giles",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Iroegbunam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Matazo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. McBurnie",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Morita",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Stroud",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Targett",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Aaronson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Ampadu",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Joseph",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Bahoya",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "G. Gudmundsson",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "A. Stach",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 7.9,
+   "pluie_mm": 1.6,
+   "vent_kmh": 22.0,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.05347353698243,
+    "A": 1.0282335417378867
+   },
+   "saison": {
+    "home": {
+     "pour": 1.07,
+     "contre": 1.52
+    },
+    "away": {
+     "pour": 1.59,
+     "contre": 1.11
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.68,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.5,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 4.6,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.91,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.67,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.19110307674752414,
+    "D": 0.2566979166041067,
+    "A": 0.5521990066483692
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.3542587526291526,
+    "D": 0.3133762613915199,
+    "A": 0.33236498597932745
+   },
+   "plus_de_2_5": 0.3454272124302368,
+   "les_deux_marquent": 0.42440115858034727,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Hull",
+   "prob": 0.354
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 58,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "D",
+    "label": "Match nul",
+    "prob": 0.313,
+    "best_price": 3.5,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 3.19,
+    "edge_pct": 9.7
+   },
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.655,
+    "best_price": 1.67,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.53,
+    "edge_pct": 9.3
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3543,
+   "label": "Victoire Hull"
+  },
+  "N": {
+   "p": 0.3134,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3324,
+   "label": "Victoire Leeds"
+  },
+  "1N": {
+   "p": 0.6676,
+   "label": "Hull ou nul"
+  },
+  "N2": {
+   "p": 0.6457,
+   "label": "Nul ou Leeds"
+  },
+  "12": {
+   "p": 0.6866,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8691,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6218,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3454,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1579,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3782,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6546,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8421,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9397,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4244,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5756,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6543,
+   "label": "Hull marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6393,
+   "label": "Leeds marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-26T07:45:23+00:00",
+ "sha256": "a9c440ed447e35ffb3b4a3de93ac625cb498e63bf0f8c36125325e188a285db3"
+}
