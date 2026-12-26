@@ -264,6 +264,18 @@
    "prob": 0.486,
    "price": 2.13,
    "noted_at": "2026-12-26T11:42:40+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5975,
+   "match": "Tottenham - Bournemouth",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T15:00:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.528,
+   "price": 2.02,
+   "noted_at": "2026-12-26T14:56:33+00:00"
   }
  ],
  "combos": [
