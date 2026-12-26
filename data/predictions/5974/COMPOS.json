@@ -1,0 +1,549 @@
+{
+ "match_id": 5974,
+ "match": {
+  "id": 5974,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Fulham",
+  "away": "Brighton",
+  "home_crest": "https://media.api-sports.io/football/teams/36.png",
+  "away_crest": "https://media.api-sports.io/football/teams/51.png",
+  "utc_date": "2026-12-26T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.23285192207362085,
+  "D": 0.2716357258555676,
+  "A": 0.4955123520708116
+ },
+ "final_probs": {
+  "H": 0.21,
+  "D": 0.28,
+  "A": 0.51
+ },
+ "market_probs": {
+  "H": 0.21552802649331534,
+  "D": 0.25502269103397524,
+  "A": 0.5294492824727094
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.21,
+   "D": 0.28,
+   "A": 0.51
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.21,
+     "D": 0.28,
+     "A": 0.51
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo favorable à Brighton avec un rating de 1637 contre 1477 pour Fulham."
+     },
+     {
+      "direction": "home",
+      "points": -2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Fulham compte 6 absences majeures (blessures/suspensions) dans un contexte de lutte pour le maintien."
+     },
+     {
+      "direction": "draw",
+      "points": 1,
+      "data_ref": "confrontations.draws",
+      "reason": "50% des 6 dernières confrontations entre les deux équipes se sont soldées par un match nul."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Brighton affiche une forme extérieure correcte avec 3 victoires en 5 matchs, dont une large victoire 4-0 contre Ipswich.",
+     "Fulham, en difficulté défensive (5 buts encaissés en 3 matchs), subit un turnover important avec 6 absences.",
+     "Brighton, 3e au classement, a peu d'enjeu sportif comparé à Fulham (17e) qui joue sa survie."
+    ],
+    "doubts": [
+     "La motivation de Brighton pourrait être limitée par son classement confortable et les rumeurs de départs de joueurs.",
+     "Fulham pourrait réagir positivement malgré ses absences, grâce à son statut de relégable.",
+     "La météo couverte et venteuse (24.8 km/h) pourrait favoriser un jeu plus physique, moins technique."
+    ],
+    "summary": "Fulham, en crise défensive et avec 6 absences, affronte Brighton, favori logique mais peu motivé sportivement. Brighton a marqué 7 buts en 5 matchs à l'extérieur, mais Fulham a montré des signes de résistance (2 nuls en 5 matchs). Les xG (0.98 vs 1.47) penchent légèrement pour Brighton, mais le turnover des Cottagers et leur statut de relégable pourraient créer de l'incertitude. Verdict : Brighton l'emporte probablement (51%), avec un score probable de 1-2, mais le match pourrait être plus ouvert que prévu (68% de plus de 1.5 but).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.21,
+     "D": 0.28,
+     "A": 0.51
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo favorable à Brighton avec un rating de 1637 contre 1477 pour Fulham."
+     },
+     {
+      "direction": "home",
+      "points": -2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Fulham compte 6 absences majeures (blessures/suspensions) dans un contexte de lutte pour le maintien."
+     },
+     {
+      "direction": "draw",
+      "points": 1,
+      "data_ref": "confrontations.draws",
+      "reason": "50% des 6 dernières confrontations entre les deux équipes se sont soldées par un match nul."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Brighton affiche une forme extérieure correcte avec 3 victoires en 5 matchs, dont une large victoire 4-0 contre Ipswich.",
+     "Fulham, en difficulté défensive (5 buts encaissés en 3 matchs), subit un turnover important avec 6 absences.",
+     "Brighton, 3e au classement, a peu d'enjeu sportif comparé à Fulham (17e) qui joue sa survie."
+    ],
+    "doubts": [
+     "La motivation de Brighton pourrait être limitée par son classement confortable et les rumeurs de départs de joueurs.",
+     "Fulham pourrait réagir positivement malgré ses absences, grâce à son statut de relégable.",
+     "La météo couverte et venteuse (24.8 km/h) pourrait favoriser un jeu plus physique, moins technique."
+    ],
+    "summary": "Fulham, en crise défensive et avec 6 absences, affronte Brighton, favori logique mais peu motivé sportivement. Brighton a marqué 7 buts en 5 matchs à l'extérieur, mais Fulham a montré des signes de résistance (2 nuls en 5 matchs). Les xG (0.98 vs 1.47) penchent légèrement pour Brighton, mais le turnover des Cottagers et leur statut de relégable pourraient créer de l'incertitude. Verdict : Brighton l'emporte probablement (51%), avec un score probable de 1-2, mais le match pourrait être plus ouvert que prévu (68% de plus de 1.5 but).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.21,
+   "D": 0.28,
+   "A": 0.51
+  },
+  "raw_average": {
+   "H": 0.21,
+   "D": 0.28,
+   "A": 0.51
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Watch Fulham vs Brighton: Live Streams and TV Channels",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
+    "published": "2026-12-26T12:00:00+00:00"
+   },
+   {
+    "title": "Fulham vs Brighton team news LIVE!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
+    "published": "2026-12-26T12:51:00+00:00"
+   },
+   {
+    "title": "Liverpool ‘still’ want Brighton star Yankuba Minteh as Reds attacker looks to escape in January",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh",
+    "published": "2026-12-24T16:43:52+00:00"
+   },
+   {
+    "title": "Dunk sempre più una bandiera del Brighton: dal 2003 nel club, c'è il rinnovo fino al 2028",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/dunk-bandiera-brighton-2003-club-rinnovo-2028-2306779",
+    "published": "2026-12-23T20:26:00+00:00"
+   },
+   {
+    "title": "El Brighton despide a Arturo Ruiz cuatro meses después de su salida de la Real Sociedad",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-sociedad/20261223/1004266254/brighton-despide-arturo-ruiz-cuatro-meses-salida-real-sociedad.html",
+    "published": "2026-12-23T04:30:00+00:00"
+   },
+   {
+    "title": "Ruiz leaves Brighton after only four months",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T18:54:36+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 0.9782699457964544,
+  "A": 1.473260916029338
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 18,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fulham joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Brighton (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Fulham : 6 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 50%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Fulham joue le maintien (motivation forte).",
+  "Brighton (favori) a peu d'enjeu au classement.",
+  "Fulham : 6 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Brighton est nettement mieux classé à l'Elo (+100 points, terrain compris).",
+  "Forme sur 5 matchs : Fulham 2 pts, Brighton 9 pts.",
+  "Buts attendus par le modèle : 1.0 – 1.5.",
+  "Blessés ou suspendus : Fulham 6, Brighton 1.",
+  "Météo au coup d'envoi : Couvert, 13 °C, pluie 0 mm, vent 25 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNND",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 0-3 vs Leeds",
+     "D 0-2 vs Brentford",
+     "N 2-2 vs Everton",
+     "N 1-1 vs Tottenham",
+     "D 1-2 vs Bournemouth"
+    ]
+   },
+   "away": {
+    "serie": "VNVNN",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 4-0 vs Ipswich",
+     "N 1-1 vs Panathinaikos",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Monaco",
+     "N 0-0 vs Nott'm Forest"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "O. Bobb",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Charles",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "J. King",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Lecomte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Robinson",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "R. Sessegnon",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "S. Tzimas",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 12.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 24.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 2,
+   "away_wins": 1,
+   "goals_avg": 2.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.9782699457964544,
+    "A": 1.473260916029338
+   },
+   "saison": {
+    "home": {
+     "pour": 1.35,
+     "contre": 1.62
+    },
+    "away": {
+     "pour": 1.96,
+     "contre": 1.34
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.8,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 4.1,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.66,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.92,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.21552802649331534,
+    "D": 0.25502269103397524,
+    "A": 0.5294492824727094
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.21,
+    "D": 0.28,
+    "A": 0.51
+   },
+   "plus_de_2_5": 0.44369460102569513,
+   "les_deux_marquent": 0.4819192745458738,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Brighton",
+   "prob": 0.51
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 18,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.556,
+    "best_price": 1.92,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.8,
+    "edge_pct": 6.8
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Fulham, en crise défensive et avec 6 absences, affronte Brighton, favori logique mais peu motivé sportivement. Brighton a marqué 7 buts en 5 matchs à l'extérieur, mais Fulham a montré des signes de résistance (2 nuls en 5 matchs). Les xG (0.98 vs 1.47) penchent légèrement pour Brighton, mais le turnover des Cottagers et leur statut de relégable pourraient créer de l'incertitude. Verdict : Brighton l'emporte probablement (51%), avec un score probable de 1-2, mais le match pourrait être plus ouvert que prévu (68% de plus de 1.5 but)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.21,
+   "label": "Victoire Fulham"
+  },
+  "N": {
+   "p": 0.28,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.51,
+   "label": "Victoire Brighton"
+  },
+  "1N": {
+   "p": 0.49,
+   "label": "Fulham ou nul"
+  },
+  "N2": {
+   "p": 0.79,
+   "label": "Nul ou Brighton"
+  },
+  "12": {
+   "p": 0.72,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9082,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7083,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4437,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2321,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2917,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5563,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7679,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8976,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4819,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5181,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6127,
+   "label": "Fulham marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7774,
+   "label": "Brighton marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.21,
+   "N": 0.28,
+   "2": 0.51,
+   "1N": 0.49,
+   "N2": 0.79,
+   "12": 0.72,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-26T14:42:34+00:00",
+ "sha256": "e5ca4235ad8072b07d588dbf5dbdbbf2f8cb6a66210562ea1ae9db429e447a25"
+}

@@ -1,0 +1,18 @@
+{
+ "day": "2027-01-02",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 6427,
+   "match": "Torino - Venezia",
+   "competition": "Serie A",
+   "utc_date": "2027-01-02T14:00:00+00:00",
+   "selection": "H",
+   "label": "Victoire Torino",
+   "prob": 0.564,
+   "price": 2.25,
+   "noted_at": "2026-12-26T14:41:04+00:00"
+  }
+ ],
+ "combos": []
+}

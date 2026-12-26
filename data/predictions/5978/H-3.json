@@ -1,0 +1,381 @@
+{
+ "match_id": 5978,
+ "match": {
+  "id": 5978,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Newcastle",
+  "away": "Man City",
+  "home_crest": "https://media.api-sports.io/football/teams/34.png",
+  "away_crest": "https://media.api-sports.io/football/teams/50.png",
+  "utc_date": "2026-12-26T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.26438579403261947,
+  "D": 0.2415539214653774,
+  "A": 0.4940602845020031
+ },
+ "final_probs": {
+  "H": 0.26438579403261947,
+  "D": 0.2415539214653774,
+  "A": 0.4940602845020031
+ },
+ "market_probs": {
+  "H": 0.27171574352984573,
+  "D": 0.2501178254543964,
+  "A": 0.47816643101575784
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Man City FFP: Punishment will be ‘nuclear option’ on two conditions as points deduction ‘not enough’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-city-ffp-punishment-nuclear-option-two-conditions-points-deduction-not-enough",
+    "published": "2026-12-26T13:18:23+00:00"
+   },
+   {
+    "title": "'Newcastle mist creativiteit om de volgende stap te zetten'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/newcastle-mist-creativiteit-om-de-volgende-stap-te-zetten",
+    "published": "2026-12-26T10:00:00+00:00"
+   },
+   {
+    "title": "Manchester City ne gagne plus à l’extérieur, le piège de Newcastle",
+    "source": "livefoot.fr",
+    "link": "https://www.livefoot.fr/actualite/manchester-city-ne-gagne-plus-a-l-exterieur-le-piege-de-newcastle-250123.html",
+    "published": "2026-12-26T11:30:59+00:00"
+   },
+   {
+    "title": "Man City FFP: Expert makes ‘very severe’ punishment prediction with huge appeal verdict tipped",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-city-ffp-expert-very-severe-punishment-prediction-huge-appeal-verdict-tipped",
+    "published": "2026-12-26T08:42:44+00:00"
+   },
+   {
+    "title": "Why Donnarumma is struggling - and what Man City should do",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T08:28:00+00:00"
+   },
+   {
+    "title": "À quelle heure et sur quelle chaîne voir Newcastle-Manchester City en Premier League ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-newcastle-manchester-city-en-premier-league/1752716#at_medium=RSS_feeds",
+    "published": "2026-12-26T07:40:00+00:00"
+   },
+   {
+    "title": "VI Live: bomvolle Boxing Day met Liverpool, Man City en Tottenham",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/vi-live-bomvolle-boxing-day-met-liverpool-man-city-en-tottenham",
+    "published": "2026-12-26T06:15:00+00:00"
+   },
+   {
+    "title": "Newcastle - Manchester City : à quelle heure et sur quelle chaîne TV regarder le match de Premier League en direct ?",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/newcastle-manchester-city-a-quelle-heure-et-sur-quelle-chaine-tv-regarder-le-match-de-premier-league-en-direct_AN-202612260008.html",
+    "published": "2026-12-26T05:20:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2921455271392661,
+  "A": 1.7564895905472624
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 4,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Newcastle : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 49%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Newcastle : 3 blessés ou suspendus."
+ ],
+ "why": [
+  "Man City est nettement mieux classé à l'Elo (+88 points, terrain compris).",
+  "Forme sur 5 matchs : Newcastle 12 pts, Man City 8 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.8.",
+  "Blessés ou suspendus : Newcastle 3, Man City 0.",
+  "Météo au coup d'envoi : Plutôt dégagé, 6 °C, pluie 0 mm, vent 24 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVDVV",
+    "points_sur_15": 12,
+    "matchs": [
+     "V 4-1 vs Brentford",
+     "V 3-0 vs Ipswich",
+     "D 0-1 vs Sunderland",
+     "V 2-1 vs Man United",
+     "V 1-0 vs Brighton"
+    ]
+   },
+   "away": {
+    "serie": "VNDNV",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 2-1 vs Hull",
+     "N 3-3 vs Chelsea",
+     "D 1-2 vs Barcelona",
+     "N 1-1 vs Brentford",
+     "V 2-0 vs Leeds"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "E. Jaouen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Livramento",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Wissa",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "D. Burn",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "A. Dedic",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "R. Cherki",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 5.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 24.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 4,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2921455271392661,
+    "A": 1.7564895905472624
+   },
+   "saison": {
+    "home": {
+     "pour": 1.28,
+     "contre": 1.52
+    },
+    "away": {
+     "pour": 2.0,
+     "contre": 1.24
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.85,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.0,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 3.58,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.27171574352984573,
+    "D": 0.2501178254543964,
+    "A": 0.47816643101575784
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.26438579403261947,
+    "D": 0.2415539214653774,
+    "A": 0.4940602845020031
+   },
+   "plus_de_2_5": 0.5876161572673421,
+   "les_deux_marquent": 0.6011313837197259,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Man City",
+   "prob": 0.494
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 4,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2644,
+   "label": "Victoire Newcastle"
+  },
+  "N": {
+   "p": 0.2416,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4941,
+   "label": "Victoire Man City"
+  },
+  "1N": {
+   "p": 0.5059,
+   "label": "Newcastle ou nul"
+  },
+  "N2": {
+   "p": 0.7356,
+   "label": "Nul ou Man City"
+  },
+  "12": {
+   "p": 0.7584,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9477,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8129,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5876,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3637,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1871,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4124,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6363,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.807,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6011,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3989,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7158,
+   "label": "Newcastle marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.833,
+   "label": "Man City marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-26T14:42:34+00:00",
+ "sha256": "aa1aa245a72eccc8f68179ef0255d38d07b85fb5451a8529decf46f4b8111128"
+}
