@@ -1,0 +1,373 @@
+{
+ "match_id": 5984,
+ "match": {
+  "id": 5984,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Everton",
+  "away": "Man City",
+  "home_crest": "https://media.api-sports.io/football/teams/45.png",
+  "away_crest": "https://media.api-sports.io/football/teams/50.png",
+  "utc_date": "2026-12-29T20:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.18995598375179434,
+  "D": 0.2346973833921639,
+  "A": 0.5753466328560417
+ },
+ "final_probs": {
+  "H": 0.18995598375179434,
+  "D": 0.2346973833921639,
+  "A": 0.5753466328560417
+ },
+ "market_probs": {
+  "H": 0.20562368388455346,
+  "D": 0.22891118543292455,
+  "A": 0.565465130682522
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "VI Live: bomvolle Boxing Day met Liverpool, Man City en Tottenham",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/vi-live-bomvolle-boxing-day-met-liverpool-man-city-en-tottenham",
+    "published": "2026-12-26T06:15:00+00:00"
+   },
+   {
+    "title": "Newcastle - Manchester City : à quelle heure et sur quelle chaîne TV regarder le match de Premier League en direct ?",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/newcastle-manchester-city-a-quelle-heure-et-sur-quelle-chaine-tv-regarder-le-match-de-premier-league-en-direct_AN-202612260008.html",
+    "published": "2026-12-26T05:20:00+00:00"
+   },
+   {
+    "title": "LIVE. Jeremy Doku en Manchester City gaan op bezoek bij Newcastle van Matias Fernandez-Pardo",
+    "source": "hln.be",
+    "link": "https://www.hln.be/premier-league/live-jeremy-doku-en-manchester-city-gaan-op-bezoek-bij-newcastle-van-matias-fernandez-pardo~a4cfa5b7/",
+    "published": "2026-12-25T23:00:43+00:00"
+   },
+   {
+    "title": "Everton : la drôle de confidence de Thierno Barry avec ChatGPT",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7842057214488834512-everton-la-drole-de-confidence-de-thierno-barry-avec-chatgpt",
+    "published": "2026-12-25T20:52:46+00:00"
+   },
+   {
+    "title": "Pronostico Newcastle-Manchester City, una sfida che può pesare sulla corsa al titolo",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/scommesse/pronostici/pronostico-newcastle-manchester-city-2306395",
+    "published": "2026-12-25T20:00:35+00:00"
+   },
+   {
+    "title": "Manchester City : le plan des Cityzens pour leur pépite américaine Cavan Sullivan",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a3710447519819492712-manchester-city-le-plan-des-cityzens-pour-leur-pepite-americaine-cavan-sullivan",
+    "published": "2026-12-25T18:20:00+00:00"
+   },
+   {
+    "title": "Man City appeal successful and 19 other PL manager Xmas presents",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/christmas-present-every-premier-league-manager",
+    "published": "2026-12-25T08:09:08+00:00"
+   },
+   {
+    "title": "Robinho, il primo grande colpo del Manchester City. \"È un onore giocare per il Chelsea\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/nato-oggi/robinho-colpo-manchester-city-e-onore-giocare-chelsea-2306597",
+    "published": "2026-12-25T04:00:45+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.047501649886936,
+  "A": 1.7759855435800747
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 0,
+  "level": "normal",
+  "items": []
+ },
+ "devils_advocate": [
+  "Même à 58%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Man City est nettement mieux classé à l'Elo (+159 points, terrain compris).",
+  "Forme sur 5 matchs : Everton 2 pts, Man City 8 pts.",
+  "Buts attendus par le modèle : 1.0 – 1.8.",
+  "Blessés ou suspendus : Everton 2, Man City 0.",
+  "Météo au coup d'envoi : Bruine légère, 10 °C, pluie 0.3 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNDN",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 1-2 vs Nott'm Forest",
+     "D 1-2 vs Brighton",
+     "N 2-2 vs Fulham",
+     "D 1-2 vs Aston Villa",
+     "N 1-1 vs Liverpool"
+    ]
+   },
+   "away": {
+    "serie": "VNDNV",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 2-1 vs Hull",
+     "N 3-3 vs Chelsea",
+     "D 1-2 vs Barcelona",
+     "N 1-1 vs Brentford",
+     "V 2-0 vs Leeds"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Garner",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "C. Norgaard",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "R. Cherki",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 9.5,
+   "pluie_mm": 0.3,
+   "vent_kmh": 17.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 2,
+   "away_wins": 4,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.047501649886936,
+    "A": 1.7759855435800747
+   },
+   "saison": {
+    "home": {
+     "pour": 1.3,
+     "contre": 1.68
+    },
+    "away": {
+     "pour": 2.0,
+     "contre": 1.24
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.6,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 4.0,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 4.65,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.5,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.18,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.20562368388455346,
+    "D": 0.22891118543292455,
+    "A": 0.565465130682522
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.18995598375179434,
+    "D": 0.2346973833921639,
+    "A": 0.5753466328560417
+   },
+   "plus_de_2_5": 0.5361242326183193,
+   "les_deux_marquent": 0.5278352584607238,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Man City",
+   "prob": 0.575
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 0,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.19,
+   "label": "Victoire Everton"
+  },
+  "N": {
+   "p": 0.2347,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5753,
+   "label": "Victoire Man City"
+  },
+  "1N": {
+   "p": 0.4247,
+   "label": "Everton ou nul"
+  },
+  "N2": {
+   "p": 0.81,
+   "label": "Nul ou Man City"
+  },
+  "12": {
+   "p": 0.7653,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9356,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7779,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5361,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3133,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2221,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4639,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6867,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.844,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5278,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4722,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6205,
+   "label": "Everton marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8429,
+   "label": "Man City marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-26T08:42:16+00:00",
+ "sha256": "48e81bc9ba5a302b95f61700ecb101ab8dbd415da0c435b37054ca465ee3c4f3"
+}
