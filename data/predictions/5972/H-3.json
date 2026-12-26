@@ -1,0 +1,421 @@
+{
+ "match_id": 5972,
+ "match": {
+  "id": 5972,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Aston Villa",
+  "away": "Leeds",
+  "home_crest": "https://media.api-sports.io/football/teams/66.png",
+  "away_crest": "https://media.api-sports.io/football/teams/63.png",
+  "utc_date": "2026-12-26T12:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.47287368344850944,
+  "D": 0.26358880883897373,
+  "A": 0.26353750771251694
+ },
+ "final_probs": {
+  "H": 0.4684986834485094,
+  "D": 0.26358880883897373,
+  "A": 0.26791250771251696
+ },
+ "market_probs": {
+  "H": 0.4452422066709079,
+  "D": 0.2734163409979097,
+  "A": 0.2813414523311824
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -50,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Manzambi bewijst bij Aston Villa dat hij de Premier League aankan",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/manzambi-bewijst-bij-aston-villa-dat-hij-de-premier-league-aankan",
+    "published": "2026-12-25T17:35:00+00:00"
+   },
+   {
+    "title": "Buendía renovó con el Aston Villa",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/buendia-aston-villa-contrato-2029_0_mCAzoTgp6c.html",
+    "published": "2026-12-25T14:07:09+00:00"
+   },
+   {
+    "title": "'Aston Villa en Leeds mogen dromen van een plek in de topvijf'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/aston-villa-en-leeds-mogen-dromen-van-een-plek-in-de-top-vijf",
+    "published": "2026-12-25T13:17:21+00:00"
+   },
+   {
+    "title": "Aston Villa, Emiliano Buendia ile nikah tazeledi! Fenerbahçe'ye kötü haber",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/25/aston-villa-emiliano-buendia-ile-nikah-tazeledi-fenerbahceye-kotu-haber",
+    "published": "2026-12-25T12:36:30+00:00"
+   },
+   {
+    "title": "Aston Villa verlängert mit Buendía – Goretzka fällt wochenlang aus",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/aston-villa-verlangert-mit-europa-league-held-buendia-goretzka-fallt-wochenlang-aus/view/news/493020",
+    "published": "2026-12-25T10:44:23+00:00"
+   },
+   {
+    "title": "Emiliano Buendia prolonge à Aston Villa",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a412724239128132835-emiliano-buendia-prolonge-a-aston-villa",
+    "published": "2026-12-25T11:17:29+00:00"
+   },
+   {
+    "title": "Leeds droomt van de Champions League: 'Maar als je één wedstrijd verliest...'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/leeds-droomt-van-de-champions-league-maar-als-je-een-wedstrijd-verliest",
+    "published": "2026-12-24T17:13:00+00:00"
+   },
+   {
+    "title": "Aston Villa name price for Emi Buendia as two January signings eyed by Emery",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/aston-villa-price-emi-buendia-unai-emery",
+    "published": "2026-12-24T15:24:38+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3852069650501115,
+  "A": 1.237816231945413
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 20,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Aston Villa : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Leeds : 3 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Couvert) : vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 47%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Aston Villa : 4 blessés ou suspendus.",
+  "Leeds : 3 blessés ou suspendus.",
+  "Météo (Couvert) : vent notable : peut gêner les longs ballons et les coups de pied arrêtés.."
+ ],
+ "why": [
+  "Aston Villa est nettement mieux classé à l'Elo (+109 points, terrain compris).",
+  "Forme sur 5 matchs : Aston Villa 11 pts, Leeds 10 pts.",
+  "Buts attendus par le modèle : 1.4 – 1.2.",
+  "Blessés ou suspendus : Aston Villa 4, Leeds 3.",
+  "Météo au coup d'envoi : Couvert, 12 °C, pluie 0 mm, vent 30 km/h. Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVNNV",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-0 vs Chelsea",
+     "V 6-0 vs Coventry",
+     "N 1-1 vs Paris SG",
+     "N 3-3 vs Crystal Palace",
+     "V 2-1 vs Everton"
+    ]
+   },
+   "away": {
+    "serie": "VNVDV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 3-0 vs Fulham",
+     "N 0-0 vs Liverpool",
+     "V 2-1 vs Ipswich",
+     "D 0-2 vs Man City",
+     "V 3-0 vs Coventry"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Cisse",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Madjo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Onana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Ruggeri",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Mings",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Aaronson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Ampadu",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Joseph",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Bahoya",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "G. Gudmundsson",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "A. Stach",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 11.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 29.5,
+   "niveau": 1,
+   "effet": "Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3852069650501115,
+    "A": 1.237816231945413
+   },
+   "saison": {
+    "home": {
+     "pour": 1.59,
+     "contre": 1.53
+    },
+    "away": {
+     "pour": 1.59,
+     "contre": 1.11
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.3,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.55,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.13,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.71,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.85,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4452422066709079,
+    "D": 0.2734163409979097,
+    "A": 0.2813414523311824
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4684986834485094,
+    "D": 0.26358880883897373,
+    "A": 0.26791250771251696
+   },
+   "plus_de_2_5": 0.4873343222824992,
+   "les_deux_marquent": 0.5210133450196452,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Aston Villa",
+   "prob": 0.468
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 20,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4685,
+   "label": "Victoire Aston Villa"
+  },
+  "N": {
+   "p": 0.2636,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2679,
+   "label": "Victoire Leeds"
+  },
+  "1N": {
+   "p": 0.7321,
+   "label": "Aston Villa ou nul"
+  },
+  "N2": {
+   "p": 0.5315,
+   "label": "Nul ou Leeds"
+  },
+  "12": {
+   "p": 0.7364,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9217,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7427,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4873,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.269,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2573,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5127,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.731,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8741,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.521,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.479,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7838,
+   "label": "Aston Villa marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.659,
+   "label": "Leeds marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-26T06:42:34+00:00",
+ "sha256": "e58e36ea7e6c1e0d9331166af11f37d6fae600d179ce2eb61064f4f97630124f"
+}
