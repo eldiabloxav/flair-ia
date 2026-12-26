@@ -1,0 +1,567 @@
+{
+ "match_id": 5981,
+ "match": {
+  "id": 5981,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Crystal Palace",
+  "away": "Arsenal",
+  "home_crest": "https://media.api-sports.io/football/teams/52.png",
+  "away_crest": "https://media.api-sports.io/football/teams/42.png",
+  "utc_date": "2026-12-27T19:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.11760219672326237,
+  "D": 0.19307141486559398,
+  "A": 0.6893263884111436
+ },
+ "final_probs": {
+  "H": 0.09625,
+  "D": 0.185,
+  "A": 0.71875
+ },
+ "market_probs": {
+  "H": 0.1226172076249356,
+  "D": 0.1889747552807831,
+  "A": 0.6884080370942813
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.105,
+   "D": 0.185,
+   "A": 0.71
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.105,
+     "D": 0.185,
+     "A": 0.71
+    },
+    "likely_score": "0-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 2.1,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo défavorable à Crystal Palace (-246.6) et domination attendue d'Arsenal."
+     },
+     {
+      "direction": "home",
+      "points": -1.5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Crystal Palace en zone rouge avec motivation forte et effectif très affaibli."
+     },
+     {
+      "direction": "draw",
+      "points": -0.8,
+      "data_ref": "forme_domicile.4",
+      "reason": "Dernière performance à domicile en match nul (1-2 vs Chelsea) malgré une série d'invincibilité."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Arsenal leader avec un Elo supérieur (1766 vs 1459) et des xG attendus très favorables (2.11 vs 0.87).",
+     "Crystal Palace en crise avec 11 absences majeures (dont 4 incertains) et une pression de maintien.",
+     "Confrontations historiques très défavorables (0 victoire à domicile en 6 matchs)."
+    ],
+    "doubts": [
+     "Motivation extrême de Crystal Palace en zone rouge pourrait créer des opportunités.",
+     "Absences d'Arsenal (Saka, Zubimendi) pourraient limiter leur efficacité offensive.",
+     "Forme récente de Crystal Palace (4 matchs sans défaite) malgré des résultats mitigés."
+    ],
+    "summary": "Arsenal domine largement ce match avec un Elo et des xG très supérieurs. Crystal Palace, en crise avec 11 absents, tente de résister mais manque de profondeur. Les confrontations récentes (5 défaites en 6 matchs) confirment la tendance. Cotes : victoire Arsenal à ~1.40, score probable 0-2. Verdict : Arsenal favori avec une probabilité élevée de victoire, mais Crystal Palace pourrait surprendre en zone rouge.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.42,
+     "BTTS": 0.65
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.105,
+     "D": 0.185,
+     "A": 0.71
+    },
+    "likely_score": "0-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 2.1,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo défavorable à Crystal Palace (-246.6) et domination attendue d'Arsenal."
+     },
+     {
+      "direction": "home",
+      "points": -1.5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Crystal Palace en zone rouge avec motivation forte et effectif très affaibli."
+     },
+     {
+      "direction": "draw",
+      "points": -0.8,
+      "data_ref": "forme_domicile.4",
+      "reason": "Dernière performance à domicile en match nul (1-2 vs Chelsea) malgré une série d'invincibilité."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Arsenal leader avec un Elo supérieur (1766 vs 1459) et des xG attendus très favorables (2.11 vs 0.87).",
+     "Crystal Palace en crise avec 11 absences majeures (dont 4 incertains) et une pression de maintien.",
+     "Confrontations historiques très défavorables (0 victoire à domicile en 6 matchs)."
+    ],
+    "doubts": [
+     "Motivation extrême de Crystal Palace en zone rouge pourrait créer des opportunités.",
+     "Absences d'Arsenal (Saka, Zubimendi) pourraient limiter leur efficacité offensive.",
+     "Forme récente de Crystal Palace (4 matchs sans défaite) malgré des résultats mitigés."
+    ],
+    "summary": "Arsenal domine largement ce match avec un Elo et des xG très supérieurs. Crystal Palace, en crise avec 11 absents, tente de résister mais manque de profondeur. Les confrontations récentes (5 défaites en 6 matchs) confirment la tendance. Cotes : victoire Arsenal à ~1.40, score probable 0-2. Verdict : Arsenal favori avec une probabilité élevée de victoire, mais Crystal Palace pourrait surprendre en zone rouge.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.42,
+     "BTTS": 0.65
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.105,
+   "D": 0.185,
+   "A": 0.71
+  },
+  "raw_average": {
+   "H": 0.105,
+   "D": 0.185,
+   "A": 0.71
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "VÍDEO: adepto do Arsenal põe a mesa e passa consoada junto da estátua de Henry",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/incrivel/insolito/incrivel-adepto-poe-a-mesa-e-passa-consoada-com-a-estatua-de-henry",
+    "published": "2026-12-26T16:24:00+00:00"
+   },
+   {
+    "title": "Arsenal should be ashamed of January interest in £1m Hull City target",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
+    "published": "2026-12-26T15:08:55+00:00"
+   },
+   {
+    "title": "Arsenal leading star tipped to leave in 2027 on one condition amid Real Madrid claim – ‘perfect time’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-leading-star-tipped-leave-2027-one-condition-real-madrid-claim-perfect-time",
+    "published": "2026-12-26T12:44:29+00:00"
+   },
+   {
+    "title": "Cenk Tosun on how he almost made his Crystal Palace move sooner",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/person/player/in-the-summer-i-could-have-moved-to-crystal-palace-they-offered-around-eur15-million-but-the-president-said-it-wasnt-enough-for-a-player-of-my-quality-cenk-tosun-on-nearly-joining-the-eagles-sooner",
+    "published": "2026-12-26T13:00:00+00:00"
+   },
+   {
+    "title": "Vinicius Junior to Arsenal BACK ON as Real Madrid set terms for Gunners to seal January transfer",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/vinicius-junior-arsenal-back-on-real-madrid-set-terms-for-gunners-seal-january-transfer",
+    "published": "2026-12-26T10:00:02+00:00"
+   },
+   {
+    "title": "Arsenal veut se renforcer cet hiver : une star du Real Madrid pourrait concurrencer Christos Tzolis",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-25/arsenal-veut-se-renforcer-cet-hiver-une-star-du-real-madrid-pourrait-concurrencer-christos-tzolis",
+    "published": "2026-12-25T10:00:00+00:00"
+   },
+   {
+    "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+    "published": "2026-12-26T01:47:31+00:00"
+   },
+   {
+    "title": "Maresca: City need to recover early-season form to challenge Arsenal",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
+    "published": "2026-12-26T12:39:46+00:00"
+   }
+  ],
+  "applied_points_home": -0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "0-2",
+ "expected_goals": {
+  "H": 0.8716479152817049,
+  "A": 2.1062901505247953
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 18,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Crystal Palace joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Crystal Palace est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Crystal Palace : 7 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 69%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Crystal Palace joue le maintien (motivation forte).",
+  "Crystal Palace est invaincu sur ses 4 derniers matchs.",
+  "Crystal Palace : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Arsenal est nettement mieux classé à l'Elo (+247 points, terrain compris).",
+  "Forme sur 5 matchs : Crystal Palace 6 pts, Arsenal 8 pts.",
+  "Buts attendus par le modèle : 0.9 – 2.1.",
+  "Blessés ou suspendus : Crystal Palace 7, Arsenal 2.",
+  "Météo au coup d'envoi : Couvert, 11 °C, pluie 0 mm, vent 16 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVNND",
+    "points_sur_15": 6,
+    "matchs": [
+     "N 2-2 vs Sunderland",
+     "V 2-1 vs Man United",
+     "N 2-2 vs Jagiellonia",
+     "N 3-3 vs Aston Villa",
+     "D 1-2 vs Chelsea"
+    ]
+   },
+   "away": {
+    "serie": "VVDNN",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 3-2 vs Man United",
+     "V 4-1 vs Bournemouth",
+     "D 2-4 vs Real Madrid",
+     "N 1-1 vs Tottenham",
+     "N 1-1 vs Brentford"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "B. Chilwell",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Doucoure",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Z. Gozo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Guessand",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Lerma",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Pino",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "C. Riad",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Mitchell",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "I. Sarr",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Saka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Zubimendi",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 10.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 15.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 1,
+   "away_wins": 5,
+   "goals_avg": 3.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.8716479152817049,
+    "A": 2.1062901505247953
+   },
+   "saison": {
+    "home": {
+     "pour": 1.32,
+     "contre": 2.06
+    },
+    "away": {
+     "pour": 1.77,
+     "contre": 1.12
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.37,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 5.0,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 7.5,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.44,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.3,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.1226172076249356,
+    "D": 0.1889747552807831,
+    "A": 0.6884080370942813
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.09625,
+    "D": 0.185,
+    "A": 0.71875
+   },
+   "plus_de_2_5": 0.5718406234274983,
+   "les_deux_marquent": 0.48746140236536606,
+   "score_probable": "0-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Arsenal",
+   "prob": 0.719
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 18,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Arsenal domine largement ce match avec un Elo et des xG très supérieurs. Crystal Palace, en crise avec 11 absents, tente de résister mais manque de profondeur. Les confrontations récentes (5 défaites en 6 matchs) confirment la tendance. Cotes : victoire Arsenal à ~1.40, score probable 0-2. Verdict : Arsenal favori avec une probabilité élevée de victoire, mais Crystal Palace pourrait surprendre en zone rouge."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.0963,
+   "label": "Victoire Crystal Palace"
+  },
+  "N": {
+   "p": 0.185,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.7188,
+   "label": "Victoire Arsenal"
+  },
+  "1N": {
+   "p": 0.2812,
+   "label": "Crystal Palace ou nul"
+  },
+  "N2": {
+   "p": 0.9038,
+   "label": "Nul ou Arsenal"
+  },
+  "12": {
+   "p": 0.815,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9448,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8018,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5718,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3478,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1982,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4282,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6522,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.819,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4875,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5125,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.5446,
+   "label": "Crystal Palace marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8877,
+   "label": "Arsenal marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.105,
+   "N": 0.185,
+   "2": 0.71,
+   "1N": 0.29,
+   "N2": 0.895,
+   "12": 0.815,
+   "+1.5": 0.78,
+   "-1.5": 0.22,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.65,
+   "BTTS_N": 0.35
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-26T17:42:55+00:00",
+ "sha256": "3d6a554efd8e4de4f60ff88561b5cbd169f009906a128f40f292480e3f859577"
+}

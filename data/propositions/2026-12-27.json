@@ -84,6 +84,30 @@
    "prob": 0.8018,
    "price": null,
    "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5979,
+   "match": "Coventry - Chelsea",
+   "competition": "Premier League",
+   "utc_date": "2026-12-27T14:00:00+00:00",
+   "selection": "N2",
+   "label": "Nul ou Chelsea",
+   "prob": 0.8091,
+   "price": null,
+   "noted_at": "2026-12-26T17:41:31+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5979,
+   "match": "Coventry - Chelsea",
+   "competition": "Premier League",
+   "utc_date": "2026-12-27T14:00:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Chelsea (N2)",
+   "prob": 0.809,
+   "price": null,
+   "noted_at": "2026-12-26T17:41:31+00:00"
   }
  ],
  "combos": [
@@ -315,6 +339,49 @@
     "2026-12-27T14:00:00+00:00"
    ],
    "noted_at": "2026-12-25T23:10:24+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5979,
+     "N2"
+    ],
+    [
+     5981,
+     "+1.5"
+    ],
+    [
+     5980,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.531,
+   "noted_at": "2026-12-26T17:41:31+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "10. Accord des IA",
+   "legs": [
+    [
+     5981,
+     "N2"
+    ],
+    [
+     5980,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.746,
+   "labels": [
+    "Nul ou Arsenal (Crystal Palace - Arsenal)",
+    "Plus de 1,5 buts (Man United - Nott'm Forest)"
+   ],
+   "dates": [
+    "2026-12-27T19:00:00+00:00",
+    "2026-12-27T16:30:00+00:00"
+   ],
+   "noted_at": "2026-12-26T17:41:31+00:00"
   }
  ]
 }

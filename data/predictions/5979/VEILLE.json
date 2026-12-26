@@ -1,0 +1,568 @@
+{
+ "match_id": 5979,
+ "match": {
+  "id": 5979,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Coventry",
+  "away": "Chelsea",
+  "home_crest": "https://media.api-sports.io/football/teams/1346.png",
+  "away_crest": "https://media.api-sports.io/football/teams/49.png",
+  "utc_date": "2026-12-27T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.27511823450114425,
+  "D": 0.22644160485237924,
+  "A": 0.4984401606464765
+ },
+ "final_probs": {
+  "H": 0.19087500000000002,
+  "D": 0.22000000000000003,
+  "A": 0.589125
+ },
+ "market_probs": {
+  "H": 0.20379355977062197,
+  "D": 0.22000441111601238,
+  "A": 0.5762020291133657
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.204,
+   "D": 0.22,
+   "A": 0.576
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.204,
+     "D": 0.22,
+     "A": 0.576
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 15,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo favorable à Chelsea malgré une différence de rating modérée."
+     },
+     {
+      "direction": "away",
+      "points": 10,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Cotes du marché sans marge renforcent la probabilité de victoire de Chelsea."
+     },
+     {
+      "direction": "away",
+      "points": 8,
+      "data_ref": "risque_surprise.score",
+      "reason": "Risque de surprise élevé en faveur de Coventry, mais Chelsea reste favori."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Chelsea, malgré des absences majeures, conserve un avantage Elo et des cotes favorables.",
+     "Coventry, en lutte pour le maintien, pourrait limiter les dégâts mais manque de profondeur d'effectif.",
+     "Les confrontations passées n'offrent aucun repère, mais la forme récente de Chelsea est plus solide."
+    ],
+    "doubts": [
+     "Absences massives des deux côtés (9 joueurs indisponibles pour Chelsea, 5 pour Coventry).",
+     "Motivation élevée de Coventry pour éviter la relégation.",
+     "Forme irrégulière de Chelsea avec des matchs nuls contre des équipes plus faibles."
+    ],
+    "summary": "Chelsea, malgré 6 absences majeures, reste favori grâce à un Elo supérieur et des cotes du marché sans marge. Coventry, en difficulté défensive et offensivement affaibli, tente de résister mais manque de repères. Les xG (2.06 pour Chelsea contre 1.33 pour Coventry) confirment cette tendance. Le score le plus probable est 1-2, avec une probabilité élevée de plus de 1.5 buts (72%). Le doute persiste sur l'impact des absences et la motivation de Coventry.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.58,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.204,
+     "D": 0.22,
+     "A": 0.576
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 15,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo favorable à Chelsea malgré une différence de rating modérée."
+     },
+     {
+      "direction": "away",
+      "points": 10,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Cotes du marché sans marge renforcent la probabilité de victoire de Chelsea."
+     },
+     {
+      "direction": "away",
+      "points": 8,
+      "data_ref": "risque_surprise.score",
+      "reason": "Risque de surprise élevé en faveur de Coventry, mais Chelsea reste favori."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Chelsea, malgré des absences majeures, conserve un avantage Elo et des cotes favorables.",
+     "Coventry, en lutte pour le maintien, pourrait limiter les dégâts mais manque de profondeur d'effectif.",
+     "Les confrontations passées n'offrent aucun repère, mais la forme récente de Chelsea est plus solide."
+    ],
+    "doubts": [
+     "Absences massives des deux côtés (9 joueurs indisponibles pour Chelsea, 5 pour Coventry).",
+     "Motivation élevée de Coventry pour éviter la relégation.",
+     "Forme irrégulière de Chelsea avec des matchs nuls contre des équipes plus faibles."
+    ],
+    "summary": "Chelsea, malgré 6 absences majeures, reste favori grâce à un Elo supérieur et des cotes du marché sans marge. Coventry, en difficulté défensive et offensivement affaibli, tente de résister mais manque de repères. Les xG (2.06 pour Chelsea contre 1.33 pour Coventry) confirment cette tendance. Le score le plus probable est 1-2, avec une probabilité élevée de plus de 1.5 buts (72%). Le doute persiste sur l'impact des absences et la motivation de Coventry.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.58,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.204,
+   "D": 0.22,
+   "A": 0.576
+  },
+  "raw_average": {
+   "H": 0.204,
+   "D": 0.22,
+   "A": 0.576
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "L'agente Pastorello: \"Creati problemi all'Inter per Lukaku-Chelsea. Non volevano venderlo\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/agente-pastorello-creati-problemi-inter-lukaku-chelsea-non-venderlo-2307274",
+    "published": "2026-12-26T17:23:00+00:00"
+   },
+   {
+    "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+    "published": "2026-12-26T08:00:00+00:00"
+   },
+   {
+    "title": "Como, ok Emegha ma in prestito: buoni rapporti con il Chelsea. Però è infortunato",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/como-ok-emegha-prestito-buoni-rapporti-chelsea-infortunato-2307200",
+    "published": "2026-12-26T06:05:00+00:00"
+   },
+   {
+    "title": "Chelsea, rossi terrificanti anno dopo anno nonostante un +153,1. Rischia per la UEFA",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/chelsea-rossi-terrificanti-153-1-rischia-uefa-2307070",
+    "published": "2026-12-25T19:00:50+00:00"
+   },
+   {
+    "title": "\"Je n'avais rien à lui envier\": Eden Hazard affirme avoir été à la hauteur de Cristiano Ronaldo lorsqu'il était à son meilleur à Chelsea",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/je-n-avais-rien-a-lui-envier-eden-hazard-affirme-avoir-ete-a-la-hauteur-de-cristiano-ronaldo-lorsqu-il-etait-a-son-meilleur-a-chelsea_AV-202612250187.html",
+    "published": "2026-12-25T12:05:28+00:00"
+   },
+   {
+    "title": "Thorsten Fink (ex-Racing Genk en STVV) heeft nieuwe uitdaging beet bij Duitse tweedeklasser - Mike Penders verlengt contract bij Chelsea tot 2033",
+    "source": "hln.be",
+    "link": "https://www.hln.be/voetbal/thorsten-fink-ex-racing-genk-en-stvv-heeft-nieuwe-uitdaging-beet-bij-duitse-tweedeklasser-mike-penders-verlengt-contract-bij-chelsea-tot-2033~a42e00ca/",
+    "published": "2026-12-25T08:36:00+00:00"
+   },
+   {
+    "title": "Coventry vs Chelsea prediction: Returning stars to give visitors all three points",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
+    "published": "2026-12-24T15:54:41+00:00"
+   },
+   {
+    "title": "Chelsea : Xabi Alonso justifie le traitement d’Estêvão",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4237321425845266854-chelsea-xabi-alonso-justifie-le-traitement-destevao",
+    "published": "2026-12-24T13:53:06+00:00"
+   }
+  ],
+  "applied_points_home": -1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3267075526496417,
+  "A": 2.0633786021950193
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 31,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Coventry joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Coventry : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Chelsea : 6 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 50%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Chelsea : 6 blessés ou suspendus.",
+  "Coventry joue le maintien (motivation forte).",
+  "Écart notable avec le marché (8 pts)."
+ ],
+ "why": [
+  "Chelsea est nettement mieux classé à l'Elo (+60 points, terrain compris).",
+  "Forme sur 5 matchs : Coventry 4 pts, Chelsea 7 pts.",
+  "Buts attendus par le modèle : 1.3 – 2.1.",
+  "Blessés ou suspendus : Coventry 3, Chelsea 6.",
+  "Météo au coup d'envoi : Couvert, 10 °C, pluie 0 mm, vent 16 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDDVD",
+    "points_sur_15": 4,
+    "matchs": [
+     "N 1-1 vs Bournemouth",
+     "D 0-6 vs Aston Villa",
+     "D 1-3 vs Man United",
+     "V 2-0 vs Ipswich",
+     "D 0-3 vs Leeds"
+    ]
+   },
+   "away": {
+    "serie": "DNVVD",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-2 vs Aston Villa",
+     "N 3-3 vs Man City",
+     "V 3-0 vs Liverpool",
+     "V 2-1 vs Crystal Palace",
+     "D 2-3 vs Nott'm Forest"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "T. Awoniyi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Eccles",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Wright",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Rudoni",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Anselmino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Colwill",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "E. Emegha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Gittens",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hato",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. James",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 9.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 16.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3267075526496417,
+    "A": 2.0633786021950193
+   },
+   "saison": {
+    "home": {
+     "pour": 1.1,
+     "contre": 1.76
+    },
+    "away": {
+     "pour": 1.41,
+     "contre": 1.6
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.6,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.6,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.43,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.35,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.20379355977062197,
+    "D": 0.22000441111601238,
+    "A": 0.5762020291133657
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.19087500000000002,
+    "D": 0.22000000000000003,
+    "A": 0.589125
+   },
+   "plus_de_2_5": 0.6583411401478854,
+   "les_deux_marquent": 0.6558939894874247,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Chelsea",
+   "prob": 0.589
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 31,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Chelsea, malgré 6 absences majeures, reste favori grâce à un Elo supérieur et des cotes du marché sans marge. Coventry, en difficulté défensive et offensivement affaibli, tente de résister mais manque de repères. Les xG (2.06 pour Chelsea contre 1.33 pour Coventry) confirment cette tendance. Le score le plus probable est 1-2, avec une probabilité élevée de plus de 1.5 buts (72%). Le doute persiste sur l'impact des absences et la motivation de Coventry."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1909,
+   "label": "Victoire Coventry"
+  },
+  "N": {
+   "p": 0.22,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5891,
+   "label": "Victoire Chelsea"
+  },
+  "1N": {
+   "p": 0.4109,
+   "label": "Coventry ou nul"
+  },
+  "N2": {
+   "p": 0.8091,
+   "label": "Nul ou Chelsea"
+  },
+  "12": {
+   "p": 0.78,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9621,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8562,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6583,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4395,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1438,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3417,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5605,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.746,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6559,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3441,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7583,
+   "label": "Coventry marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8597,
+   "label": "Chelsea marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.204,
+   "N": 0.22,
+   "2": 0.576,
+   "1N": 0.424,
+   "N2": 0.796,
+   "12": 0.78,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.58,
+   "+3.5": 0.42,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-26T17:42:39+00:00",
+ "sha256": "db70ffeb196dc7d30105a915116cd9c9f72205108f0e853e78860fd30fafa5b9"
+}
