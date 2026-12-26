@@ -252,6 +252,18 @@
    "prob": 0.501,
    "price": 2.1,
    "noted_at": "2026-12-25T17:12:20+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5972,
+   "match": "Aston Villa - Leeds",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T12:30:00+00:00",
+   "selection": "H",
+   "label": "Aston Villa gagne",
+   "prob": 0.486,
+   "price": 2.13,
+   "noted_at": "2026-12-26T11:42:40+00:00"
   }
  ],
  "combos": [
