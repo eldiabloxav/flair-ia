@@ -276,6 +276,18 @@
    "prob": 0.528,
    "price": 2.02,
    "noted_at": "2026-12-26T14:56:33+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5978,
+   "match": "Newcastle - Man City",
+   "competition": "Premier League",
+   "utc_date": "2026-12-26T20:00:00+00:00",
+   "selection": "A",
+   "label": "Victoire Man City",
+   "prob": 0.55,
+   "price": 1.97,
+   "noted_at": "2026-12-26T19:29:23+00:00"
   }
  ],
  "combos": [
@@ -668,6 +680,21 @@
    ],
    "prob": 0.4,
    "noted_at": "2026-12-26T17:41:31+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     5979,
+     "DA"
+    ],
+    [
+     5978,
+     "DA"
+    ]
+   ],
+   "prob": 0.631,
+   "noted_at": "2026-12-26T19:29:23+00:00"
   }
  ]
 }
