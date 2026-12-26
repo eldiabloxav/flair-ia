@@ -1,0 +1,610 @@
+{
+ "match_id": 5977,
+ "match": {
+  "id": 5977,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Hull",
+  "away": "Liverpool",
+  "home_crest": "https://media.api-sports.io/football/teams/64.png",
+  "away_crest": "https://media.api-sports.io/football/teams/40.png",
+  "utc_date": "2026-12-26T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3022126212243625,
+  "D": 0.2793470441140603,
+  "A": 0.4184403346615772
+ },
+ "final_probs": {
+  "H": 0.25,
+  "D": 0.28,
+  "A": 0.47
+ },
+ "market_probs": {
+  "H": 0.15083892823892742,
+  "D": 0.1948462614273469,
+  "A": 0.6543148103337257
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.25,
+   "D": 0.28,
+   "A": 0.47
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.25,
+     "D": 0.28,
+     "A": 0.47
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 15,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo (1640 vs 1518) et la probabilité Elo (45.6%) favorisent clairement Liverpool."
+     },
+     {
+      "direction": "away",
+      "points": 10,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Le marché sans marge donne une probabilité de 65.4% pour la victoire de Liverpool."
+     },
+     {
+      "direction": "home",
+      "points": -15,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (42/100) et les nombreux absents à Hull (8) réduisent l'attrait pour la victoire à domicile."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Liverpool a un avantage Elo marqué (1640 vs 1518) et un Elo différentiel de -62.2.",
+     "Hull compte 8 absents majeurs, dont des joueurs clés comme McBurnie et Morita.",
+     "Le marché des cotes sans marge donne 65.4% pour Liverpool, bien au-dessus du modèle statistique."
+    ],
+    "doubts": [
+     "Les absences massives à Liverpool (7 joueurs) pourraient réduire leur efficacité offensive.",
+     "Hull a montré une forme récente correcte (3V, 1N, 1D) malgré son classement.",
+     "Le contexte de Boxing Day peut influencer la motivation des joueurs."
+    ],
+    "summary": "Liverpool part favori malgré 7 absences, grâce à un Elo supérieur et un marché plus optimiste. Hull, 9e à 5 points de l'Europe, a perdu 8 joueurs mais reste solide défensivement. Les xG attendus sont proches (1.22 vs 1.27), mais les absences à Hull et l'avantage Elo de Liverpool penchent pour un succès des Reds. Le score le plus probable est 1-2, avec une probabilité de buts élevés (68% pour plus de 1.5 buts).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.25,
+     "D": 0.28,
+     "A": 0.47
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 15,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo (1640 vs 1518) et la probabilité Elo (45.6%) favorisent clairement Liverpool."
+     },
+     {
+      "direction": "away",
+      "points": 10,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Le marché sans marge donne une probabilité de 65.4% pour la victoire de Liverpool."
+     },
+     {
+      "direction": "home",
+      "points": -15,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (42/100) et les nombreux absents à Hull (8) réduisent l'attrait pour la victoire à domicile."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Liverpool a un avantage Elo marqué (1640 vs 1518) et un Elo différentiel de -62.2.",
+     "Hull compte 8 absents majeurs, dont des joueurs clés comme McBurnie et Morita.",
+     "Le marché des cotes sans marge donne 65.4% pour Liverpool, bien au-dessus du modèle statistique."
+    ],
+    "doubts": [
+     "Les absences massives à Liverpool (7 joueurs) pourraient réduire leur efficacité offensive.",
+     "Hull a montré une forme récente correcte (3V, 1N, 1D) malgré son classement.",
+     "Le contexte de Boxing Day peut influencer la motivation des joueurs."
+    ],
+    "summary": "Liverpool part favori malgré 7 absences, grâce à un Elo supérieur et un marché plus optimiste. Hull, 9e à 5 points de l'Europe, a perdu 8 joueurs mais reste solide défensivement. Les xG attendus sont proches (1.22 vs 1.27), mais les absences à Hull et l'avantage Elo de Liverpool penchent pour un succès des Reds. Le score le plus probable est 1-2, avec une probabilité de buts élevés (68% pour plus de 1.5 buts).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.25,
+   "D": 0.28,
+   "A": 0.47
+  },
+  "raw_average": {
+   "H": 0.25,
+   "D": 0.28,
+   "A": 0.47
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Alejandro Balde reaches verdict on joining Liverpool over Man Utd with Barcelona double deal ON",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on",
+    "published": "2026-12-26T14:23:13+00:00"
+   },
+   {
+    "title": "Arsenal should be ashamed of January interest in £1m Hull City target",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
+    "published": "2026-12-26T15:08:55+00:00"
+   },
+   {
+    "title": "How to watch Hull City vs Liverpool for FREE: Live streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-liverpool-premier-league-2026-27-free",
+    "published": "2026-12-26T14:30:00+00:00"
+   },
+   {
+    "title": "Barcellona, Balde apre al trasferimento al Liverpool: Jorge Mendes al lavoro per l'intesa",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/barcellona-balde-apre-trasferimento-liverpool-jorge-mendes-lavoro-intesa-2307241",
+    "published": "2026-12-26T14:08:59+00:00"
+   },
+   {
+    "title": "Knullig eigen doelpunt helpt Aston Villa aan grotere voorsprong op Boxing Day, straks City en Liverpool",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/knullig-eigen-doelpunt-helpt-aston-villa-aan-grotere-voorsprong-op-boxing-day-straks-city-en-liverpool~ae81f3c4/",
+    "published": "2026-12-26T13:08:00+00:00"
+   },
+   {
+    "title": "FC Barcelone : Alejandro Balde est chaud pour rejoindre Liverpool",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a6207059457147071933-fc-barcelone-alejandro-balde-est-chaud-pour-rejoindre-liverpool",
+    "published": "2026-12-26T12:40:03+00:00"
+   },
+   {
+    "title": "Liverpool star’s contract talks hit deadlock as Reds decide to accept offer in January on one condition",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition",
+    "published": "2026-12-26T11:19:13+00:00"
+   },
+   {
+    "title": "'Hull City bewijst dat je met pragmatisch voetbal ver kunt komen'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/hull-city-bewijst-dat-je-met-pragmatisch-voetbal-ver-kunt-komen",
+    "published": "2026-12-26T08:30:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2157595639631074,
+  "A": 1.2677537896857016
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 42,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Liverpool (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Hull : 8 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Liverpool : 7 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 24 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Le marché voit le match autrement (écart de 24 pts).",
+  "Liverpool : 7 blessés ou suspendus.",
+  "Liverpool (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Liverpool est nettement mieux classé à l'Elo (+62 points, terrain compris).",
+  "Forme sur 5 matchs : Hull 10 pts, Liverpool 7 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.3.",
+  "Blessés ou suspendus : Hull 8, Liverpool 7.",
+  "Météo au coup d'envoi : Bruine légère, 7 °C, pluie 0.1 mm, vent 19 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVNV",
+    "points_sur_15": 10,
+    "matchs": [
+     "D 1-2 vs Man City",
+     "V 2-0 vs Tottenham",
+     "V 2-0 vs Bournemouth",
+     "N 1-1 vs Nott'm Forest",
+     "V 3-2 vs Crystal Palace"
+    ]
+   },
+   "away": {
+    "serie": "VNDDV",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 2-1 vs Tottenham",
+     "N 0-0 vs Leeds",
+     "D 1-2 vs FC Porto",
+     "D 0-3 vs Chelsea",
+     "V 2-1 vs Sunderland"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "L. Coyle",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Giles",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Iroegbunam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Matazo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. McBurnie",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Morita",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Stroud",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Targett",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Bradley",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Chiesa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Ekitike",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Endo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Gravenberch",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Leoni",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Nallo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Gakpo",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 7.4,
+   "pluie_mm": 0.1,
+   "vent_kmh": 19.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2157595639631074,
+    "A": 1.2677537896857016
+   },
+   "saison": {
+    "home": {
+     "pour": 1.07,
+     "contre": 1.52
+    },
+    "away": {
+     "pour": 1.82,
+     "contre": 1.28
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.46,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.95,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 5.8,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.45,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.28,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.15083892823892742,
+    "D": 0.1948462614273469,
+    "A": 0.6543148103337257
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.25,
+    "D": 0.28,
+    "A": 0.47
+   },
+   "plus_de_2_5": 0.45195072588328367,
+   "les_deux_marquent": 0.5054489108266952,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Liverpool",
+   "prob": 0.47
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 42,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.548,
+    "best_price": 2.28,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.82,
+    "edge_pct": 25.0
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Liverpool part favori malgré 7 absences, grâce à un Elo supérieur et un marché plus optimiste. Hull, 9e à 5 points de l'Europe, a perdu 8 joueurs mais reste solide défensivement. Les xG attendus sont proches (1.22 vs 1.27), mais les absences à Hull et l'avantage Elo de Liverpool penchent pour un succès des Reds. Le score le plus probable est 1-2, avec une probabilité de buts élevés (68% pour plus de 1.5 buts)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.25,
+   "label": "Victoire Hull"
+  },
+  "N": {
+   "p": 0.28,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.47,
+   "label": "Victoire Liverpool"
+  },
+  "1N": {
+   "p": 0.53,
+   "label": "Hull ou nul"
+  },
+  "N2": {
+   "p": 0.75,
+   "label": "Nul ou Liverpool"
+  },
+  "12": {
+   "p": 0.72,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9107,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7152,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.452,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2389,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2848,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.548,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7611,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8934,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5054,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4946,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6726,
+   "label": "Hull marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7436,
+   "label": "Liverpool marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.25,
+   "N": 0.28,
+   "2": 0.47,
+   "1N": 0.53,
+   "N2": 0.75,
+   "12": 0.72,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2026-12-26T16:42:17+00:00",
+ "sha256": "fb2c045509913ce986acd9edd21a704b4f0dd623e5a782abbebf3a39ae5043fe"
+}
