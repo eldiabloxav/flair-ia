@@ -1,0 +1,419 @@
+{
+ "match_id": 5986,
+ "match": {
+  "id": 5986,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Coventry",
+  "away": "Brentford",
+  "home_crest": "https://media.api-sports.io/football/teams/1346.png",
+  "away_crest": "https://media.api-sports.io/football/teams/55.png",
+  "utc_date": "2026-12-30T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.22319304775451926,
+  "D": 0.22708025157641465,
+  "A": 0.549726700669066
+ },
+ "final_probs": {
+  "H": 0.22319304775451926,
+  "D": 0.22708025157641465,
+  "A": 0.549726700669066
+ },
+ "market_probs": {
+  "H": 0.2487409213804803,
+  "D": 0.2334994433547156,
+  "A": 0.5177596352648041
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "À Coventry, Frank Lampard cherche encore à se faire un nom en tant qu'entraîneur : « Maintenant, il est prêt »",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/A-coventry-frank-lampard-cherche-encore-a-se-faire-un-nom-en-tant-qu-entraineur-maintenant-il-est-pret/1753227#at_medium=RSS_feeds",
+    "published": "2026-12-27T04:55:00+00:00"
+   },
+   {
+    "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T22:37:20+00:00"
+   },
+   {
+    "title": "Coventry vs. Chelsea, por la Premier League: día, hora, posibles formaciones y dónde ver el partido",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/coventry-vs-chelsea-horario-tv-posibles-formaciones-premier-league_0_dpOeJlmpVw.html",
+    "published": "2026-12-26T18:59:20+00:00"
+   },
+   {
+    "title": "0-0: Ipswich y Brentford, sin goles en el Boxing Day",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004267007/0-0-ipswich-brentford-goles-boxing-day.html",
+    "published": "2026-12-26T17:42:01+00:00"
+   },
+   {
+    "title": "Brentford latest: Balcombe gives emotional interview after PL debut",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/live-blog/12040/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "published": "2026-12-23T15:00:00+00:00"
+   },
+   {
+    "title": "Managerless Ipswich claim point against Brentford",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/watch/video/13627573/ipswich-0-0-brentford-premier-league-highlights",
+    "published": "2026-12-26T17:09:00+00:00"
+   },
+   {
+    "title": "Ipswich show signs of life in draw with Brentford",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
+    "published": "2026-12-26T17:05:00+00:00"
+   },
+   {
+    "title": "Ipswich Town - Brentford, en directo | Premier League",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004265685/ipswich-town-brentford-directo-premier-league.html",
+    "published": "2026-12-26T14:00:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1179165036863563,
+  "A": 2.03504939574779
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Coventry joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Coventry : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Brentford : 6 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 55%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Brentford : 6 blessés ou suspendus.",
+  "Coventry joue le maintien (motivation forte).",
+  "Coventry : 3 blessés ou suspendus."
+ ],
+ "why": [
+  "Brentford est nettement mieux classé à l'Elo (+104 points, terrain compris).",
+  "Forme sur 5 matchs : Coventry 4 pts, Brentford 6 pts.",
+  "Buts attendus par le modèle : 1.1 – 2.0.",
+  "Blessés ou suspendus : Coventry 3, Brentford 6.",
+  "Météo au coup d'envoi : Couvert, 4 °C, pluie 0 mm, vent 22 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDDVD",
+    "points_sur_15": 4,
+    "matchs": [
+     "N 1-1 vs Bournemouth",
+     "D 0-6 vs Aston Villa",
+     "D 1-3 vs Man United",
+     "V 2-0 vs Ipswich",
+     "D 0-3 vs Leeds"
+    ]
+   },
+   "away": {
+    "serie": "NDVNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "N 0-0 vs Ipswich",
+     "D 1-4 vs Newcastle",
+     "V 2-0 vs Fulham",
+     "N 1-1 vs Man City",
+     "N 1-1 vs Arsenal"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "T. Awoniyi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Eccles",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Wright",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Rudoni",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "N. Collins",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Henry",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Hickey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Kelleher",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "J. Schuster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Wilson",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 4.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 22.0,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1179165036863563,
+    "A": 2.03504939574779
+   },
+   "saison": {
+    "home": {
+     "pour": 1.1,
+     "contre": 1.76
+    },
+    "away": {
+     "pour": 1.67,
+     "contre": 1.64
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.79,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.75,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.7,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.49,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.23,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.2487409213804803,
+    "D": 0.2334994433547156,
+    "A": 0.5177596352648041
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.22319304775451926,
+    "D": 0.22708025157641465,
+    "A": 0.549726700669066
+   },
+   "plus_de_2_5": 0.6101908985210179,
+   "les_deux_marquent": 0.6015728789810877,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Brentford",
+   "prob": 0.55
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2232,
+   "label": "Victoire Coventry"
+  },
+  "N": {
+   "p": 0.2271,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5497,
+   "label": "Victoire Brentford"
+  },
+  "1N": {
+   "p": 0.4503,
+   "label": "Coventry ou nul"
+  },
+  "N2": {
+   "p": 0.7768,
+   "label": "Nul ou Brentford"
+  },
+  "12": {
+   "p": 0.7729,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9526,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8272,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6102,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.387,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1728,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3898,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.613,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7889,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6016,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3984,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6945,
+   "label": "Coventry marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8597,
+   "label": "Brentford marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-27T08:11:48+00:00",
+ "sha256": "6fe3026d2513dc4f34d6530693fc564e6ffec0cddf4d6a425376577c1d90c011"
+}

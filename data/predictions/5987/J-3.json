@@ -1,0 +1,389 @@
+{
+ "match_id": 5987,
+ "match": {
+  "id": 5987,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Newcastle",
+  "away": "Nott'm Forest",
+  "home_crest": "https://media.api-sports.io/football/teams/34.png",
+  "away_crest": "https://media.api-sports.io/football/teams/65.png",
+  "utc_date": "2026-12-30T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4699546419759957,
+  "D": 0.2581636145491085,
+  "A": 0.27188174347489585
+ },
+ "final_probs": {
+  "H": 0.46557964197599566,
+  "D": 0.2581636145491085,
+  "A": 0.27625674347489587
+ },
+ "market_probs": {
+  "H": 0.44423601445170197,
+  "D": 0.26457269558757873,
+  "A": 0.2911912899607193
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Jeremy Doku redt Manchester City met pareltje in Newcastle, maar een ploegmaat is hét gespreksonderwerp: “Dit kan niet blijven duren”",
+    "source": "hln.be",
+    "link": "https://www.hln.be/premier-league/jeremy-doku-redt-manchester-city-met-pareltje-in-newcastle-maar-een-ploegmaat-is-het-gespreksonderwerp-dit-kan-niet-blijven-duren~a4cfa5b7/",
+    "published": "2026-12-27T07:04:00+00:00"
+   },
+   {
+    "title": "Manchester City: Maresca réfléchit à donner du repos à Donnarumma après sa bourde contre Newcastle",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/manchester-city-maresca-reflechit-a-donner-du-repos-a-donnarumma-apres-sa-bourde-contre-newcastle_AV-202612270036.html",
+    "published": "2026-12-27T06:17:44+00:00"
+   },
+   {
+    "title": "« On ne peut pas continuer à concéder des buts bêtes comme ça » : malgré la victoire de Manchester City à Newcastle, les erreurs à répétition de Gianluigi Donnarumma font débat",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/-on-ne-peut-pas-continuer-a-conceder-des-buts-betes-comme-ca-malgre-la-victoire-de-manchester-city-a-newcastle-les-erreurs-a-repetition-de-gianluigi-donnarumma-font-debat/1753351#at_medium=RSS_feeds",
+    "published": "2026-12-26T23:28:13+00:00"
+   },
+   {
+    "title": "Manchester City et Doku, buteur décisif, l'emportent sur Newcastle et Fernandez-Pardo",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-26/manchester-city-et-doku-buteur-decisif-lemportent-sur-newcastle-et-fernandez-pardo",
+    "published": "2026-12-26T10:19:00+00:00"
+   },
+   {
+    "title": "Man City overcome Newcastle despite latest Donnarumma error",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/report/_/gameId/401878732",
+    "published": "2026-12-26T22:56:30+00:00"
+   },
+   {
+    "title": "En un Boxing Day picante para Enzo Fernández, Manchester City le ganó 2-1 al Newcastle",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/boxing-day-picante-enzo-fernandez-manchester-city-newcastle-premier-league-fecha-17-goles-resultado-tabla_0_SNlBdp8G3w.html",
+    "published": "2026-12-26T22:12:50+00:00"
+   },
+   {
+    "title": "Manchester City, Newcastle deplasmanında galip!",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/26/manchester-city-newcastle-deplasmaninda-galip",
+    "published": "2026-12-26T21:59:57+00:00"
+   },
+   {
+    "title": "“Ik scoor niet vaak, maar áls ik scoor probeer ik mooie goals te maken”: Jeremy Doku helpt Manchester City met pareltje voorbij Newcastle",
+    "source": "hln.be",
+    "link": "https://www.hln.be/premier-league/ik-scoor-niet-vaak-maar-als-ik-scoor-probeer-ik-mooie-goals-te-maken-jeremy-doku-helpt-manchester-city-met-pareltje-voorbij-newcastle~a4cfa5b7/",
+    "published": "2026-12-26T22:51:00+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.4979573921942915,
+  "A": 1.2656661886848897
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 15,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Nott'm Forest est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Newcastle : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 47%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Newcastle : 3 blessés ou suspendus.",
+  "Nott'm Forest est invaincu sur ses 4 derniers matchs."
+ ],
+ "why": [
+  "Newcastle est nettement mieux classé à l'Elo (+92 points, terrain compris).",
+  "Forme sur 5 matchs : Newcastle 9 pts, Nott'm Forest 9 pts.",
+  "Buts attendus par le modèle : 1.5 – 1.3.",
+  "Blessés ou suspendus : Newcastle 3, Nott'm Forest 1.",
+  "Météo au coup d'envoi : Bruine légère, 3 °C, pluie 0.2 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVDV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 1-2 vs Man City",
+     "V 4-1 vs Brentford",
+     "V 3-0 vs Ipswich",
+     "D 0-1 vs Sunderland",
+     "V 2-1 vs Man United"
+    ]
+   },
+   "away": {
+    "serie": "VNNNV",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 2-1 vs Everton",
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton",
+     "N 1-1 vs Hull",
+     "V 3-2 vs Chelsea"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "E. Jaouen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Livramento",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Wissa",
+     "motif": "Suspension"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 2.8,
+   "pluie_mm": 0.2,
+   "vent_kmh": 11.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 4.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.4979573921942915,
+    "A": 1.2656661886848897
+   },
+   "saison": {
+    "home": {
+     "pour": 1.28,
+     "contre": 1.52
+    },
+    "away": {
+     "pour": 1.66,
+     "contre": 1.36
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.2,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.5,
+     "book": "PMU (FR)"
+    },
+    "H": {
+     "price": 2.07,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.65,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.93,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.44423601445170197,
+    "D": 0.26457269558757873,
+    "A": 0.2911912899607193
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.46557964197599566,
+    "D": 0.2581636145491085,
+    "A": 0.27625674347489587
+   },
+   "plus_de_2_5": 0.5218297743641325,
+   "les_deux_marquent": 0.5525272626184052,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Newcastle",
+   "prob": 0.466
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 15,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4656,
+   "label": "Victoire Newcastle"
+  },
+  "N": {
+   "p": 0.2582,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2763,
+   "label": "Victoire Nott'm Forest"
+  },
+  "1N": {
+   "p": 0.7237,
+   "label": "Newcastle ou nul"
+  },
+  "N2": {
+   "p": 0.5344,
+   "label": "Nul ou Nott'm Forest"
+  },
+  "12": {
+   "p": 0.7418,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9312,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7683,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5218,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2317,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4782,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8533,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5525,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4475,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7977,
+   "label": "Newcastle marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6861,
+   "label": "Nott'm Forest marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-27T08:11:49+00:00",
+ "sha256": "ff1a7ebd005da0cb2268d1d1a1b5fd5aae1a5b67e17cc2e9f28ebcd2e0c2a4b8"
+}

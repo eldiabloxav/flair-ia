@@ -1,0 +1,437 @@
+{
+ "match_id": 5979,
+ "match": {
+  "id": 5979,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Coventry",
+  "away": "Chelsea",
+  "home_crest": "https://media.api-sports.io/football/teams/1346.png",
+  "away_crest": "https://media.api-sports.io/football/teams/49.png",
+  "utc_date": "2026-12-27T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.27495553025184194,
+  "D": 0.22545217274912355,
+  "A": 0.4995922969990345
+ },
+ "final_probs": {
+  "H": 0.26183053025184194,
+  "D": 0.22545217274912355,
+  "A": 0.5127172969990346
+ },
+ "market_probs": {
+  "H": 0.202364902199138,
+  "D": 0.22185876892474304,
+  "A": 0.5757763288761188
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "À Coventry, Frank Lampard cherche encore à se faire un nom en tant qu'entraîneur : « Maintenant, il est prêt »",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/A-coventry-frank-lampard-cherche-encore-a-se-faire-un-nom-en-tant-qu-entraineur-maintenant-il-est-pret/1753227#at_medium=RSS_feeds",
+    "published": "2026-12-27T04:55:00+00:00"
+   },
+   {
+    "title": "Coventry vs. Chelsea, por la Premier League: día, hora, posibles formaciones y dónde ver el partido",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/coventry-vs-chelsea-horario-tv-posibles-formaciones-premier-league_0_dpOeJlmpVw.html",
+    "published": "2026-12-26T18:59:20+00:00"
+   },
+   {
+    "title": "L'agente Pastorello: \"Creati problemi all'Inter per Lukaku-Chelsea. Non volevano venderlo\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/agente-pastorello-creati-problemi-inter-lukaku-chelsea-non-venderlo-2307274",
+    "published": "2026-12-26T17:23:00+00:00"
+   },
+   {
+    "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+    "published": "2026-12-26T08:00:00+00:00"
+   },
+   {
+    "title": "Como, ok Emegha ma in prestito: buoni rapporti con il Chelsea. Però è infortunato",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/como-ok-emegha-prestito-buoni-rapporti-chelsea-infortunato-2307200",
+    "published": "2026-12-26T06:05:00+00:00"
+   },
+   {
+    "title": "Chelsea, rossi terrificanti anno dopo anno nonostante un +153,1. Rischia per la UEFA",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/chelsea-rossi-terrificanti-153-1-rischia-uefa-2307070",
+    "published": "2026-12-25T19:00:50+00:00"
+   },
+   {
+    "title": "\"Je n'avais rien à lui envier\": Eden Hazard affirme avoir été à la hauteur de Cristiano Ronaldo lorsqu'il était à son meilleur à Chelsea",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/je-n-avais-rien-a-lui-envier-eden-hazard-affirme-avoir-ete-a-la-hauteur-de-cristiano-ronaldo-lorsqu-il-etait-a-son-meilleur-a-chelsea_AV-202612250187.html",
+    "published": "2026-12-25T12:05:28+00:00"
+   },
+   {
+    "title": "Thorsten Fink (ex-Racing Genk en STVV) heeft nieuwe uitdaging beet bij Duitse tweedeklasser - Mike Penders verlengt contract bij Chelsea tot 2033",
+    "source": "hln.be",
+    "link": "https://www.hln.be/voetbal/thorsten-fink-ex-racing-genk-en-stvv-heeft-nieuwe-uitdaging-beet-bij-duitse-tweedeklasser-mike-penders-verlengt-contract-bij-chelsea-tot-2033~a42e00ca/",
+    "published": "2026-12-25T08:36:00+00:00"
+   }
+  ],
+  "applied_points_home": -1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3363258743354471,
+  "A": 2.0844802290432836
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 37,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Coventry joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Chelsea (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Coventry : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Chelsea : 6 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 50%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Chelsea : 6 blessés ou suspendus.",
+  "Coventry joue le maintien (motivation forte).",
+  "Écart notable avec le marché (8 pts)."
+ ],
+ "why": [
+  "Chelsea est nettement mieux classé à l'Elo (+60 points, terrain compris).",
+  "Forme sur 5 matchs : Coventry 4 pts, Chelsea 7 pts.",
+  "Buts attendus par le modèle : 1.3 – 2.1.",
+  "Blessés ou suspendus : Coventry 3, Chelsea 6.",
+  "Météo au coup d'envoi : Couvert, 9 °C, pluie 0 mm, vent 15 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDDVD",
+    "points_sur_15": 4,
+    "matchs": [
+     "N 1-1 vs Bournemouth",
+     "D 0-6 vs Aston Villa",
+     "D 1-3 vs Man United",
+     "V 2-0 vs Ipswich",
+     "D 0-3 vs Leeds"
+    ]
+   },
+   "away": {
+    "serie": "DNVVD",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-2 vs Aston Villa",
+     "N 3-3 vs Man City",
+     "V 3-0 vs Liverpool",
+     "V 2-1 vs Crystal Palace",
+     "D 2-3 vs Nott'm Forest"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "T. Awoniyi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Eccles",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Wright",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Rudoni",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Anselmino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Colwill",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "E. Emegha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Gittens",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hato",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. James",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 9.1,
+   "pluie_mm": 0.0,
+   "vent_kmh": 15.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3363258743354471,
+    "A": 2.0844802290432836
+   },
+   "saison": {
+    "home": {
+     "pour": 1.1,
+     "contre": 1.76
+    },
+    "away": {
+     "pour": 1.41,
+     "contre": 1.6
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.64,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.2,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.7,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.43,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.35,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.202364902199138,
+    "D": 0.22185876892474304,
+    "A": 0.5757763288761188
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.26183053025184194,
+    "D": 0.22545217274912355,
+    "A": 0.5127172969990346
+   },
+   "plus_de_2_5": 0.6642534561968062,
+   "les_deux_marquent": 0.6604670694606725,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Chelsea",
+   "prob": 0.513
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 37,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Coventry",
+    "prob": 0.262,
+    "best_price": 4.7,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 3.82,
+    "edge_pct": 23.1
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2618,
+   "label": "Victoire Coventry"
+  },
+  "N": {
+   "p": 0.2255,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5127,
+   "label": "Victoire Chelsea"
+  },
+  "1N": {
+   "p": 0.4873,
+   "label": "Coventry ou nul"
+  },
+  "N2": {
+   "p": 0.7382,
+   "label": "Nul ou Chelsea"
+  },
+  "12": {
+   "p": 0.7745,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.963,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8598,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6643,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4462,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1402,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3357,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5538,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7403,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6605,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3395,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7613,
+   "label": "Coventry marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8622,
+   "label": "Chelsea marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-27T08:11:47+00:00",
+ "sha256": "a7d26012826e3ec55a96687bbb5499508ad8693732de0d9e840af9cd49ec7400"
+}
