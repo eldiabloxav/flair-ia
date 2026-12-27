@@ -1,0 +1,429 @@
+{
+ "match_id": 5980,
+ "match": {
+  "id": 5980,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Man United",
+  "away": "Nott'm Forest",
+  "home_crest": "https://media.api-sports.io/football/teams/33.png",
+  "away_crest": "https://media.api-sports.io/football/teams/65.png",
+  "utc_date": "2026-12-27T16:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.43714471983943315,
+  "D": 0.2430379615660624,
+  "A": 0.31981731859450446
+ },
+ "final_probs": {
+  "H": 0.43714471983943315,
+  "D": 0.2430379615660624,
+  "A": 0.31981731859450446
+ },
+ "market_probs": {
+  "H": 0.46394878825559116,
+  "D": 0.26136198583670767,
+  "A": 0.27468922590770123
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "\"Reversible shirts were a popular, albeit short-lived concept, with some fans seizing the opportunity to wear a shirt for twice as long. Now that’s value for money\" Manchester United Away (and Third) reversible 2001/02 – The Shirt's A Bit Special #9",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/products-kit/reversible-shirts-were-a-popular-albeit-short-lived-concept-with-some-fans-seizing-the-opportunity-to-wear-a-shirt-for-twice-as-long-now-thats-value-for-money-manchester-united-away-and-third-reversible-2001-02-the-shirts-a-bit-special-9",
+    "published": "2026-12-27T11:00:00+00:00"
+   },
+   {
+    "title": "Manchester United, Chelsea, Arsenal y Cristiano Ronaldo: la agenda del fútbol de este domingo 27 de diciembre",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/agenda-deportiva/agenda-ole-futbol-domingo-27-diciembre-2026-manchester-united-arsenal-cristiano-ronaldo-mauricio-pochettino_0_D35vsROGLZ.html",
+    "published": "2026-12-27T10:00:51+00:00"
+   },
+   {
+    "title": "Manchester United betaalt de prijs voor jarenlang gebrek aan structuur",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/manchester-united-betaalt-de-prijs-voor-jarenlang-gebrek-aan-structuur",
+    "published": "2026-12-27T08:45:00+00:00"
+   },
+   {
+    "title": "FC Bayern prüft Transfer von Marcus Rashford von Manchester United",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/fc-bayern-fuhlt-bei-rashford-vor-das-sind-die-hurden-im-poker-um-den-united-sturmer/view/news/493040",
+    "published": "2026-12-27T07:15:33+00:00"
+   },
+   {
+    "title": "\"Deux matchs à domicile imperdables\": lanterne rouge, Manchester United joue-t-il sa saison pendant les fêtes?",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/deux-matchs-a-domicile-imperdables-lanterne-rouge-manchester-united-joue-t-il-sa-saison-pendant-les-fetes_AV-202612270015.html",
+    "published": "2026-12-27T06:00:00+00:00"
+   },
+   {
+    "title": "Nederlandse superfan over Manchester United: ‘Als je met kerst onderaan staat, kan je ook degraderen’",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/nederlandse-superfan-over-manchester-united-als-je-met-kerst-onderaan-staat-kan-je-ook-degraderen~a269a132/",
+    "published": "2026-12-27T03:00:38+00:00"
+   },
+   {
+    "title": "Pochettino: Any January Man United arrivals must be ready to make immediate impact",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings",
+    "published": "2026-12-27T13:30:24+00:00"
+   },
+   {
+    "title": "River Plate top attendance rankings, beat Man United, Bayern, Inter",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50886178/river-plate-football-attendance-record",
+    "published": "2026-12-27T13:30:24+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.6578772147129197,
+  "A": 1.5098655010808153
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 33,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Man United (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Nott'm Forest est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Man United : 7 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 44%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Man United : 7 blessés ou suspendus.",
+  "Man United (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Nott'm Forest est invaincu sur ses 4 derniers matchs.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Man United est nettement mieux classé à l'Elo (+54 points, terrain compris).",
+  "Forme sur 5 matchs : Man United 4 pts, Nott'm Forest 9 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.5.",
+  "Blessés ou suspendus : Man United 7, Nott'm Forest 1.",
+  "Météo au coup d'envoi : Couvert, 10 °C, pluie 0 mm, vent 17 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNVD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 2-3 vs Arsenal",
+     "D 1-2 vs Crystal Palace",
+     "N 1-1 vs RB Leipzig",
+     "V 3-1 vs Coventry",
+     "D 1-2 vs Newcastle"
+    ]
+   },
+   "away": {
+    "serie": "VNNNV",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 2-1 vs Everton",
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton",
+     "N 1-1 vs Hull",
+     "V 3-2 vs Chelsea"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "C. Baleba",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Martinez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Rashford",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Sesko",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Tielemans",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Ugarte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Yoro",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Mainoo",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 9.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 17.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 3.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.6578772147129197,
+    "A": 1.5098655010808153
+   },
+   "saison": {
+    "home": {
+     "pour": 1.85,
+     "contre": 1.92
+    },
+    "away": {
+     "pour": 1.66,
+     "contre": 1.36
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.32,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.7,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.97,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.51,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.16,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.46394878825559116,
+    "D": 0.26136198583670767,
+    "A": 0.27468922590770123
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.43714471983943315,
+    "D": 0.2430379615660624,
+    "A": 0.31981731859450446
+   },
+   "plus_de_2_5": 0.6133224542063099,
+   "les_deux_marquent": 0.632337465998658,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Man United",
+   "prob": 0.437
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 33,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Nott'm Forest",
+    "prob": 0.32,
+    "best_price": 3.32,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 3.13,
+    "edge_pct": 6.2
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4371,
+   "label": "Victoire Man United"
+  },
+  "N": {
+   "p": 0.243,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3198,
+   "label": "Victoire Nott'm Forest"
+  },
+  "1N": {
+   "p": 0.6802,
+   "label": "Man United ou nul"
+  },
+  "N2": {
+   "p": 0.5629,
+   "label": "Nul ou Nott'm Forest"
+  },
+  "12": {
+   "p": 0.757,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9529,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8296,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6133,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3903,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1704,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3867,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6097,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7863,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6323,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3677,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8209,
+   "label": "Man United marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7643,
+   "label": "Nott'm Forest marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-27T11:11:34+00:00",
+ "sha256": "51e644bfe6c05d85f1f14d9dae5fa4502de589890bb3f0002a4cbab50cc76052"
+}
