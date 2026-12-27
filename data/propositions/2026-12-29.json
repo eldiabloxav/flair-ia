@@ -84,7 +84,35 @@
    "prob": 0.316,
    "price": 3.6,
    "noted_at": "2026-12-27T19:42:38+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5984,
+   "match": "Everton - Man City",
+   "competition": "Premier League",
+   "utc_date": "2026-12-29T20:15:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Man City (N2)",
+   "prob": 0.833,
+   "price": null,
+   "noted_at": "2026-12-27T20:40:18+00:00"
   }
  ],
- "combos": []
+ "combos": [
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     5984,
+     "DA"
+    ],
+    [
+     5983,
+     "DA"
+    ]
+   ],
+   "prob": 0.64,
+   "noted_at": "2026-12-27T20:40:18+00:00"
+  }
+ ]
 }
