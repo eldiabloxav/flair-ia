@@ -24,6 +24,18 @@
    "prob": 0.541,
    "price": 2.05,
    "noted_at": "2026-12-27T14:10:21+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6000,
+   "match": "Chelsea - Newcastle",
+   "competition": "Premier League",
+   "utc_date": "2027-01-03T14:00:00+00:00",
+   "selection": "A",
+   "label": "Victoire Newcastle",
+   "prob": 0.317,
+   "price": 3.8,
+   "noted_at": "2026-12-27T16:12:17+00:00"
   }
  ],
  "combos": []

@@ -1,0 +1,574 @@
+{
+ "match_id": 5980,
+ "match": {
+  "id": 5980,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Man United",
+  "away": "Nott'm Forest",
+  "home_crest": "https://media.api-sports.io/football/teams/33.png",
+  "away_crest": "https://media.api-sports.io/football/teams/65.png",
+  "utc_date": "2026-12-27T16:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4371447072816801,
+  "D": 0.24303796945116796,
+  "A": 0.31981732326715195
+ },
+ "final_probs": {
+  "H": 0.41562499999999997,
+  "D": 0.25,
+  "A": 0.33437500000000003
+ },
+ "market_probs": {
+  "H": 0.4581873604216721,
+  "D": 0.2637673182968004,
+  "A": 0.27804532128152754
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.42,
+   "D": 0.25,
+   "A": 0.33
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.42,
+     "D": 0.25,
+     "A": 0.33
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "L'Elo favorise légèrement l'équipe à l'extérieur malgré un écart de rating faible."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "Man United a perdu 2 de ses 3 derniers matchs à domicile."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Contexte très ouvert avec 7 absences majeures et une forme mitigée des deux côtés."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Nott'm Forest est invaincu sur ses 4 derniers matchs et évolue dans un milieu de tableau stable.",
+     "Man United, en zone rouge, subit une crise de résultats avec 7 absences clés.",
+     "Les confrontations récentes montrent une moyenne de 3,83 buts par match, suggérant un match ouvert."
+    ],
+    "doubts": [
+     "L'absence de plusieurs titulaires clés pourrait déséquilibrer davantage Man United.",
+     "La fatigue post-fêtes pourrait impacter la performance des deux équipes.",
+     "Un match tactique et serré pourrait limiter le nombre de buts malgré les statistiques."
+    ],
+    "summary": "Man United arrive en crise avec 7 absences majeures et une forme en dents de scie (2 défaites sur 3 à domicile). Nott'm Forest, invaincu sur ses 4 derniers matchs, évolue dans un contexte plus stable. Les xG (1.66 vs 1.51) et les confrontations (3,83 buts/match) suggèrent un match ouvert. Les cotes sans marge (45,8% vs 27,8%) reflètent cette incertitude. Verdict : match serré avec une légère tendance à l'outsider, mais sans favori clair. Probabilité estimée : 42% pour Man United, 25% pour le nul, 33% pour Nott'm Forest.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.45,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.42,
+     "D": 0.25,
+     "A": 0.33
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "L'Elo favorise légèrement l'équipe à l'extérieur malgré un écart de rating faible."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "Man United a perdu 2 de ses 3 derniers matchs à domicile."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Contexte très ouvert avec 7 absences majeures et une forme mitigée des deux côtés."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Nott'm Forest est invaincu sur ses 4 derniers matchs et évolue dans un milieu de tableau stable.",
+     "Man United, en zone rouge, subit une crise de résultats avec 7 absences clés.",
+     "Les confrontations récentes montrent une moyenne de 3,83 buts par match, suggérant un match ouvert."
+    ],
+    "doubts": [
+     "L'absence de plusieurs titulaires clés pourrait déséquilibrer davantage Man United.",
+     "La fatigue post-fêtes pourrait impacter la performance des deux équipes.",
+     "Un match tactique et serré pourrait limiter le nombre de buts malgré les statistiques."
+    ],
+    "summary": "Man United arrive en crise avec 7 absences majeures et une forme en dents de scie (2 défaites sur 3 à domicile). Nott'm Forest, invaincu sur ses 4 derniers matchs, évolue dans un contexte plus stable. Les xG (1.66 vs 1.51) et les confrontations (3,83 buts/match) suggèrent un match ouvert. Les cotes sans marge (45,8% vs 27,8%) reflètent cette incertitude. Verdict : match serré avec une légère tendance à l'outsider, mais sans favori clair. Probabilité estimée : 42% pour Man United, 25% pour le nul, 33% pour Nott'm Forest.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.45,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.42,
+   "D": 0.25,
+   "A": 0.33
+  },
+  "raw_average": {
+   "H": 0.42,
+   "D": 0.25,
+   "A": 0.33
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Watch Manchester United vs Nottingham Forest: FREE streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-manchester-united-vs-nottingham-forest-premier-league-2026-27-free",
+    "published": "2026-12-27T13:30:00+00:00"
+   },
+   {
+    "title": "Man Utd vs Nottingham Forest team news LIVE!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611",
+    "published": "2026-12-27T14:55:00+00:00"
+   },
+   {
+    "title": "Manchester United : la mise au point de Mauricio Pochettino sur Marcus Rashford",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8909519023592465739-manchester-united-la-mise-au-point-de-mauricio-pochettino-sur-marcus-rashford",
+    "published": "2026-12-27T14:03:27+00:00"
+   },
+   {
+    "title": "Man United’s stance revealed as Juventus and Roma enquire about Dorgu",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/man-united-stance-transfer-dorgu-juventus-roma/",
+    "published": "2026-12-27T12:06:55+00:00"
+   },
+   {
+    "title": "Manchester United veut piocher à Rennes cet hiver !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4978423095587927170-manchester-united-veut-piocher-a-rennes-cet-hiver",
+    "published": "2026-12-27T11:45:00+00:00"
+   },
+   {
+    "title": "\"Reversible shirts were a popular, albeit short-lived concept, with some fans seizing the opportunity to wear a shirt for twice as long. Now that’s value for money\" Manchester United Away (and Third) reversible 2001/02 – The Shirt's A Bit Special #9",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/products-kit/reversible-shirts-were-a-popular-albeit-short-lived-concept-with-some-fans-seizing-the-opportunity-to-wear-a-shirt-for-twice-as-long-now-thats-value-for-money-manchester-united-away-and-third-reversible-2001-02-the-shirts-a-bit-special-9",
+    "published": "2026-12-27T11:00:00+00:00"
+   },
+   {
+    "title": "Manchester United, Chelsea, Arsenal y Cristiano Ronaldo: la agenda del fútbol de este domingo 27 de diciembre",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/agenda-deportiva/agenda-ole-futbol-domingo-27-diciembre-2026-manchester-united-arsenal-cristiano-ronaldo-mauricio-pochettino_0_D35vsROGLZ.html",
+    "published": "2026-12-27T10:00:51+00:00"
+   },
+   {
+    "title": "Manchester United betaalt de prijs voor jarenlang gebrek aan structuur",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/manchester-united-betaalt-de-prijs-voor-jarenlang-gebrek-aan-structuur",
+    "published": "2026-12-27T08:45:00+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.6578770944239056,
+  "A": 1.5098654842975485
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 33,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Man United (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Nott'm Forest est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Man United : 7 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 44%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Man United : 7 blessés ou suspendus.",
+  "Man United (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Nott'm Forest est invaincu sur ses 4 derniers matchs.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Man United est nettement mieux classé à l'Elo (+54 points, terrain compris).",
+  "Forme sur 5 matchs : Man United 4 pts, Nott'm Forest 9 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.5.",
+  "Blessés ou suspendus : Man United 7, Nott'm Forest 1.",
+  "Météo au coup d'envoi : Bruine légère, 10 °C, pluie 0.2 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNVD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 2-3 vs Arsenal",
+     "D 1-2 vs Crystal Palace",
+     "N 1-1 vs RB Leipzig",
+     "V 3-1 vs Coventry",
+     "D 1-2 vs Newcastle"
+    ]
+   },
+   "away": {
+    "serie": "VNNNV",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 2-1 vs Everton",
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton",
+     "N 1-1 vs Hull",
+     "V 3-2 vs Chelsea"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "C. Baleba",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Martinez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Rashford",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Sesko",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Tielemans",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Ugarte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Yoro",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Mainoo",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 9.5,
+   "pluie_mm": 0.2,
+   "vent_kmh": 17.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 3.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.6578770944239056,
+    "A": 1.5098654842975485
+   },
+   "saison": {
+    "home": {
+     "pour": 1.85,
+     "contre": 1.92
+    },
+    "away": {
+     "pour": 1.66,
+     "contre": 1.36
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.55,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.7,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.97,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.5,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.18,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4581873604216721,
+    "D": 0.2637673182968004,
+    "A": 0.27804532128152754
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.41562499999999997,
+    "D": 0.25,
+    "A": 0.33437500000000003
+   },
+   "plus_de_2_5": 0.613322425254146,
+   "les_deux_marquent": 0.6323374450314286,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Man United",
+   "prob": 0.416
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 33,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Nott'm Forest",
+    "prob": 0.334,
+    "best_price": 3.55,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.99,
+    "edge_pct": 18.7
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Man United arrive en crise avec 7 absences majeures et une forme en dents de scie (2 défaites sur 3 à domicile). Nott'm Forest, invaincu sur ses 4 derniers matchs, évolue dans un contexte plus stable. Les xG (1.66 vs 1.51) et les confrontations (3,83 buts/match) suggèrent un match ouvert. Les cotes sans marge (45,8% vs 27,8%) reflètent cette incertitude. Verdict : match serré avec une légère tendance à l'outsider, mais sans favori clair. Probabilité estimée : 42% pour Man United, 25% pour le nul, 33% pour Nott'm Forest."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4156,
+   "label": "Victoire Man United"
+  },
+  "N": {
+   "p": 0.25,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3344,
+   "label": "Victoire Nott'm Forest"
+  },
+  "1N": {
+   "p": 0.6656,
+   "label": "Man United ou nul"
+  },
+  "N2": {
+   "p": 0.5844,
+   "label": "Nul ou Nott'm Forest"
+  },
+  "12": {
+   "p": 0.75,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9529,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8296,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6133,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3903,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1704,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3867,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6097,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7863,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6323,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3677,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8209,
+   "label": "Man United marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7643,
+   "label": "Nott'm Forest marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.42,
+   "N": 0.25,
+   "2": 0.33,
+   "1N": 0.67,
+   "N2": 0.58,
+   "12": 0.75,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2026-12-27T16:13:24+00:00",
+ "sha256": "c5e92b7fc2af539e2ee0cfc81362ad5f480efe719e01b5e5aa68f314a9890273"
+}

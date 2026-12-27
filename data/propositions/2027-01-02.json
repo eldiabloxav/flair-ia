@@ -24,6 +24,18 @@
    "prob": 0.343,
    "price": 3.7,
    "noted_at": "2026-12-26T17:41:31+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5999,
+   "match": "Bournemouth - Aston Villa",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T17:30:00+00:00",
+   "selection": "A",
+   "label": "Victoire Aston Villa",
+   "prob": 0.354,
+   "price": 2.97,
+   "noted_at": "2026-12-27T16:12:17+00:00"
   }
  ],
  "combos": []
