@@ -96,6 +96,30 @@
    "prob": 0.833,
    "price": null,
    "noted_at": "2026-12-27T20:40:18+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5983,
+   "match": "Tottenham - Brighton",
+   "competition": "Premier League",
+   "utc_date": "2026-12-29T19:30:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8989,
+   "price": null,
+   "noted_at": "2026-12-27T23:41:35+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5984,
+   "match": "Everton - Man City",
+   "competition": "Premier League",
+   "utc_date": "2026-12-29T20:15:00+00:00",
+   "selection": "N2",
+   "label": "Nul ou Man City",
+   "prob": 0.8326,
+   "price": null,
+   "noted_at": "2026-12-27T23:41:35+00:00"
   }
  ],
  "combos": [
@@ -113,6 +137,123 @@
    ],
    "prob": 0.64,
    "noted_at": "2026-12-27T20:40:18+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5983,
+     "-4.5"
+    ],
+    [
+     5984,
+     "N2"
+    ]
+   ],
+   "prob": 0.748,
+   "noted_at": "2026-12-27T23:41:35+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "1. Le plus sûr",
+   "legs": [
+    [
+     5984,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.937,
+   "labels": [
+    "Plus de 0,5 buts (Everton - Man City)"
+   ],
+   "dates": [
+    "2026-12-29T20:15:00+00:00"
+   ],
+   "noted_at": "2026-12-27T23:41:35+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "2. Doublé sûr",
+   "legs": [
+    [
+     5984,
+     "+0.5"
+    ],
+    [
+     5983,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.85,
+   "labels": [
+    "Plus de 0,5 buts (Everton - Man City)",
+    "Plus de 0,5 buts (Tottenham - Brighton)"
+   ],
+   "dates": [
+    "2026-12-29T20:15:00+00:00",
+    "2026-12-29T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-27T23:41:35+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "4. Spécial buts",
+   "legs": [
+    [
+     5984,
+     "+0.5"
+    ],
+    [
+     5983,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.85,
+   "labels": [
+    "Plus de 0,5 buts (Everton - Man City)",
+    "Plus de 0,5 buts (Tottenham - Brighton)"
+   ],
+   "dates": [
+    "2026-12-29T20:15:00+00:00",
+    "2026-12-29T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-27T23:41:35+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "7. Favori du jour",
+   "legs": [
+    [
+     5984,
+     "2"
+    ]
+   ],
+   "prob": 0.607,
+   "labels": [
+    "Victoire Man City (Everton - Man City)"
+   ],
+   "dates": [
+    "2026-12-29T20:15:00+00:00"
+   ],
+   "noted_at": "2026-12-27T23:41:35+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "9. Value bet",
+   "legs": [
+    [
+     5983,
+     "U25"
+    ]
+   ],
+   "prob": 0.559,
+   "labels": [
+    "Moins de 2,5 buts (Tottenham - Brighton)"
+   ],
+   "dates": [
+    "2026-12-29T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-27T23:41:35+00:00"
   }
  ]
 }
