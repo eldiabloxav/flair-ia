@@ -36,6 +36,18 @@
    "prob": 0.317,
    "price": 3.8,
    "noted_at": "2026-12-27T16:12:17+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6001,
+   "match": "Man City - Tottenham",
+   "competition": "Premier League",
+   "utc_date": "2027-01-03T16:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Man City",
+   "prob": 0.698,
+   "price": 1.58,
+   "noted_at": "2026-12-27T16:38:05+00:00"
   }
  ],
  "combos": []
