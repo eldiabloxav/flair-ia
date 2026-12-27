@@ -12,6 +12,18 @@
    "prob": 0.613,
    "price": 1.88,
    "noted_at": "2026-12-27T13:12:53+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6422,
+   "match": "Udinese - Atalanta",
+   "competition": "Serie A",
+   "utc_date": "2027-01-03T14:00:00+00:00",
+   "selection": "A",
+   "label": "Victoire Atalanta",
+   "prob": 0.541,
+   "price": 2.05,
+   "noted_at": "2026-12-27T14:10:21+00:00"
   }
  ],
  "combos": []
