@@ -1,0 +1,18 @@
+{
+ "day": "2027-01-03",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 6210,
+   "match": "Villarreal - Sevilla",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-03T13:00:00+00:00",
+   "selection": "H",
+   "label": "Victoire Villarreal",
+   "prob": 0.613,
+   "price": 1.88,
+   "noted_at": "2026-12-27T13:12:53+00:00"
+  }
+ ],
+ "combos": []
+}
