@@ -1,0 +1,411 @@
+{
+ "match_id": 5991,
+ "match": {
+  "id": 5991,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Ipswich",
+  "away": "Chelsea",
+  "home_crest": "https://media.api-sports.io/football/teams/57.png",
+  "away_crest": "https://media.api-sports.io/football/teams/49.png",
+  "utc_date": "2026-12-30T20:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.19561560893910154,
+  "D": 0.21442133038815359,
+  "A": 0.5899630606727448
+ },
+ "final_probs": {
+  "H": 0.19561560893910154,
+  "D": 0.21442133038815359,
+  "A": 0.5899630606727448
+ },
+ "market_probs": {
+  "H": 0.21119313155337696,
+  "D": 0.21845895029947934,
+  "A": 0.5703479181471438
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Mancini consiglia la Roma: \"Prenderei Estevao dal Chelsea, con Gasperini sarebbe decisivo\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/mancini-consiglia-roma-prenderei-estevao-chelsea-gasperini-decisivo-2307359",
+    "published": "2026-12-27T08:33:20+00:00"
+   },
+   {
+    "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T22:37:20+00:00"
+   },
+   {
+    "title": "Coventry vs. Chelsea, por la Premier League: día, hora, posibles formaciones y dónde ver el partido",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/coventry-vs-chelsea-horario-tv-posibles-formaciones-premier-league_0_dpOeJlmpVw.html",
+    "published": "2026-12-26T18:59:20+00:00"
+   },
+   {
+    "title": "0-0: Ipswich y Brentford, sin goles en el Boxing Day",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004267007/0-0-ipswich-brentford-goles-boxing-day.html",
+    "published": "2026-12-26T17:42:01+00:00"
+   },
+   {
+    "title": "Performance made me proud - Ipswich caretaker head coach Aluko",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T18:08:37+00:00"
+   },
+   {
+    "title": "L'agente Pastorello: \"Creati problemi all'Inter per Lukaku-Chelsea. Non volevano venderlo\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/agente-pastorello-creati-problemi-inter-lukaku-chelsea-non-venderlo-2307274",
+    "published": "2026-12-26T17:23:00+00:00"
+   },
+   {
+    "title": "Managerless Ipswich claim point against Brentford",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/watch/video/13627573/ipswich-0-0-brentford-premier-league-highlights",
+    "published": "2026-12-26T17:09:00+00:00"
+   },
+   {
+    "title": "Ipswich show signs of life in draw with Brentford",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
+    "published": "2026-12-26T17:05:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1995789997005064,
+  "A": 2.062898166075938
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 26,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Ipswich joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Chelsea (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Chelsea : 6 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 59%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Chelsea : 6 blessés ou suspendus.",
+  "Ipswich joue le maintien (motivation forte).",
+  "Chelsea (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Chelsea est nettement mieux classé à l'Elo (+156 points, terrain compris).",
+  "Forme sur 5 matchs : Ipswich 1 pts, Chelsea 7 pts.",
+  "Buts attendus par le modèle : 1.2 – 2.1.",
+  "Blessés ou suspendus : Ipswich 2, Chelsea 6.",
+  "Météo au coup d'envoi : Couvert, 6 °C, pluie 0 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "N 0-0 vs Brentford",
+     "D 0-4 vs Brighton",
+     "D 0-3 vs Newcastle",
+     "D 1-2 vs Leeds",
+     "D 0-2 vs Coventry"
+    ]
+   },
+   "away": {
+    "serie": "DNVVD",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-2 vs Aston Villa",
+     "N 3-3 vs Man City",
+     "V 3-0 vs Liverpool",
+     "V 2-1 vs Crystal Palace",
+     "D 2-3 vs Nott'm Forest"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "D. Furlong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Palacios",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Anselmino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Colwill",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "E. Emegha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Gittens",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hato",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. James",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 5.6,
+   "pluie_mm": 0.0,
+   "vent_kmh": 17.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1995789997005064,
+    "A": 2.062898166075938
+   },
+   "saison": {
+    "home": {
+     "pour": 1.12,
+     "contre": 1.99
+    },
+    "away": {
+     "pour": 1.41,
+     "contre": 1.6
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.64,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 4.1,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 4.4,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.48,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.23,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.21119313155337696,
+    "D": 0.21845895029947934,
+    "A": 0.5703479181471438
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.19561560893910154,
+    "D": 0.21442133038815359,
+    "A": 0.5899630606727448
+   },
+   "plus_de_2_5": 0.6329770961762786,
+   "les_deux_marquent": 0.6047024126663796,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Chelsea",
+   "prob": 0.59
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 26,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1956,
+   "label": "Victoire Ipswich"
+  },
+  "N": {
+   "p": 0.2144,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.59,
+   "label": "Victoire Chelsea"
+  },
+  "1N": {
+   "p": 0.41,
+   "label": "Ipswich ou nul"
+  },
+  "N2": {
+   "p": 0.8044,
+   "label": "Nul ou Chelsea"
+  },
+  "12": {
+   "p": 0.7856,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9572,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8413,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.633,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4114,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1587,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.367,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5886,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7694,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6047,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3953,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6828,
+   "label": "Ipswich marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8791,
+   "label": "Chelsea marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-27T09:14:15+00:00",
+ "sha256": "e34da80b694aec4f0bf94582f9c14ad1cecd1f6d8d27c244090853a321fc32a3"
+}
