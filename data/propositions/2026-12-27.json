@@ -108,6 +108,30 @@
    "prob": 0.809,
    "price": null,
    "noted_at": "2026-12-26T17:41:31+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 5980,
+   "match": "Man United - Nott'm Forest",
+   "competition": "Premier League",
+   "utc_date": "2026-12-27T16:30:00+00:00",
+   "selection": "A",
+   "label": "Nott'm Forest gagne",
+   "prob": 0.32,
+   "price": 3.32,
+   "noted_at": "2026-12-27T03:13:19+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5980,
+   "match": "Man United - Nott'm Forest",
+   "competition": "Premier League",
+   "utc_date": "2026-12-27T16:30:00+00:00",
+   "selection": "A",
+   "label": "Victoire Nott'm Forest",
+   "prob": 0.32,
+   "price": 3.32,
+   "noted_at": "2026-12-27T03:13:19+00:00"
   }
  ],
  "combos": [
