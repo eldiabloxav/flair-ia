@@ -1,0 +1,431 @@
+{
+ "match_id": 5983,
+ "match": {
+  "id": 5983,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Tottenham",
+  "away": "Brighton",
+  "home_crest": "https://media.api-sports.io/football/teams/47.png",
+  "away_crest": "https://media.api-sports.io/football/teams/51.png",
+  "utc_date": "2026-12-29T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.2366106762062553,
+  "D": 0.27368217492407365,
+  "A": 0.48970714886967104
+ },
+ "final_probs": {
+  "H": 0.23223567620625532,
+  "D": 0.27368217492407365,
+  "A": 0.49408214886967106
+ },
+ "market_probs": {
+  "H": 0.3438560259625314,
+  "D": 0.28706298864139257,
+  "A": 0.36908098539607614
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -50,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Tottenham have new secret weapon with chase for in-form Serie A striker on",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/tottenham-new-secret-weapon-piero-ausilio-marcus-thuram",
+    "published": "2026-12-27T14:33:17+00:00"
+   },
+   {
+    "title": "Tottenham ready to pay £29m to seal deal for nine-goal striker as they accelerate transfer",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/tottenham-trigger-release-clause-espanyol-fernandez-accelerate-transfer",
+    "published": "2026-12-27T10:50:18+00:00"
+   },
+   {
+    "title": "Scouts por todo el mundo, big data y un dueño jugador de póker: el método Brighton sensación en la Premier League",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/brighton-premier-league-champions-league-alexis-mac-allister-valentin-barco_0_1OjetLmWkG.html",
+    "published": "2026-12-27T10:54:54+00:00"
+   },
+   {
+    "title": "Tottenham veut piquer Cody Gakpo à Liverpool",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a6789317957671828056-tottenham-veut-piquer-cody-gakpo-a-liverpool",
+    "published": "2026-12-27T10:45:17+00:00"
+   },
+   {
+    "title": "Tottenham : Roberto De Zerbi explique l’absence d’Omar Marmoush contre Bournemouth",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/tottenham-roberto-de-zerbi-explique-labsence-domar-marmoush-contre-bournemouth/",
+    "published": "2026-12-26T21:24:55+00:00"
+   },
+   {
+    "title": "Verbruggen laat Brighton dromen van Champions League",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/verbruggen-laat-brighton-dromen-van-champions-league",
+    "published": "2026-12-26T21:16:43+00:00"
+   },
+   {
+    "title": "Oli McBurnie, la maschera dopo il gol al Tottenham e il rito dei parastinchi",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/talent-scout/2026/12/26-153527720/oli_mcburnie_la_maschera_dopo_il_gol_al_tottenham_e_il_rito_dei_parastinchi/",
+    "published": "2026-12-26T21:13:23+00:00"
+   },
+   {
+    "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T22:37:14+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.0007951907568966,
+  "A": 1.4405722240072296
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 35,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Tottenham : seulement 3.2 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Brighton : seulement 3.2 jours de repos"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Tottenham : 5 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 12 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 49%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Le marché voit le match autrement (écart de 12 pts).",
+  "Brighton : seulement 3.2 jours de repos.",
+  "Tottenham : seulement 3.2 jours de repos.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Brighton est nettement mieux classé à l'Elo (+101 points, terrain compris).",
+  "Forme sur 5 matchs : Tottenham 5 pts, Brighton 11 pts.",
+  "Attention : Tottenham : seulement 3.2 jours de repos.",
+  "Blessés ou suspendus : Tottenham 5, Brighton 1.",
+  "Météo au coup d'envoi : Couvert, 10 °C, pluie 0 mm, vent 19 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDDNN",
+    "points_sur_15": 5,
+    "matchs": [
+     "V 1-0 vs Bournemouth",
+     "D 1-2 vs Liverpool",
+     "D 0-2 vs Hull",
+     "N 1-1 vs Arsenal",
+     "N 1-1 vs Fulham"
+    ]
+   },
+   "away": {
+    "serie": "VVNVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 4-0 vs Fulham",
+     "V 4-0 vs Ipswich",
+     "N 1-1 vs Panathinaikos",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Monaco"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "T. Adarabioyo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Mudryk",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Odobert",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Savio",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "X. Simons",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Marmoush",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "S. Tzimas",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 10.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 19.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 2,
+   "away_wins": 3,
+   "goals_avg": 4.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.0007951907568966,
+    "A": 1.4405722240072296
+   },
+   "saison": {
+    "home": {
+     "pour": 1.34,
+     "contre": 1.12
+    },
+    "away": {
+     "pour": 1.96,
+     "contre": 1.34
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.45,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.35,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.63,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.7,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.88,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.3438560259625314,
+    "D": 0.28706298864139257,
+    "A": 0.36908098539607614
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.23223567620625532,
+    "D": 0.27368217492407365,
+    "A": 0.49408214886967106
+   },
+   "plus_de_2_5": 0.44106069988722285,
+   "les_deux_marquent": 0.4814778012976778,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Brighton",
+   "prob": 0.494
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 35,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Brighton",
+    "prob": 0.494,
+    "best_price": 2.45,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 2.02,
+    "edge_pct": 21.1
+   },
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.559,
+    "best_price": 1.88,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.79,
+    "edge_pct": 5.1
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2322,
+   "label": "Victoire Tottenham"
+  },
+  "N": {
+   "p": 0.2737,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4941,
+   "label": "Victoire Brighton"
+  },
+  "1N": {
+   "p": 0.5059,
+   "label": "Tottenham ou nul"
+  },
+  "N2": {
+   "p": 0.7678,
+   "label": "Nul ou Brighton"
+  },
+  "12": {
+   "p": 0.7263,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.907,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7064,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4411,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.23,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2936,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5589,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.77,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8989,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4815,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5185,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6147,
+   "label": "Tottenham marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7738,
+   "label": "Brighton marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-27T19:42:59+00:00",
+ "sha256": "7af175e973fcc2bfd917ef4b6c88d01f885c98dafc28960ee094c1a6b12e7874"
+}
