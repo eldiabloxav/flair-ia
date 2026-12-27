@@ -48,6 +48,42 @@
    "prob": 0.698,
    "price": 1.58,
    "noted_at": "2026-12-27T16:38:05+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6425,
+   "match": "Parma - Napoli",
+   "competition": "Serie A",
+   "utc_date": "2027-01-03T17:00:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.253,
+   "price": 4.9,
+   "noted_at": "2026-12-27T17:41:29+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6205,
+   "match": "Santander - Ath Bilbao",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-03T17:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Santander",
+   "prob": 0.271,
+   "price": 4.0,
+   "noted_at": "2026-12-27T17:41:29+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6206,
+   "match": "Malaga - Elche",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-03T17:30:00+00:00",
+   "selection": "A",
+   "label": "Victoire Elche",
+   "prob": 0.425,
+   "price": 2.55,
+   "noted_at": "2026-12-27T17:41:29+00:00"
   }
  ],
  "combos": []

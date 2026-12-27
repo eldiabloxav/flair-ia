@@ -36,6 +36,18 @@
    "prob": 0.354,
    "price": 2.97,
    "noted_at": "2026-12-27T16:12:17+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6428,
+   "match": "Monza - Milan",
+   "competition": "Serie A",
+   "utc_date": "2027-01-02T19:45:00+00:00",
+   "selection": "A",
+   "label": "Victoire Milan",
+   "prob": 0.632,
+   "price": 1.68,
+   "noted_at": "2026-12-27T17:41:29+00:00"
   }
  ],
  "combos": []
