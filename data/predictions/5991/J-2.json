@@ -1,0 +1,415 @@
+{
+ "match_id": 5991,
+ "match": {
+  "id": 5991,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Ipswich",
+  "away": "Chelsea",
+  "home_crest": "https://media.api-sports.io/football/teams/57.png",
+  "away_crest": "https://media.api-sports.io/football/teams/49.png",
+  "utc_date": "2026-12-30T20:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.18598430032619861,
+  "D": 0.20978444931271412,
+  "A": 0.6042312503610873
+ },
+ "final_probs": {
+  "H": 0.18160930032619862,
+  "D": 0.20978444931271412,
+  "A": 0.6086062503610873
+ },
+ "market_probs": {
+  "H": 0.18949286365016701,
+  "D": 0.20649863346492559,
+  "A": 0.6040085028849074
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Chelsea : un crack de 52 M€ en route vers Strasbourg ?",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4769899851693570141-chelsea-un-crack-de-52-meur-en-route-vers-strasbourg",
+    "published": "2026-12-28T17:56:19+00:00"
+   },
+   {
+    "title": "Alonso orders Chelsea pariah to ‘apologise’ after Coventry win but there’s only one solution",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/opinion-alonso-orders-chelsea-paraiah-apoligise-coventry-solution-more-simple",
+    "published": "2026-12-28T16:03:26+00:00"
+   },
+   {
+    "title": "Geovany Quenda vers un prêt de Chelsea à Strasbourg ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Geovany-quenda-vers-un-pret-de-chelsea-a-strasbourg/1753553#at_medium=RSS_feeds",
+    "published": "2026-12-28T15:41:37+00:00"
+   },
+   {
+    "title": "Roma’s January transfer plans hinge on Chelsea decisions",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/roma-january-transfer-plans-hinge-chelsea/",
+    "published": "2026-12-28T11:32:46+00:00"
+   },
+   {
+    "title": "Ipswich: le Nigérian Sone Aluko est devenu le premier entraîneur africain à diriger un match en Premier League",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/ipswich-le-nigerian-sone-aluko-est-devenu-le-premier-entraineur-africain-a-diriger-un-match-en-premier-league_AV-202612280182.html",
+    "published": "2026-12-28T08:47:24+00:00"
+   },
+   {
+    "title": "Chelsea : hué par ses supporters, Fofana \"doit assumer ce qu'il a fait de mal\" demande Xabi Alonso",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/video-chelsea-hue-par-ses-supporters-fofana-doit-assumer-ce-qu-il-a-fait-de-mal-demande-xabi-alonso_VN-202612280202.html",
+    "published": "2026-12-28T09:25:44+00:00"
+   },
+   {
+    "title": "Chelsea l'emporte, mais Xabi Alonso... exige des excuses de l'un de ses joueurs",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-28/chelsea-lemporte-mais-xabi-alonso-exige-des-excuses-de-lun-de-ses-joueurs",
+    "published": "2026-12-28T07:30:00+00:00"
+   },
+   {
+    "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T21:32:14+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1959399945127551,
+  "A": 2.106184454442383
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 36,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Chelsea : seulement 3.3 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Ipswich joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Ipswich : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Chelsea : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 60%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Chelsea : seulement 3.3 jours de repos.",
+  "Chelsea : 4 blessés ou suspendus.",
+  "Ipswich joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Chelsea est nettement mieux classé à l'Elo (+168 points, terrain compris).",
+  "Forme sur 5 matchs : Ipswich 1 pts, Chelsea 10 pts.",
+  "Attention : Chelsea : seulement 3.3 jours de repos.",
+  "Blessés ou suspendus : Ipswich 3, Chelsea 4.",
+  "Météo au coup d'envoi : Partiellement nuageux, 6 °C, pluie 0 mm, vent 13 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "N 0-0 vs Brentford",
+     "D 0-4 vs Brighton",
+     "D 0-3 vs Newcastle",
+     "D 1-2 vs Leeds",
+     "D 0-2 vs Coventry"
+    ]
+   },
+   "away": {
+    "serie": "VDNVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 3-1 vs Coventry",
+     "D 0-2 vs Aston Villa",
+     "N 3-3 vs Man City",
+     "V 3-0 vs Liverpool",
+     "V 2-1 vs Crystal Palace"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "Emersonn",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Furlong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Palacios",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Anselmino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Emegha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hato",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. James",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Joao Pedro",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 5.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 12.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1959399945127551,
+    "A": 2.106184454442383
+   },
+   "saison": {
+    "home": {
+     "pour": 1.12,
+     "contre": 1.99
+    },
+    "away": {
+     "pour": 1.41,
+     "contre": 1.6
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.52,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 4.5,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 5.0,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.43,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.35,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.18949286365016701,
+    "D": 0.20649863346492559,
+    "A": 0.6040085028849074
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.18160930032619862,
+    "D": 0.20978444931271412,
+    "A": 0.6086062503610873
+   },
+   "plus_de_2_5": 0.6409936584608618,
+   "les_deux_marquent": 0.6048290905318932,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Chelsea",
+   "prob": 0.609
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 36,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1816,
+   "label": "Victoire Ipswich"
+  },
+  "N": {
+   "p": 0.2098,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.6086,
+   "label": "Victoire Chelsea"
+  },
+  "1N": {
+   "p": 0.3914,
+   "label": "Ipswich ou nul"
+  },
+  "N2": {
+   "p": 0.8184,
+   "label": "Nul ou Chelsea"
+  },
+  "12": {
+   "p": 0.7902,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9586,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8463,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.641,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4201,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1537,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.359,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5799,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7622,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6048,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3952,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.678,
+   "label": "Ipswich marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8854,
+   "label": "Chelsea marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-28T20:41:04+00:00",
+ "sha256": "cb2546ec07c24a6423e3152060a9e1708af1f22e33f6f025f7f97eba25fcb1aa"
+}

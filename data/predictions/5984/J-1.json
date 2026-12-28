@@ -1,0 +1,385 @@
+{
+ "match_id": 5984,
+ "match": {
+  "id": 5984,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Everton",
+  "away": "Man City",
+  "home_crest": "https://media.api-sports.io/football/teams/45.png",
+  "away_crest": "https://media.api-sports.io/football/teams/50.png",
+  "utc_date": "2026-12-29T20:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.16771567303144977,
+  "D": 0.22594539410315914,
+  "A": 0.6063389328653912
+ },
+ "final_probs": {
+  "H": 0.16334067303144975,
+  "D": 0.2259453941031591,
+  "A": 0.6107139328653911
+ },
+ "market_probs": {
+  "H": 0.186358987806477,
+  "D": 0.22140815523797036,
+  "A": 0.5922328569555526
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Man City, Donnarumma rischia il posto. Maresca: \"Ora non si tratta più di un singolo errore\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/man-city-donnarumma-rischia-posto-maresca-ora-tratta-singolo-errore-2307811",
+    "published": "2026-12-28T19:11:01+00:00"
+   },
+   {
+    "title": "Marino ready for Italy or Germany call amid Everton interest",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/marino-ready-for-italy-germany-call-everton/",
+    "published": "2026-12-28T19:20:45+00:00"
+   },
+   {
+    "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-28T19:25:37+00:00"
+   },
+   {
+    "title": "Devenu second rôle à Manchester City, peu en confiance avec son entraîneur Enzo Maresca, Rayan Cherki s'interroge sur son avenir",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/Devenu-second-role-a-manchester-city-peu-en-confiance-avec-son-entraineur-rayan-cherki-s-interroge-sur-son-avenir/1753591#at_medium=RSS_feeds",
+    "published": "2026-12-28T19:23:07+00:00"
+   },
+   {
+    "title": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
+    "published": "2026-12-28T16:04:58+00:00"
+   },
+   {
+    "title": "Zoff: ‘Donnarumma exasperated by modern tactical theories’ at Manchester City",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/zoff-donnarumma-exasperated-by-modern-tactic/",
+    "published": "2026-12-28T17:31:52+00:00"
+   },
+   {
+    "title": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
+    "published": "2026-12-28T08:00:00+00:00"
+   },
+   {
+    "title": "Report Donnarumma agent met Inter, plan to leave Manchester City for free",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/report-donnarumma-agent-met-inter-man-city/",
+    "published": "2026-12-28T14:31:47+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.0073457985124101,
+  "A": 1.8396542229219548
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 16,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Everton : seulement 3.2 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Man City : seulement 3.0 jours de repos"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 61%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Man City : seulement 3.0 jours de repos.",
+  "Everton : seulement 3.2 jours de repos.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Man City est nettement mieux classé à l'Elo (+185 points, terrain compris).",
+  "Forme sur 5 matchs : Everton 1 pts, Man City 8 pts.",
+  "Attention : Everton : seulement 3.2 jours de repos.",
+  "Blessés ou suspendus : Everton 2, Man City 0.",
+  "Météo au coup d'envoi : Bruine légère, 9 °C, pluie 0.4 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDDND",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-2 vs Sunderland",
+     "D 1-2 vs Nott'm Forest",
+     "D 1-2 vs Brighton",
+     "N 2-2 vs Fulham",
+     "D 1-2 vs Aston Villa"
+    ]
+   },
+   "away": {
+    "serie": "VVNDN",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 2-1 vs Newcastle",
+     "V 2-1 vs Hull",
+     "N 3-3 vs Chelsea",
+     "D 1-2 vs Barcelona",
+     "N 1-1 vs Brentford"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Grealish",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Norgaard",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "R. Cherki",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 9.2,
+   "pluie_mm": 0.4,
+   "vent_kmh": 12.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 2,
+   "away_wins": 4,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.0073457985124101,
+    "A": 1.8396542229219548
+   },
+   "saison": {
+    "home": {
+     "pour": 1.3,
+     "contre": 1.68
+    },
+    "away": {
+     "pour": 2.0,
+     "contre": 1.24
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.6,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.2,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.9,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.51,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.15,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.186358987806477,
+    "D": 0.22140815523797036,
+    "A": 0.5922328569555526
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.16334067303144975,
+    "D": 0.2259453941031591,
+    "A": 0.6107139328653911
+   },
+   "plus_de_2_5": 0.541671112679629,
+   "les_deux_marquent": 0.5162958447840019,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Man City",
+   "prob": 0.611
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 16,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1633,
+   "label": "Victoire Everton"
+  },
+  "N": {
+   "p": 0.2259,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.6107,
+   "label": "Victoire Man City"
+  },
+  "1N": {
+   "p": 0.3893,
+   "label": "Everton ou nul"
+  },
+  "N2": {
+   "p": 0.8367,
+   "label": "Nul ou Man City"
+  },
+  "12": {
+   "p": 0.7741,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9366,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7822,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5417,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3185,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2178,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4583,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6815,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8403,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5163,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4837,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.5981,
+   "label": "Everton marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8548,
+   "label": "Man City marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-28T20:41:03+00:00",
+ "sha256": "67404bea9d1afb71059b1af315bc825dcfc87ed1920295a35e6d99ca5da3eb1f"
+}

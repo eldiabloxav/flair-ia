@@ -96,6 +96,30 @@
    "prob": 0.487,
    "price": 2.05,
    "noted_at": "2026-12-28T19:42:47+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5991,
+   "match": "Ipswich - Chelsea",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T20:15:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Chelsea (N2)",
+   "prob": 0.818,
+   "price": null,
+   "noted_at": "2026-12-28T20:40:46+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 5990,
+   "match": "Aston Villa - Liverpool",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T20:15:00+00:00",
+   "selection": "H",
+   "label": "Aston Villa gagne",
+   "prob": 0.435,
+   "price": 2.55,
+   "noted_at": "2026-12-28T20:40:46+00:00"
   }
  ],
  "combos": []
