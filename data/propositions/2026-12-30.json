@@ -120,7 +120,329 @@
    "prob": 0.435,
    "price": 2.55,
    "noted_at": "2026-12-28T20:40:46+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5987,
+   "match": "Newcastle - Nott'm Forest",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "-4.5",
+   "label": "Moins de 4,5 buts",
+   "prob": 0.8609,
+   "price": null,
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5985,
+   "match": "Fulham - Arsenal",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "EXT_MARQUE",
+   "label": "Arsenal marque",
+   "prob": 0.8374,
+   "price": null,
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5986,
+   "match": "Coventry - Brentford",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.835,
+   "price": null,
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5991,
+   "match": "Ipswich - Chelsea",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T20:15:00+00:00",
+   "selection": "N2",
+   "label": "Nul ou Chelsea",
+   "prob": 0.8151,
+   "price": null,
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5990,
+   "match": "Aston Villa - Liverpool",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T20:15:00+00:00",
+   "selection": "DOM_MARQUE",
+   "label": "Aston Villa marque",
+   "prob": 0.8151,
+   "price": null,
+   "noted_at": "2026-12-28T23:42:27+00:00"
   }
  ],
- "combos": []
+ "combos": [
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5987,
+     "-4.5"
+    ],
+    [
+     5985,
+     "EXT_MARQUE"
+    ],
+    [
+     5986,
+     "+1.5"
+    ],
+    [
+     5991,
+     "N2"
+    ],
+    [
+     5990,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.4,
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "1. Le plus sûr",
+   "legs": [
+    [
+     5991,
+     "EXT_MARQUE"
+    ]
+   ],
+   "prob": 0.887,
+   "labels": [
+    "Chelsea marque (Ipswich - Chelsea)"
+   ],
+   "dates": [
+    "2026-12-30T20:15:00+00:00"
+   ],
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "2. Doublé sûr",
+   "legs": [
+    [
+     5987,
+     "+0.5"
+    ],
+    [
+     5985,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.844,
+   "labels": [
+    "Plus de 0,5 buts (Newcastle - Nott'm Forest)",
+    "Plus de 0,5 buts (Fulham - Arsenal)"
+   ],
+   "dates": [
+    "2026-12-30T19:30:00+00:00",
+    "2026-12-30T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "3. Triplé",
+   "legs": [
+    [
+     5987,
+     "+0.5"
+    ],
+    [
+     5985,
+     "+0.5"
+    ],
+    [
+     5991,
+     "EXT_MARQUE"
+    ]
+   ],
+   "prob": 0.749,
+   "labels": [
+    "Plus de 0,5 buts (Newcastle - Nott'm Forest)",
+    "Plus de 0,5 buts (Fulham - Arsenal)",
+    "Chelsea marque (Ipswich - Chelsea)"
+   ],
+   "dates": [
+    "2026-12-30T19:30:00+00:00",
+    "2026-12-30T19:30:00+00:00",
+    "2026-12-30T20:15:00+00:00"
+   ],
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "4. Spécial buts",
+   "legs": [
+    [
+     5987,
+     "+0.5"
+    ],
+    [
+     5985,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.844,
+   "labels": [
+    "Plus de 0,5 buts (Newcastle - Nott'm Forest)",
+    "Plus de 0,5 buts (Fulham - Arsenal)"
+   ],
+   "dates": [
+    "2026-12-30T19:30:00+00:00",
+    "2026-12-30T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "5. Double chance x3",
+   "legs": [
+    [
+     5985,
+     "N2"
+    ],
+    [
+     5991,
+     "N2"
+    ],
+    [
+     5986,
+     "N2"
+    ]
+   ],
+   "prob": 0.555,
+   "labels": [
+    "Nul ou Arsenal (Fulham - Arsenal)",
+    "Nul ou Chelsea (Ipswich - Chelsea)",
+    "Nul ou Brentford (Coventry - Brentford)"
+   ],
+   "dates": [
+    "2026-12-30T19:30:00+00:00",
+    "2026-12-30T20:15:00+00:00",
+    "2026-12-30T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "6. Les deux marquent",
+   "legs": [
+    [
+     5990,
+     "BTTS_O"
+    ],
+    [
+     5991,
+     "BTTS_O"
+    ]
+   ],
+   "prob": 0.386,
+   "labels": [
+    "Les deux équipes marquent (Aston Villa - Liverpool)",
+    "Les deux équipes marquent (Ipswich - Chelsea)"
+   ],
+   "dates": [
+    "2026-12-30T20:15:00+00:00",
+    "2026-12-30T20:15:00+00:00"
+   ],
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "7. Favori du jour",
+   "legs": [
+    [
+     5985,
+     "2"
+    ]
+   ],
+   "prob": 0.632,
+   "labels": [
+    "Victoire Arsenal (Fulham - Arsenal)"
+   ],
+   "dates": [
+    "2026-12-30T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "8. Combiné favoris",
+   "legs": [
+    [
+     5985,
+     "2"
+    ],
+    [
+     5991,
+     "2"
+    ]
+   ],
+   "prob": 0.383,
+   "labels": [
+    "Victoire Arsenal (Fulham - Arsenal)",
+    "Victoire Chelsea (Ipswich - Chelsea)"
+   ],
+   "dates": [
+    "2026-12-30T19:30:00+00:00",
+    "2026-12-30T20:15:00+00:00"
+   ],
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "9. Value bet",
+   "legs": [
+    [
+     5985,
+     "U25"
+    ]
+   ],
+   "prob": 0.552,
+   "labels": [
+    "Moins de 2,5 buts (Fulham - Arsenal)"
+   ],
+   "dates": [
+    "2026-12-30T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "10. Accord des IA",
+   "legs": [
+    [
+     5986,
+     "EXT_MARQUE"
+    ],
+    [
+     5988,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.726,
+   "labels": [
+    "Brentford marque (Coventry - Brentford)",
+    "Man United marque (Man United - Sunderland)"
+   ],
+   "dates": [
+    "2026-12-30T19:30:00+00:00",
+    "2026-12-30T19:30:00+00:00"
+   ],
+   "noted_at": "2026-12-28T23:42:27+00:00"
+  }
+ ]
 }
