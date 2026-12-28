@@ -84,6 +84,18 @@
    "prob": 0.425,
    "price": 2.55,
    "noted_at": "2026-12-27T17:41:29+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6430,
+   "match": "Bologna - Juventus",
+   "competition": "Serie A",
+   "utc_date": "2027-01-03T19:45:00+00:00",
+   "selection": "H",
+   "label": "Victoire Bologna",
+   "prob": 0.315,
+   "price": 3.35,
+   "noted_at": "2026-12-28T16:41:21+00:00"
   }
  ],
  "combos": []
