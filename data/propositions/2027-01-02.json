@@ -48,6 +48,18 @@
    "prob": 0.632,
    "price": 1.68,
    "noted_at": "2026-12-27T17:41:29+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5993,
+   "match": "Brighton - Man United",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T12:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Brighton",
+   "prob": 0.644,
+   "price": 1.64,
+   "noted_at": "2026-12-28T09:43:52+00:00"
   }
  ],
  "combos": []
