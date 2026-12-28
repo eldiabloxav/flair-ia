@@ -1,0 +1,577 @@
+{
+ "match_id": 5983,
+ "match": {
+  "id": 5983,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Tottenham",
+  "away": "Brighton",
+  "home_crest": "https://media.api-sports.io/football/teams/47.png",
+  "away_crest": "https://media.api-sports.io/football/teams/51.png",
+  "utc_date": "2026-12-29T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.236991928957068,
+  "D": 0.27445936018348827,
+  "A": 0.48854871085944374
+ },
+ "final_probs": {
+  "H": 0.205625,
+  "D": 0.28,
+  "A": 0.514375
+ },
+ "market_probs": {
+  "H": 0.33047299004110625,
+  "D": 0.2824391252095501,
+  "A": 0.3870878847493436
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.21,
+   "D": 0.28,
+   "A": 0.51
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.21,
+     "D": 0.28,
+     "A": 0.51
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 2.1,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo favorable à Brighton (1651 vs 1490) et différence de 100.6 points."
+     },
+     {
+      "direction": "away",
+      "points": 1.8,
+      "data_ref": "buts_attendus.A",
+      "reason": "Brighton génère 1.44 buts attendus contre 1.00 pour Tottenham."
+     },
+     {
+      "direction": "draw",
+      "points": -1.5,
+      "data_ref": "modele_statistique.D",
+      "reason": "Modèle statistique donne une probabilité de match nul plus élevée (27.4%)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Brighton est 3e et vise le titre avec une dynamique offensive solide (4 victoires consécutives en PL).",
+     "Tottenham, 11e, cumule 5 absences majeures et seulement 3.2 jours de repos, ce qui peut peser sur la performance.",
+     "Les confrontations récentes montrent une tendance à des matchs ouverts (4.5 buts en moyenne) avec 6 matchs à plus de 2.5 buts."
+    ],
+    "doubts": [
+     "Les deux équipes ont peu de repos (3.2 jours), ce qui pourrait réduire l'intensité du match.",
+     "L'absence de plusieurs joueurs clés chez Tottenham pourrait déséquilibrer leur attaque.",
+     "Brighton a parfois montré des difficultés à concrétiser malgré des xG élevés."
+    ],
+    "summary": "Brighton arrive en forme avec 4 victoires consécutives en PL et une attaque redoutable (4 buts marqués en 2 matchs). Tottenham, 11e, est en crise avec 5 absences et une défense fragile (2 défaites et 2 matchs nuls en 5 matchs). Les xG (1.44 vs 1.00) et l'Elo (1651 vs 1490) favorisent Brighton. Le match s'annonce ouvert (4.5 buts en moyenne en confrontation) avec un risque de surprise lié au manque de repos des deux côtés. Verdict : Brighton l'emporte probablement (51%), mais un match nul reste plausible (28%).",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.25,
+     "BTTS": 0.62
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.21,
+     "D": 0.28,
+     "A": 0.51
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 2.1,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo favorable à Brighton (1651 vs 1490) et différence de 100.6 points."
+     },
+     {
+      "direction": "away",
+      "points": 1.8,
+      "data_ref": "buts_attendus.A",
+      "reason": "Brighton génère 1.44 buts attendus contre 1.00 pour Tottenham."
+     },
+     {
+      "direction": "draw",
+      "points": -1.5,
+      "data_ref": "modele_statistique.D",
+      "reason": "Modèle statistique donne une probabilité de match nul plus élevée (27.4%)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Brighton est 3e et vise le titre avec une dynamique offensive solide (4 victoires consécutives en PL).",
+     "Tottenham, 11e, cumule 5 absences majeures et seulement 3.2 jours de repos, ce qui peut peser sur la performance.",
+     "Les confrontations récentes montrent une tendance à des matchs ouverts (4.5 buts en moyenne) avec 6 matchs à plus de 2.5 buts."
+    ],
+    "doubts": [
+     "Les deux équipes ont peu de repos (3.2 jours), ce qui pourrait réduire l'intensité du match.",
+     "L'absence de plusieurs joueurs clés chez Tottenham pourrait déséquilibrer leur attaque.",
+     "Brighton a parfois montré des difficultés à concrétiser malgré des xG élevés."
+    ],
+    "summary": "Brighton arrive en forme avec 4 victoires consécutives en PL et une attaque redoutable (4 buts marqués en 2 matchs). Tottenham, 11e, est en crise avec 5 absences et une défense fragile (2 défaites et 2 matchs nuls en 5 matchs). Les xG (1.44 vs 1.00) et l'Elo (1651 vs 1490) favorisent Brighton. Le match s'annonce ouvert (4.5 buts en moyenne en confrontation) avec un risque de surprise lié au manque de repos des deux côtés. Verdict : Brighton l'emporte probablement (51%), mais un match nul reste plausible (28%).",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.25,
+     "BTTS": 0.62
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.21,
+   "D": 0.28,
+   "A": 0.51
+  },
+  "raw_average": {
+   "H": 0.21,
+   "D": 0.28,
+   "A": 0.51
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -50,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Marmoushs Tiefschlag bei Tottenham: \"Manchmal muss man ehrlich sein\"",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/marmoushs-tiefschlag-bei-tottenham-manchmal-muss-man-ehrlich-sein-1284642/artikel#omrss",
+    "published": "2026-12-28T16:01:05+00:00"
+   },
+   {
+    "title": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
+    "published": "2026-12-28T14:23:37+00:00"
+   },
+   {
+    "title": "Tottenham ‘accelerate’ to sign chosen top striker target in January with verdict reached on joining",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining",
+    "published": "2026-12-28T12:01:51+00:00"
+   },
+   {
+    "title": "Man Utd pushing to sign £35m Tottenham flop – ‘Pochettino wants to take him’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-pushing-sign-tottenham-flop-conor-gallagher-pochettino-wants-him",
+    "published": "2026-12-28T10:32:45+00:00"
+   },
+   {
+    "title": "Brighton bamboozled Fulham and Villa kept up incredible run. Who won the Premier League gameweek?",
+    "source": "nytimes.com",
+    "link": "https://www.nytimes.com/athletic/7888981/2026/12/28/premier-league-performance-rankings-rating/",
+    "published": "2026-12-28T11:00:37+00:00"
+   },
+   {
+    "title": "Scouts por todo el mundo, big data y un dueño jugador de póker: el método Brighton sensación en la Premier League",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/brighton-premier-league-champions-league-alexis-mac-allister-valentin-barco_0_1OjetLmWkG.html",
+    "published": "2026-12-27T10:54:54+00:00"
+   },
+   {
+    "title": "Tottenham veut piquer Cody Gakpo à Liverpool",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a6789317957671828056-tottenham-veut-piquer-cody-gakpo-a-liverpool",
+    "published": "2026-12-27T10:45:17+00:00"
+   },
+   {
+    "title": "Tottenham : Roberto De Zerbi explique l’absence d’Omar Marmoush contre Bournemouth",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/tottenham-roberto-de-zerbi-explique-labsence-domar-marmoush-contre-bournemouth/",
+    "published": "2026-12-26T21:24:55+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.0044769640856432,
+  "A": 1.435986964647236
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 27,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Tottenham : seulement 3.2 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Brighton : seulement 3.2 jours de repos"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Tottenham : 5 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (10 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 49%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Brighton : seulement 3.2 jours de repos.",
+  "Écart notable avec le marché (10 pts).",
+  "Tottenham : seulement 3.2 jours de repos.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Brighton est nettement mieux classé à l'Elo (+101 points, terrain compris).",
+  "Forme sur 5 matchs : Tottenham 5 pts, Brighton 11 pts.",
+  "Attention : Tottenham : seulement 3.2 jours de repos.",
+  "Blessés ou suspendus : Tottenham 5, Brighton 1.",
+  "Météo au coup d'envoi : Couvert, 10 °C, pluie 0 mm, vent 19 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDDNN",
+    "points_sur_15": 5,
+    "matchs": [
+     "V 1-0 vs Bournemouth",
+     "D 1-2 vs Liverpool",
+     "D 0-2 vs Hull",
+     "N 1-1 vs Arsenal",
+     "N 1-1 vs Fulham"
+    ]
+   },
+   "away": {
+    "serie": "VVNVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 4-0 vs Fulham",
+     "V 4-0 vs Ipswich",
+     "N 1-1 vs Panathinaikos",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Monaco"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "T. Adarabioyo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Mudryk",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Odobert",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Savio",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "X. Simons",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Marmoush",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "S. Tzimas",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 10.3,
+   "pluie_mm": 0.0,
+   "vent_kmh": 19.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 2,
+   "away_wins": 3,
+   "goals_avg": 4.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.0044769640856432,
+    "A": 1.435986964647236
+   },
+   "saison": {
+    "home": {
+     "pour": 1.34,
+     "contre": 1.12
+    },
+    "away": {
+     "pour": 1.96,
+     "contre": 1.34
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.4,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.32,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.85,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.7,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.88,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.33047299004110625,
+    "D": 0.2824391252095501,
+    "A": 0.3870878847493436
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.205625,
+    "D": 0.28,
+    "A": 0.514375
+   },
+   "plus_de_2_5": 0.4408263227547351,
+   "les_deux_marquent": 0.48179947390949185,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Brighton",
+   "prob": 0.514
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 27,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Brighton",
+    "prob": 0.514,
+    "best_price": 2.4,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 1.94,
+    "edge_pct": 23.4
+   },
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.559,
+    "best_price": 1.88,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.79,
+    "edge_pct": 5.1
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Brighton arrive en forme avec 4 victoires consécutives en PL et une attaque redoutable (4 buts marqués en 2 matchs). Tottenham, 11e, est en crise avec 5 absences et une défense fragile (2 défaites et 2 matchs nuls en 5 matchs). Les xG (1.44 vs 1.00) et l'Elo (1651 vs 1490) favorisent Brighton. Le match s'annonce ouvert (4.5 buts en moyenne en confrontation) avec un risque de surprise lié au manque de repos des deux côtés. Verdict : Brighton l'emporte probablement (51%), mais un match nul reste plausible (28%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2056,
+   "label": "Victoire Tottenham"
+  },
+  "N": {
+   "p": 0.28,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5144,
+   "label": "Victoire Brighton"
+  },
+  "1N": {
+   "p": 0.4856,
+   "label": "Tottenham ou nul"
+  },
+  "N2": {
+   "p": 0.7944,
+   "label": "Nul ou Brighton"
+  },
+  "12": {
+   "p": 0.72,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9066,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7065,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4408,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2298,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2935,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5592,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7702,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.899,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4818,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5182,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6151,
+   "label": "Tottenham marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7733,
+   "label": "Brighton marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.21,
+   "N": 0.28,
+   "2": 0.51,
+   "1N": 0.49,
+   "N2": 0.79,
+   "12": 0.72,
+   "+1.5": 0.78,
+   "-1.5": 0.22,
+   "-3.5": 0.25,
+   "+3.5": 0.75,
+   "BTTS_O": 0.62,
+   "BTTS_N": 0.38
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-28T17:44:29+00:00",
+ "sha256": "96fbc11f0bbbd7a2993893c729ed636112143c447744ed4c6231ee5dcf16ac1f"
+}
