@@ -1,0 +1,386 @@
+{
+ "match_id": 5987,
+ "match": {
+  "id": 5987,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Newcastle",
+  "away": "Nott'm Forest",
+  "home_crest": "https://media.api-sports.io/football/teams/34.png",
+  "away_crest": "https://media.api-sports.io/football/teams/65.png",
+  "utc_date": "2026-12-30T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.48670898341840074,
+  "D": 0.25790161205168965,
+  "A": 0.25538940452990955
+ },
+ "final_probs": {
+  "H": 0.48670898341840074,
+  "D": 0.25790161205168965,
+  "A": 0.25538940452990955
+ },
+ "market_probs": {
+  "H": 0.45166279969064194,
+  "D": 0.26604795050270685,
+  "A": 0.2822892498066512
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "\"The origin of this shirt starts in mid-19th century South America, moves to Italy, then to Nottingham, before heading to South London, then jumps across the river to north London\" Arsenal Home 2005-06 – The Shirt's A Bit Special #10",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/products-kit/the-origin-of-this-shirt-starts-in-mid-19th-century-south-america-moves-to-italy-then-to-nottingham-before-heading-to-south-london-then-jumps-across-the-river-to-north-london-arsenal-home-2005-06-the-shirts-a-bit-special-10",
+    "published": "2026-12-28T11:00:00+00:00"
+   },
+   {
+    "title": "Glasner opvallend zelfkritisch na nederlaag Nottingham op Old Trafford",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/glasner-opvallend-zelfkritisch-na-nederlaag-nottingham-op-old-trafford",
+    "published": "2026-12-28T08:15:00+00:00"
+   },
+   {
+    "title": "Neville pakt Mount aan na 'gênante' actie tegen Nottingham Forest",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/neville-pakt-mount-aan-na-genante-actie-tegen-nottingham-forest",
+    "published": "2026-12-28T06:36:31+00:00"
+   },
+   {
+    "title": "\"Mi odio\": Nottingham Forest, Glasner si tormenta dopo il ko con il Manchester United",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/mi-odio-nottingham-forest-glasner-addossa-colpe-ko-manchester-united-2307568",
+    "published": "2026-12-27T22:41:41+00:00"
+   },
+   {
+    "title": "Are Manchester United back? Red Devils climb out of relegation zone with Nottingham Forest win",
+    "source": "cbssports.com",
+    "link": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win/",
+    "published": "2026-12-27T20:54:51+00:00"
+   },
+   {
+    "title": "Oliver Glasner dépité après la défaite de Nottingham Forest à Manchester United : « Je me déteste »",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Oliver-glasner-depite-apres-la-defaite-de-nottingham-forest-a-manchester-united-je-me-deteste/1753423#at_medium=RSS_feeds",
+    "published": "2026-12-27T19:24:42+00:00"
+   },
+   {
+    "title": "Manchester United might actually survive after all thanks to sides like rubbish Nottingham Forest",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/manchester-united-nottingham-forest-relegation-premier-league",
+    "published": "2026-12-27T18:23:49+00:00"
+   },
+   {
+    "title": "Premier League, colpo Man United: 2-0 al Nottingham Forest, lascia la zona retrocessione",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/premier-league-colpo-united-2-0-nottingham-forest-lascia-zona-retrocessione-2307543",
+    "published": "2026-12-27T18:35:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.516759475538256,
+  "A": 1.2142239904048087
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 4,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Nott'm Forest : seulement 3.1 jours de repos"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 49%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Nott'm Forest : seulement 3.1 jours de repos."
+ ],
+ "why": [
+  "Newcastle est nettement mieux classé à l'Elo (+105 points, terrain compris).",
+  "Forme sur 5 matchs : Newcastle 9 pts, Nott'm Forest 6 pts.",
+  "Attention : Nott'm Forest : seulement 3.1 jours de repos.",
+  "Blessés ou suspendus : Newcastle 2, Nott'm Forest 1.",
+  "Météo au coup d'envoi : Couvert, 4 °C, pluie 0 mm, vent 14 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVDV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 1-2 vs Man City",
+     "V 4-1 vs Brentford",
+     "V 3-0 vs Ipswich",
+     "D 0-1 vs Sunderland",
+     "V 2-1 vs Man United"
+    ]
+   },
+   "away": {
+    "serie": "DVNNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 0-2 vs Man United",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton",
+     "N 1-1 vs Hull"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "E. Jaouen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Livramento",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Joelinton",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "M. Thiaw",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 3.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 14.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 4.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.516759475538256,
+    "A": 1.2142239904048087
+   },
+   "saison": {
+    "home": {
+     "pour": 1.28,
+     "contre": 1.52
+    },
+    "away": {
+     "pour": 1.66,
+     "contre": 1.36
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.3,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.45,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.05,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.72,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.83,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.45166279969064194,
+    "D": 0.26604795050270685,
+    "A": 0.2822892498066512
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.48670898341840074,
+    "D": 0.25790161205168965,
+    "A": 0.25538940452990955
+   },
+   "plus_de_2_5": 0.513933970922128,
+   "les_deux_marquent": 0.5419236598691974,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Newcastle",
+   "prob": 0.487
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 4,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4867,
+   "label": "Victoire Newcastle"
+  },
+  "N": {
+   "p": 0.2579,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2554,
+   "label": "Victoire Nott'm Forest"
+  },
+  "1N": {
+   "p": 0.7446,
+   "label": "Newcastle ou nul"
+  },
+  "N2": {
+   "p": 0.5133,
+   "label": "Nul ou Nott'm Forest"
+  },
+  "12": {
+   "p": 0.7421,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9289,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7629,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5139,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2927,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2371,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4861,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7073,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8583,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5419,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4581,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8016,
+   "label": "Newcastle marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6691,
+   "label": "Nott'm Forest marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-28T19:43:10+00:00",
+ "sha256": "f29e1b29b032e8d0641e8a85385fa8f5dd90b74474aea2a872f5afa31d943205"
+}

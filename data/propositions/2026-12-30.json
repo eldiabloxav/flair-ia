@@ -48,6 +48,54 @@
    "prob": 0.307,
    "price": 3.45,
    "noted_at": "2026-12-28T00:41:43+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 5985,
+   "match": "Fulham - Arsenal",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "A",
+   "label": "Arsenal gagne",
+   "prob": 0.633,
+   "price": 1.47,
+   "noted_at": "2026-12-28T19:42:47+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5986,
+   "match": "Coventry - Brentford",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Brentford (N2)",
+   "prob": 0.794,
+   "price": null,
+   "noted_at": "2026-12-28T19:42:47+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5988,
+   "match": "Man United - Sunderland",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "HD",
+   "label": "Man United ou nul (1N)",
+   "prob": 0.752,
+   "price": null,
+   "noted_at": "2026-12-28T19:42:47+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5987,
+   "match": "Newcastle - Nott'm Forest",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "H",
+   "label": "Newcastle gagne",
+   "prob": 0.487,
+   "price": 2.05,
+   "noted_at": "2026-12-28T19:42:47+00:00"
   }
  ],
  "combos": []
