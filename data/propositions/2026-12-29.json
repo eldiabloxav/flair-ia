@@ -144,6 +144,18 @@
    "prob": 0.644,
    "price": 1.6,
    "noted_at": "2026-12-28T17:42:47+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5984,
+   "match": "Everton - Man City",
+   "competition": "Premier League",
+   "utc_date": "2026-12-29T20:15:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.459,
+   "price": 2.32,
+   "noted_at": "2026-12-29T17:41:20+00:00"
   }
  ],
  "combos": [
@@ -370,6 +382,25 @@
    ],
    "prob": 0.544,
    "noted_at": "2026-12-28T20:40:46+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     5991,
+     "DA"
+    ],
+    [
+     5984,
+     "DA"
+    ],
+    [
+     5988,
+     "HD"
+    ]
+   ],
+   "prob": 0.546,
+   "noted_at": "2026-12-29T17:41:20+00:00"
   }
  ]
 }

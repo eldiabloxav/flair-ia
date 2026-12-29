@@ -1,0 +1,560 @@
+{
+ "match_id": 5991,
+ "match": {
+  "id": 5991,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Ipswich",
+  "away": "Chelsea",
+  "home_crest": "https://media.api-sports.io/football/teams/57.png",
+  "away_crest": "https://media.api-sports.io/football/teams/49.png",
+  "utc_date": "2026-12-30T20:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.18925041896917968,
+  "D": 0.20914262310816611,
+  "A": 0.6016069579226542
+ },
+ "final_probs": {
+  "H": 0.16875,
+  "D": 0.19,
+  "A": 0.64125
+ },
+ "market_probs": {
+  "H": 0.19898489557181048,
+  "D": 0.22074178620380802,
+  "A": 0.5802733182243816
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.16,
+   "D": 0.19,
+   "A": 0.65
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.16,
+     "D": 0.19,
+     "A": 0.65
+    },
+    "likely_score": "0-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "écart Elo favorable à Chelsea avec un rating de 1549 contre 1321 pour Ipswich."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "Ipswich enchaîne 4 défaites consécutives en PL sans marquer."
+     },
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "contexte.away.warnings",
+      "reason": "Chelsea n'a que 3.3 jours de repos, ce qui peut impacter leur performance."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Chelsea part largement favori avec un Elo très supérieur et des attentes de buts attendus élevées (2.11 contre 1.23 pour Ipswich).",
+     "Ipswich, en zone rouge, a une forme très défensive (4 défaites, 0 but marqué).",
+     "Absences majeures des deux côtés (3 pour Ipswich, 4 pour Chelsea) mais Chelsea conserve une profondeur de banc plus solide."
+    ],
+    "doubts": [
+     "Les absences de joueurs clés chez Chelsea pourraient réduire leur efficacité offensive malgré leur avantage Elo.",
+     "La motivation d'Ipswich pour le maintien pourrait les pousser à surprendre malgré leur mauvaise forme récente.",
+     "La fatigue de Chelsea due au manque de repos pourrait limiter leur capacité à concrétiser leur avantage."
+    ],
+    "summary": "Ipswich arrive en crise avec 4 défaites d'affilée et 0 but marqué, tandis que Chelsea, malgré des absences et un manque de repos, reste largement supérieur sur le papier. Les xG (1.23 vs 2.11) et l'Elo (1321 vs 1549) confirment cette tendance. La motivation d'Ipswich et la fatigue de Chelsea introduisent une incertitude, mais le scénario le plus probable reste une victoire de Chelsea avec au moins 1.5 but marqué. Verdict : Chelsea l'emporte 0-2 avec une probabilité estimée à 65 %.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.45,
+     "BTTS": 0.58
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.16,
+     "D": 0.19,
+     "A": 0.65
+    },
+    "likely_score": "0-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "écart Elo favorable à Chelsea avec un rating de 1549 contre 1321 pour Ipswich."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "Ipswich enchaîne 4 défaites consécutives en PL sans marquer."
+     },
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "contexte.away.warnings",
+      "reason": "Chelsea n'a que 3.3 jours de repos, ce qui peut impacter leur performance."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Chelsea part largement favori avec un Elo très supérieur et des attentes de buts attendus élevées (2.11 contre 1.23 pour Ipswich).",
+     "Ipswich, en zone rouge, a une forme très défensive (4 défaites, 0 but marqué).",
+     "Absences majeures des deux côtés (3 pour Ipswich, 4 pour Chelsea) mais Chelsea conserve une profondeur de banc plus solide."
+    ],
+    "doubts": [
+     "Les absences de joueurs clés chez Chelsea pourraient réduire leur efficacité offensive malgré leur avantage Elo.",
+     "La motivation d'Ipswich pour le maintien pourrait les pousser à surprendre malgré leur mauvaise forme récente.",
+     "La fatigue de Chelsea due au manque de repos pourrait limiter leur capacité à concrétiser leur avantage."
+    ],
+    "summary": "Ipswich arrive en crise avec 4 défaites d'affilée et 0 but marqué, tandis que Chelsea, malgré des absences et un manque de repos, reste largement supérieur sur le papier. Les xG (1.23 vs 2.11) et l'Elo (1321 vs 1549) confirment cette tendance. La motivation d'Ipswich et la fatigue de Chelsea introduisent une incertitude, mais le scénario le plus probable reste une victoire de Chelsea avec au moins 1.5 but marqué. Verdict : Chelsea l'emporte 0-2 avec une probabilité estimée à 65 %.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.45,
+     "BTTS": 0.58
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.16,
+   "D": 0.19,
+   "A": 0.65
+  },
+  "raw_average": {
+   "H": 0.16,
+   "D": 0.19,
+   "A": 0.65
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Chelsea, Fofana ammette: \"Chiedo scusa. Errore tacere, non volevo mancare di rispetto\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/chelsea-fofana-ascolta-xabi-alonso-chiede-scusa-un-errore-tacere-volevo-mancare-rispetto-2308107",
+    "published": "2026-12-29T16:56:35+00:00"
+   },
+   {
+    "title": "Aluko likely to lead Ipswich in next two games",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-29T17:20:53+00:00"
+   },
+   {
+    "title": "Uit de gratie geraakte Chelsea-verdediger biedt dan toch excuses aan",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/fofana-zegt-alsnog-sorry-tegen-chelsea-aanhang-voor-gewraakte-uitspraken",
+    "published": "2026-12-29T16:36:55+00:00"
+   },
+   {
+    "title": "Italy star Palestra out ‘for a few weeks’ with new injury, confirm Chelsea",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/palestra-out-for-a-few-weeks-injury-chelsea/",
+    "published": "2026-12-29T14:19:40+00:00"
+   },
+   {
+    "title": "Palestra ancora ko, nuovo infortunio per l'esterno del Chelsea: l'annuncio di Xabi Alonso",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-estero/premier-league/chelsea/2026/12/29-153576016/palestra_ancora_ko_nuovo_infortunio_per_l_esterno_del_chelsea_l_annuncio_di_xabi_alonso/",
+    "published": "2026-12-29T15:30:00+00:00"
+   },
+   {
+    "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-29T14:17:07+00:00"
+   },
+   {
+    "title": "Wesley Fofana présente ses excuses aux supporters de Chelsea !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4132608002931353535-wesley-fofana-presente-ses-excuses-aux-supporters-de-chelsea",
+    "published": "2026-12-29T14:27:56+00:00"
+   },
+   {
+    "title": "João Félix envoie un message très classe à Chelsea",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7467440828252329496-joao-felix-envoie-un-message-tres-classe-a-chelsea",
+    "published": "2026-12-29T15:01:48+00:00"
+   }
+  ],
+  "applied_points_home": 0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2321572560021659,
+  "A": 2.1089455538067035
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 36,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Chelsea : seulement 3.3 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Ipswich joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Ipswich : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Chelsea : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 60%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Chelsea : seulement 3.3 jours de repos.",
+  "Chelsea : 4 blessés ou suspendus.",
+  "Ipswich joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Chelsea est nettement mieux classé à l'Elo (+168 points, terrain compris).",
+  "Forme sur 5 matchs : Ipswich 1 pts, Chelsea 10 pts.",
+  "Attention : Chelsea : seulement 3.3 jours de repos.",
+  "Blessés ou suspendus : Ipswich 3, Chelsea 4.",
+  "Météo au coup d'envoi : Couvert, 6 °C, pluie 0 mm, vent 10 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "N 0-0 vs Brentford",
+     "D 0-4 vs Brighton",
+     "D 0-3 vs Newcastle",
+     "D 1-2 vs Leeds",
+     "D 0-2 vs Coventry"
+    ]
+   },
+   "away": {
+    "serie": "VDNVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 3-1 vs Coventry",
+     "D 0-2 vs Aston Villa",
+     "N 3-3 vs Man City",
+     "V 3-0 vs Liverpool",
+     "V 2-1 vs Crystal Palace"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "Emersonn",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Furlong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Palacios",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Anselmino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Emegha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hato",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. James",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Joao Pedro",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 5.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 9.7,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2321572560021659,
+    "A": 2.1089455538067035
+   },
+   "saison": {
+    "home": {
+     "pour": 1.13,
+     "contre": 1.94
+    },
+    "away": {
+     "pour": 1.44,
+     "contre": 1.59
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.59,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.8,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.43,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.35,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.19898489557181048,
+    "D": 0.22074178620380802,
+    "A": 0.5802733182243816
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.16875,
+    "D": 0.19,
+    "A": 0.64125
+   },
+   "plus_de_2_5": 0.6487546242638963,
+   "les_deux_marquent": 0.6126016849202123,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Chelsea",
+   "prob": 0.641
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 36,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Ipswich arrive en crise avec 4 défaites d'affilée et 0 but marqué, tandis que Chelsea, malgré des absences et un manque de repos, reste largement supérieur sur le papier. Les xG (1.23 vs 2.11) et l'Elo (1321 vs 1549) confirment cette tendance. La motivation d'Ipswich et la fatigue de Chelsea introduisent une incertitude, mais le scénario le plus probable reste une victoire de Chelsea avec au moins 1.5 but marqué. Verdict : Chelsea l'emporte 0-2 avec une probabilité estimée à 65 %."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1688,
+   "label": "Victoire Ipswich"
+  },
+  "N": {
+   "p": 0.19,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.6412,
+   "label": "Victoire Chelsea"
+  },
+  "1N": {
+   "p": 0.3588,
+   "label": "Ipswich ou nul"
+  },
+  "N2": {
+   "p": 0.8313,
+   "label": "Nul ou Chelsea"
+  },
+  "12": {
+   "p": 0.81,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.96,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.851,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6488,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4287,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.149,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3512,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5713,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7551,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6126,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3874,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6856,
+   "label": "Ipswich marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.887,
+   "label": "Chelsea marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.16,
+   "N": 0.19,
+   "2": 0.65,
+   "1N": 0.35,
+   "N2": 0.84,
+   "12": 0.81,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.58,
+   "BTTS_N": 0.42
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-29T17:43:08+00:00",
+ "sha256": "c5547e38efc8ecba8046e78363e7b23c5564d5716e597768d38baa01f2b45b05"
+}

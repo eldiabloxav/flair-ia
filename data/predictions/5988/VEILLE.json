@@ -1,0 +1,602 @@
+{
+ "match_id": 5988,
+ "match": {
+  "id": 5988,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Man United",
+  "away": "Sunderland",
+  "home_crest": "https://media.api-sports.io/football/teams/33.png",
+  "away_crest": "https://media.api-sports.io/football/teams/746.png",
+  "utc_date": "2026-12-30T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5249884881361874,
+  "D": 0.24139980739082714,
+  "A": 0.23361170447298563
+ },
+ "final_probs": {
+  "H": 0.5712499999999999,
+  "D": 0.22,
+  "A": 0.20875000000000002
+ },
+ "market_probs": {
+  "H": 0.6052916829674889,
+  "D": 0.21569414092382677,
+  "A": 0.17901417610868434
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.58,
+   "D": 0.22,
+   "A": 0.2
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.58,
+     "D": 0.22,
+     "A": 0.2
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 10,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo favorable à domicile (116 points) et la forme mitigée de Sunderland en déplacement renforcent légèrement l'avantage de Man United."
+     },
+     {
+      "direction": "away",
+      "points": -5,
+      "data_ref": "modele_statistique.A",
+      "reason": "La probabilité modèle pour Sunderland est sous-estimée face à un Man United en difficulté collective malgré son statut de favori."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Man United, malgré ses absences massives (7 joueurs clés), reste favori grâce à son Elo supérieur et son effectif globalement plus solide.",
+     "Sunderland, en lutte pour le maintien, pourrait jouer avec une motivation accrue, mais son manque de profondeur d'effectif limite ses chances.",
+     "Les confrontations récentes (1 victoire, 1 nul, 0 défaite pour Man United) et la moyenne de buts faible (1.0) suggèrent un match serré."
+    ],
+    "doubts": [
+     "L'absence de 7 joueurs chez Man United (dont des titulaires comme Rashford ou Ugarte) pourrait fragiliser leur attaque et leur milieu.",
+     "La fatigue accumulée (3.1 jours de repos seulement) pourrait peser sur les performances physiques des Red Devils.",
+     "Sunderland, malgré ses absences, pourrait surprendre avec une organisation défensive solide et des transitions rapides."
+    ],
+    "summary": "Man United, malgré une série de 2 défaites en 3 matchs et une crise collective, conserve un avantage Elo et une expérience supérieure. Sunderland, 10e blessé, mise sur sa motivation pour le maintien et une défense organisée. Les xG (1.76 vs 1.19) et les cotes (2.00 vs 3.75) reflètent cette hiérarchie, mais les absences chez les Red Devils et la fatigue rendent le pronostic moins tranché. Verdict : Man United l'emporte probablement (58%), mais un match serré avec moins de 3.5 buts est probable (45%).",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.45,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.58,
+     "D": 0.22,
+     "A": 0.2
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 10,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo favorable à domicile (116 points) et la forme mitigée de Sunderland en déplacement renforcent légèrement l'avantage de Man United."
+     },
+     {
+      "direction": "away",
+      "points": -5,
+      "data_ref": "modele_statistique.A",
+      "reason": "La probabilité modèle pour Sunderland est sous-estimée face à un Man United en difficulté collective malgré son statut de favori."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Man United, malgré ses absences massives (7 joueurs clés), reste favori grâce à son Elo supérieur et son effectif globalement plus solide.",
+     "Sunderland, en lutte pour le maintien, pourrait jouer avec une motivation accrue, mais son manque de profondeur d'effectif limite ses chances.",
+     "Les confrontations récentes (1 victoire, 1 nul, 0 défaite pour Man United) et la moyenne de buts faible (1.0) suggèrent un match serré."
+    ],
+    "doubts": [
+     "L'absence de 7 joueurs chez Man United (dont des titulaires comme Rashford ou Ugarte) pourrait fragiliser leur attaque et leur milieu.",
+     "La fatigue accumulée (3.1 jours de repos seulement) pourrait peser sur les performances physiques des Red Devils.",
+     "Sunderland, malgré ses absences, pourrait surprendre avec une organisation défensive solide et des transitions rapides."
+    ],
+    "summary": "Man United, malgré une série de 2 défaites en 3 matchs et une crise collective, conserve un avantage Elo et une expérience supérieure. Sunderland, 10e blessé, mise sur sa motivation pour le maintien et une défense organisée. Les xG (1.76 vs 1.19) et les cotes (2.00 vs 3.75) reflètent cette hiérarchie, mais les absences chez les Red Devils et la fatigue rendent le pronostic moins tranché. Verdict : Man United l'emporte probablement (58%), mais un match serré avec moins de 3.5 buts est probable (45%).",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.45,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.58,
+   "D": 0.22,
+   "A": 0.2
+  },
+  "raw_average": {
+   "H": 0.58,
+   "D": 0.22,
+   "A": 0.2
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -50,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Liverpool told to sign Sunderland star as shock Lamine Camara alternative – ‘he’s a top team player’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative",
+    "published": "2026-12-29T16:23:30+00:00"
+   },
+   {
+    "title": "“Jullie maken de spelers kapot”: voormalig Manchester United-speler Paul Pogba haalt uit naar clubiconen, die kritiek uiten op huidige spelersgroep",
+    "source": "hln.be",
+    "link": "https://www.hln.be/premier-league/jullie-maken-de-spelers-kapot-voormalig-manchester-united-speler-paul-pogba-haalt-uit-naar-clubiconen-die-kritiek-uiten-op-huidige-spelersgroep~a8c41a45/",
+    "published": "2026-12-29T17:05:00+00:00"
+   },
+   {
+    "title": "El PSG encuentra el jugador que necesita para su ataque en el Manchester United y no es Rashford",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fichajes/top/20261229/1004267990/psg-encuentra-jugador-necesita-ataque-manchester-united-no-rashford.html",
+    "published": "2026-12-29T16:42:44+00:00"
+   },
+   {
+    "title": "Pochettino, sobre la situación del Manchester United: \"No quiero ni mirar la tabla\"",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/pochettino-preocupacion-manchester-united-quiero-mirar-tabla-dijo_0_ydJ6cmGOdA.html",
+    "published": "2026-12-29T15:16:19+00:00"
+   },
+   {
+    "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+    "published": "2026-12-30T02:02:18+00:00"
+   },
+   {
+    "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+    "published": "2026-12-29T09:57:21+00:00"
+   },
+   {
+    "title": "Stop criticizing Man United players, Pogba asks club legends",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50908816/paul-pogba-man-united-legends-patrice-evra",
+    "published": "2026-12-29T12:41:46+00:00"
+   },
+   {
+    "title": "Paul Pogba recadre les légendes de Manchester United !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7751622720613289364-paul-pogba-recadre-les-legendes-de-manchester-united",
+    "published": "2026-12-29T11:51:33+00:00"
+   }
+  ],
+  "applied_points_home": -0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7556319976675334,
+  "A": 1.1949450481224135
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 53,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Man United : seulement 3.1 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Sunderland joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Man United (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Man United : 7 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Sunderland : 10 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Man United : seulement 3.1 jours de repos.",
+  "Man United : 7 blessés ou suspendus.",
+  "Man United (favori) a perdu 2 de ses 3 derniers matchs."
+ ],
+ "why": [
+  "Man United est nettement mieux classé à l'Elo (+116 points, terrain compris).",
+  "Forme sur 5 matchs : Man United 7 pts, Sunderland 8 pts.",
+  "Attention : Man United : seulement 3.1 jours de repos.",
+  "Blessés ou suspendus : Man United 7, Sunderland 10.",
+  "Météo au coup d'envoi : Couvert, 4 °C, pluie 0 mm, vent 13 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDDNV",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 2-0 vs Nott'm Forest",
+     "D 2-3 vs Arsenal",
+     "D 1-2 vs Crystal Palace",
+     "N 1-1 vs RB Leipzig",
+     "V 3-1 vs Coventry"
+    ]
+   },
+   "away": {
+    "serie": "VNNDV",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 2-0 vs Everton",
+     "N 2-2 vs Crystal Palace",
+     "N 2-2 vs Nott'm Forest",
+     "D 0-3 vs Milan",
+     "V 1-0 vs Newcastle"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "C. Baleba",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Martinez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Rashford",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Sesko",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Tielemans",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Ugarte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Yoro",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Mainoo",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "J. Angulo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Ballard",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Brobbey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Browne",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Diarra",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Ellborg",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Le Fee",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Mundle",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Ta Bi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Xhaka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Alderete",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 4.1,
+   "pluie_mm": 0.0,
+   "vent_kmh": 13.0,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 1.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.7556319976675334,
+    "A": 1.1949450481224135
+   },
+   "saison": {
+    "home": {
+     "pour": 1.78,
+     "contre": 1.87
+    },
+    "away": {
+     "pour": 1.34,
+     "contre": 1.6
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.1,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.25,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.54,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.56,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.07,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6052916829674889,
+    "D": 0.21569414092382677,
+    "A": 0.17901417610868434
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5712499999999999,
+    "D": 0.22,
+    "A": 0.20875000000000002
+   },
+   "plus_de_2_5": 0.5656449411051269,
+   "les_deux_marquent": 0.5740250174236097,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Man United",
+   "prob": 0.571
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 53,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Man United, malgré une série de 2 défaites en 3 matchs et une crise collective, conserve un avantage Elo et une expérience supérieure. Sunderland, 10e blessé, mise sur sa motivation pour le maintien et une défense organisée. Les xG (1.76 vs 1.19) et les cotes (2.00 vs 3.75) reflètent cette hiérarchie, mais les absences chez les Red Devils et la fatigue rendent le pronostic moins tranché. Verdict : Man United l'emporte probablement (58%), mais un match serré avec moins de 3.5 buts est probable (45%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5712,
+   "label": "Victoire Man United"
+  },
+  "N": {
+   "p": 0.22,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2088,
+   "label": "Victoire Sunderland"
+  },
+  "1N": {
+   "p": 0.7912,
+   "label": "Man United ou nul"
+  },
+  "N2": {
+   "p": 0.4288,
+   "label": "Nul ou Sunderland"
+  },
+  "12": {
+   "p": 0.78,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9422,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7989,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5656,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3417,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2011,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4344,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6583,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8235,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.574,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.426,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8362,
+   "label": "Man United marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.68,
+   "label": "Sunderland marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.58,
+   "N": 0.22,
+   "2": 0.2,
+   "1N": 0.8,
+   "N2": 0.42,
+   "12": 0.78,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-29T17:42:31+00:00",
+ "sha256": "690d756841738496b59918a24fd50b64291c2fd1af7fd8eb88014a3fb5dc24da"
+}

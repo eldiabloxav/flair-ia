@@ -1,0 +1,572 @@
+{
+ "match_id": 5985,
+ "match": {
+  "id": 5985,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Fulham",
+  "away": "Arsenal",
+  "home_crest": "https://media.api-sports.io/football/teams/36.png",
+  "away_crest": "https://media.api-sports.io/football/teams/42.png",
+  "utc_date": "2026-12-30T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.12206999474295446,
+  "D": 0.22823581308885094,
+  "A": 0.6496941921681946
+ },
+ "final_probs": {
+  "H": 0.123125,
+  "D": 0.21,
+  "A": 0.6668750000000001
+ },
+ "market_probs": {
+  "H": 0.14333023287349064,
+  "D": 0.21595514997679952,
+  "A": 0.6407146171497099
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.11,
+   "D": 0.21,
+   "A": 0.68
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.11,
+     "D": 0.21,
+     "A": 0.68
+    },
+    "likely_score": "0-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo (1760 vs 1463) et les buts attendus (1.70 vs 0.77) favorisent fortement Arsenal."
+     },
+     {
+      "direction": "home",
+      "points": -2,
+      "data_ref": "forme_domicile.0",
+      "reason": "Fulham a encaissé 4 buts à Brighton et 3 à Leeds, suggérant une défense fragile."
+     },
+     {
+      "direction": "draw",
+      "points": 1,
+      "data_ref": "confrontations.btts",
+      "reason": "4 des 6 dernières confrontations ont vu les deux équipes marquer."
+     },
+     {
+      "direction": "away",
+      "points": 1,
+      "data_ref": "risque_surprise.elements.0",
+      "reason": "Arsenal a seulement 3 jours de repos, ce qui peut impacter leur performance."
+     },
+     {
+      "direction": "home",
+      "points": -1,
+      "data_ref": "absences.home.length",
+      "reason": "Fulham compte 4 absences majeures, affaiblissant potentiellement leur attaque."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Arsenal est leader avec une différence de buts massive et une attaque efficace (4 buts marqués à Bournemouth).",
+     "Fulham, en zone rouge, a une défense perméable (10 buts encaissés en 5 matchs).",
+     "Les confrontations récentes montrent une tendance aux matchs ouverts (4 buts en moyenne)."
+    ],
+    "doubts": [
+     "L'absence de Saka et Zubimendi pourrait réduire la créativité d'Arsenal.",
+     "La motivation de Fulham pour le maintien pourrait les pousser à jouer plus offensivement.",
+     "La météo couverte et sans pluie pourrait favoriser un jeu plus technique."
+    ],
+    "summary": "Fulham enchaîne des défaites lourdes (0-4, 0-3) et compte 4 absences majeures, tandis qu'Arsenal, leader, a une attaque en feu (4 buts à Bournemouth). Les confrontations passées penchent vers des matchs ouverts (4 buts en moyenne). Le modèle Elo et les buts attendus donnent un avantage clair à Arsenal, mais leur manque de repos et les absences de Fulham pourraient limiter l'écart. Verdict : Arsenal l'emporte probablement (68%), avec un score probable de 0-2 et un match à plus de 1,5 but (78%).",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.42,
+     "BTTS": 0.65
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.11,
+     "D": 0.21,
+     "A": 0.68
+    },
+    "likely_score": "0-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo (1760 vs 1463) et les buts attendus (1.70 vs 0.77) favorisent fortement Arsenal."
+     },
+     {
+      "direction": "home",
+      "points": -2,
+      "data_ref": "forme_domicile.0",
+      "reason": "Fulham a encaissé 4 buts à Brighton et 3 à Leeds, suggérant une défense fragile."
+     },
+     {
+      "direction": "draw",
+      "points": 1,
+      "data_ref": "confrontations.btts",
+      "reason": "4 des 6 dernières confrontations ont vu les deux équipes marquer."
+     },
+     {
+      "direction": "away",
+      "points": 1,
+      "data_ref": "risque_surprise.elements.0",
+      "reason": "Arsenal a seulement 3 jours de repos, ce qui peut impacter leur performance."
+     },
+     {
+      "direction": "home",
+      "points": -1,
+      "data_ref": "absences.home.length",
+      "reason": "Fulham compte 4 absences majeures, affaiblissant potentiellement leur attaque."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Arsenal est leader avec une différence de buts massive et une attaque efficace (4 buts marqués à Bournemouth).",
+     "Fulham, en zone rouge, a une défense perméable (10 buts encaissés en 5 matchs).",
+     "Les confrontations récentes montrent une tendance aux matchs ouverts (4 buts en moyenne)."
+    ],
+    "doubts": [
+     "L'absence de Saka et Zubimendi pourrait réduire la créativité d'Arsenal.",
+     "La motivation de Fulham pour le maintien pourrait les pousser à jouer plus offensivement.",
+     "La météo couverte et sans pluie pourrait favoriser un jeu plus technique."
+    ],
+    "summary": "Fulham enchaîne des défaites lourdes (0-4, 0-3) et compte 4 absences majeures, tandis qu'Arsenal, leader, a une attaque en feu (4 buts à Bournemouth). Les confrontations passées penchent vers des matchs ouverts (4 buts en moyenne). Le modèle Elo et les buts attendus donnent un avantage clair à Arsenal, mais leur manque de repos et les absences de Fulham pourraient limiter l'écart. Verdict : Arsenal l'emporte probablement (68%), avec un score probable de 0-2 et un match à plus de 1,5 but (78%).",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.42,
+     "BTTS": 0.65
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.11,
+   "D": 0.21,
+   "A": 0.68
+  },
+  "raw_average": {
+   "H": 0.11,
+   "D": 0.21,
+   "A": 0.68
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Arsenal enter talks for ‘dream’ alternative to Nusa as €100m deal ignites",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-enter-talks-juventus-star-nusa-alternative",
+    "published": "2026-12-29T15:45:25+00:00"
+   },
+   {
+    "title": "FIVE reasons Arsenal could cancel Antonio Nusa transfer in January revealed despite agreement in place",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/five-reasons-arsenal-cancel-antonio-nusa-transfer-january-revealed-agreement",
+    "published": "2026-12-29T15:56:29+00:00"
+   },
+   {
+    "title": "Arsenal : Reims veut passer à l’action pour Ife Ibrahim",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8684626366978037175-arsenal-reims-veut-passer-a-laction-pour-ife-ibrahim",
+    "published": "2026-12-29T17:02:36+00:00"
+   },
+   {
+    "title": "Record-breaking Arsenal transfer approved as Berta sends clear nine-word message",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-transfer-record-breaking-approved-rieder-augsburg-berta-clear-message",
+    "published": "2026-12-29T12:00:56+00:00"
+   },
+   {
+    "title": "Striker or No. 10: Where should Arsenal boss Cushing play Russo?",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50901691/arsenal-women-alessia-russo-nick-cushing",
+    "published": "2026-12-29T11:17:36+00:00"
+   },
+   {
+    "title": "Fulham x Arsenal - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/30-12-2026/Fulham-Arsenal.ghtml",
+    "published": "2026-12-29T13:28:22+00:00"
+   },
+   {
+    "title": "Arsenal x Ipswich - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/02-01-2027/Arsenal-ipswich-town.ghtml",
+    "published": "2026-12-29T13:35:11+00:00"
+   },
+   {
+    "title": "Agbonlahor aconselha Arsenal a vender Gyökeres: \"Não funciona\"",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/arsenal/internacional/agbonlahor-aconselha-arsenal-a-vender-gyokeres-nao-funciona",
+    "published": "2026-12-29T13:27:00+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "0-1",
+ "expected_goals": {
+  "H": 0.7660782216545161,
+  "A": 1.7025485280221189
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Arsenal : seulement 3.0 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fulham joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Fulham : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 65%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Arsenal : seulement 3.0 jours de repos.",
+  "Fulham joue le maintien (motivation forte).",
+  "Fulham : 4 blessés ou suspendus.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Arsenal est nettement mieux classé à l'Elo (+236 points, terrain compris).",
+  "Forme sur 5 matchs : Fulham 2 pts, Arsenal 8 pts.",
+  "Attention : Arsenal : seulement 3.0 jours de repos.",
+  "Blessés ou suspendus : Fulham 4, Arsenal 2.",
+  "Météo au coup d'envoi : Couvert, 7 °C, pluie 0 mm, vent 16 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDDNN",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 0-4 vs Brighton",
+     "D 0-3 vs Leeds",
+     "D 0-2 vs Brentford",
+     "N 2-2 vs Everton",
+     "N 1-1 vs Tottenham"
+    ]
+   },
+   "away": {
+    "serie": "NVVDN",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs Crystal Palace",
+     "V 3-2 vs Man United",
+     "V 4-1 vs Bournemouth",
+     "D 2-4 vs Real Madrid",
+     "N 1-1 vs Tottenham"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "O. Bobb",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. King",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Lecomte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Sessegnon",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Saka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Zubimendi",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 7.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 15.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 2,
+   "away_wins": 3,
+   "goals_avg": 2.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.7660782216545161,
+    "A": 1.7025485280221189
+   },
+   "saison": {
+    "home": {
+     "pour": 1.29,
+     "contre": 1.73
+    },
+    "away": {
+     "pour": 1.74,
+     "contre": 1.08
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.47,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 4.4,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 6.25,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.7,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.85,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.14333023287349064,
+    "D": 0.21595514997679952,
+    "A": 0.6407146171497099
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.123125,
+    "D": 0.21,
+    "A": 0.6668750000000001
+   },
+   "plus_de_2_5": 0.4481121532206519,
+   "les_deux_marquent": 0.4017159807912005,
+   "score_probable": "0-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Arsenal",
+   "prob": 0.667
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Fulham enchaîne des défaites lourdes (0-4, 0-3) et compte 4 absences majeures, tandis qu'Arsenal, leader, a une attaque en feu (4 buts à Bournemouth). Les confrontations passées penchent vers des matchs ouverts (4 buts en moyenne). Le modèle Elo et les buts attendus donnent un avantage clair à Arsenal, mais leur manque de repos et les absences de Fulham pourraient limiter l'écart. Verdict : Arsenal l'emporte probablement (68%), avec un score probable de 0-2 et un match à plus de 1,5 but (78%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1231,
+   "label": "Victoire Fulham"
+  },
+  "N": {
+   "p": 0.21,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.6669,
+   "label": "Victoire Arsenal"
+  },
+  "1N": {
+   "p": 0.3331,
+   "label": "Fulham ou nul"
+  },
+  "N2": {
+   "p": 0.8769,
+   "label": "Nul ou Arsenal"
+  },
+  "12": {
+   "p": 0.79,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9097,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7118,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4481,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2357,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2882,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5519,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7643,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8953,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4017,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5983,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.474,
+   "label": "Fulham marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8374,
+   "label": "Arsenal marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.11,
+   "N": 0.21,
+   "2": 0.68,
+   "1N": 0.32,
+   "N2": 0.89,
+   "12": 0.79,
+   "+1.5": 0.78,
+   "-1.5": 0.22,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.65,
+   "BTTS_N": 0.35
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-29T17:42:58+00:00",
+ "sha256": "11a22304f8288b69cfc0e8579286330e89dcaffea22b6512c1b0e8d75dd55576"
+}

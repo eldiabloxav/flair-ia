@@ -1,0 +1,561 @@
+{
+ "match_id": 5990,
+ "match": {
+  "id": 5990,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Aston Villa",
+  "away": "Liverpool",
+  "home_crest": "https://media.api-sports.io/football/teams/66.png",
+  "away_crest": "https://media.api-sports.io/football/teams/40.png",
+  "utc_date": "2026-12-30T20:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4286546100674068,
+  "D": 0.2454724306991945,
+  "A": 0.3258729592333989
+ },
+ "final_probs": {
+  "H": 0.40125,
+  "D": 0.25,
+  "A": 0.34875
+ },
+ "market_probs": {
+  "H": 0.373052669240746,
+  "D": 0.2480657135616214,
+  "A": 0.3788816171976327
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.41,
+   "D": 0.25,
+   "A": 0.34
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.41,
+     "D": 0.25,
+     "A": 0.34
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "elo.probs.A",
+      "reason": "Le modèle Elo favorise légèrement Liverpool malgré un écart Elo faible (11 points)."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (31%) et l'absence de favori net justifient une hausse du match nul."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Aston Villa affiche une forme à domicile contrastée avec 3 victoires et 2 matchs nuls en 5 matchs, mais perd 4 joueurs clés.",
+     "Liverpool, malgré 7 absences, reste compétitif avec une forme extérieure correcte (2 victoires, 2 nuls, 2 défaites) et un effectif profond.",
+     "Les confrontations récentes (6 matchs) montrent une tendance défensive avec 4 matchs à plus de 2,5 buts et 3 buts dans les deux camps."
+    ],
+    "doubts": [
+     "L'impact réel des absences massives sur les compositions effectives reste incertain.",
+     "La motivation de Liverpool, en milieu de tableau, pourrait être affectée par leur objectif européen.",
+     "Les conditions météo (bruine légère) pourraient favoriser un jeu plus direct et moins technique."
+    ],
+    "summary": "Aston Villa, malgré une série de victoires à domicile, subit des absences majeures (4 joueurs) qui pourraient fragiliser son attaque. Liverpool, en difficulté défensive (7 absences), mise sur son collectif pour rester dans la course européenne. Les xG (1.62 vs 1.52) et les confrontations (4/6 matchs à plus de 2,5 buts) suggèrent un match ouvert. Les cotes du marché (0.373 H / 0.379 A) reflètent cette incertitude. Verdict : match serré avec une légère préférence pour un match nul ou une victoire de Liverpool, mais sans avantage marqué.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.52,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.41,
+     "D": 0.25,
+     "A": 0.34
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "elo.probs.A",
+      "reason": "Le modèle Elo favorise légèrement Liverpool malgré un écart Elo faible (11 points)."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (31%) et l'absence de favori net justifient une hausse du match nul."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Aston Villa affiche une forme à domicile contrastée avec 3 victoires et 2 matchs nuls en 5 matchs, mais perd 4 joueurs clés.",
+     "Liverpool, malgré 7 absences, reste compétitif avec une forme extérieure correcte (2 victoires, 2 nuls, 2 défaites) et un effectif profond.",
+     "Les confrontations récentes (6 matchs) montrent une tendance défensive avec 4 matchs à plus de 2,5 buts et 3 buts dans les deux camps."
+    ],
+    "doubts": [
+     "L'impact réel des absences massives sur les compositions effectives reste incertain.",
+     "La motivation de Liverpool, en milieu de tableau, pourrait être affectée par leur objectif européen.",
+     "Les conditions météo (bruine légère) pourraient favoriser un jeu plus direct et moins technique."
+    ],
+    "summary": "Aston Villa, malgré une série de victoires à domicile, subit des absences majeures (4 joueurs) qui pourraient fragiliser son attaque. Liverpool, en difficulté défensive (7 absences), mise sur son collectif pour rester dans la course européenne. Les xG (1.62 vs 1.52) et les confrontations (4/6 matchs à plus de 2,5 buts) suggèrent un match ouvert. Les cotes du marché (0.373 H / 0.379 A) reflètent cette incertitude. Verdict : match serré avec une légère préférence pour un match nul ou une victoire de Liverpool, mais sans avantage marqué.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.52,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.41,
+   "D": 0.25,
+   "A": 0.34
+  },
+  "raw_average": {
+   "H": 0.41,
+   "D": 0.25,
+   "A": 0.34
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Liverpool told to sign Sunderland star as shock Lamine Camara alternative – ‘he’s a top team player’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative",
+    "published": "2026-12-29T16:23:30+00:00"
+   },
+   {
+    "title": "Premier League signings of the season: Aston Villa and Liverpool with two players each",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
+    "published": "2026-12-29T17:22:22+00:00"
+   },
+   {
+    "title": "Mac Allister no se olvida del fútbol argentino: \"A Liverpool lo comparo con Boca\" y qué equipo inglés sería como River",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mac-allister-futbol-argentino-comparacion-boca-liverpool-river-manchester-united-inglaterra-dijo_0_bI3eNjORv8.html",
+    "published": "2026-12-29T17:23:06+00:00"
+   },
+   {
+    "title": "Konate e l'addio al Liverpool: \"Non è come pensano i tifosi. Al Real voglio diventare il migliore\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/konate-torna-addio-liverpool-non-pensano-tifosi-real-voglio-migliore-2308119",
+    "published": "2026-12-29T17:12:00+00:00"
+   },
+   {
+    "title": "Brest : Djylian N’Guessan va rejoindre Liverpool début janvier",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8153192179979579611-brest-djylian-nguessan-va-rejoindre-liverpool-debut-janvier",
+    "published": "2026-12-29T17:31:45+00:00"
+   },
+   {
+    "title": "Transferts : Djylian N'Guessan (Brest) attendu à Liverpool la semaine prochaine",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Transferts-djylian-n-guessan-brest-attendu-a-liverpool-la-semaine-prochaine/1753723#at_medium=RSS_feeds",
+    "published": "2026-12-29T16:18:07+00:00"
+   },
+   {
+    "title": "« J'ai eu de très bons matches et de très mauvais. Il n'y avait pas de juste milieu » : Ibrahima Konaté revient sur sa dernière saison compliquée à Liverpool",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/-j-ai-eu-de-tres-bons-matches-et-de-tres-mauvais-il-n-y-avait-pas-de-juste-milieu-ibrahima-konate-revient-sur-sa-derniere-saison-compliquee-a-liverpool/1753728#at_medium=RSS_feeds",
+    "published": "2026-12-29T16:54:16+00:00"
+   },
+   {
+    "title": "Liverpool turn to Real Madrid star to solve left-back issue after Alejandro Balde blow",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona",
+    "published": "2026-12-29T14:03:39+00:00"
+   }
+  ],
+  "applied_points_home": -0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.6231150850892069,
+  "A": 1.5151426542041264
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 31,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Aston Villa : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Liverpool : 7 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 43%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Aston Villa : 4 blessés ou suspendus.",
+  "Le favori du marché n'est pas celui du modèle.",
+  "Pas de favori net : résultat très ouvert.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Aston Villa est nettement mieux classé à l'Elo (+49 points, terrain compris).",
+  "Forme sur 5 matchs : Aston Villa 11 pts, Liverpool 5 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.5.",
+  "Blessés ou suspendus : Aston Villa 4, Liverpool 7.",
+  "Météo au coup d'envoi : Bruine légère, 4 °C, pluie 0.2 mm, vent 16 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVNN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-0 vs Leeds",
+     "V 2-0 vs Chelsea",
+     "V 6-0 vs Coventry",
+     "N 1-1 vs Paris SG",
+     "N 3-3 vs Crystal Palace"
+    ]
+   },
+   "away": {
+    "serie": "NVNDD",
+    "points_sur_15": 5,
+    "matchs": [
+     "N 1-1 vs Hull",
+     "V 2-1 vs Tottenham",
+     "N 0-0 vs Leeds",
+     "D 1-2 vs FC Porto",
+     "D 0-3 vs Chelsea"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Cisse",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Madjo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Onana",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Ruggeri",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Mings",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Bradley",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Chiesa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Ekitike",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Endo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Gravenberch",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Leoni",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Nallo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Gakpo",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 4.0,
+   "pluie_mm": 0.2,
+   "vent_kmh": 15.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 2,
+   "away_wins": 3,
+   "goals_avg": 3.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.6231150850892069,
+    "A": 1.5151426542041264
+   },
+   "saison": {
+    "home": {
+     "pour": 1.6,
+     "contre": 1.49
+    },
+    "away": {
+     "pour": 1.89,
+     "contre": 1.3
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.4,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.8,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 2.52,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.373052669240746,
+    "D": 0.2480657135616214,
+    "A": 0.3788816171976327
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.40125,
+    "D": 0.25,
+    "A": 0.34875
+   },
+   "plus_de_2_5": 0.6070609422992574,
+   "les_deux_marquent": 0.628682385316008,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Aston Villa",
+   "prob": 0.401
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 31,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Aston Villa, malgré une série de victoires à domicile, subit des absences majeures (4 joueurs) qui pourraient fragiliser son attaque. Liverpool, en difficulté défensive (7 absences), mise sur son collectif pour rester dans la course européenne. Les xG (1.62 vs 1.52) et les confrontations (4/6 matchs à plus de 2,5 buts) suggèrent un match ouvert. Les cotes du marché (0.373 H / 0.379 A) reflètent cette incertitude. Verdict : match serré avec une légère préférence pour un match nul ou une victoire de Liverpool, mais sans avantage marqué."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4012,
+   "label": "Victoire Aston Villa"
+  },
+  "N": {
+   "p": 0.25,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3488,
+   "label": "Victoire Liverpool"
+  },
+  "1N": {
+   "p": 0.6512,
+   "label": "Aston Villa ou nul"
+  },
+  "N2": {
+   "p": 0.5988,
+   "label": "Nul ou Liverpool"
+  },
+  "12": {
+   "p": 0.75,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9513,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8259,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6071,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3837,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1741,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3929,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6163,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7915,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6287,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3713,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.815,
+   "label": "Aston Villa marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.765,
+   "label": "Liverpool marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.41,
+   "N": 0.25,
+   "2": 0.34,
+   "1N": 0.66,
+   "N2": 0.59,
+   "12": 0.75,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.52,
+   "+3.5": 0.48,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-29T17:43:17+00:00",
+ "sha256": "b7ba4cbb530cbb19c957b29894fa74e3b570114a733acdf465b0a2ba90282276"
+}
