@@ -1,0 +1,616 @@
+{
+ "match_id": 5982,
+ "match": {
+  "id": 5982,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Hull",
+  "away": "Leeds",
+  "home_crest": "https://media.api-sports.io/football/teams/64.png",
+  "away_crest": "https://media.api-sports.io/football/teams/63.png",
+  "utc_date": "2026-12-29T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.36754592915350237,
+  "D": 0.31091574042126346,
+  "A": 0.3215383304252342
+ },
+ "final_probs": {
+  "H": 0.34,
+  "D": 0.32,
+  "A": 0.34
+ },
+ "market_probs": {
+  "H": 0.2004884377623445,
+  "D": 0.27390673891475237,
+  "A": 0.525604823322903
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.34,
+   "D": 0.32,
+   "A": 0.34
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.34,
+     "D": 0.32,
+     "A": 0.34
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 8,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "le marché accorde 52.6% à l'extérieur contre 32.2% pour le modèle statistique"
+     },
+     {
+      "direction": "draw",
+      "points": 5,
+      "data_ref": "risque_surprise.score",
+      "reason": "le risque de surprise est élevé (70%) et le match est attendu très fermé"
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "H",
+     "u",
+     "l"
+    ],
+    "doubts": [
+     "Les absences massives de Hull pourraient déséquilibrer la composition, même si le marché favorise Leeds.",
+     "La fatigue accumulée pourrait rendre le match plus ouvert que prévu, malgré les pronostics serrés."
+    ],
+    "summary": "Hull, 9e à 5 pts de l'Europe, a une forme irrégulière (2V, 2N, 1D) mais un bilan à domicile correct (2V, 2N). Leeds, 6e à 3 pts de l'Europe, alterne victoires et défaites. Hull compte 10 absents contre 4 pour Leeds. Le modèle statistique donne Hull légèrement favori (36.8% vs 32.2%), mais le marché inverse cette tendance (52.6% pour Leeds). Le match est attendu très fermé (2.1 buts attendus), ce qui pourrait favoriser un score nul. Verdict : match très ouvert avec une légère tendance vers un match nul ou une victoire de Leeds, mais avec un risque de surprise élevé.",
+    "goals": {
+     "O1.5": 0.55,
+     "U3.5": 0.75,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.34,
+     "D": 0.32,
+     "A": 0.34
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 8,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "le marché accorde 52.6% à l'extérieur contre 32.2% pour le modèle statistique"
+     },
+     {
+      "direction": "draw",
+      "points": 5,
+      "data_ref": "risque_surprise.score",
+      "reason": "le risque de surprise est élevé (70%) et le match est attendu très fermé"
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "H",
+     "u",
+     "l"
+    ],
+    "doubts": [
+     "Les absences massives de Hull pourraient déséquilibrer la composition, même si le marché favorise Leeds.",
+     "La fatigue accumulée pourrait rendre le match plus ouvert que prévu, malgré les pronostics serrés."
+    ],
+    "summary": "Hull, 9e à 5 pts de l'Europe, a une forme irrégulière (2V, 2N, 1D) mais un bilan à domicile correct (2V, 2N). Leeds, 6e à 3 pts de l'Europe, alterne victoires et défaites. Hull compte 10 absents contre 4 pour Leeds. Le modèle statistique donne Hull légèrement favori (36.8% vs 32.2%), mais le marché inverse cette tendance (52.6% pour Leeds). Le match est attendu très fermé (2.1 buts attendus), ce qui pourrait favoriser un score nul. Verdict : match très ouvert avec une légère tendance vers un match nul ou une victoire de Leeds, mais avec un risque de surprise élevé.",
+    "goals": {
+     "O1.5": 0.55,
+     "U3.5": 0.75,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.34,
+   "D": 0.32,
+   "A": 0.34
+  },
+  "raw_average": {
+   "H": 0.34,
+   "D": 0.32,
+   "A": 0.34
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Watch Hull City vs Leeds United: Live streams and TV details",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-leeds-united-premier-league-2026-27",
+    "published": "2026-12-29T16:45:00+00:00"
+   },
+   {
+    "title": "Hull vs Leeds prediction: The Tigers to continue their unbeaten home record",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/hull-vs-leeds-prediction-the-tigers-to-continue-their-unbeaten-home-record",
+    "published": "2026-12-28T19:56:50+00:00"
+   },
+   {
+    "title": "Why Arsenal need to be more like Hull City to save their Premier League title defence",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
+    "published": "2026-12-28T15:12:41+00:00"
+   },
+   {
+    "title": "Leeds, Everton duos join Fulham four in Premier League’s worst XI…",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/premier-league-worst-xi-matchday-17-boxing-day-leeds-everton-fulham-coventry-crystal-palace",
+    "published": "2026-12-28T11:01:19+00:00"
+   },
+   {
+    "title": "Hull-manager had paniekmoment tijdens Liverpool-thuis: 'Klein maagprobleem'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/hull-manager-had-paniekmoment-tijdens-liverpool-thuis-klein-maagprobleem",
+    "published": "2026-12-27T08:18:00+00:00"
+   },
+   {
+    "title": "Hull City-Liverpool: les Reds furieux contre l'arbitre qui a \"fait plusieurs erreurs\"",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/hull-city-liverpool-les-reds-furieux-contre-l-arbitre-qui-a-fait-plusieurs-erreurs_AV-202612260264.html",
+    "published": "2026-12-26T23:21:01+00:00"
+   },
+   {
+    "title": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+    "published": "2026-12-27T13:30:24+00:00"
+   },
+   {
+    "title": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+    "published": "2026-12-26T22:56:30+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.080270013219319,
+  "A": 1.0399350173020967
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 70,
+  "level": "match piégeux",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Hull : seulement 3.1 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Leeds : seulement 3.3 jours de repos"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Hull : 10 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Leeds : 4 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.1 buts attendus) : un seul but peut tout changer"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 20 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 37%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Le marché voit le match autrement (écart de 20 pts).",
+  "Hull : seulement 3.1 jours de repos.",
+  "Hull : 10 blessés ou suspendus."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Hull 8 pts, Leeds 7 pts.",
+  "Attention : Hull : seulement 3.1 jours de repos.",
+  "Blessés ou suspendus : Hull 10, Leeds 4.",
+  "Météo au coup d'envoi : Bruine légère, 10 °C, pluie 0.1 mm, vent 20 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDVVN",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs Liverpool",
+     "D 1-2 vs Man City",
+     "V 2-0 vs Tottenham",
+     "V 2-0 vs Bournemouth",
+     "N 1-1 vs Nott'm Forest"
+    ]
+   },
+   "away": {
+    "serie": "DVNVD",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-2 vs Aston Villa",
+     "V 3-0 vs Fulham",
+     "N 0-0 vs Liverpool",
+     "V 2-1 vs Ipswich",
+     "D 0-2 vs Man City"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "L. Coyle",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Giles",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Gourna-Douath",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "T. Iroegbunam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Matazo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. McBurnie",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Morita",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Norton-Cuffy",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "E. Stroud",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Targett",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Mendy",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Aaronson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Gudmundsson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Joseph",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Stach",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 10.3,
+   "pluie_mm": 0.1,
+   "vent_kmh": 20.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.080270013219319,
+    "A": 1.0399350173020967
+   },
+   "saison": {
+    "home": {
+     "pour": 1.1,
+     "contre": 1.6
+    },
+    "away": {
+     "pour": 1.54,
+     "contre": 1.15
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.8,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.55,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 4.5,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.88,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.68,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.2004884377623445,
+    "D": 0.27390673891475237,
+    "A": 0.525604823322903
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.34,
+    "D": 0.32,
+    "A": 0.34
+   },
+   "plus_de_2_5": 0.3558215214667475,
+   "les_deux_marquent": 0.433102845640868,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Hull",
+   "prob": 0.34
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 70,
+   "niveau": "match piégeux"
+  },
+  "value_bets": [
+   {
+    "selection": "D",
+    "label": "Match nul",
+    "prob": 0.32,
+    "best_price": 3.55,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 3.12,
+    "edge_pct": 13.6
+   },
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.644,
+    "best_price": 1.68,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.55,
+    "edge_pct": 8.2
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Hull, 9e à 5 pts de l'Europe, a une forme irrégulière (2V, 2N, 1D) mais un bilan à domicile correct (2V, 2N). Leeds, 6e à 3 pts de l'Europe, alterne victoires et défaites. Hull compte 10 absents contre 4 pour Leeds. Le modèle statistique donne Hull légèrement favori (36.8% vs 32.2%), mais le marché inverse cette tendance (52.6% pour Leeds). Le match est attendu très fermé (2.1 buts attendus), ce qui pourrait favoriser un score nul. Verdict : match très ouvert avec une légère tendance vers un match nul ou une victoire de Leeds, mais avec un risque de surprise élevé."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.34,
+   "label": "Victoire Hull"
+  },
+  "N": {
+   "p": 0.32,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.34,
+   "label": "Victoire Leeds"
+  },
+  "1N": {
+   "p": 0.66,
+   "label": "Hull ou nul"
+  },
+  "N2": {
+   "p": 0.66,
+   "label": "Nul ou Leeds"
+  },
+  "12": {
+   "p": 0.68,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8732,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6323,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3558,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1652,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3677,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6442,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8348,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9359,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4331,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5669,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6688,
+   "label": "Hull marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6376,
+   "label": "Leeds marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.34,
+   "N": 0.32,
+   "2": 0.34,
+   "1N": 0.66,
+   "N2": 0.66,
+   "12": 0.68,
+   "+1.5": 0.55,
+   "-1.5": 0.45,
+   "-3.5": 0.75,
+   "+3.5": 0.25,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2026-12-29T18:42:28+00:00",
+ "sha256": "afa986a2a19d5f771662d803a698269a0f85a7748b4c209c917c291bdce7199a"
+}
