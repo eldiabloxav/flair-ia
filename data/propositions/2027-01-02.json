@@ -60,6 +60,18 @@
    "prob": 0.644,
    "price": 1.64,
    "noted_at": "2026-12-28T09:43:52+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6431,
+   "match": "Fiorentina - Lazio",
+   "competition": "Serie A",
+   "utc_date": "2027-01-02T14:00:00+00:00",
+   "selection": "A",
+   "label": "Victoire Lazio",
+   "prob": 0.549,
+   "price": 2.35,
+   "noted_at": "2026-12-29T10:04:52+00:00"
   }
  ],
  "combos": []
