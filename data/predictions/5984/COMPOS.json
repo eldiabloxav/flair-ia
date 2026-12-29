@@ -1,0 +1,543 @@
+{
+ "match_id": 5984,
+ "match": {
+  "id": 5984,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Everton",
+  "away": "Man City",
+  "home_crest": "https://media.api-sports.io/football/teams/45.png",
+  "away_crest": "https://media.api-sports.io/football/teams/50.png",
+  "utc_date": "2026-12-29T20:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.16979796223463478,
+  "D": 0.22699322617547565,
+  "A": 0.6032088115898897
+ },
+ "final_probs": {
+  "H": 0.15437499999999998,
+  "D": 0.21,
+  "A": 0.635625
+ },
+ "market_probs": {
+  "H": 0.17324868180350805,
+  "D": 0.22522328634456046,
+  "A": 0.6015280318519316
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.15,
+   "D": 0.21,
+   "A": 0.64
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.15,
+     "D": 0.21,
+     "A": 0.64
+    },
+    "likely_score": "0-2",
+    "confidence": "élevé",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 10,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo (1717 vs 1471) et les probabilités Elo (64%) suggèrent un avantage marqué pour Man City."
+     },
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "buts_attendus.A",
+      "reason": "Les buts attendus pour Man City (1.82) sont presque le double de ceux d'Everton (1.02), renforçant l'avantage offensif."
+     },
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "contexte.away.stakes",
+      "reason": "Man City est en course pour le titre, ce qui peut motiver une performance plus intense malgré le faible repos."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Man City domine largement les confrontations directes (4 victoires contre 0 pour Everton en 6 matchs).",
+     "La forme récente d'Everton est très négative (5 défaites en 5 matchs), tandis que Man City a une série de victoires à l'extérieur.",
+     "Les absences clés pour Everton (Grealish, Norgaard) et l'incertitude sur Cherki pour Man City pourraient déséquilibrer la rencontre."
+    ],
+    "doubts": [
+     "Le faible repos des deux équipes (3.2 et 3.0 jours) pourrait perturber les schémas tactiques habituels.",
+     "Les blessures et incertitudes dans les compositions pourraient réduire l'efficacité offensive de Man City.",
+     "Everton pourrait profiter d'une éventuelle baisse de concentration de Man City après les exclusions de Donnarumma et les rumeurs sur Cherki."
+    ],
+    "summary": "Everton enchaîne 5 défaites consécutives en PL, avec une défense très fragile (10 buts encaissés). Man City, malgré un faible repos, reste solide offensivement (1.82 xG attendu) et en tête du championnat. Les absences côté Everton et les incertitudes côté Man City pourraient limiter l'ampleur de la victoire. Le score le plus probable est une victoire 0-2 de Man City, avec un total de buts inférieur à 3.5 (85% de probabilité).",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.85,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.15,
+     "D": 0.21,
+     "A": 0.64
+    },
+    "likely_score": "0-2",
+    "confidence": "élevé",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 10,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo (1717 vs 1471) et les probabilités Elo (64%) suggèrent un avantage marqué pour Man City."
+     },
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "buts_attendus.A",
+      "reason": "Les buts attendus pour Man City (1.82) sont presque le double de ceux d'Everton (1.02), renforçant l'avantage offensif."
+     },
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "contexte.away.stakes",
+      "reason": "Man City est en course pour le titre, ce qui peut motiver une performance plus intense malgré le faible repos."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Man City domine largement les confrontations directes (4 victoires contre 0 pour Everton en 6 matchs).",
+     "La forme récente d'Everton est très négative (5 défaites en 5 matchs), tandis que Man City a une série de victoires à l'extérieur.",
+     "Les absences clés pour Everton (Grealish, Norgaard) et l'incertitude sur Cherki pour Man City pourraient déséquilibrer la rencontre."
+    ],
+    "doubts": [
+     "Le faible repos des deux équipes (3.2 et 3.0 jours) pourrait perturber les schémas tactiques habituels.",
+     "Les blessures et incertitudes dans les compositions pourraient réduire l'efficacité offensive de Man City.",
+     "Everton pourrait profiter d'une éventuelle baisse de concentration de Man City après les exclusions de Donnarumma et les rumeurs sur Cherki."
+    ],
+    "summary": "Everton enchaîne 5 défaites consécutives en PL, avec une défense très fragile (10 buts encaissés). Man City, malgré un faible repos, reste solide offensivement (1.82 xG attendu) et en tête du championnat. Les absences côté Everton et les incertitudes côté Man City pourraient limiter l'ampleur de la victoire. Le score le plus probable est une victoire 0-2 de Man City, avec un total de buts inférieur à 3.5 (85% de probabilité).",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.85,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.15,
+   "D": 0.21,
+   "A": 0.64
+  },
+  "raw_average": {
+   "H": 0.15,
+   "D": 0.21,
+   "A": 0.64
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Man City FFP: Expert makes ‘very likely’ punishment claim with sanction this season on two conditions",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-city-ffp-expert-very-likely-punishment-claim-sanction-this-season-two-conditions",
+    "published": "2026-12-29T18:42:28+00:00"
+   },
+   {
+    "title": "LIVE (21u15). Jeremy Doku start bij Manchester City, waar Enzo Maresca blunderende Gianluigi Donnarumma op de bank zet",
+    "source": "hln.be",
+    "link": "https://www.hln.be/premier-league/live-21u15-jeremy-doku-start-bij-manchester-city-waar-enzo-maresca-blunderende-gianluigi-donnarumma-op-de-bank-zet~af781daf/",
+    "published": "2026-12-29T19:03:00+00:00"
+   },
+   {
+    "title": "Man City, Maresca esclude Donnarumma: in panchina contro l'Everton, occhio all'Inter",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/manchester-city-maresca-esclude-donnarumma-panchina-everton-occhio-inter-2308161",
+    "published": "2026-12-29T19:12:31+00:00"
+   },
+   {
+    "title": "Italy captain Donnarumma dropped by Manchester City after howlers",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/italy-captain-donnarumma-drop-manchester-city/",
+    "published": "2026-12-29T19:03:42+00:00"
+   },
+   {
+    "title": "Donnarumma benched for Man City at Everton LIVE!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
+    "published": "2026-12-29T18:00:00+00:00"
+   },
+   {
+    "title": "Manchester City : Maresca envoie Donnarumma sur le banc et relance Cherki contre Everton",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7558911494200511439-manchester-city-maresca-envoie-donnarumma-sur-le-banc-et-relance-cherki-contre-everton",
+    "published": "2026-12-29T19:09:42+00:00"
+   },
+   {
+    "title": "DIRECT. Everton-Manchester City: suivez le match de la 18e journée de Premier League entre les Toffees et les Skyblues en live",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/direct-everton-manchester-city-suivez-le-match-de-la-18e-journee-de-premier-league-entre-les-toffees-et-les-skyblues-en-live_LS-202612290432.html",
+    "published": "2026-12-29T19:10:27+00:00"
+   },
+   {
+    "title": "Everton vs Man City prediction: Visitors to keep a clean sheet after team news update",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/everton-vs-man-city-prediction-visitors-to-keep-a-clean-sheet-after-team-news-update",
+    "published": "2026-12-29T17:36:57+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.0210548218520346,
+  "A": 1.8213811881503834
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 16,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Everton : seulement 3.2 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Man City : seulement 3.0 jours de repos"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 60%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Man City : seulement 3.0 jours de repos.",
+  "Everton : seulement 3.2 jours de repos.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Man City est nettement mieux classé à l'Elo (+185 points, terrain compris).",
+  "Forme sur 5 matchs : Everton 1 pts, Man City 8 pts.",
+  "Attention : Everton : seulement 3.2 jours de repos.",
+  "Blessés ou suspendus : Everton 2, Man City 0.",
+  "Météo au coup d'envoi : Couvert, 10 °C, pluie 0 mm, vent 22 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDDND",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-2 vs Sunderland",
+     "D 1-2 vs Nott'm Forest",
+     "D 1-2 vs Brighton",
+     "N 2-2 vs Fulham",
+     "D 1-2 vs Aston Villa"
+    ]
+   },
+   "away": {
+    "serie": "VVNDN",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 2-1 vs Newcastle",
+     "V 2-1 vs Hull",
+     "N 3-3 vs Chelsea",
+     "D 1-2 vs Barcelona",
+     "N 1-1 vs Brentford"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Grealish",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Norgaard",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "R. Cherki",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 10.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 21.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 2,
+   "away_wins": 4,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.0210548218520346,
+    "A": 1.8213811881503834
+   },
+   "saison": {
+    "home": {
+     "pour": 1.31,
+     "contre": 1.64
+    },
+    "away": {
+     "pour": 2.01,
+     "contre": 1.22
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.6,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.3,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 5.25,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.43,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.32,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.17324868180350805,
+    "D": 0.22522328634456046,
+    "A": 0.6015280318519316
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.15437499999999998,
+    "D": 0.21,
+    "A": 0.635625
+   },
+   "plus_de_2_5": 0.540597330673491,
+   "les_deux_marquent": 0.5167625343653806,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Man City",
+   "prob": 0.636
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 16,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.459,
+    "best_price": 2.32,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 2.18,
+    "edge_pct": 6.6
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Everton enchaîne 5 défaites consécutives en PL, avec une défense très fragile (10 buts encaissés). Man City, malgré un faible repos, reste solide offensivement (1.82 xG attendu) et en tête du championnat. Les absences côté Everton et les incertitudes côté Man City pourraient limiter l'ampleur de la victoire. Le score le plus probable est une victoire 0-2 de Man City, avec un total de buts inférieur à 3.5 (85% de probabilité)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1544,
+   "label": "Victoire Everton"
+  },
+  "N": {
+   "p": 0.21,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.6356,
+   "label": "Victoire Man City"
+  },
+  "1N": {
+   "p": 0.3644,
+   "label": "Everton ou nul"
+  },
+  "N2": {
+   "p": 0.8456,
+   "label": "Nul ou Man City"
+  },
+  "12": {
+   "p": 0.79,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9363,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7815,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5406,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3175,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2185,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4594,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6825,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.841,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5168,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4832,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.5996,
+   "label": "Everton marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8534,
+   "label": "Man City marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.15,
+   "N": 0.21,
+   "2": 0.64,
+   "1N": 0.36,
+   "N2": 0.85,
+   "12": 0.79,
+   "+1.5": 0.78,
+   "-1.5": 0.22,
+   "-3.5": 0.85,
+   "+3.5": 0.15,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2026-12-29T19:43:42+00:00",
+ "sha256": "fe6cd8de4cb0de8c39109e236bbb461cbc3db2be381dead3983092f5a89603ff"
+}

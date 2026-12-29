@@ -1,0 +1,385 @@
+{
+ "match_id": 5987,
+ "match": {
+  "id": 5987,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Newcastle",
+  "away": "Nott'm Forest",
+  "home_crest": "https://media.api-sports.io/football/teams/34.png",
+  "away_crest": "https://media.api-sports.io/football/teams/65.png",
+  "utc_date": "2026-12-30T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.48218568491887975,
+  "D": 0.2593526598617184,
+  "A": 0.2584616552194017
+ },
+ "final_probs": {
+  "H": 0.48218568491887986,
+  "D": 0.25935265986171846,
+  "A": 0.25846165521940173
+ },
+ "market_probs": {
+  "H": 0.4466359882864367,
+  "D": 0.2699721711926372,
+  "A": 0.2833918405209262
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "'Sean Steur is bij Newcastle United op het verkeerde podium beland'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/sean-steur-is-bij-newcastle-united-op-het-verkeerde-podium-beland",
+    "published": "2026-12-29T16:45:00+00:00"
+   },
+   {
+    "title": "Chelsea x Newcastle - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/03-01-2027/Chelsea-Newcastle.ghtml",
+    "published": "2026-12-29T13:38:05+00:00"
+   },
+   {
+    "title": "Glasner lobt Jaissles Newcastle: \"Jeder rennt 36 km/h\"",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/glasner-lobt-jaissles-newcastle-jeder-rennt-36-km-h-1284746/video#omrss",
+    "published": "2026-12-29T08:32:42+00:00"
+   },
+   {
+    "title": "Italian giants offer Man Utd swap deal for player who started in Nottingham Forest win",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-transfer-juventus-swap-deal-kelly-dorgu",
+    "published": "2026-12-29T07:42:08+00:00"
+   },
+   {
+    "title": "\"The origin of this shirt starts in mid-19th century South America, moves to Italy, then to Nottingham, before heading to South London, then jumps across the river to north London\" Arsenal Home 2005-06 – The Shirt's A Bit Special #10",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/products-kit/the-origin-of-this-shirt-starts-in-mid-19th-century-south-america-moves-to-italy-then-to-nottingham-before-heading-to-south-london-then-jumps-across-the-river-to-north-london-arsenal-home-2005-06-the-shirts-a-bit-special-10",
+    "published": "2026-12-28T11:00:00+00:00"
+   },
+   {
+    "title": "Glasner opvallend zelfkritisch na nederlaag Nottingham op Old Trafford",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/glasner-opvallend-zelfkritisch-na-nederlaag-nottingham-op-old-trafford",
+    "published": "2026-12-28T08:15:00+00:00"
+   },
+   {
+    "title": "Neville pakt Mount aan na 'gênante' actie tegen Nottingham Forest",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/neville-pakt-mount-aan-na-genante-actie-tegen-nottingham-forest",
+    "published": "2026-12-28T06:36:31+00:00"
+   },
+   {
+    "title": "\"Mi odio\": Nottingham Forest, Glasner si tormenta dopo il ko con il Manchester United",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/mi-odio-nottingham-forest-glasner-addossa-colpe-ko-manchester-united-2307568",
+    "published": "2026-12-27T22:41:41+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.4867711617773915,
+  "A": 1.2267904846620032
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 4,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Nott'm Forest : seulement 3.1 jours de repos"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Nott'm Forest : seulement 3.1 jours de repos."
+ ],
+ "why": [
+  "Newcastle est nettement mieux classé à l'Elo (+105 points, terrain compris).",
+  "Forme sur 5 matchs : Newcastle 9 pts, Nott'm Forest 6 pts.",
+  "Attention : Nott'm Forest : seulement 3.1 jours de repos.",
+  "Blessés ou suspendus : Newcastle 2, Nott'm Forest 1.",
+  "Météo au coup d'envoi : Ciel dégagé, 3 °C, pluie 0 mm, vent 13 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVDV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 1-2 vs Man City",
+     "V 4-1 vs Brentford",
+     "V 3-0 vs Ipswich",
+     "D 0-1 vs Sunderland",
+     "V 2-1 vs Man United"
+    ]
+   },
+   "away": {
+    "serie": "DVNNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 0-2 vs Man United",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton",
+     "N 1-1 vs Hull"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "E. Jaouen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Livramento",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Joelinton",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "M. Thiaw",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 3.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 13.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 4.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.4867711617773915,
+    "A": 1.2267904846620032
+   },
+   "saison": {
+    "home": {
+     "pour": 1.26,
+     "contre": 1.56
+    },
+    "away": {
+     "pour": 1.63,
+     "contre": 1.31
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.35,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.47,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.05,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.73,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.83,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4466359882864367,
+    "D": 0.2699721711926372,
+    "A": 0.2833918405209262
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.48218568491887986,
+    "D": 0.25935265986171846,
+    "A": 0.25846165521940173
+   },
+   "plus_de_2_5": 0.5096911621260467,
+   "les_deux_marquent": 0.5392404452242195,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Newcastle",
+   "prob": 0.482
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 4,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4822,
+   "label": "Victoire Newcastle"
+  },
+  "N": {
+   "p": 0.2594,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2585,
+   "label": "Victoire Nott'm Forest"
+  },
+  "1N": {
+   "p": 0.7415,
+   "label": "Newcastle ou nul"
+  },
+  "N2": {
+   "p": 0.5178,
+   "label": "Nul ou Nott'm Forest"
+  },
+  "12": {
+   "p": 0.7406,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9276,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7599,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5097,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2889,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2401,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4903,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7111,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8609,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5392,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4608,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7979,
+   "label": "Newcastle marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.669,
+   "label": "Nott'm Forest marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-29T19:43:43+00:00",
+ "sha256": "160603acb3d8b2e1698349abb62946cd79e1cf754c4d56a48dfd20478d6bda21"
+}

@@ -1,0 +1,402 @@
+{
+ "match_id": 5985,
+ "match": {
+  "id": 5985,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Fulham",
+  "away": "Arsenal",
+  "home_crest": "https://media.api-sports.io/football/teams/36.png",
+  "away_crest": "https://media.api-sports.io/football/teams/42.png",
+  "utc_date": "2026-12-30T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.12206999421357073,
+  "D": 0.22823581385469205,
+  "A": 0.6496941919317374
+ },
+ "final_probs": {
+  "H": 0.13519499421357073,
+  "D": 0.22823581385469205,
+  "A": 0.6365691919317373
+ },
+ "market_probs": {
+  "H": 0.14333023287349064,
+  "D": 0.21595514997679952,
+  "A": 0.6407146171497099
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Fulham x Arsenal pela Premier League: onde assistir ao vivo e horário",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/29/fulham-x-arsenal-pela-premier-league-onde-assistir-ao-vivo-e-horario.ghtml",
+    "published": "2026-12-29T17:56:16+00:00"
+   },
+   {
+    "title": "Arsenal enter talks for ‘dream’ alternative to Nusa as €100m deal ignites",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-enter-talks-juventus-star-nusa-alternative",
+    "published": "2026-12-29T15:45:25+00:00"
+   },
+   {
+    "title": "FIVE reasons Arsenal could cancel Antonio Nusa transfer in January revealed despite agreement in place",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/five-reasons-arsenal-cancel-antonio-nusa-transfer-january-revealed-agreement",
+    "published": "2026-12-29T15:56:29+00:00"
+   },
+   {
+    "title": "Arsenal : Reims veut passer à l’action pour Ife Ibrahim",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8684626366978037175-arsenal-reims-veut-passer-a-laction-pour-ife-ibrahim",
+    "published": "2026-12-29T17:02:36+00:00"
+   },
+   {
+    "title": "Record-breaking Arsenal transfer approved as Berta sends clear nine-word message",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-transfer-record-breaking-approved-rieder-augsburg-berta-clear-message",
+    "published": "2026-12-29T12:00:56+00:00"
+   },
+   {
+    "title": "Striker or No. 10: Where should Arsenal boss Cushing play Russo?",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50901691/arsenal-women-alessia-russo-nick-cushing",
+    "published": "2026-12-29T11:17:36+00:00"
+   },
+   {
+    "title": "Fulham x Arsenal - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/30-12-2026/Fulham-Arsenal.ghtml",
+    "published": "2026-12-29T13:28:22+00:00"
+   },
+   {
+    "title": "Arsenal x Ipswich - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/02-01-2027/Arsenal-ipswich-town.ghtml",
+    "published": "2026-12-29T13:35:11+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "0-1",
+ "expected_goals": {
+  "H": 0.7660782151672293,
+  "A": 1.7025485209716387
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Arsenal : seulement 3.0 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fulham joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Fulham : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 65%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Arsenal : seulement 3.0 jours de repos.",
+  "Fulham joue le maintien (motivation forte).",
+  "Fulham : 4 blessés ou suspendus.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Arsenal est nettement mieux classé à l'Elo (+236 points, terrain compris).",
+  "Forme sur 5 matchs : Fulham 2 pts, Arsenal 8 pts.",
+  "Attention : Arsenal : seulement 3.0 jours de repos.",
+  "Blessés ou suspendus : Fulham 4, Arsenal 2.",
+  "Météo au coup d'envoi : Partiellement nuageux, 7 °C, pluie 0 mm, vent 17 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDDNN",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 0-4 vs Brighton",
+     "D 0-3 vs Leeds",
+     "D 0-2 vs Brentford",
+     "N 2-2 vs Everton",
+     "N 1-1 vs Tottenham"
+    ]
+   },
+   "away": {
+    "serie": "NVVDN",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs Crystal Palace",
+     "V 3-2 vs Man United",
+     "V 4-1 vs Bournemouth",
+     "D 2-4 vs Real Madrid",
+     "N 1-1 vs Tottenham"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "O. Bobb",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. King",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Lecomte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Sessegnon",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Saka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Zubimendi",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 7.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 16.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 2,
+   "away_wins": 3,
+   "goals_avg": 2.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.7660782151672293,
+    "A": 1.7025485209716387
+   },
+   "saison": {
+    "home": {
+     "pour": 1.29,
+     "contre": 1.73
+    },
+    "away": {
+     "pour": 1.74,
+     "contre": 1.08
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.47,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 4.4,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 6.25,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.7,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.85,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.14333023287349064,
+    "D": 0.21595514997679952,
+    "A": 0.6407146171497099
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.13519499421357073,
+    "D": 0.22823581385469205,
+    "A": 0.6365691919317373
+   },
+   "plus_de_2_5": 0.4481121497267734,
+   "les_deux_marquent": 0.4017159777510776,
+   "score_probable": "0-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Arsenal",
+   "prob": 0.637
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1352,
+   "label": "Victoire Fulham"
+  },
+  "N": {
+   "p": 0.2282,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.6366,
+   "label": "Victoire Arsenal"
+  },
+  "1N": {
+   "p": 0.3634,
+   "label": "Fulham ou nul"
+  },
+  "N2": {
+   "p": 0.8648,
+   "label": "Nul ou Arsenal"
+  },
+  "12": {
+   "p": 0.7718,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9097,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7118,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4481,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2357,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2882,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5519,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7643,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8953,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4017,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5983,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.474,
+   "label": "Fulham marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8374,
+   "label": "Arsenal marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2026-12-29T19:43:43+00:00",
+ "sha256": "a4556266627922ad86ecae21057e28c4a157c6ec91f8516b6bb2fa83330986ae"
+}
