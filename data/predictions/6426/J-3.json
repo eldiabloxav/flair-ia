@@ -1,0 +1,402 @@
+{
+ "match_id": 6426,
+ "match": {
+  "id": 6426,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Cagliari",
+  "away": "Genoa",
+  "home_crest": "https://media.api-sports.io/football/teams/490.png",
+  "away_crest": "https://media.api-sports.io/football/teams/495.png",
+  "utc_date": "2027-01-02T11:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.378995387333035,
+  "D": 0.3019982191211748,
+  "A": 0.3190063935457903
+ },
+ "final_probs": {
+  "H": 0.374620387333035,
+  "D": 0.3019982191211748,
+  "A": 0.3233813935457903
+ },
+ "market_probs": {
+  "H": 0.33653994088829503,
+  "D": 0.3196566662617919,
+  "A": 0.3438033928499129
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Napoli, dopo André è il momento delle uscite. Il punto su De Bruyne, Rrahmani, Neres e Lang. Con Lucca al Genoa, caccia al sostituto. C’è sempre l’opzione Zirkzee. Roma, resiste la candidatura di Gittens. Hermoso rinnova fino al 2029",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/editoriale/napoli-andre-uscite-punto-de-bruyne-rrahmani-neres-lang-lucca-genoa-caccia-sostituto-roma-resiste-ca-2308173",
+    "published": "2026-12-29T22:30:59+00:00"
+   },
+   {
+    "title": "Cagliari, idea Sulemana per il centrocampo. Ma il Sassuolo vuole trattenere il ghanese",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/cagliari-idea-sulemana-centrocampo-sassuolo-vuole-trattenere-ghanese-2308221",
+    "published": "2026-12-29T23:15:36+00:00"
+   },
+   {
+    "title": "Genoa, si ferma Messias per un problema al polpaccio. Salta Cagliari",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/serie-a-messias-ferma-problema-polpaccio-salta-cagliari-2308176",
+    "published": "2026-12-29T20:22:10+00:00"
+   },
+   {
+    "title": "Mina agent lashes out at Cagliari over lack of respect",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/mina-agent-cagliari-over-lack-of-respect/",
+    "published": "2026-12-29T15:47:30+00:00"
+   },
+   {
+    "title": "Report: Lucca agreement reached between Napoli and Genoa",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/lucca-agreement-between-napoli-and-genoa/",
+    "published": "2026-12-29T14:05:59+00:00"
+   },
+   {
+    "title": "Lucca al Genoa, ci siamo: arriva in prestito, firma a un passo. Vitinha verso il Cagliari",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/2026/12/29-153572667/lucca_al_genoa_ci_siamo_arriva_in_prestito_firma_a_un_passo_vitinha_verso_il_cagliari/",
+    "published": "2026-12-29T12:27:06+00:00"
+   },
+   {
+    "title": "Vitinha al Cagliari: la trattativa con De Rossi e quella sfida con il Genoa",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/cagliari/2026/12/29-153570523/vitinha_al_cagliari_la_trattativa_con_de_rossi_e_quella_sfida_con_il_genoa/",
+    "published": "2026-12-29T09:55:04+00:00"
+   },
+   {
+    "title": "Zirkzee dice Italia: Como-Napoli, sfida per l’attaccante. Genoa: Lucca, Comotto e il rinnovo di Vasquez al 2030",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/27-153533643/zirkzee_dice_italia_como-napoli_sfida_per_lattaccante_genoa_lucca_comotto_e_il_rinnovo_di_vasquez_al_2030/",
+    "published": "2026-12-27T10:02:58+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.0215434879723748,
+  "A": 0.9766841384619318
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 39,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Cagliari (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Cagliari (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.0 buts attendus) : un seul but peut tout changer"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Cagliari (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Le favori du marché n'est pas celui du modèle.",
+  "Match attendu fermé (2.0 buts attendus) : un seul but peut tout changer.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Cagliari 1 pts, Genoa 4 pts.",
+  "Buts attendus par le modèle : 1.0 – 1.0.",
+  "Blessés ou suspendus : Cagliari 1, Genoa 2.",
+  "Météo au coup d'envoi : Couvert, 16 °C, pluie 0 mm, vent 13 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-1 vs Torino",
+     "N 0-0 vs Venezia",
+     "D 1-3 vs Fiorentina",
+     "D 0-1 vs Milan",
+     "D 0-2 vs Como"
+    ]
+   },
+   "away": {
+    "serie": "DDNDV",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-2 vs Udinese",
+     "D 0-3 vs Atalanta",
+     "N 2-2 vs Torino",
+     "D 0-4 vs Inter",
+     "V 2-0 vs Sassuolo"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "Riyad Idrissi",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "L. Colombo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Nuredini",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 15.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 12.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 3,
+   "away_wins": 2,
+   "goals_avg": 3.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.0215434879723748,
+    "A": 0.9766841384619318
+   },
+   "saison": {
+    "home": {
+     "pour": 1.05,
+     "contre": 1.7
+    },
+    "away": {
+     "pour": 0.97,
+     "contre": 1.49
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.65,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 3.05,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.65,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 2.3,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.44,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.33653994088829503,
+    "D": 0.3196566662617919,
+    "A": 0.3438033928499129
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.374620387333035,
+    "D": 0.3019982191211748,
+    "A": 0.3233813935457903
+   },
+   "plus_de_2_5": 0.3228438385169156,
+   "les_deux_marquent": 0.39475842979204984,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Cagliari",
+   "prob": 0.375
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 39,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3746,
+   "label": "Victoire Cagliari"
+  },
+  "N": {
+   "p": 0.302,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3234,
+   "label": "Victoire Genoa"
+  },
+  "1N": {
+   "p": 0.6766,
+   "label": "Cagliari ou nul"
+  },
+  "N2": {
+   "p": 0.6254,
+   "label": "Nul ou Genoa"
+  },
+  "12": {
+   "p": 0.698,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8673,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.5906,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3228,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1426,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.4094,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6772,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8574,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9475,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.3948,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.6052,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6522,
+   "label": "Cagliari marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6099,
+   "label": "Genoa marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-29T23:31:03+00:00",
+ "sha256": "db01c7d6b2228608356ccc35fabd45d46e0cc609dc6f0a72d6fa80d4eea5996a"
+}

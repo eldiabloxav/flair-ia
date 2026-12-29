@@ -1,0 +1,18 @@
+{
+ "day": "2027-01-01",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 5992,
+   "match": "Leeds - Everton",
+   "competition": "Premier League",
+   "utc_date": "2027-01-01T20:00:00+00:00",
+   "selection": "H",
+   "label": "Victoire Leeds",
+   "prob": 0.568,
+   "price": 1.85,
+   "noted_at": "2026-12-29T23:30:42+00:00"
+  }
+ ],
+ "combos": []
+}
