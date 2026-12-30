@@ -228,6 +228,66 @@
    "prob": 0.299,
    "price": 3.6,
    "noted_at": "2026-12-30T06:42:17+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5988,
+   "match": "Man United - Sunderland",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "1N",
+   "label": "Man United ou nul",
+   "prob": 0.8,
+   "price": null,
+   "noted_at": "2026-12-30T18:42:13+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5985,
+   "match": "Fulham - Arsenal",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.8,
+   "price": null,
+   "noted_at": "2026-12-30T18:42:13+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5986,
+   "match": "Coventry - Brentford",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "EXT_MARQUE",
+   "label": "Brentford marque",
+   "prob": 0.8692,
+   "price": null,
+   "noted_at": "2026-12-30T18:42:13+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5985,
+   "match": "Fulham - Arsenal",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "A",
+   "label": "Victoire Arsenal",
+   "prob": 0.7,
+   "price": 1.55,
+   "noted_at": "2026-12-30T18:42:13+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5991,
+   "match": "Ipswich - Chelsea",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T20:15:00+00:00",
+   "selection": "O25",
+   "label": "Plus de 2,5 buts",
+   "prob": 0.65,
+   "price": 1.68,
+   "noted_at": "2026-12-30T18:42:13+00:00"
   }
  ],
  "combos": [
@@ -568,6 +628,37 @@
    ],
    "prob": 0.316,
    "noted_at": "2026-12-30T00:10:29+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5988,
+     "1N"
+    ],
+    [
+     5985,
+     "12"
+    ],
+    [
+     5986,
+     "EXT_MARQUE"
+    ],
+    [
+     5987,
+     "-4.5"
+    ],
+    [
+     5990,
+     "DOM_MARQUE"
+    ],
+    [
+     5991,
+     "N2"
+    ]
+   ],
+   "prob": 0.315,
+   "noted_at": "2026-12-30T18:42:13+00:00"
   }
  ]
 }

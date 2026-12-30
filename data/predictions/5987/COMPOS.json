@@ -1,0 +1,522 @@
+{
+ "match_id": 5987,
+ "match": {
+  "id": 5987,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Newcastle",
+  "away": "Nott'm Forest",
+  "home_crest": "https://media.api-sports.io/football/teams/34.png",
+  "away_crest": "https://media.api-sports.io/football/teams/65.png",
+  "utc_date": "2026-12-30T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4806148292378096,
+  "D": 0.260942146791719,
+  "A": 0.2584430239704713
+ },
+ "final_probs": {
+  "H": 0.51,
+  "D": 0.25,
+  "A": 0.24
+ },
+ "market_probs": {
+  "H": 0.47601631734421157,
+  "D": 0.2644535096356731,
+  "A": 0.25953017302011533
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.51,
+   "D": 0.25,
+   "A": 0.24
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.51,
+     "D": 0.25,
+     "A": 0.24
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "elo.probs.H",
+      "reason": "L'avantage Elo à domicile est marqué (52.6% contre 48.1% en modèle statistique)."
+     },
+     {
+      "direction": "draw",
+      "points": -2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise est élevé (4/10), notamment en raison du faible repos de Nottingham Forest (3.1 jours)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Newcastle présente une forme à domicile contrastée (2 victoires, 2 défaites sur les 5 derniers matchs) mais avec des performances offensives solides (10 buts marqués).",
+     "Nott'm Forest, en difficulté en déplacement (0 victoire, 3 matchs nuls sur les 5 derniers matchs à l'extérieur), souffre d'un manque de repos critique.",
+     "Les confrontations directes montrent une tendance à des matchs ouverts (4 buts en moyenne, 5 matchs avec buts des deux côtés sur 6)."
+    ],
+    "doubts": [
+     "L'absence de compositions officielles pourrait masquer des changements tactiques impactants.",
+     "Les blessures en série chez Newcastle (5 absences notables) pourraient affaiblir leur attaque malgré leur forme récente.",
+     "Les rumeurs de transferts (Araújo, Éderson) pourraient distraire les joueurs de Nottingham Forest."
+    ],
+    "summary": "Newcastle mise sur son avantage Elo à domicile (1554 vs 1509) et sa dynamique offensive (10 buts en 5 matchs) pour dominer, mais la fatigue de Nott'm Forest (3.1 jours de repos) et ses absences clés (Savona, Jaouen) compliquent la tâche. Les confrontations passées (4 buts de moyenne) et les xG (1.49 vs 1.23) suggèrent un match ouvert, avec une probabilité élevée de buts des deux côtés (65%). Le score le plus probable reste un match nul (1-1), mais Newcastle a légèrement l'avantage (51% de chances).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.52,
+     "BTTS": 0.65
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.51,
+     "D": 0.25,
+     "A": 0.24
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "elo.probs.H",
+      "reason": "L'avantage Elo à domicile est marqué (52.6% contre 48.1% en modèle statistique)."
+     },
+     {
+      "direction": "draw",
+      "points": -2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise est élevé (4/10), notamment en raison du faible repos de Nottingham Forest (3.1 jours)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Newcastle présente une forme à domicile contrastée (2 victoires, 2 défaites sur les 5 derniers matchs) mais avec des performances offensives solides (10 buts marqués).",
+     "Nott'm Forest, en difficulté en déplacement (0 victoire, 3 matchs nuls sur les 5 derniers matchs à l'extérieur), souffre d'un manque de repos critique.",
+     "Les confrontations directes montrent une tendance à des matchs ouverts (4 buts en moyenne, 5 matchs avec buts des deux côtés sur 6)."
+    ],
+    "doubts": [
+     "L'absence de compositions officielles pourrait masquer des changements tactiques impactants.",
+     "Les blessures en série chez Newcastle (5 absences notables) pourraient affaiblir leur attaque malgré leur forme récente.",
+     "Les rumeurs de transferts (Araújo, Éderson) pourraient distraire les joueurs de Nottingham Forest."
+    ],
+    "summary": "Newcastle mise sur son avantage Elo à domicile (1554 vs 1509) et sa dynamique offensive (10 buts en 5 matchs) pour dominer, mais la fatigue de Nott'm Forest (3.1 jours de repos) et ses absences clés (Savona, Jaouen) compliquent la tâche. Les confrontations passées (4 buts de moyenne) et les xG (1.49 vs 1.23) suggèrent un match ouvert, avec une probabilité élevée de buts des deux côtés (65%). Le score le plus probable reste un match nul (1-1), mais Newcastle a légèrement l'avantage (51% de chances).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.52,
+     "BTTS": 0.65
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.51,
+   "D": 0.25,
+   "A": 0.24
+  },
+  "raw_average": {
+   "H": 0.51,
+   "D": 0.25,
+   "A": 0.24
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Watch Newcastle United vs Nottingham Forest: Live streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-nottingham-forest-premier-league-2026-27",
+    "published": "2026-12-30T16:50:00+00:00"
+   },
+   {
+    "title": "Nottingham und Sporting verhandeln über Araújo – Wäre Rekord-Wintertransfer",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/nottingham-und-sporting-verhandeln-uber-araujo-lissabon-wird-forests-teuerste-einkaufsgegend/view/news/493235",
+    "published": "2026-12-30T13:56:08+00:00"
+   },
+   {
+    "title": "Man Utd transfer already approved? Nottingham Forest in talks for £40m Red Devils target",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-transfer-already-approved-nottingham-forest-in-talks-for-40m-red-devils-target",
+    "published": "2026-12-30T13:20:33+00:00"
+   },
+   {
+    "title": "Everton set to beat Man Utd, Newcastle to seal January double deal with Toffees ‘close to agreement’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/everton-set-beat-man-utd-newcastle-seal-january-double-deal-toffees-close-agreement",
+    "published": "2026-12-30T13:38:53+00:00"
+   },
+   {
+    "title": "Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/nottingham-forest-push-for-araujo-ederson/",
+    "published": "2026-12-30T13:33:52+00:00"
+   },
+   {
+    "title": "'Sean Steur is bij Newcastle United op het verkeerde podium beland'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/sean-steur-is-bij-newcastle-united-op-het-verkeerde-podium-beland",
+    "published": "2026-12-29T16:45:00+00:00"
+   },
+   {
+    "title": "Chelsea x Newcastle - Campeonato Inglês 2026/27 - globoesporte.com",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/03-01-2027/Chelsea-Newcastle.ghtml",
+    "published": "2026-12-29T13:38:05+00:00"
+   },
+   {
+    "title": "Glasner lobt Jaissles Newcastle: \"Jeder rennt 36 km/h\"",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/glasner-lobt-jaissles-newcastle-jeder-rennt-36-km-h-1284746/video#omrss",
+    "published": "2026-12-29T08:32:42+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.4853562026508011,
+  "A": 1.2336602809974
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 4,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Nott'm Forest : seulement 3.1 jours de repos"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Nott'm Forest : seulement 3.1 jours de repos."
+ ],
+ "why": [
+  "Newcastle est nettement mieux classé à l'Elo (+105 points, terrain compris).",
+  "Forme sur 5 matchs : Newcastle 9 pts, Nott'm Forest 6 pts.",
+  "Attention : Nott'm Forest : seulement 3.1 jours de repos.",
+  "Blessés ou suspendus : Newcastle 2, Nott'm Forest 1.",
+  "Météo au coup d'envoi : Couvert, 4 °C, pluie 0 mm, vent 6 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVDV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 1-2 vs Man City",
+     "V 4-1 vs Brentford",
+     "V 3-0 vs Ipswich",
+     "D 0-1 vs Sunderland",
+     "V 2-1 vs Man United"
+    ]
+   },
+   "away": {
+    "serie": "DVNNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 0-2 vs Man United",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton",
+     "N 1-1 vs Hull"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "E. Jaouen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Livramento",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Joelinton",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "M. Thiaw",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 3.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 6.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 4.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.4853562026508011,
+    "A": 1.2336602809974
+   },
+   "saison": {
+    "home": {
+     "pour": 1.26,
+     "contre": 1.56
+    },
+    "away": {
+     "pour": 1.63,
+     "contre": 1.31
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.8,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.7,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.9,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.66,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.92,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.47601631734421157,
+    "D": 0.2644535096356731,
+    "A": 0.25953017302011533
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.51,
+    "D": 0.25,
+    "A": 0.24
+   },
+   "plus_de_2_5": 0.5110217149731251,
+   "les_deux_marquent": 0.5413197856362899,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Newcastle",
+   "prob": 0.51
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 4,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Newcastle mise sur son avantage Elo à domicile (1554 vs 1509) et sa dynamique offensive (10 buts en 5 matchs) pour dominer, mais la fatigue de Nott'm Forest (3.1 jours de repos) et ses absences clés (Savona, Jaouen) compliquent la tâche. Les confrontations passées (4 buts de moyenne) et les xG (1.49 vs 1.23) suggèrent un match ouvert, avec une probabilité élevée de buts des deux côtés (65%). Le score le plus probable reste un match nul (1-1), mais Newcastle a légèrement l'avantage (51% de chances)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.51,
+   "label": "Victoire Newcastle"
+  },
+  "N": {
+   "p": 0.25,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.24,
+   "label": "Victoire Nott'm Forest"
+  },
+  "1N": {
+   "p": 0.76,
+   "label": "Newcastle ou nul"
+  },
+  "N2": {
+   "p": 0.49,
+   "label": "Nul ou Nott'm Forest"
+  },
+  "12": {
+   "p": 0.75,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9271,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7618,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.511,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2901,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2382,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.489,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7099,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8601,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5413,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4587,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7981,
+   "label": "Newcastle marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6703,
+   "label": "Nott'm Forest marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.51,
+   "N": 0.25,
+   "2": 0.24,
+   "1N": 0.76,
+   "N2": 0.49,
+   "12": 0.75,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.52,
+   "+3.5": 0.48,
+   "BTTS_O": 0.65,
+   "BTTS_N": 0.35
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2026-12-30T18:45:41+00:00",
+ "sha256": "9ea6ab239cc52fdeb72e9145acba48e1790f17b073a41f8152782de4b11fbfc9"
+}

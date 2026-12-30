@@ -1,0 +1,631 @@
+{
+ "match_id": 5989,
+ "match": {
+  "id": 5989,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Crystal Palace",
+  "away": "Bournemouth",
+  "home_crest": "https://media.api-sports.io/football/teams/52.png",
+  "away_crest": "https://media.api-sports.io/football/teams/35.png",
+  "utc_date": "2026-12-30T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.28116490341478767,
+  "D": 0.24881434397160762,
+  "A": 0.47002075261360476
+ },
+ "final_probs": {
+  "H": 0.283125,
+  "D": 0.25,
+  "A": 0.466875
+ },
+ "market_probs": {
+  "H": 0.26029370614875996,
+  "D": 0.26815972474116756,
+  "A": 0.4715465691100725
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.27,
+   "D": 0.25,
+   "A": 0.48
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.27,
+     "D": 0.25,
+     "A": 0.48
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 2.5,
+      "data_ref": "elo.rating_away",
+      "reason": "Écart Elo de 131 points en faveur de Bournemouth, malgré les absences."
+     },
+     {
+      "direction": "home",
+      "points": -1.5,
+      "data_ref": "contexte.home.stakes",
+      "reason": "Crystal Palace en zone rouge avec motivation forte pour éviter la relégation."
+     },
+     {
+      "direction": "away",
+      "points": 1.8,
+      "data_ref": "forme_exterieur",
+      "reason": "Bournemouth en difficulté avec 3 défaites en 5 matchs."
+     },
+     {
+      "direction": "home",
+      "points": 1.2,
+      "data_ref": "forme_domicile",
+      "reason": "Crystal Palace invaincu sur ses 4 derniers matchs à domicile."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Crystal Palace, en difficulté au classement, a un avantage motivationnel malgré des absences majeures (7 joueurs).",
+     "Bournemouth, favori selon l'Elo, souffre de blessures (9 absents) et d'une forme récente médiocre (3 défaites en 5 matchs).",
+     "Les confrontations directes montrent un équilibre (3 nuls, 3 défaites à l'extérieur pour Palace), mais les absences pourraient peser."
+    ],
+    "doubts": [
+     "Les absences massives des deux côtés pourraient perturber les schémas tactiques et rendre le match imprévisible.",
+     "La fatigue de Crystal Palace (seulement 3 jours de repos) pourrait limiter son impact malgré sa motivation.",
+     "Les actualités récentes (transfers, recrutements) pourraient distraire les joueurs et affecter leur concentration."
+    ],
+    "summary": "Crystal Palace, en zone rouge, affiche une forme récente solide (4 matchs sans défaite) mais doit composer avec 7 absents, dont des titulaires clés. Bournemouth, malgré un Elo favorable (1596 vs 1465), peine avec 9 blessés et 3 défaites en 5 matchs. Les xG (1.31 vs 1.71) suggèrent un match ouvert, mais les absences pourraient réduire l'efficacité offensive. Verdict : Bournemouth favori (48%), mais Crystal Palace pourrait résister grâce à sa motivation. Probabilité ajustée à 48% pour l'extérieur après prise en compte des absences et de la forme récente.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.41,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.27,
+     "D": 0.25,
+     "A": 0.48
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 2.5,
+      "data_ref": "elo.rating_away",
+      "reason": "Écart Elo de 131 points en faveur de Bournemouth, malgré les absences."
+     },
+     {
+      "direction": "home",
+      "points": -1.5,
+      "data_ref": "contexte.home.stakes",
+      "reason": "Crystal Palace en zone rouge avec motivation forte pour éviter la relégation."
+     },
+     {
+      "direction": "away",
+      "points": 1.8,
+      "data_ref": "forme_exterieur",
+      "reason": "Bournemouth en difficulté avec 3 défaites en 5 matchs."
+     },
+     {
+      "direction": "home",
+      "points": 1.2,
+      "data_ref": "forme_domicile",
+      "reason": "Crystal Palace invaincu sur ses 4 derniers matchs à domicile."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Crystal Palace, en difficulté au classement, a un avantage motivationnel malgré des absences majeures (7 joueurs).",
+     "Bournemouth, favori selon l'Elo, souffre de blessures (9 absents) et d'une forme récente médiocre (3 défaites en 5 matchs).",
+     "Les confrontations directes montrent un équilibre (3 nuls, 3 défaites à l'extérieur pour Palace), mais les absences pourraient peser."
+    ],
+    "doubts": [
+     "Les absences massives des deux côtés pourraient perturber les schémas tactiques et rendre le match imprévisible.",
+     "La fatigue de Crystal Palace (seulement 3 jours de repos) pourrait limiter son impact malgré sa motivation.",
+     "Les actualités récentes (transfers, recrutements) pourraient distraire les joueurs et affecter leur concentration."
+    ],
+    "summary": "Crystal Palace, en zone rouge, affiche une forme récente solide (4 matchs sans défaite) mais doit composer avec 7 absents, dont des titulaires clés. Bournemouth, malgré un Elo favorable (1596 vs 1465), peine avec 9 blessés et 3 défaites en 5 matchs. Les xG (1.31 vs 1.71) suggèrent un match ouvert, mais les absences pourraient réduire l'efficacité offensive. Verdict : Bournemouth favori (48%), mais Crystal Palace pourrait résister grâce à sa motivation. Probabilité ajustée à 48% pour l'extérieur après prise en compte des absences et de la forme récente.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.41,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.27,
+   "D": 0.25,
+   "A": 0.48
+  },
+  "raw_average": {
+   "H": 0.27,
+   "D": 0.25,
+   "A": 0.48
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": -100
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": -100
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Man Utd: Romano reveals ex-Crystal Palace man ‘ready’ for Old Trafford move after ‘decision made’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-romano-reveals-ex-crystal-palace-man-ready-old-trafford-move-decision-made",
+    "published": "2026-12-30T16:26:34+00:00"
+   },
+   {
+    "title": "How to watch Crystal Palace vs Bournemouth: Live streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-crystal-palace-vs-bournemouth-premier-league-2026-27",
+    "published": "2026-12-30T17:10:00+00:00"
+   },
+   {
+    "title": "Douglas Freedman, ex-directeur sportif de Crystal Palace, pourrait être recruté par Manchester United",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Douglas-freedman-ex-directeur-sportif-de-crystal-palace-pourrait-etre-recrute-par-manchester-united/1753848#at_medium=RSS_feeds",
+    "published": "2026-12-30T14:07:04+00:00"
+   },
+   {
+    "title": "Man Utd: Bournemouth man reaches decision on joining Red Devils amid deal ‘very close’ claim",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-bournemouth-man-reaches-verdict-joining-red-devils-deal-very-close-claim",
+    "published": "2026-12-30T08:52:41+00:00"
+   },
+   {
+    "title": "Man Utd: Bournemouth man now ‘one step away from joining’ Red Devils with deal ‘very close’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-bournemouth-man-now-one-step-away-joining-red-devils-deal-very-close",
+    "published": "2026-12-29T20:25:12+00:00"
+   },
+   {
+    "title": "Kelly wanted by Manchester United, Sunderland and Crystal Palace",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/kelly-manchester-united-sunderland-palace/",
+    "published": "2026-12-29T17:56:44+00:00"
+   },
+   {
+    "title": "Report ex-Roma chief Tiago Pinto ready for Manchester United job after Bournemouth",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/report-ex-roma-tiago-pinto-manchester-united/",
+    "published": "2026-12-29T19:25:32+00:00"
+   },
+   {
+    "title": "Ben Gannon-Doak insider makes Celtic transfer request with Bournemouth stance on loan 'quick fix' clear",
+    "source": "dailyrecord.co.uk",
+    "link": "https://www.dailyrecord.co.uk/sport/football/football-transfer-news/gannon-doak-celtic-insider-transfer-38020433",
+    "published": "2026-12-29T13:08:04+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": -100
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3106557263420717,
+  "A": 1.705786965520009
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 50,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Crystal Palace : seulement 3.0 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Crystal Palace joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Bournemouth (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Crystal Palace est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Bournemouth (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Crystal Palace : 7 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Bournemouth : 9 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 47%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Bournemouth : 9 blessés ou suspendus.",
+  "Bournemouth (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Crystal Palace joue le maintien (motivation forte).",
+  "3 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Bournemouth est nettement mieux classé à l'Elo (+70 points, terrain compris).",
+  "Forme sur 5 matchs : Crystal Palace 7 pts, Bournemouth 1 pts.",
+  "Attention : Crystal Palace : seulement 3.0 jours de repos.",
+  "Blessés ou suspendus : Crystal Palace 7, Bournemouth 9.",
+  "Météo au coup d'envoi : Partiellement nuageux, 8 °C, pluie 0 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NNVNN",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 1-1 vs Arsenal",
+     "N 2-2 vs Sunderland",
+     "V 2-1 vs Man United",
+     "N 2-2 vs Jagiellonia",
+     "N 3-3 vs Aston Villa"
+    ]
+   },
+   "away": {
+    "serie": "DNDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-1 vs Tottenham",
+     "N 1-1 vs Coventry",
+     "D 1-4 vs Arsenal",
+     "D 2-3 vs Plzen",
+     "D 0-2 vs Hull"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "B. Chilwell",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Doucoure",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Z. Gozo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Guessand",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Lerma",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Pino",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "C. Riad",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Mitchell",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "I. Sarr",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "M. Aarons",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Araujo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Diakite",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "F. Forster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Gannon-Doak",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Jebbison",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Milosavljevic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Sanchez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Toth",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 7.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 17.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 3,
+   "away_wins": 3,
+   "goals_avg": 2.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3106557263420717,
+    "A": 1.705786965520009
+   },
+   "saison": {
+    "home": {
+     "pour": 1.28,
+     "contre": 2.02
+    },
+    "away": {
+     "pour": 1.77,
+     "contre": 1.37
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.05,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.43,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.62,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.97,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.26029370614875996,
+    "D": 0.26815972474116756,
+    "A": 0.4715465691100725
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.283125,
+    "D": 0.25,
+    "A": 0.466875
+   },
+   "plus_de_2_5": 0.5804827201528379,
+   "les_deux_marquent": 0.6022030469354832,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Bournemouth",
+   "prob": 0.467
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 50,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Crystal Palace, en zone rouge, affiche une forme récente solide (4 matchs sans défaite) mais doit composer avec 7 absents, dont des titulaires clés. Bournemouth, malgré un Elo favorable (1596 vs 1465), peine avec 9 blessés et 3 défaites en 5 matchs. Les xG (1.31 vs 1.71) suggèrent un match ouvert, mais les absences pourraient réduire l'efficacité offensive. Verdict : Bournemouth favori (48%), mais Crystal Palace pourrait résister grâce à sa motivation. Probabilité ajustée à 48% pour l'extérieur après prise en compte des absences et de la forme récente."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2831,
+   "label": "Victoire Crystal Palace"
+  },
+  "N": {
+   "p": 0.25,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4669,
+   "label": "Victoire Bournemouth"
+  },
+  "1N": {
+   "p": 0.5331,
+   "label": "Crystal Palace ou nul"
+  },
+  "N2": {
+   "p": 0.7169,
+   "label": "Nul ou Bournemouth"
+  },
+  "12": {
+   "p": 0.75,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9447,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8096,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5805,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3565,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1904,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4195,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6435,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8125,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6022,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3978,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7251,
+   "label": "Crystal Palace marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8218,
+   "label": "Bournemouth marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.27,
+   "N": 0.25,
+   "2": 0.48,
+   "1N": 0.52,
+   "N2": 0.73,
+   "12": 0.75,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.41,
+   "+3.5": 0.59,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2026-12-30T18:45:04+00:00",
+ "sha256": "930e5b23bbfc37193fec10849cc74046a6af027b18813d72ca2fa4b607fcc08e"
+}
