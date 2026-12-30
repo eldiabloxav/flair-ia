@@ -216,6 +216,18 @@
    "prob": 0.8006,
    "price": null,
    "noted_at": "2026-12-30T00:10:29+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 5989,
+   "match": "Crystal Palace - Bournemouth",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "H",
+   "label": "Crystal Palace gagne",
+   "prob": 0.299,
+   "price": 3.6,
+   "noted_at": "2026-12-30T06:42:17+00:00"
   }
  ],
  "combos": [
