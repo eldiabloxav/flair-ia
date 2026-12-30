@@ -1,0 +1,381 @@
+{
+ "match_id": 5995,
+ "match": {
+  "id": 5995,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Arsenal",
+  "away": "Ipswich",
+  "home_crest": "https://media.api-sports.io/football/teams/42.png",
+  "away_crest": "https://media.api-sports.io/football/teams/57.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.873918767733099,
+  "D": 0.09764036103830044,
+  "A": 0.028440871228600485
+ },
+ "final_probs": {
+  "H": 0.8607937677330991,
+  "D": 0.09764036103830045,
+  "A": 0.04156587122860049
+ },
+ "market_probs": {
+  "H": 0.793191976079916,
+  "D": 0.13019288986691033,
+  "A": 0.0766151340531737
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -75,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -75,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Arsenal tipped to sell Viktor Gyokeres and sign replacement in January – ‘it’s not worked’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-tipped-sell-viktor-gyokeres-sign-replacement-january",
+    "published": "2026-12-29T22:21:50+00:00"
+   },
+   {
+    "title": "VÍDEO: Manchester City empata e falha aproximação ao líder Arsenal",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/manchester-city/video-manchester-city-empata-e-falha-aproximacao-ao-lider-arsenal",
+    "published": "2026-12-29T22:10:00+00:00"
+   },
+   {
+    "title": "0-0: El City, con Donnarumma suplente, tropieza y no logra situarse a un punto del Arsenal",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261229/1004268168/manchester-city.html",
+    "published": "2026-12-29T22:10:43+00:00"
+   },
+   {
+    "title": "Arsenal must use 'special talent' Dowman - Arteta",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-29T22:31:51+00:00"
+   },
+   {
+    "title": "Fulham x Arsenal pela Premier League: onde assistir ao vivo e horário",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/29/fulham-x-arsenal-pela-premier-league-onde-assistir-ao-vivo-e-horario.ghtml",
+    "published": "2026-12-29T17:56:16+00:00"
+   },
+   {
+    "title": "Arsenal enter talks for ‘dream’ alternative to Nusa as €100m deal ignites",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-enter-talks-juventus-star-nusa-alternative",
+    "published": "2026-12-29T15:45:25+00:00"
+   },
+   {
+    "title": "FIVE reasons Arsenal could cancel Antonio Nusa transfer in January revealed despite agreement in place",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/five-reasons-arsenal-cancel-antonio-nusa-transfer-january-revealed-agreement",
+    "published": "2026-12-29T15:56:29+00:00"
+   },
+   {
+    "title": "Aluko likely to lead Ipswich in next two games",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-29T17:20:53+00:00"
+   }
+  ],
+  "applied_points_home": -1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -75,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.774938458984138,
+  "A": 0.5825529042534074
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 15,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Ipswich joue le maintien (motivation forte)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 87%, le favori perd ou fait nul environ 1 fois sur 10.",
+  "Ipswich joue le maintien (motivation forte).",
+  "Écart notable avec le marché (8 pts)."
+ ],
+ "why": [
+  "Arsenal est nettement mieux classé à l'Elo (+499 points, terrain compris).",
+  "Forme sur 5 matchs : Arsenal 8 pts, Ipswich 1 pts.",
+  "Buts attendus par le modèle : 2.8 – 0.6.",
+  "Blessés ou suspendus : Arsenal 2, Ipswich 2.",
+  "Météo au coup d'envoi : Plutôt dégagé, 5 °C, pluie 0 mm, vent 9 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVDN",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs Crystal Palace",
+     "V 3-2 vs Man United",
+     "V 4-1 vs Bournemouth",
+     "D 2-4 vs Real Madrid",
+     "N 1-1 vs Tottenham"
+    ]
+   },
+   "away": {
+    "serie": "NDDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "N 0-0 vs Brentford",
+     "D 0-4 vs Brighton",
+     "D 0-3 vs Newcastle",
+     "D 1-2 vs Leeds",
+     "D 0-2 vs Coventry"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "B. Saka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Zubimendi",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "D. Furlong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Palacios",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 5.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 8.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 2,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.774938458984138,
+    "A": 0.5825529042534074
+   },
+   "saison": {
+    "home": {
+     "pour": 1.74,
+     "contre": 1.08
+    },
+    "away": {
+     "pour": 1.13,
+     "contre": 1.94
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 12.5,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 7.5,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.18,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.793191976079916,
+    "D": 0.13019288986691033,
+    "A": 0.0766151340531737
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.8607937677330991,
+    "D": 0.09764036103830045,
+    "A": 0.04156587122860049
+   },
+   "plus_de_2_5": 0.6518933404432661,
+   "les_deux_marquent": 0.31143446066301317,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Arsenal",
+   "prob": 0.861
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 15,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.8608,
+   "label": "Victoire Arsenal"
+  },
+  "N": {
+   "p": 0.0976,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0416,
+   "label": "Victoire Ipswich"
+  },
+  "1N": {
+   "p": 0.9584,
+   "label": "Arsenal ou nul"
+  },
+  "N2": {
+   "p": 0.1392,
+   "label": "Nul ou Ipswich"
+  },
+  "12": {
+   "p": 0.9024,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9619,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8515,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6519,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4322,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1485,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3481,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5678,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7523,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.3114,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.6886,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9472,
+   "label": "Arsenal marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.3261,
+   "label": "Ipswich marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-30T03:12:37+00:00",
+ "sha256": "011b5f3af9789754b95173f78817a9817d413c3335e83ffddb1e52c0591e7536"
+}

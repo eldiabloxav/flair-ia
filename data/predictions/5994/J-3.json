@@ -1,0 +1,445 @@
+{
+ "match_id": 5994,
+ "match": {
+  "id": 5994,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Brentford",
+  "away": "Crystal Palace",
+  "home_crest": "https://media.api-sports.io/football/teams/55.png",
+  "away_crest": "https://media.api-sports.io/football/teams/52.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6272748295595547,
+  "D": 0.20577736557404103,
+  "A": 0.16694780486640437
+ },
+ "final_probs": {
+  "H": 0.6272748295595547,
+  "D": 0.20577736557404103,
+  "A": 0.16694780486640437
+ },
+ "market_probs": {
+  "H": 0.5770731915014405,
+  "D": 0.22246980513490114,
+  "A": 0.2004570033636583
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Kelly wanted by Manchester United, Sunderland and Crystal Palace",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/kelly-manchester-united-sunderland-palace/",
+    "published": "2026-12-29T17:56:44+00:00"
+   },
+   {
+    "title": "Mercato : Mamadou Sangaré affole déjà l’Europe, Brentford vise un jackpot",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/mercato-mamadou-sangare-affole-deja-leurope-brentford-vise-un-jackpot/",
+    "published": "2026-12-29T10:59:07+00:00"
+   },
+   {
+    "title": "Mercato : Brentford fixe un prix fou pour Mamadou Sangaré",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a1559096879842937243-mercato-brentford-reclame-deja-une-fortune-pour-mamadou-sangare",
+    "published": "2026-12-29T08:31:29+00:00"
+   },
+   {
+    "title": "\"Une attaque d'un club 9e de Premier League!\": l'After cible les lacunes d'Arsenal après le nul contre Crystal Palace",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/une-attaque-d-un-club-9e-de-premier-league-l-after-cible-les-lacunes-d-arsenal-apres-le-nul-contre-crystal-palace_AV-202612280211.html",
+    "published": "2026-12-28T09:55:27+00:00"
+   },
+   {
+    "title": "Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
+    "published": "2026-12-28T23:00:33+00:00"
+   },
+   {
+    "title": "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta",
+    "published": "2026-12-28T23:00:33+00:00"
+   },
+   {
+    "title": "Une circulation de balle qui endort, une défense secouée et, au bout du compte, deux points envolés : rattrapé par Crystal Palace, Arsenal est à la peine",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/Une-circulation-de-balle-qui-endort-une-defense-secouee-arsenal-est-a-la-peine/1753456#at_medium=RSS_feeds",
+    "published": "2026-12-28T07:30:00+00:00"
+   },
+   {
+    "title": "Arsenal’a Crystal Palace şoku!",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/arsenala-crystal-palace-soku",
+    "published": "2026-12-27T20:57:57+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 2.1990241212129633,
+  "A": 1.0724252392293867
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 30,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Crystal Palace joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Crystal Palace est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Brentford : 6 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Crystal Palace : 7 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 63%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Brentford : 6 blessés ou suspendus.",
+  "Crystal Palace joue le maintien (motivation forte).",
+  "Crystal Palace est invaincu sur ses 4 derniers matchs.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Brentford est nettement mieux classé à l'Elo (+174 points, terrain compris).",
+  "Forme sur 5 matchs : Brentford 6 pts, Crystal Palace 7 pts.",
+  "Buts attendus par le modèle : 2.2 – 1.1.",
+  "Blessés ou suspendus : Brentford 6, Crystal Palace 7.",
+  "Météo au coup d'envoi : Plutôt dégagé, 5 °C, pluie 0 mm, vent 9 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDVNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "N 0-0 vs Ipswich",
+     "D 1-4 vs Newcastle",
+     "V 2-0 vs Fulham",
+     "N 1-1 vs Man City",
+     "N 1-1 vs Arsenal"
+    ]
+   },
+   "away": {
+    "serie": "NNVNN",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 1-1 vs Arsenal",
+     "N 2-2 vs Sunderland",
+     "V 2-1 vs Man United",
+     "N 2-2 vs Jagiellonia",
+     "N 3-3 vs Aston Villa"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "N. Collins",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Henry",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Hickey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Jensen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Schuster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Wilson",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Chilwell",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Doucoure",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Z. Gozo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Guessand",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Lerma",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Pino",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "C. Riad",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Mitchell",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "I. Sarr",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 5.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 8.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 2,
+   "away_wins": 2,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.1990241212129633,
+    "A": 1.0724252392293867
+   },
+   "saison": {
+    "home": {
+     "pour": 1.63,
+     "contre": 1.62
+    },
+    "away": {
+     "pour": 1.28,
+     "contre": 2.02
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.8,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 4.2,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.62,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.5,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.2,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5770731915014405,
+    "D": 0.22246980513490114,
+    "A": 0.2004570033636583
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6272748295595547,
+    "D": 0.20577736557404103,
+    "A": 0.16694780486640437
+   },
+   "plus_de_2_5": 0.6348000938581406,
+   "les_deux_marquent": 0.5883175479308496,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Brentford",
+   "prob": 0.627
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 30,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6273,
+   "label": "Victoire Brentford"
+  },
+  "N": {
+   "p": 0.2058,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1669,
+   "label": "Victoire Crystal Palace"
+  },
+  "1N": {
+   "p": 0.8331,
+   "label": "Brentford ou nul"
+  },
+  "N2": {
+   "p": 0.3727,
+   "label": "Nul ou Crystal Palace"
+  },
+  "12": {
+   "p": 0.7942,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9569,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8431,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6348,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4133,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1569,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3652,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5867,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7678,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5883,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4117,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8899,
+   "label": "Brentford marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6553,
+   "label": "Crystal Palace marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-30T03:12:38+00:00",
+ "sha256": "a4968cc569365b9e7b2e8c102e40bd10005253a1b6843f0490fd3f672d00d73b"
+}
