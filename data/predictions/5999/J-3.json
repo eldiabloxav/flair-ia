@@ -1,0 +1,425 @@
+{
+ "match_id": 5999,
+ "match": {
+  "id": 5999,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Bournemouth",
+  "away": "Aston Villa",
+  "home_crest": "https://media.api-sports.io/football/teams/35.png",
+  "away_crest": "https://media.api-sports.io/football/teams/66.png",
+  "utc_date": "2027-01-02T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.41021460987346553,
+  "D": 0.25404484863150334,
+  "A": 0.3357405414950311
+ },
+ "final_probs": {
+  "H": 0.3927146098734655,
+  "D": 0.25404484863150334,
+  "A": 0.3532405414950311
+ },
+ "market_probs": {
+  "H": 0.43172169855979153,
+  "D": 0.2544279876845705,
+  "A": 0.31385031375563793
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -100,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -100,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Aston Villa - Liverpool : à quelle heure et sur quelle chaîne regarder le match de Premier League en direct ?",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/aston-villa-liverpool-a-quelle-heure-et-sur-quelle-chaine-regarder-le-match-de-premier-league-en-direct_AN-202612300008.html",
+    "published": "2026-12-30T05:15:00+00:00"
+   },
+   {
+    "title": "Man Utd: Bournemouth man now ‘one step away from joining’ Red Devils with deal ‘very close’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-bournemouth-man-now-one-step-away-joining-red-devils-deal-very-close",
+    "published": "2026-12-29T20:25:12+00:00"
+   },
+   {
+    "title": "Report ex-Roma chief Tiago Pinto ready for Manchester United job after Bournemouth",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/report-ex-roma-tiago-pinto-manchester-united/",
+    "published": "2026-12-29T19:25:32+00:00"
+   },
+   {
+    "title": "Premier League signings of the season: Aston Villa and Liverpool with two players each",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
+    "published": "2026-12-29T17:22:22+00:00"
+   },
+   {
+    "title": "Mercato : Aston Villa sur la piste d’Abdoulaye Doumbia",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football/mercato-aston-villa-sur-la-piste-dabdoulaye-doumbia/",
+    "published": "2026-12-29T14:40:59+00:00"
+   },
+   {
+    "title": "Ben Gannon-Doak insider makes Celtic transfer request with Bournemouth stance on loan 'quick fix' clear",
+    "source": "dailyrecord.co.uk",
+    "link": "https://www.dailyrecord.co.uk/sport/football/football-transfer-news/gannon-doak-celtic-insider-transfer-38020433",
+    "published": "2026-12-29T13:08:04+00:00"
+   },
+   {
+    "title": "Aston Villa-Reds per la Champions",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/2026/12/29-153570740/aston_villa-reds_per_la_champions/",
+    "published": "2026-12-29T12:15:00+00:00"
+   },
+   {
+    "title": "Ben Gannon-Doak made Bournemouth feelings clear before Marco Rose slight as he becomes Celtic 'priority'",
+    "source": "dailyrecord.co.uk",
+    "link": "https://www.dailyrecord.co.uk/sport/football/football-transfer-news/gannon-doak-celtic-transfer-bournemouth-38019576",
+    "published": "2026-12-29T10:20:23+00:00"
+   }
+  ],
+  "applied_points_home": -1.8
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -100,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.582102720012522,
+  "A": 1.4364825762086073
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 39,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Bournemouth (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Bournemouth (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Aston Villa est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Bournemouth : 9 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 41%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Bournemouth : 9 blessés ou suspendus.",
+  "Bournemouth (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Bournemouth (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Bournemouth 1 pts, Aston Villa 11 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.4.",
+  "Blessés ou suspendus : Bournemouth 9, Aston Villa 0.",
+  "Météo au coup d'envoi : Partiellement nuageux, 5 °C, pluie 0 mm, vent 16 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-1 vs Tottenham",
+     "N 1-1 vs Coventry",
+     "D 1-4 vs Arsenal",
+     "D 2-3 vs Plzen",
+     "D 0-2 vs Hull"
+    ]
+   },
+   "away": {
+    "serie": "VVVNN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-0 vs Leeds",
+     "V 2-0 vs Chelsea",
+     "V 6-0 vs Coventry",
+     "N 1-1 vs Paris SG",
+     "N 3-3 vs Crystal Palace"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Aarons",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Araujo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Diakite",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "F. Forster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Gannon-Doak",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Jebbison",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Milosavljevic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Sanchez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Toth",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 4.6,
+   "pluie_mm": 0.0,
+   "vent_kmh": 15.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 3,
+   "away_wins": 3,
+   "goals_avg": 2.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.582102720012522,
+    "A": 1.4364825762086073
+   },
+   "saison": {
+    "home": {
+     "pour": 1.77,
+     "contre": 1.37
+    },
+    "away": {
+     "pour": 1.6,
+     "contre": 1.49
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.93,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.15,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.53,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.14,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.43172169855979153,
+    "D": 0.2544279876845705,
+    "A": 0.31385031375563793
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.3927146098734655,
+    "D": 0.25404484863150334,
+    "A": 0.3532405414950311
+   },
+   "plus_de_2_5": 0.580960322049686,
+   "les_deux_marquent": 0.6115423071955817,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Bournemouth",
+   "prob": 0.393
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 39,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3927,
+   "label": "Victoire Bournemouth"
+  },
+  "N": {
+   "p": 0.254,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3532,
+   "label": "Victoire Aston Villa"
+  },
+  "1N": {
+   "p": 0.6468,
+   "label": "Bournemouth ou nul"
+  },
+  "N2": {
+   "p": 0.6073,
+   "label": "Nul ou Aston Villa"
+  },
+  "12": {
+   "p": 0.746,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9447,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.81,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.581,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3569,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.19,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.419,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6431,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8121,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6115,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3885,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7969,
+   "label": "Bournemouth marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7593,
+   "label": "Aston Villa marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-30T05:43:02+00:00",
+ "sha256": "0d5f5c5ff906e21c5e2faceb7a356e0c15ac53816239d04cf6df27ac85e4c009"
+}

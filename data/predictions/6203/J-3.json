@@ -1,0 +1,388 @@
+{
+ "match_id": 6203,
+ "match": {
+  "id": 6203,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Sociedad",
+  "away": "Osasuna",
+  "home_crest": "https://media.api-sports.io/football/teams/548.png",
+  "away_crest": "https://media.api-sports.io/football/teams/727.png",
+  "utc_date": "2027-01-02T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5372908790810806,
+  "D": 0.22658709965479504,
+  "A": 0.23612202126412435
+ },
+ "final_probs": {
+  "H": 0.5372908790810806,
+  "D": 0.22658709965479504,
+  "A": 0.23612202126412435
+ },
+ "market_probs": {
+  "H": 0.5689380917698471,
+  "D": 0.2306132556445739,
+  "A": 0.200448652585579
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Una de cal y otra de arena, tras conocerse el día y la hora del Atlético-Real Sociedad",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261229/1004268025/cal-arena-conocerse-dia-hora-atletico-real-sociedad.html",
+    "published": "2026-12-29T17:59:53+00:00"
+   },
+   {
+    "title": "La carrera por el 'cupo extra' para la Champions 2026-27: en manos de Atlético, Villarreal, Real Sociedad y Celta",
+    "source": "marca.com",
+    "link": "https://www.marca.com/futbol/primera-division/2026/12/29/carrera-cupo-extra-champions-2026-27-manos-atletico-villarreal-real-sociedad-celta.html",
+    "published": "2026-12-29T12:50:34+00:00"
+   },
+   {
+    "title": "Sarr: \"La Real Sociedad era lo que necesitaba en este momento de mi carrera\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-sociedad/20261229/1004267881/sarr-real-sociedad-necesitaba-momento-mi-carrera.html",
+    "published": "2026-12-29T11:54:48+00:00"
+   },
+   {
+    "title": "Soler y Ochieng siguen ausentes en Zubieta a cuatro días del duelo ante Osasuna",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-sociedad/20261229/1004267912/soler-ochieng-siguen-ausentes-zubieta-cuatro-dias-duelo-osasuna.html",
+    "published": "2026-12-29T12:45:24+00:00"
+   },
+   {
+    "title": "Bajas importantes para visitar a la Real Sociedad",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/bajas-importantes-para-visitar-a-la-real-sociedad-f202612-n/",
+    "published": "2026-12-28T14:43:58+00:00"
+   },
+   {
+    "title": "Dani Martínez, vigilado desde Italia, apunta a Osasuna",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/dani-martinez-tentado-desde-italia-apunta-a-osasuna-f202612-n/",
+    "published": "2026-12-27T16:52:50+00:00"
+   },
+   {
+    "title": "Abel Bretones y Osasuna contemplan una salida",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/abel-bretones-y-osasuna-contemplan-una-salida-f202612-n/",
+    "published": "2026-12-27T16:49:12+00:00"
+   },
+   {
+    "title": "Dalla Spagna: Valencia e Real Sociedad hanno chiesto informazioni su Beukema, muro del Napoli",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/spagna-valencia-real-sociedad-chiesto-informazioni-beukema-muro-napoli-2307243",
+    "published": "2026-12-26T15:08:12+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.8979516951731001,
+  "A": 1.2684688709904675
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 12,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Sociedad : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 54%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Sociedad : 4 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Sociedad est nettement mieux classé à l'Elo (+117 points, terrain compris).",
+  "Forme sur 5 matchs : Sociedad 6 pts, Osasuna 7 pts.",
+  "Buts attendus par le modèle : 1.9 – 1.3.",
+  "Blessés ou suspendus : Sociedad 4, Osasuna 1.",
+  "Météo au coup d'envoi : Bruine légère, 27 °C, pluie 0.2 mm, vent 9 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVDD",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 0-3 vs Barcelona",
+     "V 2-0 vs Getafe",
+     "V 3-2 vs Torreense",
+     "D 1-3 vs Villarreal",
+     "D 0-4 vs Real Madrid"
+    ]
+   },
+   "away": {
+    "serie": "DDVNV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 1-3 vs Villarreal",
+     "D 0-5 vs Real Madrid",
+     "V 2-0 vs Elche",
+     "N 1-1 vs Valencia",
+     "V 1-0 vs Malaga"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Barrenetxea",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Herrera",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Martin",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "A. Odriozola",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Fernandez",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 26.9,
+   "pluie_mm": 0.2,
+   "vent_kmh": 9.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 2.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.8979516951731001,
+    "A": 1.2684688709904675
+   },
+   "saison": {
+    "home": {
+     "pour": 1.44,
+     "contre": 1.79
+    },
+    "away": {
+     "pour": 1.39,
+     "contre": 1.61
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.4,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.0,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.64,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.57,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.02,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5689380917698471,
+    "D": 0.2306132556445739,
+    "A": 0.200448652585579
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5372908790810806,
+    "D": 0.22658709965479504,
+    "A": 0.23612202126412435
+   },
+   "plus_de_2_5": 0.6130415995345766,
+   "les_deux_marquent": 0.6078594753226552,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Sociedad",
+   "prob": 0.537
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 12,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5373,
+   "label": "Victoire Sociedad"
+  },
+  "N": {
+   "p": 0.2266,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2361,
+   "label": "Victoire Osasuna"
+  },
+  "1N": {
+   "p": 0.7639,
+   "label": "Sociedad ou nul"
+  },
+  "N2": {
+   "p": 0.4627,
+   "label": "Nul ou Osasuna"
+  },
+  "12": {
+   "p": 0.7734,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9547,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8275,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.613,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.39,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1725,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.387,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.61,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7866,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6079,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3921,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8563,
+   "label": "Sociedad marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7062,
+   "label": "Osasuna marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-30T05:43:02+00:00",
+ "sha256": "b509465792c903f7ecf58877ce86911dab764467490bacff57fe6f017350daed"
+}

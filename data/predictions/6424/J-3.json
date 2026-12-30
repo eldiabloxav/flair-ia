@@ -1,0 +1,378 @@
+{
+ "match_id": 6424,
+ "match": {
+  "id": 6424,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Roma",
+  "away": "Frosinone",
+  "home_crest": "https://media.api-sports.io/football/teams/497.png",
+  "away_crest": "https://media.api-sports.io/football/teams/512.png",
+  "utc_date": "2027-01-02T17:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7182049148896872,
+  "D": 0.1362193140629908,
+  "A": 0.1455757710473219
+ },
+ "final_probs": {
+  "H": 0.7138299148896873,
+  "D": 0.13621931406299082,
+  "A": 0.1499507710473219
+ },
+ "market_probs": {
+  "H": 0.696105915669784,
+  "D": 0.16322483539843213,
+  "A": 0.14066924893178398
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": 75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 50,
+    "away": 75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "È del Frosinone il primo acquisto ufficiale di gennaio. E può aiutare anche il Bologna",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/frosinone-acquisto-ufficiale-gennaio-aiutare-bologna-2308186",
+    "published": "2026-12-29T23:56:55+00:00"
+   },
+   {
+    "title": "Napoli, dopo André è il momento delle uscite. Il punto su De Bruyne, Rrahmani, Neres e Lang. Con Lucca al Genoa, caccia al sostituto. C’è sempre l’opzione Zirkzee. Roma, resiste la candidatura di Gittens. Hermoso rinnova fino al 2029",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/editoriale/napoli-andre-uscite-punto-de-bruyne-rrahmani-neres-lang-lucca-genoa-caccia-sostituto-roma-resiste-ca-2308173",
+    "published": "2026-12-29T22:30:59+00:00"
+   },
+   {
+    "title": "Roma, dalla Turchia: il Fenerbahce è interessato a Castro con una precisa formula",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/roma-turchia-fenerbahce-interessato-castro-precisa-formula-2308202",
+    "published": "2026-12-29T22:45:14+00:00"
+   },
+   {
+    "title": "Report ex-Roma chief Tiago Pinto ready for Manchester United job after Bournemouth",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/report-ex-roma-tiago-pinto-manchester-united/",
+    "published": "2026-12-29T19:25:32+00:00"
+   },
+   {
+    "title": "Colpo Frosinone, ufficiale Abraham: i dettagli e la nota del club",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calciomercato/frosinone/2026/12/29-153578940/colpo_frosinone_ufficiale_abraham_i_dettagli_e_la_nota_del_club/",
+    "published": "2026-12-29T19:38:04+00:00"
+   },
+   {
+    "title": "Tiago Pinto a un passo dal Manchester United: l'ex Roma sarà il nuovo ds",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-estero/premier-league/manchester-united/2026/12/29-153578472/tiago_pinto_a_un_passo_dal_manchester_united_l_ex_roma_sar_il_nuovo_ds/",
+    "published": "2026-12-29T18:48:23+00:00"
+   },
+   {
+    "title": "Valencia y Roma negocian por Dovbyk",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fichajes/20261229/1004268017/valencia-roma-negocian-dovbyk.html",
+    "published": "2026-12-29T17:33:56+00:00"
+   },
+   {
+    "title": "Oosterwolde back in Roma talks, Fenerbahce confirm imminent exit",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/oosterwolde-back-in-roma-talks-fenerbahce/",
+    "published": "2026-12-29T16:30:05+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": 75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "3-1",
+ "expected_goals": {
+  "H": 3.2874673441069113,
+  "A": 1.6159723438168194
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 20,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Roma (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Roma (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 72%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Roma (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Roma (favori) a peu d'enjeu au classement.",
+  "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Roma est nettement mieux classé à l'Elo (+237 points, terrain compris).",
+  "Forme sur 5 matchs : Roma 4 pts, Frosinone 7 pts.",
+  "Buts attendus par le modèle : 3.3 – 1.6.",
+  "Blessés ou suspendus : Roma 0, Frosinone 2.",
+  "Météo au coup d'envoi : Pluie faible, 14 °C, pluie 1.1 mm, vent 14 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNDV",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-3 vs Juventus",
+     "D 1-2 vs Lazio",
+     "N 0-0 vs Sporting CP",
+     "D 0-1 vs Bologna",
+     "V 4-0 vs Monza"
+    ]
+   },
+   "away": {
+    "serie": "DVNVD",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 2-6 vs Lazio",
+     "V 3-2 vs Udinese",
+     "N 4-4 vs Inter",
+     "V 3-0 vs Parma",
+     "D 1-5 vs Milan"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "O. Fayed",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Monterisi",
+     "motif": "Suspension"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 13.8,
+   "pluie_mm": 1.1,
+   "vent_kmh": 14.1,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 2,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 3.2874673441069113,
+    "A": 1.6159723438168194
+   },
+   "saison": {
+    "home": {
+     "pour": 2.37,
+     "contre": 1.4
+    },
+    "away": {
+     "pour": 1.86,
+     "contre": 2.0
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.9,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 5.7,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.34,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.696105915669784,
+    "D": 0.16322483539843213,
+    "A": 0.14066924893178398
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7138299148896873,
+    "D": 0.13621931406299082,
+    "A": 0.1499507710473219
+   },
+   "plus_de_2_5": 0.8668816611872925,
+   "les_deux_marquent": 0.7611856225868545,
+   "score_probable": "3-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Roma",
+   "prob": 0.714
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 20,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7138,
+   "label": "Victoire Roma"
+  },
+  "N": {
+   "p": 0.1362,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.15,
+   "label": "Victoire Frosinone"
+  },
+  "1N": {
+   "p": 0.85,
+   "label": "Roma ou nul"
+  },
+  "N2": {
+   "p": 0.2862,
+   "label": "Nul ou Frosinone"
+  },
+  "12": {
+   "p": 0.8638,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9934,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.9553,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.8669,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.721,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.0447,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.1331,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.279,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.4579,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.7612,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.2388,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9646,
+   "label": "Roma marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.79,
+   "label": "Frosinone marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-30T05:43:01+00:00",
+ "sha256": "cf56094470340f9ae502bd923a2bc7611de2726bb8a7bd6befd286f3c6959225"
+}
