@@ -24,7 +24,56 @@
    "prob": 0.837,
    "price": null,
    "noted_at": "2026-12-30T20:10:44+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5992,
+   "match": "Leeds - Everton",
+   "competition": "Premier League",
+   "utc_date": "2027-01-01T20:00:00+00:00",
+   "selection": "DOM_MARQUE",
+   "label": "Leeds marque",
+   "prob": 0.8046,
+   "price": null,
+   "noted_at": "2026-12-30T23:12:43+00:00"
   }
  ],
- "combos": []
+ "combos": [
+  {
+   "source": "dix",
+   "nom": "1. Le plus sûr",
+   "legs": [
+    [
+     5992,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.906,
+   "labels": [
+    "Moins de 4,5 buts (Leeds - Everton)"
+   ],
+   "dates": [
+    "2027-01-01T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-30T23:12:43+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "7. Favori du jour",
+   "legs": [
+    [
+     5992,
+     "1"
+    ]
+   ],
+   "prob": 0.579,
+   "labels": [
+    "Victoire Leeds (Leeds - Everton)"
+   ],
+   "dates": [
+    "2027-01-01T20:00:00+00:00"
+   ],
+   "noted_at": "2026-12-30T23:12:43+00:00"
+  }
+ ]
 }

@@ -96,6 +96,18 @@
    "prob": 0.617,
    "price": 1.88,
    "noted_at": "2026-12-30T16:40:51+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 5994,
+   "match": "Brentford - Crystal Palace",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "H",
+   "label": "Victoire Brentford",
+   "prob": 0.662,
+   "price": 1.6,
+   "noted_at": "2026-12-30T23:12:43+00:00"
   }
  ],
  "combos": []
