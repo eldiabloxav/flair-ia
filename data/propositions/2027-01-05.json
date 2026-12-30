@@ -1,0 +1,30 @@
+{
+ "day": "2027-01-05",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 6434,
+   "match": "Genoa - Monza",
+   "competition": "Serie A",
+   "utc_date": "2027-01-05T17:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Genoa",
+   "prob": 0.472,
+   "price": 2.25,
+   "noted_at": "2026-12-30T11:43:18+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6437,
+   "match": "Milan - Fiorentina",
+   "competition": "Serie A",
+   "utc_date": "2027-01-05T19:45:00+00:00",
+   "selection": "H",
+   "label": "Victoire Milan",
+   "prob": 0.672,
+   "price": 1.7,
+   "noted_at": "2026-12-30T11:43:18+00:00"
+  }
+ ],
+ "combos": []
+}
