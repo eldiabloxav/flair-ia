@@ -12,6 +12,18 @@
    "prob": 0.568,
    "price": 1.85,
    "noted_at": "2026-12-29T23:30:42+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5992,
+   "match": "Leeds - Everton",
+   "competition": "Premier League",
+   "utc_date": "2027-01-01T20:00:00+00:00",
+   "selection": "HD",
+   "label": "Leeds ou nul (1N)",
+   "prob": 0.837,
+   "price": null,
+   "noted_at": "2026-12-30T20:10:44+00:00"
   }
  ],
  "combos": []

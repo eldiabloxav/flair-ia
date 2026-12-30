@@ -24,6 +24,30 @@
    "prob": 0.692,
    "price": 1.64,
    "noted_at": "2026-12-30T14:40:01+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6440,
+   "match": "Lazio - Inter",
+   "competition": "Serie A",
+   "utc_date": "2027-01-06T19:45:00+00:00",
+   "selection": "A",
+   "label": "Victoire Inter",
+   "prob": 0.47,
+   "price": 2.28,
+   "noted_at": "2026-12-30T20:10:44+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6440,
+   "match": "Lazio - Inter",
+   "competition": "Serie A",
+   "utc_date": "2027-01-06T19:45:00+00:00",
+   "selection": "O25",
+   "label": "Plus de 2,5 buts",
+   "prob": 0.697,
+   "price": 1.51,
+   "noted_at": "2026-12-30T20:10:44+00:00"
   }
  ],
  "combos": []

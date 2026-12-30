@@ -1,0 +1,390 @@
+{
+ "match_id": 5992,
+ "match": {
+  "id": 5992,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Leeds",
+  "away": "Everton",
+  "home_crest": "https://media.api-sports.io/football/teams/63.png",
+  "away_crest": "https://media.api-sports.io/football/teams/45.png",
+  "utc_date": "2027-01-01T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5788126525995507,
+  "D": 0.25822681070918896,
+  "A": 0.16296053669126023
+ },
+ "final_probs": {
+  "H": 0.5788126525995508,
+  "D": 0.258226810709189,
+  "A": 0.16296053669126026
+ },
+ "market_probs": {
+  "H": 0.5318474681429867,
+  "D": 0.2579964682861643,
+  "A": 0.21015606357084904
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": -25
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Amorim, Arsenal, Guardiola and Leeds relegation star in worst predictions of 2026",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/worst-predictions-2026-amorim-arsenal-guardiola-leeds-relegation",
+    "published": "2026-12-30T12:36:29+00:00"
+   },
+   {
+    "title": "Everton set to beat Man Utd, Newcastle to seal January double deal with Toffees ‘close to agreement’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/everton-set-beat-man-utd-newcastle-seal-january-double-deal-toffees-close-agreement",
+    "published": "2026-12-30T13:38:53+00:00"
+   },
+   {
+    "title": "Dal muro Muharemovic ai gol di Calvert-Lewin: il Leeds è in zona Champions (e non è un caso)",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/muro-muharemovic-gol-calvert-lewin-leeds-zona-champions-e-caso-2308302",
+    "published": "2026-12-30T11:15:05+00:00"
+   },
+   {
+    "title": "Titulaire, Rayan Cherki n'a pas saisi sa chance contre Everton et Manchester City patine encore en Premier League",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/Titulaire-rayan-cherki-n-a-pas-saisi-sa-chance-contre-everton-et-manchester-city-patine-encore-en-premier-league/1753795#at_medium=RSS_feeds",
+    "published": "2026-12-30T06:30:00+00:00"
+   },
+   {
+    "title": "Donnarumma benched, replacement Rulli shines in Man City draw at Everton",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
+    "published": "2026-12-30T21:06:06+00:00"
+   },
+   {
+    "title": "Donnarumma benched, replacement Rulli shines in Man City draw at Everton",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
+    "published": "2026-12-30T03:44:05+00:00"
+   },
+   {
+    "title": "Chambrages, sifflets et parcage bien rempli : un derby vient de naître entre Hull City et Leeds",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/Chambrages-sifflets-et-parcage-bien-rempli-un-derby-vient-de-naitre-entre-hull-city-et-leeds/1753784#at_medium=RSS_feeds",
+    "published": "2026-12-30T04:40:00+00:00"
+   },
+   {
+    "title": "« From North to South », instantanés d'Angleterre du nord au sud : entre Leeds et Hull, un Yorkshire qui ressemble à s'y méprendre à la Normandie",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/-from-north-to-south-instantanes-d-angleterre-du-nord-au-sud-entre-leeds-et-hull-un-yorkshire-qui-ressemble-a-s-y-meprendre-a-la-normandie/1753734#at_medium=RSS_feeds",
+    "published": "2026-12-30T05:10:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": -25
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.5981425625825445,
+  "A": 0.78261168985424
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 22,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Leeds : seulement 3.0 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Everton : seulement 3.0 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Leeds (favori) a peu d'enjeu au classement"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 58%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Leeds : seulement 3.0 jours de repos.",
+  "Leeds (favori) a peu d'enjeu au classement.",
+  "Everton : seulement 3.0 jours de repos."
+ ],
+ "why": [
+  "Leeds est nettement mieux classé à l'Elo (+162 points, terrain compris).",
+  "Forme sur 5 matchs : Leeds 10 pts, Everton 2 pts.",
+  "Attention : Leeds : seulement 3.0 jours de repos.",
+  "Blessés ou suspendus : Leeds 2, Everton 1.",
+  "Météo au coup d'envoi : Ciel dégagé, 2 °C, pluie 0 mm, vent 14 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDVNV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 5-0 vs Hull",
+     "D 0-2 vs Aston Villa",
+     "V 3-0 vs Fulham",
+     "N 0-0 vs Liverpool",
+     "V 2-1 vs Ipswich"
+    ]
+   },
+   "away": {
+    "serie": "NDDDN",
+    "points_sur_15": 2,
+    "matchs": [
+     "N 0-0 vs Man City",
+     "D 0-2 vs Sunderland",
+     "D 1-2 vs Nott'm Forest",
+     "D 1-2 vs Brighton",
+     "N 2-2 vs Fulham"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "B. Aaronson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Joseph",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Norgaard",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 1.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 13.7,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.5981425625825445,
+    "A": 0.78261168985424
+   },
+   "saison": {
+    "home": {
+     "pour": 1.54,
+     "contre": 1.15
+    },
+    "away": {
+     "pour": 1.31,
+     "contre": 1.64
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.5,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.65,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.76,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.88,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.7,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5318474681429867,
+    "D": 0.2579964682861643,
+    "A": 0.21015606357084904
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5788126525995508,
+    "D": 0.258226810709189,
+    "A": 0.16296053669126026
+   },
+   "plus_de_2_5": 0.42525427252736814,
+   "les_deux_marquent": 0.43016760304670226,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Leeds",
+   "prob": 0.579
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 22,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5788,
+   "label": "Victoire Leeds"
+  },
+  "N": {
+   "p": 0.2582,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.163,
+   "label": "Victoire Everton"
+  },
+  "1N": {
+   "p": 0.837,
+   "label": "Leeds ou nul"
+  },
+  "N2": {
+   "p": 0.4212,
+   "label": "Nul ou Everton"
+  },
+  "12": {
+   "p": 0.7418,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9008,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.694,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4253,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2173,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.306,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5747,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7827,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9065,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4302,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5698,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8046,
+   "label": "Leeds marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5264,
+   "label": "Everton marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-30T20:11:03+00:00",
+ "sha256": "af21625f51062d9679b71c3d4a6775b6f51f824b71a06e05b966c11fd6c5e696"
+}
