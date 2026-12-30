@@ -1,0 +1,401 @@
+{
+ "match_id": 6427,
+ "match": {
+  "id": 6427,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Torino",
+  "away": "Venezia",
+  "home_crest": "https://media.api-sports.io/football/teams/503.png",
+  "away_crest": "https://media.api-sports.io/football/teams/517.png",
+  "utc_date": "2027-01-02T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5636460135135068,
+  "D": 0.23822423147521582,
+  "A": 0.19812975501127728
+ },
+ "final_probs": {
+  "H": 0.5636460135135068,
+  "D": 0.23822423147521582,
+  "A": 0.19812975501127728
+ },
+ "market_probs": {
+  "H": 0.4170291865713055,
+  "D": 0.2817099814891709,
+  "A": 0.30126083193952347
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Bologna, spunta Kulenovic per l'attacco: il croato è scivolato ai margini del Torino",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/bologna-spunta-kulenovic-attacco-croato-scivolato-margini-torino-2308177",
+    "published": "2026-12-29T22:16:29+00:00"
+   },
+   {
+    "title": "Ledesma lascia il Torino, il retroscena: il trainer aveva rassegnato le dimissioni. Nessun litigio",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/altre-notizie/ledesma-lascia-torino-retroscena-trainer-rassegnato-dimissioni-litigio-2308112",
+    "published": "2026-12-29T16:48:17+00:00"
+   },
+   {
+    "title": "Venezia, Adorante alla ribalta: \"I gol al Sassuolo li avevo sognati, ora salviamoci\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/venezia-adorante-ribalta-i-gol-sassuolo-sognati-salviamoci-2308044",
+    "published": "2026-12-29T12:53:00+00:00"
+   },
+   {
+    "title": "Venezia: Nicola ridisegna la difesa e aspetta Sepic",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/venezia/2026/12/29-153569006/venezia_nicola_ridisegna_la_difesa_e_aspetta_sepic/",
+    "published": "2026-12-29T12:00:00+00:00"
+   },
+   {
+    "title": "Il Psg prepara l’assalto a Yildiz senza un'offerta shock: la Juve ha alzato un muro. Gli scenari e l’attesa tra Parigi e Torino",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/juventus/2026/12/29-153565978/il_psg_prepara_lassalto_a_yildiz_senza_un_offerta_shock_la_juve_ha_alzato_un_muro_gli_scenari_e_lattesa_tra_parigi_e_torino/",
+    "published": "2026-12-29T06:39:20+00:00"
+   },
+   {
+    "title": "Mercato : Le Torino suit de près la situation de Lilian Ndjoh",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football/mercato-le-torino-suit-de-pres-la-situation-de-lilian-ndjoh/",
+    "published": "2026-12-28T06:18:30+00:00"
+   },
+   {
+    "title": "Calciomercato Torino, difensori centrali: contatti per Ebosse",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/27-153532697/calciomercato_torino_difensori_centrali_contatti_per_ebosse/",
+    "published": "2026-12-27T09:09:19+00:00"
+   },
+   {
+    "title": "Conceicao vuole riprendersi la Juve. E fino a giugno non si muove da Torino",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/juventus/2026/12/27-153531755/conceicao_vuole_riprendersi_la_juve_e_fino_a_giugno_non_si_muove_da_torino/",
+    "published": "2026-12-27T08:42:43+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.4593076505817308,
+  "A": 1.0134217297557568
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 29,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Torino (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Venezia joue le maintien (motivation forte)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 15 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 56%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Le marché voit le match autrement (écart de 15 pts).",
+  "Venezia joue le maintien (motivation forte).",
+  "Torino (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Torino est nettement mieux classé à l'Elo (+176 points, terrain compris).",
+  "Forme sur 5 matchs : Torino 5 pts, Venezia 5 pts.",
+  "Buts attendus par le modèle : 1.5 – 1.0.",
+  "Blessés ou suspendus : Torino 1, Venezia 2.",
+  "Météo au coup d'envoi : Plutôt dégagé, 6 °C, pluie 0 mm, vent 4 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNNDD",
+    "points_sur_15": 5,
+    "matchs": [
+     "V 1-0 vs Cagliari",
+     "N 3-3 vs Inter",
+     "N 2-2 vs Genoa",
+     "D 1-2 vs Lazio",
+     "D 0-1 vs Napoli"
+    ]
+   },
+   "away": {
+    "serie": "DNVND",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 1-2 vs Monza",
+     "N 0-0 vs Cagliari",
+     "V 2-1 vs Sassuolo",
+     "N 0-0 vs Bologna",
+     "D 0-4 vs Juventus"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "P. Pellegri",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Franjic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Sverko",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 6.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 3.7,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.4593076505817308,
+    "A": 1.0134217297557568
+   },
+   "saison": {
+    "home": {
+     "pour": 1.13,
+     "contre": 1.51
+    },
+    "away": {
+     "pour": 1.49,
+     "contre": 1.73
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.92,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.35,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.25,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.82,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.74,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4170291865713055,
+    "D": 0.2817099814891709,
+    "A": 0.30126083193952347
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5636460135135068,
+    "D": 0.23822423147521582,
+    "A": 0.19812975501127728
+   },
+   "plus_de_2_5": 0.44917183370894265,
+   "les_deux_marquent": 0.44841546424859596,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Torino",
+   "prob": 0.564
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 29,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Torino",
+    "prob": 0.564,
+    "best_price": 2.25,
+    "bookmaker": "Winamax (FR)",
+    "fair_price": 1.77,
+    "edge_pct": 26.8
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5636,
+   "label": "Victoire Torino"
+  },
+  "N": {
+   "p": 0.2382,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1981,
+   "label": "Victoire Venezia"
+  },
+  "1N": {
+   "p": 0.8019,
+   "label": "Torino ou nul"
+  },
+  "N2": {
+   "p": 0.4364,
+   "label": "Nul ou Venezia"
+  },
+  "12": {
+   "p": 0.7618,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9183,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7044,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4492,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2366,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2956,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5508,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7634,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8948,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4484,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5516,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8026,
+   "label": "Torino marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5642,
+   "label": "Venezia marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-30T02:10:42+00:00",
+ "sha256": "d51f30162a3e0e390615ff7a6f88504f5464cecd60c006f5da20a0ea4fe90e26"
+}
