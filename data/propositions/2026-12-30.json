@@ -204,6 +204,18 @@
    "prob": 0.76,
    "price": null,
    "noted_at": "2026-12-29T17:41:20+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5988,
+   "match": "Man United - Sunderland",
+   "competition": "Premier League",
+   "utc_date": "2026-12-30T19:30:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8006,
+   "price": null,
+   "noted_at": "2026-12-30T00:10:29+00:00"
   }
  ],
  "combos": [
@@ -513,6 +525,37 @@
    ],
    "prob": 0.499,
    "noted_at": "2026-12-29T19:42:42+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5987,
+     "-4.5"
+    ],
+    [
+     5985,
+     "EXT_MARQUE"
+    ],
+    [
+     5986,
+     "+1.5"
+    ],
+    [
+     5990,
+     "DOM_MARQUE"
+    ],
+    [
+     5991,
+     "N2"
+    ],
+    [
+     5988,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.316,
+   "noted_at": "2026-12-30T00:10:29+00:00"
   }
  ]
 }
