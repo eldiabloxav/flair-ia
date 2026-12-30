@@ -1,0 +1,393 @@
+{
+ "match_id": 6833,
+ "match": {
+  "id": 6833,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Troyes",
+  "away": "Rennes",
+  "home_crest": "https://media.api-sports.io/football/teams/110.png",
+  "away_crest": "https://media.api-sports.io/football/teams/94.png",
+  "utc_date": "2027-01-02T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.2826299890946099,
+  "D": 0.212586906571815,
+  "A": 0.5047831043335751
+ },
+ "final_probs": {
+  "H": 0.2826299890946099,
+  "D": 0.212586906571815,
+  "A": 0.5047831043335751
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Leverkusen : le Stade Rennais entre dans la course pour Eliesse Ben Seghir",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/leverkusen-le-stade-rennais-entre-dans-la-course-pour-eliesse-ben-seghir/",
+    "published": "2026-12-30T07:24:17+00:00"
+   },
+   {
+    "title": "El Atlético toma nota de la evolución de la última perla del Rennes",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261228/1004267546/atletico-toma-nota-evolucion-ultima-perla-rennes.html",
+    "published": "2026-12-28T14:21:17+00:00"
+   },
+   {
+    "title": "Il Milan continua a sondare nomi per la difesa: piace Gonçalo Oliveira del Rennes",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-continua-sondare-nomi-difesa-piace-goncalo-oliveira-rennes-2307590",
+    "published": "2026-12-27T21:15:32+00:00"
+   },
+   {
+    "title": "Rennes : Mahamadou Nagida dans le viseur de Manchester United",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/rennes-mahamadou-nagida-dans-le-viseur-de-manchester-united/",
+    "published": "2026-12-27T15:15:52+00:00"
+   },
+   {
+    "title": "Il Milan mette gli occhi su Goncalo Oliveira del Rennes. Sul difensore c'è anche l'Atletico Madrid",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-mette-occhi-goncalo-oliveira-rennes-difensore-atletico-madrid-2307431",
+    "published": "2026-12-27T13:00:02+00:00"
+   },
+   {
+    "title": "Manchester United veut piocher à Rennes cet hiver !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4978423095587927170-manchester-united-veut-piocher-a-rennes-cet-hiver",
+    "published": "2026-12-27T11:45:00+00:00"
+   },
+   {
+    "title": "Rennes : l’AC Milan et l’Atlético ciblent Gonçalo Oliveira",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a495012319921050318-rennes-lac-milan-et-latletico-ciblent-goncalo-oliveira",
+    "published": "2026-12-27T12:25:13+00:00"
+   },
+   {
+    "title": "Man Utd transfer: Romano reveals Rennes decision on selling Aboubakar Nagida to Red Devils",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-transfer-romano-rennes-decision-selling-aboubakar-nagida",
+    "published": "2026-12-27T09:01:03+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.5932181105586987,
+  "A": 1.967002734066925
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Troyes joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Troyes : 7 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Rennes : 5 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 50%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Rennes : 5 blessés ou suspendus.",
+  "Troyes joue le maintien (motivation forte).",
+  "Troyes : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Rennes est nettement mieux classé à l'Elo (+96 points, terrain compris).",
+  "Forme sur 5 matchs : Troyes 6 pts, Rennes 9 pts.",
+  "Buts attendus par le modèle : 1.6 – 2.0.",
+  "Blessés ou suspendus : Troyes 7, Rennes 5.",
+  "Météo au coup d'envoi : Couvert, 4 °C, pluie 0 mm, vent 10 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "cotes",
+  "compositions",
+  "entraineurs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDDVD",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 1-0 vs Brest",
+     "D 1-2 vs Lyon",
+     "D 1-4 vs Nice",
+     "V 3-1 vs Le Havre",
+     "D 0-1 vs Paris SG"
+    ]
+   },
+   "away": {
+    "serie": "VVVDD",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 4-2 vs Monaco",
+     "V 2-1 vs Dinamo Zagreb",
+     "V 4-3 vs Brest",
+     "D 2-3 vs Toulouse",
+     "D 1-3 vs NEC Nijmegen"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "I. Boura",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Donkor",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Gozzi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Kone",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Le Douaron",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Phliponeau",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Titi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Ripart",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "M. Camara",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Do Marcolino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Q. Merlin",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Samba",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Sishuba",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 3.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 9.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.5932181105586987,
+    "A": 1.967002734066925
+   },
+   "saison": {
+    "home": {
+     "pour": 1.32,
+     "contre": 1.57
+    },
+    "away": {
+     "pour": 2.0,
+     "contre": 2.01
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.2826299890946099,
+    "D": 0.212586906571815,
+    "A": 0.5047831043335751
+   },
+   "plus_de_2_5": 0.6901439465915664,
+   "les_deux_marquent": 0.6774391687388821,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Rennes",
+   "prob": 0.505
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2826,
+   "label": "Victoire Troyes"
+  },
+  "N": {
+   "p": 0.2126,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5048,
+   "label": "Victoire Rennes"
+  },
+  "1N": {
+   "p": 0.4952,
+   "label": "Troyes ou nul"
+  },
+  "N2": {
+   "p": 0.7174,
+   "label": "Nul ou Rennes"
+  },
+  "12": {
+   "p": 0.7874,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9714,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8705,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6901,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4763,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1295,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3099,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5237,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.714,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6774,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3226,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7771,
+   "label": "Troyes marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8718,
+   "label": "Rennes marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-30T08:40:50+00:00",
+ "sha256": "1e273895065a1443f96384c233d26f0312507ff02aff1f6c4a4772481e9eb975"
+}

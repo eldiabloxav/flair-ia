@@ -1,0 +1,436 @@
+{
+ "match_id": 6428,
+ "match": {
+  "id": 6428,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Monza",
+  "away": "Milan",
+  "home_crest": "https://media.api-sports.io/football/teams/1579.png",
+  "away_crest": "https://media.api-sports.io/football/teams/489.png",
+  "utc_date": "2027-01-02T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.18239398215254435,
+  "D": 0.19858099096356416,
+  "A": 0.6190250268838914
+ },
+ "final_probs": {
+  "H": 0.18239398215254438,
+  "D": 0.19858099096356419,
+  "A": 0.6190250268838915
+ },
+ "market_probs": {
+  "H": 0.20705580698475465,
+  "D": 0.24868321465531887,
+  "A": 0.5442609783599265
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Milan, spunta la pista tedesca per Camarda: Krosche pensa al prestito in Bundesliga",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-spunta-pista-tedesca-camarda-krosche-pensa-prestito-bundesliga-2308235",
+    "published": "2026-12-30T06:38:00+00:00"
+   },
+   {
+    "title": "Milan, l'appello di Gonçalo Ramos: \"Non giudicatemi per il mio prezzo\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-appello-goncalo-ramos-non-giudicatemi-prezzo-2308243",
+    "published": "2026-12-30T07:00:23+00:00"
+   },
+   {
+    "title": "Milan, Gonçalo Ramos: \"Endrick è un grande giocatore. Se arriverà ci aiuterà molto\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-goncalo-ramos-endrick-giocatore-arrivera-aiutera-molto-2308246",
+    "published": "2026-12-30T07:30:00+00:00"
+   },
+   {
+    "title": "“Não há negociação”: empresário revela impasse entre Milan e Real Madrid por Endrick",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/30/nao-ha-negociacao-empresario-revela-impasse-entre-milan-e-real-madrid-por-endrick.ghtml",
+    "published": "2026-12-30T03:28:43+00:00"
+   },
+   {
+    "title": "Man Utd to accept £50m offer as Romano reveals Amad Diallo ‘clear’ answer on joining AC Milan",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-accept-50m-offer-romano-reveals-amad-diallo-clear-answer-joining-ac-milan",
+    "published": "2026-12-29T22:49:51+00:00"
+   },
+   {
+    "title": "Oud-speler van Barcelona en Milan hoopt na vier jaar rentree te maken: ‘Zo gelukkig om de bal weer te voelen’",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/oud-speler-van-barcelona-en-milan-hoopt-na-vier-jaar-rentree-te-maken-zo-gelukkig-om-de-bal-weer-te-voelen~a241ce44/",
+    "published": "2026-12-29T18:20:00+00:00"
+   },
+   {
+    "title": "Rabiot non ce la fa per Monza-Milan, ma svela un retroscena: \"Maignan spacca muri e tv\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/milan/2026/12/29-153578660/rabiot_non_ce_la_fa_per_monza-milan_ma_svela_un_retroscena_maignan_spacca_muri_e_tv/",
+    "published": "2026-12-29T19:00:33+00:00"
+   },
+   {
+    "title": "Milan hunt for new defender, Ganiou, Sylla and Palma all have problems",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/milan-hunt-for-new-defender-ganiou-sylla-palma/",
+    "published": "2026-12-29T16:10:28+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2061413391104487,
+  "A": 1.8842192819666104
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 29,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Milan (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Monza : 4 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Milan : 9 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (7 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 62%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Milan : 9 blessés ou suspendus.",
+  "Écart notable avec le marché (7 pts).",
+  "Milan (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Milan est nettement mieux classé à l'Elo (+207 points, terrain compris).",
+  "Forme sur 5 matchs : Monza 12 pts, Milan 11 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.9.",
+  "Blessés ou suspendus : Monza 4, Milan 9.",
+  "Météo au coup d'envoi : Couvert, 3 °C, pluie 0.1 mm, vent 4 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVDV",
+    "points_sur_15": 12,
+    "matchs": [
+     "V 2-1 vs Venezia",
+     "V 2-1 vs Juventus",
+     "V 2-0 vs Como",
+     "D 0-4 vs Roma",
+     "V 3-0 vs Fiorentina"
+    ]
+   },
+   "away": {
+    "serie": "NNVVV",
+    "points_sur_15": 11,
+    "matchs": [
+     "N 1-1 vs Como",
+     "N 1-1 vs Napoli",
+     "V 3-0 vs Sunderland",
+     "V 1-0 vs Parma",
+     "V 1-0 vs Cagliari"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Birindelli",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ciurria",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Folorunsho",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Ngonge",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "W. Bondo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Chukwueze",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gabbia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gila",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Loftus-Cheek",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Perera",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "A. Rabiot",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Saelemaekers",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Terracciano",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 2.9,
+   "pluie_mm": 0.1,
+   "vent_kmh": 4.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 1,
+   "draws": 0,
+   "away_wins": 3,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2061413391104487,
+    "A": 1.8842192819666104
+   },
+   "saison": {
+    "home": {
+     "pour": 1.43,
+     "contre": 1.54
+    },
+    "away": {
+     "pour": 1.63,
+     "contre": 1.24
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.68,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 3.75,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.5,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.62,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.96,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.20705580698475465,
+    "D": 0.24868321465531887,
+    "A": 0.5442609783599265
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.18239398215254438,
+    "D": 0.19858099096356419,
+    "A": 0.6190250268838915
+   },
+   "plus_de_2_5": 0.5967410993862062,
+   "les_deux_marquent": 0.5493953525218397,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Milan",
+   "prob": 0.619
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 29,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1824,
+   "label": "Victoire Monza"
+  },
+  "N": {
+   "p": 0.1986,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.619,
+   "label": "Victoire Milan"
+  },
+  "1N": {
+   "p": 0.381,
+   "label": "Monza ou nul"
+  },
+  "N2": {
+   "p": 0.8176,
+   "label": "Nul ou Milan"
+  },
+  "12": {
+   "p": 0.8014,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9567,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8117,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5967,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.373,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1883,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4033,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.627,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7999,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5494,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4506,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6332,
+   "label": "Monza marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8729,
+   "label": "Milan marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-30T08:40:50+00:00",
+ "sha256": "1d32f64e58bf20558d14af1a52ceab30f604b76f88120714380f34bcea82a4ac"
+}

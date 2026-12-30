@@ -1,0 +1,370 @@
+{
+ "match_id": 6835,
+ "match": {
+  "id": 6835,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Monaco",
+  "away": "Nice",
+  "home_crest": "https://media.api-sports.io/football/teams/91.png",
+  "away_crest": "https://media.api-sports.io/football/teams/84.png",
+  "utc_date": "2027-01-02T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6169145177530315,
+  "D": 0.20257432950870424,
+  "A": 0.18051115273826435
+ },
+ "final_probs": {
+  "H": 0.6169145177530315,
+  "D": 0.20257432950870424,
+  "A": 0.18051115273826435
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "AS Monaco : la grande prédiction de l’ancien directeur sportif de Flamengo pour Filipe Luís",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8218781260122507542-as-monaco-la-grande-prediction-de-lancien-directeur-sportif-de-flamengo-pour-filipe-luis",
+    "published": "2026-12-30T07:28:49+00:00"
+   },
+   {
+    "title": "Lo Monaco sul fallimento del Catania: \"Mi hanno sequestrato oltre un milione. La salute ne ha risentito\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-c/monaco-fallimento-catania-mi-sequestrato-milione-salute-risentito-2308068",
+    "published": "2026-12-29T14:49:00+00:00"
+   },
+   {
+    "title": "Lo Monaco racconta l'incidente: \"Ero praticamente morto. Vidi una figura con la barba lunga\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/monaco-racconta-incidente-praticamente-morto-vidi-figura-barba-lunga-2308064",
+    "published": "2026-12-29T15:15:00+00:00"
+   },
+   {
+    "title": "Lo Monaco attacca (di nuovo) Mourinho: \"Un asino che in Italia ha fatto solo danni\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/monaco-attacca-di-nuovo-mourinho-un-asino-italia-danni-2308057",
+    "published": "2026-12-29T13:15:00+00:00"
+   },
+   {
+    "title": "Marktwerte Mexiko: Lira sinkt nach geplatztem Monaco-Wechsel – Jiménez Top-Gewinner",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/marktwerte-mexiko-lira-sinkt-nach-geplatztem-monaco-deal-u21-talent-jimenez-top-gewinner/view/news/493082",
+    "published": "2026-12-28T17:00:00+00:00"
+   },
+   {
+    "title": "Un attaquant de Pro League sur le départ l'été prochain ? L'AS Monaco veut passer à l'action",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-28/un-attaquant-de-pro-league-sur-le-depart-lete-prochain-las-monaco-veut-passer-a-laction",
+    "published": "2026-12-28T11:20:00+00:00"
+   },
+   {
+    "title": "L’OM fait concurrence à Monaco pour un jeune de Liverpool !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a810283986011010132-lom-fait-concurrence-a-monaco-pour-un-jeune-de-liverpool",
+    "published": "2026-12-27T17:55:07+00:00"
+   },
+   {
+    "title": "Mercato: un jeune attaquant de Liverpool évoqué dans le viseur de l'OM et de l'AS Monaco par la presse anglaise",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/ligue-1/mercato-un-jeune-attaquant-de-liverpool-evoque-dans-le-viseur-de-l-om-et-de-l-as-monaco-par-la-presse-anglaise_AV-202612270205.html",
+    "published": "2026-12-27T17:38:33+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.916908744716738,
+  "A": 1.206193334783023
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 23,
+  "level": "normal",
+  "items": [
+   {
+    "item": "derby",
+    "points": 10,
+    "text": "Derby : les écarts de niveau comptent moins"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Monaco : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Nice : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 62%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Derby : les écarts de niveau comptent moins.",
+  "Monaco : 3 blessés ou suspendus.",
+  "Nice : 4 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Monaco est nettement mieux classé à l'Elo (+203 points, terrain compris).",
+  "Forme sur 5 matchs : Monaco 10 pts, Nice 6 pts.",
+  "Buts attendus par le modèle : 1.9 – 1.2.",
+  "Blessés ou suspendus : Monaco 3, Nice 4.",
+  "Météo au coup d'envoi : Ciel dégagé, 14 °C, pluie 0 mm, vent 20 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "cotes",
+  "compositions",
+  "entraineurs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDNVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 6-0 vs Lincoln Red Imps FC",
+     "D 2-4 vs Rennes",
+     "N 2-2 vs Brighton",
+     "V 2-1 vs Angers",
+     "V 3-1 vs Lyon"
+    ]
+   },
+   "away": {
+    "serie": "DDVDV",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 1-2 vs Lens",
+     "D 0-1 vs Marseille",
+     "V 4-1 vs Troyes",
+     "D 2-3 vs Paris SG",
+     "V 2-0 vs Angers"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "P. Brunner",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Golovin",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Vanderson",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "L. Abergel",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Bombito",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Diop",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Mendy",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 13.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 20.0,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 2,
+   "away_wins": 2,
+   "goals_avg": 2.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.916908744716738,
+    "A": 1.206193334783023
+   },
+   "saison": {
+    "home": {
+     "pour": 1.3,
+     "contre": 1.34
+    },
+    "away": {
+     "pour": 1.43,
+     "contre": 1.7
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6169145177530315,
+    "D": 0.20257432950870424,
+    "A": 0.18051115273826435
+   },
+   "plus_de_2_5": 0.6038112090603343,
+   "les_deux_marquent": 0.5588799450219563,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Monaco",
+   "prob": 0.617
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 23,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6169,
+   "label": "Victoire Monaco"
+  },
+  "N": {
+   "p": 0.2026,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1805,
+   "label": "Victoire Nice"
+  },
+  "1N": {
+   "p": 0.8195,
+   "label": "Monaco ou nul"
+  },
+  "N2": {
+   "p": 0.3831,
+   "label": "Nul ou Nice"
+  },
+  "12": {
+   "p": 0.7974,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9558,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8187,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6038,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3803,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1813,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3962,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6197,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7942,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5589,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4411,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8754,
+   "label": "Monaco marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6393,
+   "label": "Nice marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-30T08:40:50+00:00",
+ "sha256": "109f8fa0464bafe0b4d2cbcf85932d28455c94fc781d60fd5e6235ac008a9530"
+}
