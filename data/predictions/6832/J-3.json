@@ -1,0 +1,363 @@
+{
+ "match_id": 6832,
+ "match": {
+  "id": 6832,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Brest",
+  "away": "Marseille",
+  "home_crest": "https://media.api-sports.io/football/teams/106.png",
+  "away_crest": "https://media.api-sports.io/football/teams/81.png",
+  "utc_date": "2027-01-02T16:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.35687784600096706,
+  "D": 0.2255748898888241,
+  "A": 0.417547264110209
+ },
+ "final_probs": {
+  "H": 0.356877846000967,
+  "D": 0.22557488988882404,
+  "A": 0.41754726411020887
+ },
+ "market_probs": null,
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Vente OM : Les investisseurs se détournent de Marseille pour… l’Italie !",
+    "source": "livefoot.fr",
+    "link": "https://www.livefoot.fr/actualite/vente-om-les-investisseurs-se-detournent-de-marseille-pour-l-italie.html",
+    "published": "2026-12-30T00:00:59+00:00"
+   },
+   {
+    "title": "Brest : Djylian N’Guessan pourrait partir plus tôt pour Liverpool",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/brest-djylian-nguessan-pourrait-partir-plus-tot-pour-liverpool/",
+    "published": "2026-12-29T18:46:04+00:00"
+   },
+   {
+    "title": "Brest : Djylian N’Guessan va rejoindre Liverpool début janvier",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8153192179979579611-brest-djylian-nguessan-va-rejoindre-liverpool-debut-janvier",
+    "published": "2026-12-29T17:31:45+00:00"
+   },
+   {
+    "title": "Transferts : Djylian N'Guessan (Brest) attendu à Liverpool la semaine prochaine",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Transferts-djylian-n-guessan-brest-attendu-a-liverpool-la-semaine-prochaine/1753723#at_medium=RSS_feeds",
+    "published": "2026-12-29T16:18:07+00:00"
+   },
+   {
+    "title": "Mercato : Le Havre espère le prêt d'Alexi Koum, latéral gauche de Marseille",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Mercato-le-havre-espere-le-pret-d-alexi-koum-lateral-gauche-de-marseille/1753654#at_medium=RSS_feeds",
+    "published": "2026-12-29T09:12:46+00:00"
+   },
+   {
+    "title": "Marseille : Naples passe à l’offensive pour Amine Gouiri ?",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/marseille-naples-passe-a-loffensive-pour-amine-gouiri/",
+    "published": "2026-12-29T07:33:54+00:00"
+   },
+   {
+    "title": "L'OM va retrouver les chemins de l'entraînement au complet, avant de se déplacer à Brest en Ligue 1",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/L-om-va-retrouver-les-chemins-de-l-entrainement-au-complet-avant-de-se-deplacer-a-brest-en-ligue-1/1753594#at_medium=RSS_feeds",
+    "published": "2026-12-28T18:46:34+00:00"
+   },
+   {
+    "title": "Marseille : Gouiri et Aguerd attirent les convoitises avant le mercato hivernal",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/marseille-gouiri-et-aguerd-attirent-les-convoitises-avant-le-mercato-hivernal/",
+    "published": "2026-12-28T15:48:39+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7032411927007833,
+  "A": 1.7014368002573603
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Marseille (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Marseille : 3 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Plutôt dégagé) : vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Marseille : 3 blessés ou suspendus.",
+  "Marseille (favori) a peu d'enjeu au classement.",
+  "Pas de favori net : résultat très ouvert.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Brest 9 pts, Marseille 13 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.7.",
+  "Blessés ou suspendus : Brest 1, Marseille 3.",
+  "Météo au coup d'envoi : Plutôt dégagé, 4 °C, pluie 0 mm, vent 25 km/h. Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "cotes",
+  "compositions",
+  "entraineurs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVVV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 0-1 vs Troyes",
+     "D 3-4 vs Rennes",
+     "V 1-0 vs Paris FC",
+     "V 1-0 vs Strasbourg",
+     "V 2-0 vs Lyon"
+    ]
+   },
+   "away": {
+    "serie": "VNVVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 2-1 vs Lyon",
+     "N 1-1 vs Celta",
+     "V 1-0 vs Nice",
+     "V 2-0 vs Auxerre",
+     "V 1-0 vs Levski Sofia"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Diambou",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "D. Cornelius",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Emerson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Hojbjerg",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 4.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 25.4,
+   "niveau": 1,
+   "effet": "Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 0,
+   "away_wins": 4,
+   "goals_avg": 3.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.7032411927007833,
+    "A": 1.7014368002573603
+   },
+   "saison": {
+    "home": {
+     "pour": 1.88,
+     "contre": 1.41
+    },
+    "away": {
+     "pour": 1.69,
+     "contre": 2.09
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {},
+   "marche_sans_marge": null,
+   "reference": null
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.356877846000967,
+    "D": 0.22557488988882404,
+    "A": 0.41754726411020887
+   },
+   "plus_de_2_5": 0.6611602081911713,
+   "les_deux_marquent": 0.6672159958038194,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Marseille",
+   "prob": 0.418
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3569,
+   "label": "Victoire Brest"
+  },
+  "N": {
+   "p": 0.2256,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4175,
+   "label": "Victoire Marseille"
+  },
+  "1N": {
+   "p": 0.5825,
+   "label": "Brest ou nul"
+  },
+  "N2": {
+   "p": 0.6431,
+   "label": "Nul ou Marseille"
+  },
+  "12": {
+   "p": 0.7744,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9666,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8538,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6612,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4427,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1462,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3388,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5573,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7433,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6672,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3328,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8035,
+   "label": "Brest marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8303,
+   "label": "Marseille marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-30T04:40:36+00:00",
+ "sha256": "24b566ed8a5dcc02e53a72862d955c1ae38b029cee06b6fb5625c76224ec3448"
+}
