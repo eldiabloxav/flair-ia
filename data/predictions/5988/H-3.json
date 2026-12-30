@@ -1,0 +1,430 @@
+{
+ "match_id": 5988,
+ "match": {
+  "id": 5988,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Man United",
+  "away": "Sunderland",
+  "home_crest": "https://media.api-sports.io/football/teams/33.png",
+  "away_crest": "https://media.api-sports.io/football/teams/746.png",
+  "utc_date": "2026-12-30T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5227241536083366,
+  "D": 0.24302466885882024,
+  "A": 0.23425117753284322
+ },
+ "final_probs": {
+  "H": 0.5227241536083366,
+  "D": 0.24302466885882024,
+  "A": 0.23425117753284322
+ },
+ "market_probs": {
+  "H": 0.6104865649963689,
+  "D": 0.2186201888162672,
+  "A": 0.17089324618736385
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Man Utd vs Sunderland prediction: Bruno Fernandes to equal Premier League record",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/man-utd-vs-sunderland-prediction-bruno-fernandes-to-equal-premier-league-record",
+    "published": "2026-12-30T12:57:57+00:00"
+   },
+   {
+    "title": "Pochettino appelliert: \"Ein Spieler von Manchester United zu sein, ist ein Privileg\"",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/pochettino-appelliert-ein-spieler-von-manchester-united-zu-sein-ist-ein-privileg-1285011/video#omrss",
+    "published": "2026-12-30T12:12:36+00:00"
+   },
+   {
+    "title": "Mercato PSG : Manchester United complique la tâche de Campos",
+    "source": "livefoot.fr",
+    "link": "https://www.livefoot.fr/actualite/mercato-psg-manchester-united-complique-la-tache-de-campos-250140.html",
+    "published": "2026-12-30T10:00:59+00:00"
+   },
+   {
+    "title": "\"DÉSASTREUX !\", \"Glazer OUT\"... la direction en ligne de mire chez les supporters de Manchester United",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/video-desastreux-glazer-out-la-direction-en-ligne-de-mire-chez-les-supporters-de-manchester-united_VN-202612300243.html",
+    "published": "2026-12-30T09:13:58+00:00"
+   },
+   {
+    "title": "Manchester United : couleurs originelles du club, le vert et le jaune symbolisent - aussi - le mouvement anti-Glazer",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/video-manchester-united-couleurs-originelles-du-club-le-vert-et-le-jaune-symbolisent-aussi-le-mouvement-anti-glazer_VN-202612300239.html",
+    "published": "2026-12-30T09:58:40+00:00"
+   },
+   {
+    "title": "\"Désastreux\", les fans de Manchester United dépités… mais confiants",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/video-desastreux-les-fans-de-manchester-united-depites-mais-confiants_VN-202612300260.html",
+    "published": "2026-12-30T10:25:48+00:00"
+   },
+   {
+    "title": "Man United relegation tracker: Updating their chances after every game",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50858414/man-united-relegation-tracker-premier-league",
+    "published": "2026-12-30T14:04:45+00:00"
+   },
+   {
+    "title": "Stop criticising Man United players, Pogba asks club legends",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50908816/paul-pogba-man-united-legends-patrice-evra",
+    "published": "2026-12-30T20:01:31+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7504696964283806,
+  "A": 1.206260926295466
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 41,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Man United : seulement 3.1 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Sunderland joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Man United (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Sunderland : 10 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (9 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Man United : seulement 3.1 jours de repos.",
+  "Man United (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Sunderland joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Man United est nettement mieux classé à l'Elo (+116 points, terrain compris).",
+  "Forme sur 5 matchs : Man United 7 pts, Sunderland 8 pts.",
+  "Attention : Man United : seulement 3.1 jours de repos.",
+  "Blessés ou suspendus : Man United 0, Sunderland 10.",
+  "Météo au coup d'envoi : Couvert, 4 °C, pluie 0 mm, vent 14 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDDNV",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 2-0 vs Nott'm Forest",
+     "D 2-3 vs Arsenal",
+     "D 1-2 vs Crystal Palace",
+     "N 1-1 vs RB Leipzig",
+     "V 3-1 vs Coventry"
+    ]
+   },
+   "away": {
+    "serie": "VNNDV",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 2-0 vs Everton",
+     "N 2-2 vs Crystal Palace",
+     "N 2-2 vs Nott'm Forest",
+     "D 0-3 vs Milan",
+     "V 1-0 vs Newcastle"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "J. Angulo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Ballard",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Brobbey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Browne",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Diarra",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Ellborg",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Le Fee",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Mundle",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Ta Bi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Xhaka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Alderete",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 4.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 14.0,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 1.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.7504696964283806,
+    "A": 1.206260926295466
+   },
+   "saison": {
+    "home": {
+     "pour": 1.78,
+     "contre": 1.87
+    },
+    "away": {
+     "pour": 1.34,
+     "contre": 1.6
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.3,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 4.2,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.57,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.55,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.1,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6104865649963689,
+    "D": 0.2186201888162672,
+    "A": 0.17089324618736385
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5227241536083366,
+    "D": 0.24302466885882024,
+    "A": 0.23425117753284322
+   },
+   "plus_de_2_5": 0.5670447229130341,
+   "les_deux_marquent": 0.576404537277713,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Man United",
+   "prob": 0.523
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 41,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5227,
+   "label": "Victoire Man United"
+  },
+  "N": {
+   "p": 0.243,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2343,
+   "label": "Victoire Sunderland"
+  },
+  "1N": {
+   "p": 0.7657,
+   "label": "Man United ou nul"
+  },
+  "N2": {
+   "p": 0.4773,
+   "label": "Nul ou Sunderland"
+  },
+  "12": {
+   "p": 0.757,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9417,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8006,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.567,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3431,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1994,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.433,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6569,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8225,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5764,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4236,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8362,
+   "label": "Man United marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6819,
+   "label": "Sunderland marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-30T13:42:15+00:00",
+ "sha256": "49e85e17d57c183ed50505933ac604183729c4b074a8dfb1509db26d03ba2b41"
+}
