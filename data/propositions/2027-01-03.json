@@ -96,6 +96,30 @@
    "prob": 0.315,
    "price": 3.35,
    "noted_at": "2026-12-28T16:41:21+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6831,
+   "match": "Le Mans - Lyon",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-03T14:00:00+00:00",
+   "selection": "H",
+   "label": "Victoire Le Mans",
+   "prob": 0.284,
+   "price": 3.7,
+   "noted_at": "2026-12-30T16:40:51+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6836,
+   "match": "Paris FC - Le Havre",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-03T16:15:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.486,
+   "price": 2.3,
+   "noted_at": "2026-12-30T16:40:51+00:00"
   }
  ],
  "combos": []

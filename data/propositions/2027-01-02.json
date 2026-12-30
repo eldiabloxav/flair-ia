@@ -72,6 +72,30 @@
    "prob": 0.549,
    "price": 2.35,
    "noted_at": "2026-12-29T10:04:52+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6834,
+   "match": "Toulouse - Angers",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.509,
+   "price": 2.2,
+   "noted_at": "2026-12-30T16:40:51+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6835,
+   "match": "Monaco - Nice",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "H",
+   "label": "Victoire Monaco",
+   "prob": 0.617,
+   "price": 1.88,
+   "noted_at": "2026-12-30T16:40:51+00:00"
   }
  ],
  "combos": []
