@@ -1,0 +1,396 @@
+{
+ "match_id": 5990,
+ "match": {
+  "id": 5990,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Aston Villa",
+  "away": "Liverpool",
+  "home_crest": "https://media.api-sports.io/football/teams/66.png",
+  "away_crest": "https://media.api-sports.io/football/teams/40.png",
+  "utc_date": "2026-12-30T20:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4272889358043303,
+  "D": 0.24688181114886398,
+  "A": 0.32582925304680566
+ },
+ "final_probs": {
+  "H": 0.4272889358043303,
+  "D": 0.24688181114886398,
+  "A": 0.32582925304680566
+ },
+ "market_probs": {
+  "H": 0.38086264967283406,
+  "D": 0.25259284537887444,
+  "A": 0.3665445049482914
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Chris Sutton ‘not convinced’ by Liverpool or Isak as Aston Villa tipped to smash them",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/chris-sutton-not-convinced-liverpool-alexander-isak-aston-villa",
+    "published": "2026-12-30T13:22:47+00:00"
+   },
+   {
+    "title": "Why Roma prefer Chiesa over Garnacho as Chelsea and Liverpool set their terms",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/why-roma-prefer-chiesa-garnacho-cfc-liv/",
+    "published": "2026-12-30T12:41:40+00:00"
+   },
+   {
+    "title": "Liverpool transfer: Euro giants could sign Jeremie Frimpong in January for three reasons",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-transfer-euro-giants-could-sign-jeremie-frimpong-in-january-for-three-reasons",
+    "published": "2026-12-30T10:03:54+00:00"
+   },
+   {
+    "title": "Alexis Mac Allister reveals Liverpool contract latest – ‘I’ll thank them…’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/alexis-mac-allister-liverpool-contract-latest",
+    "published": "2026-12-30T11:09:07+00:00"
+   },
+   {
+    "title": "Report: Chiesa approves Roma move as Liverpool decision looms",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/chiesa-roma-move-liverpool-decision-looms/",
+    "published": "2026-12-30T09:51:59+00:00"
+   },
+   {
+    "title": "Woltemade on Juventus goals, Spalletti, Kolo Muani and how Klopp made Liverpool ‘so great’",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/woltemade-juventus-spalletti-kolo-klopp-liv/",
+    "published": "2026-12-30T10:50:05+00:00"
+   },
+   {
+    "title": "À quelle heure et sur quelle chaîne voir Aston Villa - Liverpool en Premier League ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-aston-villa-liverpool-en-premier-league/1753808#at_medium=RSS_feeds",
+    "published": "2026-12-30T09:15:00+00:00"
+   },
+   {
+    "title": "VI Live: bomvol Engels programma met Arsenal, Man Utd, Liverpool en Chelsea",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/vi-live-bomvol-engels-programma-met-arsenal-man-utd-liverpool-en-chelsea",
+    "published": "2026-12-30T06:15:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.6217054120040042,
+  "A": 1.5213412627647454
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 9,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Liverpool : 7 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 43%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Pas de favori net : résultat très ouvert.",
+  "Liverpool : 7 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Aston Villa est nettement mieux classé à l'Elo (+49 points, terrain compris).",
+  "Forme sur 5 matchs : Aston Villa 11 pts, Liverpool 5 pts.",
+  "Buts attendus par le modèle : 1.6 – 1.5.",
+  "Blessés ou suspendus : Aston Villa 0, Liverpool 7.",
+  "Météo au coup d'envoi : Bruine légère, 4 °C, pluie 0.1 mm, vent 15 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVNN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-0 vs Leeds",
+     "V 2-0 vs Chelsea",
+     "V 6-0 vs Coventry",
+     "N 1-1 vs Paris SG",
+     "N 3-3 vs Crystal Palace"
+    ]
+   },
+   "away": {
+    "serie": "NVNDD",
+    "points_sur_15": 5,
+    "matchs": [
+     "N 1-1 vs Hull",
+     "V 2-1 vs Tottenham",
+     "N 0-0 vs Leeds",
+     "D 1-2 vs FC Porto",
+     "D 0-3 vs Chelsea"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "C. Bradley",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Chiesa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Ekitike",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Endo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Gravenberch",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Leoni",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Nallo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Gakpo",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 4.1,
+   "pluie_mm": 0.1,
+   "vent_kmh": 15.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 2,
+   "away_wins": 3,
+   "goals_avg": 3.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.6217054120040042,
+    "A": 1.5213412627647454
+   },
+   "saison": {
+    "home": {
+     "pour": 1.6,
+     "contre": 1.49
+    },
+    "away": {
+     "pour": 1.89,
+     "contre": 1.3
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.6,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.8,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 2.42,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.38086264967283406,
+    "D": 0.25259284537887444,
+    "A": 0.3665445049482914
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4272889358043303,
+    "D": 0.24688181114886398,
+    "A": 0.32582925304680566
+   },
+   "plus_de_2_5": 0.6080825337380176,
+   "les_deux_marquent": 0.6303044099035576,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Aston Villa",
+   "prob": 0.427
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 9,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4273,
+   "label": "Victoire Aston Villa"
+  },
+  "N": {
+   "p": 0.2469,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3258,
+   "label": "Victoire Liverpool"
+  },
+  "1N": {
+   "p": 0.6742,
+   "label": "Aston Villa ou nul"
+  },
+  "N2": {
+   "p": 0.5727,
+   "label": "Nul ou Liverpool"
+  },
+  "12": {
+   "p": 0.7531,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9507,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8274,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6081,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3848,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1726,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3919,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6152,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7907,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6303,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3697,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8151,
+   "label": "Aston Villa marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7659,
+   "label": "Liverpool marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-30T14:40:17+00:00",
+ "sha256": "03863b44b8056928b3d273bdad0db930e36c141b43d2a282648f0a6b8e9a96ab"
+}

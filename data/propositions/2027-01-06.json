@@ -1,0 +1,30 @@
+{
+ "day": "2027-01-06",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 6432,
+   "match": "Frosinone - Bologna",
+   "competition": "Serie A",
+   "utc_date": "2027-01-06T14:00:00+00:00",
+   "selection": "A",
+   "label": "Victoire Bologna",
+   "prob": 0.405,
+   "price": 2.68,
+   "noted_at": "2026-12-30T14:40:01+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6441,
+   "match": "Lecce - Parma",
+   "competition": "Serie A",
+   "utc_date": "2027-01-06T14:00:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.692,
+   "price": 1.64,
+   "noted_at": "2026-12-30T14:40:01+00:00"
+  }
+ ],
+ "combos": []
+}

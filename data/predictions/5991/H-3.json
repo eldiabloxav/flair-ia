@@ -1,0 +1,409 @@
+{
+ "match_id": 5991,
+ "match": {
+  "id": 5991,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Ipswich",
+  "away": "Chelsea",
+  "home_crest": "https://media.api-sports.io/football/teams/57.png",
+  "away_crest": "https://media.api-sports.io/football/teams/49.png",
+  "utc_date": "2026-12-30T20:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.1872556157616138,
+  "D": 0.20986655772905966,
+  "A": 0.6028778265093265
+ },
+ "final_probs": {
+  "H": 0.19163061576161378,
+  "D": 0.20986655772905966,
+  "A": 0.5985028265093265
+ },
+ "market_probs": {
+  "H": 0.19272472892619794,
+  "D": 0.23924449108079748,
+  "A": 0.5680307799930044
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Teamkollege leakt Joao-Pedro-Comeback: Chelsea greift durch",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/teamkollege-leakt-joao-pedro-comeback-chelsea-greift-durch-1284952/artikel#omrss",
+    "published": "2026-12-30T12:39:29+00:00"
+   },
+   {
+    "title": "Why Roma prefer Chiesa over Garnacho as Chelsea and Liverpool set their terms",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/why-roma-prefer-chiesa-garnacho-cfc-liv/",
+    "published": "2026-12-30T12:41:40+00:00"
+   },
+   {
+    "title": "Une maladresse de Rogers qui ressemble à une fuite d'infos: Chelsea prend une mesure radicale et interdit à ses joueurs de participer à Fantasy Premier League",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/une-maladresse-de-rogers-qui-ressemble-a-une-fuite-d-infos-chelsea-prend-une-mesure-radicale-et-interdit-a-ses-joueurs-de-participer-a-fantasy-premier-league_AV-202612300300.html",
+    "published": "2026-12-30T11:30:05+00:00"
+   },
+   {
+    "title": "Chelsea decide to accept ‘suitable offer’ to sell Wesley Fofana in January after Alonso makes demand",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/chelsea-decide-accept-suitable-offer-sell-wesley-fofana-january-alonso-demand",
+    "published": "2026-12-30T07:48:02+00:00"
+   },
+   {
+    "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T07:43:30+00:00"
+   },
+   {
+    "title": "VI Live: bomvol Engels programma met Arsenal, Man Utd, Liverpool en Chelsea",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/vi-live-bomvol-engels-programma-met-arsenal-man-utd-liverpool-en-chelsea",
+    "published": "2026-12-30T06:15:00+00:00"
+   },
+   {
+    "title": "« Mon message était mauvais » : malgré ses excuses, Wesley Fofana peut-il se relancer à Chelsea ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/-mon-message-etait-mauvais-malgre-ses-excuses-wesley-fofana-peut-il-se-relancer-a-chelsea/1753761#at_medium=RSS_feeds",
+    "published": "2026-12-29T20:33:19+00:00"
+   },
+   {
+    "title": "Man Utd react to ex-Chelsea star being ‘offered’ to Mauricio Pochettino as shock January signing",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-react-ex-chelsea-star-offered-pochettino-shock-january-signing",
+    "published": "2026-12-29T18:04:59+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2241197713609395,
+  "A": 2.122893192527359
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 32,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Chelsea : seulement 3.3 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Ipswich joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Chelsea : 5 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 60%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Chelsea : seulement 3.3 jours de repos.",
+  "Chelsea : 5 blessés ou suspendus.",
+  "Ipswich joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Chelsea est nettement mieux classé à l'Elo (+168 points, terrain compris).",
+  "Forme sur 5 matchs : Ipswich 1 pts, Chelsea 10 pts.",
+  "Attention : Chelsea : seulement 3.3 jours de repos.",
+  "Blessés ou suspendus : Ipswich 2, Chelsea 5.",
+  "Météo au coup d'envoi : Couvert, 6 °C, pluie 0 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "N 0-0 vs Brentford",
+     "D 0-4 vs Brighton",
+     "D 0-3 vs Newcastle",
+     "D 1-2 vs Leeds",
+     "D 0-2 vs Coventry"
+    ]
+   },
+   "away": {
+    "serie": "VDNVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 3-1 vs Coventry",
+     "D 0-2 vs Aston Villa",
+     "N 3-3 vs Man City",
+     "V 3-0 vs Liverpool",
+     "V 2-1 vs Crystal Palace"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "D. Furlong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Palacios",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "A. Anselmino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Emegha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hato",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. James",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Palestra",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Joao Pedro",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 6.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 12.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2241197713609395,
+    "A": 2.122893192527359
+   },
+   "saison": {
+    "home": {
+     "pour": 1.13,
+     "contre": 1.94
+    },
+    "away": {
+     "pour": 1.44,
+     "contre": 1.59
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.66,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 4.0,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.85,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.6,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.0,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.19272472892619794,
+    "D": 0.23924449108079748,
+    "A": 0.5680307799930044
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.19163061576161378,
+    "D": 0.20986655772905966,
+    "A": 0.5985028265093265
+   },
+   "plus_de_2_5": 0.6499207654089975,
+   "les_deux_marquent": 0.6135004593027508,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Chelsea",
+   "prob": 0.599
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 32,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1916,
+   "label": "Victoire Ipswich"
+  },
+  "N": {
+   "p": 0.2099,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5985,
+   "label": "Victoire Chelsea"
+  },
+  "1N": {
+   "p": 0.4015,
+   "label": "Ipswich ou nul"
+  },
+  "N2": {
+   "p": 0.8084,
+   "label": "Nul ou Chelsea"
+  },
+  "12": {
+   "p": 0.7901,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9595,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8523,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6499,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.43,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1477,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3501,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.57,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.754,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6135,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3865,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6851,
+   "label": "Ipswich marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8879,
+   "label": "Chelsea marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2026-12-30T14:40:17+00:00",
+ "sha256": "33df23d1f1c6306b1e508d4517de3897f10291aa01c411fe886a093b0425ebe7"
+}
