@@ -108,6 +108,18 @@
    "prob": 0.54,
    "price": 1.95,
    "noted_at": "2026-12-31T19:42:10+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6439,
+   "match": "Atalanta - Como",
+   "competition": "Serie A",
+   "utc_date": "2027-01-06T17:00:00+00:00",
+   "selection": "H",
+   "label": "Victoire Atalanta",
+   "prob": 0.34,
+   "price": 3.1,
+   "noted_at": "2026-12-31T20:41:08+00:00"
   }
  ],
  "combos": []

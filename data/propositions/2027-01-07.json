@@ -1,0 +1,18 @@
+{
+ "day": "2027-01-07",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 6436,
+   "match": "Napoli - Cagliari",
+   "competition": "Serie A",
+   "utc_date": "2027-01-07T19:45:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.599,
+   "price": 1.96,
+   "noted_at": "2026-12-31T20:41:08+00:00"
+  }
+ ],
+ "combos": []
+}

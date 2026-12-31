@@ -1,0 +1,413 @@
+{
+ "match_id": 6834,
+ "match": {
+  "id": 6834,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Toulouse",
+  "away": "Angers",
+  "home_crest": "https://media.api-sports.io/football/teams/96.png",
+  "away_crest": "https://media.api-sports.io/football/teams/77.png",
+  "utc_date": "2027-01-02T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6586161138384892,
+  "D": 0.2098107791310578,
+  "A": 0.13157310703045305
+ },
+ "final_probs": {
+  "H": 0.6673661138384892,
+  "D": 0.2098107791310578,
+  "A": 0.12282310703045304
+ },
+ "market_probs": {
+  "H": 0.6450136655437615,
+  "D": 0.2049831564228056,
+  "A": 0.1500031780334329
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "I famously partnered Rangers poacher Ally McCoist and here is why Ryan Naderi reminds me of Ibrox hero",
+    "source": "dailyrecord.co.uk",
+    "link": "https://www.dailyrecord.co.uk/sport/football/football-news/famously-partnered-rangers-poacher-ally-38027099",
+    "published": "2026-12-31T18:00:00+00:00"
+   },
+   {
+    "title": "Anthony Ralston declares Celtic ready to 'embrace' Rangers pressure in derby day cauldron",
+    "source": "dailyrecord.co.uk",
+    "link": "https://www.dailyrecord.co.uk/sport/football/football-news/anthony-ralston-declares-celtic-ready-38027352",
+    "published": "2026-12-31T18:00:00+00:00"
+   },
+   {
+    "title": "L'intérêt ne manque pas autour de Raskin : les Rangers ont pris leur décision pour leur capitaine",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-31/linteret-ne-manque-pas-autour-de-raskin-les-rangers-ont-pris-leur-decision-pour-leur-capitaine",
+    "published": "2026-12-31T06:30:00+00:00"
+   },
+   {
+    "title": "Rangers vs Celtic: Manager thoughts, RefCam, key stats, score predictor & more!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13627098/rangers-vs-celtic-predict-the-score-as-old-firm-meet-in-scottish-premiership-for-the-first-time-in-2027",
+    "published": "2026-12-31T15:30:00+00:00"
+   },
+   {
+    "title": "Tony Watt slams Rangers star Minsu Kim for 'really poor' behaviour as take on Dundee red card leaves pundits stunned",
+    "source": "dailyrecord.co.uk",
+    "link": "https://www.dailyrecord.co.uk/sport/football/football-news/tony-watt-slams-rangers-star-38027080",
+    "published": "2026-12-31T13:17:02+00:00"
+   },
+   {
+    "title": "Kim shines as table-topping Rangers beat Dundee to extend winning run",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/rangers-vs-dundee/report/558457",
+    "published": "2026-12-30T21:35:00+00:00"
+   },
+   {
+    "title": "Mercato : Faitout Maouassa va signer libre à Angers",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Mercato-faitout-maouassa-va-signer-libre-a-angers/1753922#at_medium=RSS_feeds",
+    "published": "2026-12-30T20:09:33+00:00"
+   },
+   {
+    "title": "Sinisalo back in goal for Celtic, Penrice back for Rangers LIVE!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/live-blog/12040/13628098/scottish-premiership-live-rangers-and-celtic-in-action-as-part-of-full-midweek-card",
+    "published": "2026-12-30T18:25:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.8823970928182967,
+  "A": 0.7567825229627373
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 23,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Toulouse (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Angers joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Toulouse : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 66%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Toulouse : 3 blessés ou suspendus.",
+  "Angers joue le maintien (motivation forte).",
+  "Toulouse (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 2 des 4 derniers duels."
+ ],
+ "why": [
+  "Toulouse est nettement mieux classé à l'Elo (+213 points, terrain compris).",
+  "Forme sur 5 matchs : Toulouse 8 pts, Angers 3 pts.",
+  "Buts attendus par le modèle : 1.9 – 0.8.",
+  "Blessés ou suspendus : Toulouse 3, Angers 2.",
+  "Météo au coup d'envoi : Couvert, 7 °C, pluie 0 mm, vent 14 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDVNV",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs Auxerre",
+     "D 0-2 vs Paris SG",
+     "V 3-2 vs Rennes",
+     "N 1-1 vs Lens",
+     "V 3-1 vs Strasbourg"
+    ]
+   },
+   "away": {
+    "serie": "VDDDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "V 1-0 vs Strasbourg",
+     "D 1-2 vs Monaco",
+     "D 2-5 vs Lens",
+     "D 0-4 vs Paris FC",
+     "D 0-2 vs Nice"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "G. Bakhouche Piernas",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Nicolaisen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Odogu",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Diatta",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gernigon",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Biumla",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 6.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 13.7,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 2,
+   "goals_avg": 2.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.8823970928182967,
+    "A": 0.7567825229627373
+   },
+   "saison": {
+    "home": {
+     "pour": 1.71,
+     "contre": 1.37
+    },
+    "away": {
+     "pour": 1.18,
+     "contre": 1.74
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.8,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 4.7,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.49,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.5,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.2,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6450136655437615,
+    "D": 0.2049831564228056,
+    "A": 0.1500031780334329
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6673661138384892,
+    "D": 0.2098107791310578,
+    "A": 0.12282310703045304
+   },
+   "plus_de_2_5": 0.4913582461865505,
+   "les_deux_marquent": 0.43706281475520925,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Toulouse",
+   "prob": 0.667
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 23,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.509,
+    "best_price": 2.2,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.97,
+    "edge_pct": 11.9
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6674,
+   "label": "Victoire Toulouse"
+  },
+  "N": {
+   "p": 0.2098,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1228,
+   "label": "Victoire Angers"
+  },
+  "1N": {
+   "p": 0.8772,
+   "label": "Toulouse ou nul"
+  },
+  "N2": {
+   "p": 0.3326,
+   "label": "Nul ou Angers"
+  },
+  "12": {
+   "p": 0.7902,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9284,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7403,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4914,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2725,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2597,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5086,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7275,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8718,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4371,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5629,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8535,
+   "label": "Toulouse marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.512,
+   "label": "Angers marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-31T20:41:27+00:00",
+ "sha256": "c5c7528f80e7bae1a22d260c64ea8327d59a5cad3400aecc24188a25b537d0c1"
+}

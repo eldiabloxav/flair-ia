@@ -1,0 +1,385 @@
+{
+ "match_id": 6209,
+ "match": {
+  "id": 6209,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Espanol",
+  "away": "Barcelona",
+  "home_crest": "https://media.api-sports.io/football/teams/540.png",
+  "away_crest": "https://media.api-sports.io/football/teams/529.png",
+  "utc_date": "2027-01-02T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.08175595824526957,
+  "D": 0.15155579498598368,
+  "A": 0.7666882467687468
+ },
+ "final_probs": {
+  "H": 0.08175595824526957,
+  "D": 0.15155579498598368,
+  "A": 0.7666882467687468
+ },
+ "market_probs": {
+  "H": 0.06079955735918395,
+  "D": 0.11554831944161459,
+  "A": 0.8236521231992014
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Everton to open talks with Espanyol striker Fernandez",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T20:03:49+00:00"
+   },
+   {
+    "title": "'Barcelona lijkt af te stevenen op een eenvoudige landstitel'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/barcelona-lijkt-af-te-stevenen-op-een-eenvoudige-landstitel",
+    "published": "2026-12-31T18:00:51+00:00"
+   },
+   {
+    "title": "Tres futbolistas del Barça, en el Top10 de los mejores del mundo",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268729/tres-futbolistas-barca-top10-mejores-mundo.html",
+    "published": "2026-12-31T16:35:36+00:00"
+   },
+   {
+    "title": "Pourquoi Lewandowski est de retour au Barça cet hiver",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/pourquoi-lewandowski-est-de-retour-au-barca-cet-hiver_AV-202612310374.html",
+    "published": "2026-12-31T15:47:33+00:00"
+   },
+   {
+    "title": "Koeman bezoekt oude bekenden bij FC Barcelona, Bottas viert nieuwjaar in Auckland en Doets deelt mooi nieuws",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/koeman-bezoekt-oude-bekenden-bij-fc-barcelona-bottas-viert-nieuwjaar-in-auckland-en-doets-deelt-mooi-nieuws~ae64774d/",
+    "published": "2026-12-31T13:44:00+00:00"
+   },
+   {
+    "title": "El Barça recibirá finalmente 838.970 euros del Mundial de Clubes 2025",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268687/barca-recibira-finalmente-838-970-euros-mundial-clubes-2025.html",
+    "published": "2026-12-31T13:17:12+00:00"
+   },
+   {
+    "title": "El último entrenamiento del FC Barcelona en 2026, en imágenes",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268708/ultimo-entrenamiento-fc-barcelona-2026-imagenes.html",
+    "published": "2026-12-31T14:50:27+00:00"
+   },
+   {
+    "title": "Baño de masas para Roberto y un Espanyol enganchado al derbi",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/bano-de-masas-para-roberto-y-un-espanyol-enganchado-al-derbi-f202612-n/",
+    "published": "2026-12-31T11:39:29+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "0-2",
+ "expected_goals": {
+  "H": 0.8617712929339405,
+  "A": 2.3855540920552065
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 20,
+  "level": "normal",
+  "items": [
+   {
+    "item": "derby",
+    "points": 10,
+    "text": "Derby : les écarts de niveau comptent moins"
+   },
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Espanol est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Espanol : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 77%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Derby : les écarts de niveau comptent moins.",
+  "Espanol est invaincu sur ses 4 derniers matchs.",
+  "Espanol : 4 blessés ou suspendus."
+ ],
+ "why": [
+  "Barcelona est nettement mieux classé à l'Elo (+334 points, terrain compris).",
+  "Forme sur 5 matchs : Espanol 9 pts, Barcelona 15 pts.",
+  "Buts attendus par le modèle : 0.9 – 2.4.",
+  "Blessés ou suspendus : Espanol 4, Barcelona 0.",
+  "Météo au coup d'envoi : Couvert, 12 °C, pluie 0 mm, vent 5 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNNNV",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 2-0 vs Valencia",
+     "N 1-1 vs Celta",
+     "N 2-2 vs Alaves",
+     "N 0-0 vs Getafe",
+     "V 1-0 vs Ath Bilbao"
+    ]
+   },
+   "away": {
+    "serie": "VVVVV",
+    "points_sur_15": 15,
+    "matchs": [
+     "V 3-0 vs Sociedad",
+     "V 6-0 vs Malaga",
+     "V 2-1 vs Man City",
+     "V 4-1 vs Celta",
+     "V 2-1 vs Ath Madrid"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Calatrava",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Exposito",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Moscardo",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 12.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 5.0,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 4,
+   "goals_avg": 3.25
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.8617712929339405,
+    "A": 2.3855540920552065
+   },
+   "saison": {
+    "home": {
+     "pour": 1.09,
+     "contre": 1.26
+    },
+    "away": {
+     "pour": 3.25,
+     "contre": 1.04
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.15,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 8.0,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 13.0,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.06079955735918395,
+    "D": 0.11554831944161459,
+    "A": 0.8236521231992014
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.08175595824526957,
+    "D": 0.15155579498598368,
+    "A": 0.7666882467687468
+   },
+   "plus_de_2_5": 0.6298570746352505,
+   "les_deux_marquent": 0.4648602914746149,
+   "score_probable": "0-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Barcelona",
+   "prob": 0.767
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 20,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.0818,
+   "label": "Victoire Espanol"
+  },
+  "N": {
+   "p": 0.1516,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.7667,
+   "label": "Victoire Barcelona"
+  },
+  "1N": {
+   "p": 0.2333,
+   "label": "Espanol ou nul"
+  },
+  "N2": {
+   "p": 0.9182,
+   "label": "Nul ou Barcelona"
+  },
+  "12": {
+   "p": 0.8484,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9586,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8374,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6299,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.408,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1626,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3701,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.592,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7722,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4649,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5351,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.503,
+   "label": "Espanol marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.9205,
+   "label": "Barcelona marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-31T20:41:28+00:00",
+ "sha256": "6cbcc3911de18ed3e7a2ddf34d9ee78752380e7b0f2cf08df8b890d85f2104d9"
+}

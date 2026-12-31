@@ -264,6 +264,66 @@
    "prob": 0.426,
    "price": 2.48,
    "noted_at": "2026-12-31T18:41:31+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 6209,
+   "match": "Espanol - Barcelona",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "A",
+   "label": "Barcelona gagne",
+   "prob": 0.767,
+   "price": 1.15,
+   "noted_at": "2026-12-31T20:41:08+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 6834,
+   "match": "Toulouse - Angers",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "H",
+   "label": "Toulouse gagne",
+   "prob": 0.667,
+   "price": 1.49,
+   "noted_at": "2026-12-31T20:41:08+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 6428,
+   "match": "Monza - Milan",
+   "competition": "Serie A",
+   "utc_date": "2027-01-02T19:45:00+00:00",
+   "selection": "A",
+   "label": "Milan gagne",
+   "prob": 0.623,
+   "price": 1.72,
+   "noted_at": "2026-12-31T20:41:08+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6835,
+   "match": "Monaco - Nice",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "HD",
+   "label": "Monaco ou nul (1N)",
+   "prob": 0.819,
+   "price": null,
+   "noted_at": "2026-12-31T20:41:08+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6837,
+   "match": "Lorient - Auxerre",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "HD",
+   "label": "Lorient ou nul (1N)",
+   "prob": 0.815,
+   "price": null,
+   "noted_at": "2026-12-31T20:41:08+00:00"
   }
  ],
  "combos": [
@@ -300,6 +360,25 @@
    ],
    "prob": 0.663,
    "noted_at": "2026-12-31T17:40:43+00:00"
+  },
+  {
+   "source": "sur",
+   "legs": [
+    [
+     5995,
+     "H"
+    ],
+    [
+     6209,
+     "A"
+    ],
+    [
+     6424,
+     "H"
+    ]
+   ],
+   "prob": 0.487,
+   "noted_at": "2026-12-31T20:41:08+00:00"
   }
  ]
 }
