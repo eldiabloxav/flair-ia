@@ -36,6 +36,18 @@
    "prob": 0.716,
    "price": 1.47,
    "noted_at": "2026-12-31T11:11:23+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6004,
+   "match": "Nott'm Forest - Hull",
+   "competition": "Premier League",
+   "utc_date": "2027-01-05T19:30:00+00:00",
+   "selection": "D",
+   "label": "Match nul",
+   "prob": 0.277,
+   "price": 3.83,
+   "noted_at": "2026-12-31T16:42:25+00:00"
   }
  ],
  "combos": []
