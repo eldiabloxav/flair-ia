@@ -240,6 +240,30 @@
    "prob": 0.718,
    "price": 1.41,
    "noted_at": "2026-12-31T17:40:43+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 6832,
+   "match": "Brest - Marseille",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T16:00:00+00:00",
+   "selection": "A",
+   "label": "Marseille gagne",
+   "prob": 0.426,
+   "price": 2.48,
+   "noted_at": "2026-12-31T18:41:31+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6832,
+   "match": "Brest - Marseille",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T16:00:00+00:00",
+   "selection": "A",
+   "label": "Victoire Marseille",
+   "prob": 0.426,
+   "price": 2.48,
+   "noted_at": "2026-12-31T18:41:31+00:00"
   }
  ],
  "combos": [
