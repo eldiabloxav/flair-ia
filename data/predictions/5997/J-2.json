@@ -1,0 +1,395 @@
+{
+ "match_id": 5997,
+ "match": {
+  "id": 5997,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Liverpool",
+  "away": "Coventry",
+  "home_crest": "https://media.api-sports.io/football/teams/40.png",
+  "away_crest": "https://media.api-sports.io/football/teams/1346.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7971185027230911,
+  "D": 0.12895442523012499,
+  "A": 0.07392707204678378
+ },
+ "final_probs": {
+  "H": 0.8058685027230912,
+  "D": 0.12895442523012499,
+  "A": 0.06517707204678377
+ },
+ "market_probs": {
+  "H": 0.7732588772678053,
+  "D": 0.13619900679148844,
+  "A": 0.09054211594070619
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 50,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Man Utd told to sign ex-Liverpool star in ‘surprise’ deal as Romano reveals chances of January transfer",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
+    "published": "2026-12-31T15:01:32+00:00"
+   },
+   {
+    "title": "Plus de peur que de mal: des nouvelles plutôt rassurantes pour Bradley Barcola après sa blessure lors du match Aston Villa-Liverpool",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/plus-de-peur-que-de-mal-des-nouvelles-plutot-rassurantes-pour-bradley-barcola-apres-sa-blessure-lors-du-match-aston-villa-liverpool_AV-202612310354.html",
+    "published": "2026-12-31T14:08:23+00:00"
+   },
+   {
+    "title": "Liverpool reach decisions on Giovanni Leoni, Federico Chiesa exits in January",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-reach-decisions-giovanni-leoni-federico-chiesa-exits-january",
+    "published": "2026-12-31T11:55:21+00:00"
+   },
+   {
+    "title": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
+    "published": "2026-12-31T12:33:55+00:00"
+   },
+   {
+    "title": "January's Blood Red celebrates the 40th anniversary of John Aldridge signing for Liverpool",
+    "source": "dailyrecord.co.uk",
+    "link": "https://www.dailyrecord.co.uk/sport/football/football-news/januarys-blood-red-celebrates-40th-38026578",
+    "published": "2026-12-31T11:13:25+00:00"
+   },
+   {
+    "title": "Frimpong nel mirino del Borussia Dortmund, ma l'olandese vuole restare al Liverpool",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/frimpong-mirino-borussia-dortmund-olandese-vuole-restare-liverpool-2308643",
+    "published": "2026-12-31T12:42:00+00:00"
+   },
+   {
+    "title": "Liverpool, Mac Allister sul rinnovo: \"Se non arriverà, cercherò una nuova sfida\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/liverpool-mac-allister-rinnovo-se-arrivera-cerchero-nuova-sfida-2308664",
+    "published": "2026-12-31T13:04:40+00:00"
+   },
+   {
+    "title": "I tifosi del Liverpool stanno con Chiesa: \"Avrebbe meritato maggiore considerazione\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/tifosi-liverpool-chiesa-avrebbe-meritato-maggiore-considerazione-2308596",
+    "published": "2026-12-31T10:40:30+00:00"
+   }
+  ],
+  "applied_points_home": 0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.9769749116865736,
+  "A": 0.8977944439053946
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 34,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Liverpool : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Coventry : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Liverpool (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Coventry joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Coventry : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 80%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Liverpool : seulement 2.8 jours de repos.",
+  "Coventry joue le maintien (motivation forte).",
+  "Liverpool (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Liverpool est nettement mieux classé à l'Elo (+324 points, terrain compris).",
+  "Forme sur 5 matchs : Liverpool 8 pts, Coventry 1 pts.",
+  "Attention : Liverpool : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Liverpool 0, Coventry 4.",
+  "Météo au coup d'envoi : Ciel dégagé, 5 °C, pluie 0 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVND",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 5-2 vs Aston Villa",
+     "N 1-1 vs Hull",
+     "V 2-1 vs Tottenham",
+     "N 0-0 vs Leeds",
+     "D 1-2 vs FC Porto"
+    ]
+   },
+   "away": {
+    "serie": "DDNDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 1-3 vs Brentford",
+     "D 1-3 vs Chelsea",
+     "N 1-1 vs Bournemouth",
+     "D 0-6 vs Aston Villa",
+     "D 1-3 vs Man United"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "T. Awoniyi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Eccles",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Onyeka",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "H. Wright",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 5.1,
+   "pluie_mm": 0.0,
+   "vent_kmh": 17.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.9769749116865736,
+    "A": 0.8977944439053946
+   },
+   "saison": {
+    "home": {
+     "pour": 1.89,
+     "contre": 1.3
+    },
+    "away": {
+     "pour": 1.11,
+     "contre": 1.77
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 9.5,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 6.5,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.23,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7732588772678053,
+    "D": 0.13619900679148844,
+    "A": 0.09054211594070619
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.8058685027230912,
+    "D": 0.12895442523012499,
+    "A": 0.06517707204678377
+   },
+   "plus_de_2_5": 0.7428905999211377,
+   "les_deux_marquent": 0.5551201380884958,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Liverpool",
+   "prob": 0.806
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 34,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.8059,
+   "label": "Victoire Liverpool"
+  },
+  "N": {
+   "p": 0.129,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0652,
+   "label": "Victoire Coventry"
+  },
+  "1N": {
+   "p": 0.9348,
+   "label": "Liverpool ou nul"
+  },
+  "N2": {
+   "p": 0.1941,
+   "label": "Nul ou Coventry"
+  },
+  "12": {
+   "p": 0.871,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9761,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.9019,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7429,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.5416,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.0981,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2571,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.4584,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6535,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5551,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4449,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9504,
+   "label": "Liverpool marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5808,
+   "label": "Coventry marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-31T15:11:37+00:00",
+ "sha256": "f6b88fa524dc244e32e067893e6141f9c8cc76c74b498f555afc6275c2dc4566"
+}

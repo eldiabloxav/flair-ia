@@ -1,0 +1,479 @@
+{
+ "match_id": 5996,
+ "match": {
+  "id": 5996,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Sunderland",
+  "away": "Hull",
+  "home_crest": "https://media.api-sports.io/football/teams/746.png",
+  "away_crest": "https://media.api-sports.io/football/teams/64.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.384366655537754,
+  "D": 0.2983759491779032,
+  "A": 0.3172573952843427
+ },
+ "final_probs": {
+  "H": 0.397491655537754,
+  "D": 0.2983759491779032,
+  "A": 0.3041323952843427
+ },
+ "market_probs": {
+  "H": 0.47947790641019483,
+  "D": 0.2848662855731158,
+  "A": 0.23565580801668942
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": -50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": -50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Top Man Utd target watches Sunderland win from directors’ box as ‘concrete offer’ claim is made",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-van-bommel-sunderland-directors-box-concrete-offer-psv",
+    "published": "2026-12-31T07:46:01+00:00"
+   },
+   {
+    "title": "Man Utd beat Sunderland for back-to-back wins",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sounds/play/p0pwqjvv?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T23:23:00+00:00"
+   },
+   {
+    "title": "Man Utd beat Sunderland to ease relegation fears",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/manchester-united-vs-sunderland/report/559621",
+    "published": "2026-12-30T21:30:00+00:00"
+   },
+   {
+    "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T23:08:07+00:00"
+   },
+   {
+    "title": "Man Utd beat Sunderland to earn consecutive wins",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T22:28:36+00:00"
+   },
+   {
+    "title": "Sin Lisandro en el 11, el United de Pochettino recibe al Sunderland",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/lisandro-11-united-pochettino-recibe-sunderland_0_wQxs6DLOzs.html",
+    "published": "2026-12-30T18:40:45+00:00"
+   },
+   {
+    "title": "Manchester United - Sunderland, en directo | Premier League",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268120/manchester-united-sunderland-directo-premier-league.html",
+    "published": "2026-12-30T18:30:00+00:00"
+   },
+   {
+    "title": "Man Utd vs Sunderland LIVE!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/manchester-united-vs-sunderland/live/559621",
+    "published": "2026-12-30T18:00:00+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": -50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2150690883278417,
+  "A": 1.0784188961944081
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 44,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Sunderland : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Sunderland : 10 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Hull : 8 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Plutôt dégagé) : vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (10 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Sunderland : seulement 2.8 jours de repos.",
+  "Sunderland : 10 blessés ou suspendus.",
+  "Écart notable avec le marché (10 pts)."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Sunderland 5 pts, Hull 7 pts.",
+  "Attention : Sunderland : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Sunderland 10, Hull 8.",
+  "Météo au coup d'envoi : Plutôt dégagé, 5 °C, pluie 0 mm, vent 30 km/h. Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVNND",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 0-2 vs Man United",
+     "V 2-0 vs Everton",
+     "N 2-2 vs Crystal Palace",
+     "N 2-2 vs Nott'm Forest",
+     "D 0-3 vs Milan"
+    ]
+   },
+   "away": {
+    "serie": "DNDVV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-5 vs Leeds",
+     "N 1-1 vs Liverpool",
+     "D 1-2 vs Man City",
+     "V 2-0 vs Tottenham",
+     "V 2-0 vs Bournemouth"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "J. Angulo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Ballard",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Brobbey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Browne",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Diarra",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Ellborg",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Le Fee",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Mundle",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Ta Bi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Xhaka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Alderete",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "L. Coyle",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Iroegbunam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Matazo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. McBurnie",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Mendy",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Morita",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Stroud",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Targett",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 5.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 29.5,
+   "niveau": 1,
+   "effet": "Vent notable : peut gêner les longs ballons et les coups de pied arrêtés."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2150690883278417,
+    "A": 1.0784188961944081
+   },
+   "saison": {
+    "home": {
+     "pour": 1.34,
+     "contre": 1.6
+    },
+    "away": {
+     "pour": 1.1,
+     "contre": 1.6
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.9,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.35,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.96,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 2.08,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.56,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.47947790641019483,
+    "D": 0.2848662855731158,
+    "A": 0.23565580801668942
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.397491655537754,
+    "D": 0.2983759491779032,
+    "A": 0.3041323952843427
+   },
+   "plus_de_2_5": 0.40223350375812417,
+   "les_deux_marquent": 0.4716345126878686,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Sunderland",
+   "prob": 0.397
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 44,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Hull",
+    "prob": 0.304,
+    "best_price": 3.9,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 3.29,
+    "edge_pct": 18.6
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3975,
+   "label": "Victoire Sunderland"
+  },
+  "N": {
+   "p": 0.2984,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3041,
+   "label": "Victoire Hull"
+  },
+  "1N": {
+   "p": 0.6959,
+   "label": "Sunderland ou nul"
+  },
+  "N2": {
+   "p": 0.6025,
+   "label": "Nul ou Hull"
+  },
+  "12": {
+   "p": 0.7016,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8916,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6752,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4022,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1993,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3248,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5978,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8007,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.917,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4716,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5284,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7032,
+   "label": "Sunderland marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.66,
+   "label": "Hull marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-31T15:11:37+00:00",
+ "sha256": "1e2b8704b7388f936f263d902751cf04a0ff11a2eb891f59e3e58f321d0413ba"
+}

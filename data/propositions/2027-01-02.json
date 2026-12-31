@@ -168,6 +168,66 @@
    "prob": 0.78,
    "price": null,
    "noted_at": "2026-12-31T14:10:56+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 5995,
+   "match": "Arsenal - Ipswich",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "H",
+   "label": "Arsenal gagne",
+   "prob": 0.887,
+   "price": 1.17,
+   "noted_at": "2026-12-31T15:11:16+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5997,
+   "match": "Liverpool - Coventry",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "HD",
+   "label": "Liverpool ou nul (1N)",
+   "prob": 0.935,
+   "price": null,
+   "noted_at": "2026-12-31T15:11:16+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5994,
+   "match": "Brentford - Crystal Palace",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "HD",
+   "label": "Brentford ou nul (1N)",
+   "prob": 0.866,
+   "price": null,
+   "noted_at": "2026-12-31T15:11:16+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 5998,
+   "match": "Nott'm Forest - Fulham",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "HD",
+   "label": "Nott'm Forest ou nul (1N)",
+   "prob": 0.779,
+   "price": null,
+   "noted_at": "2026-12-31T15:11:16+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 5996,
+   "match": "Sunderland - Hull",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "A",
+   "label": "Hull gagne",
+   "prob": 0.304,
+   "price": 3.9,
+   "noted_at": "2026-12-31T15:11:16+00:00"
   }
  ],
  "combos": []
