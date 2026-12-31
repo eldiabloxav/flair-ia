@@ -1,0 +1,414 @@
+{
+ "match_id": 6000,
+ "match": {
+  "id": 6000,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Chelsea",
+  "away": "Newcastle",
+  "home_crest": "https://media.api-sports.io/football/teams/49.png",
+  "away_crest": "https://media.api-sports.io/football/teams/34.png",
+  "utc_date": "2027-01-03T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.47673196540961094,
+  "D": 0.23445813994857237,
+  "A": 0.2888098946418166
+ },
+ "final_probs": {
+  "H": 0.476731965409611,
+  "D": 0.2344581399485724,
+  "A": 0.28880989464181667
+ },
+ "market_probs": {
+  "H": 0.5206251297411109,
+  "D": 0.23878295424216361,
+  "A": 0.2405919160167255
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 25
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Joao Pedro and Estevao victims of Xabi Alonso’s puzzling Chelsea decisions",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/opinion-joao-pedro-estevao-victims-xabi-alonso-puzzling-chelsea-decisions",
+    "published": "2026-12-30T23:06:26+00:00"
+   },
+   {
+    "title": "Chelsea, Ipswich'i 4 golle geçti!",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2026/12/30/chelsea-ipswichi-4-golle-gecti",
+    "published": "2026-12-30T22:12:51+00:00"
+   },
+   {
+    "title": "Mede dankzij een assist van Rode Duivel Roméo Lavia: Chelsea wint overtuigend tegen rode lantaarn Ipswich",
+    "source": "hln.be",
+    "link": "https://www.hln.be/rode-duivels/mede-dankzij-een-assist-van-rode-duivel-romeo-lavia-chelsea-wint-overtuigend-tegen-rode-lantaarn-ipswich~a00ee81d/",
+    "published": "2026-12-30T22:40:00+00:00"
+   },
+   {
+    "title": "Premier League: Chiesa aggiustatutto, rimonta folle del Liverpool. Poker e salto Chelsea",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/premier-league-chiesa-i-aggiustatutto-i-rimonta-folle-liverpool-poker-chelsea-2308520",
+    "published": "2026-12-30T22:18:00+00:00"
+   },
+   {
+    "title": "VÍDEO: Liverpool vence jogo de loucos, Chelsea esmaga Ipswich",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/internacional/inglaterra/video-liverpool-vence-jogo-de-loucos-chelsea-esmaga-ipswich",
+    "published": "2026-12-30T22:37:56+00:00"
+   },
+   {
+    "title": "El Newcastle deja escapar un 2-0",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268510/newcastle-deja-escapar-2-0.html",
+    "published": "2026-12-30T22:00:48+00:00"
+   },
+   {
+    "title": "Chelsea rampage past managerless Ipswich",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/ipswich-town-vs-chelsea/report/559620",
+    "published": "2026-12-30T22:15:00+00:00"
+   },
+   {
+    "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T22:36:52+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 25
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.877445009191513,
+  "A": 1.4513979268788604
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 12,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Chelsea : 5 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 48%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Chelsea : 5 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Chelsea est nettement mieux classé à l'Elo (+69 points, terrain compris).",
+  "Forme sur 5 matchs : Chelsea 10 pts, Newcastle 7 pts.",
+  "Buts attendus par le modèle : 1.9 – 1.5.",
+  "Blessés ou suspendus : Chelsea 5, Newcastle 2.",
+  "Météo au coup d'envoi : Plutôt dégagé, 4 °C, pluie 0 mm, vent 9 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVDNV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 4-0 vs Ipswich",
+     "V 3-1 vs Coventry",
+     "D 0-2 vs Aston Villa",
+     "N 3-3 vs Man City",
+     "V 3-0 vs Liverpool"
+    ]
+   },
+   "away": {
+    "serie": "NDVVD",
+    "points_sur_15": 7,
+    "matchs": [
+     "N 2-2 vs Nott'm Forest",
+     "D 1-2 vs Man City",
+     "V 4-1 vs Brentford",
+     "V 3-0 vs Ipswich",
+     "D 0-1 vs Sunderland"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Anselmino",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Emegha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Hato",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. James",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Palestra",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Joao Pedro",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "E. Jaouen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "V. Livramento",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Thiaw",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 4.1,
+   "pluie_mm": 0.0,
+   "vent_kmh": 9.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 3.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.877445009191513,
+    "A": 1.4513979268788604
+   },
+   "saison": {
+    "home": {
+     "pour": 1.44,
+     "contre": 1.59
+    },
+    "away": {
+     "pour": 1.26,
+     "contre": 1.56
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.78,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.0,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.77,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.48,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.23,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5206251297411109,
+    "D": 0.23878295424216361,
+    "A": 0.2405919160167255
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.476731965409611,
+    "D": 0.2344581399485724,
+    "A": 0.28880989464181667
+   },
+   "plus_de_2_5": 0.6463312231883869,
+   "les_deux_marquent": 0.6530972580311978,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Chelsea",
+   "prob": 0.477
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 12,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Newcastle",
+    "prob": 0.289,
+    "best_price": 3.78,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 3.46,
+    "edge_pct": 9.2
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4767,
+   "label": "Victoire Chelsea"
+  },
+  "N": {
+   "p": 0.2345,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2888,
+   "label": "Victoire Newcastle"
+  },
+  "1N": {
+   "p": 0.7112,
+   "label": "Chelsea ou nul"
+  },
+  "N2": {
+   "p": 0.5233,
+   "label": "Nul ou Newcastle"
+  },
+  "12": {
+   "p": 0.7655,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9586,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8504,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6463,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.426,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1496,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3537,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.574,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7573,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6531,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3469,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8489,
+   "label": "Chelsea marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7628,
+   "label": "Newcastle marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-31T02:43:26+00:00",
+ "sha256": "c531daaacf10e746c697d675c254752b02298a8bf38aed53b80ad2678516bf13"
+}
