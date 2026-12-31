@@ -1,0 +1,398 @@
+{
+ "match_id": 6202,
+ "match": {
+  "id": 6202,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Real Madrid",
+  "away": "Getafe",
+  "home_crest": "https://media.api-sports.io/football/teams/541.png",
+  "away_crest": "https://media.api-sports.io/football/teams/546.png",
+  "utc_date": "2027-01-03T15:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.8355421999728314,
+  "D": 0.1338003746224068,
+  "A": 0.030657425404761893
+ },
+ "final_probs": {
+  "H": 0.8355421999728314,
+  "D": 0.1338003746224068,
+  "A": 0.030657425404761893
+ },
+ "market_probs": {
+  "H": 0.8911828989539398,
+  "D": 0.07200810673534429,
+  "A": 0.03680899431071597
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Mercato Real Madrid : José Mourinho s’est pris un vent monumental !",
+    "source": "livefoot.fr",
+    "link": "https://www.livefoot.fr/actualite/mercato-real-madrid-jose-mourinho-s-est-pris-un-vent-monumental.html",
+    "published": "2026-12-31T00:00:59+00:00"
+   },
+   {
+    "title": "Fabrizio Romano reveals Real Madrid decision on selling ex-Chelsea star to Man Utd after ‘surprise talks’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/romano-real-madrid-decision-selling-ex-chelsea-star-man-utd-surprise-talks",
+    "published": "2026-12-30T18:24:16+00:00"
+   },
+   {
+    "title": "Grande nouvelle au Real Madrid : un véritable cadre va prolonger son contrat",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-30/grande-nouvelle-au-real-madrid-un-veritable-cadre-va-prolonger-son-contrat",
+    "published": "2026-12-30T07:00:00+00:00"
+   },
+   {
+    "title": "Los otros 'no' del Real Madrid para enero",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261230/1004268443/otros-no-real-madrid-enero.html",
+    "published": "2026-12-30T17:38:16+00:00"
+   },
+   {
+    "title": "Intensa sesión en la vuelta al trabajo del Real Madrid",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261230/1004268457/intensa-sesion-vuelta-trabajo-real-madrid.html",
+    "published": "2026-12-30T18:02:49+00:00"
+   },
+   {
+    "title": "El Real Madrid entrenará ante sus socios en el Di Stéfano",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261230/1004268467/real-madrid-entrenara-socios-di-stefano.html",
+    "published": "2026-12-30T19:00:00+00:00"
+   },
+   {
+    "title": "El Getafe no estará solo en el Bernabéu",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/el-getafe-no-estara-solo-en-el-bernabeu-f202612-n/",
+    "published": "2026-12-30T13:48:32+00:00"
+   },
+   {
+    "title": "Man Utd in ‘behind the scenes’ talks at Real Madrid to sign Vinicius Junior ahead of Arsenal",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-behind-scenes-talks-vinicius-junior-real-madrid-arsenal",
+    "published": "2026-12-30T17:19:36+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.192059424050857,
+  "A": 0.3976152742617207
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 18,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Real Madrid (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Getafe joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Getafe : 7 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 84%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Getafe joue le maintien (motivation forte).",
+  "Real Madrid (favori) a peu d'enjeu au classement.",
+  "Getafe : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Real Madrid est nettement mieux classé à l'Elo (+437 points, terrain compris).",
+  "Forme sur 5 matchs : Real Madrid 13 pts, Getafe 9 pts.",
+  "Buts attendus par le modèle : 2.2 – 0.4.",
+  "Blessés ou suspendus : Real Madrid 0, Getafe 7.",
+  "Météo au coup d'envoi : Partiellement nuageux, 12 °C, pluie 0 mm, vent 13 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVNV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 3-0 vs La Coruna",
+     "V 5-0 vs Osasuna",
+     "V 4-2 vs Arsenal",
+     "N 1-1 vs Ath Bilbao",
+     "V 4-0 vs Sociedad"
+    ]
+   },
+   "away": {
+    "serie": "VVDVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 1-0 vs Levante",
+     "V 2-1 vs Ajax",
+     "D 0-2 vs Sociedad",
+     "V 4-1 vs Inter Club d'Escaldes",
+     "D 0-3 vs Valencia"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "D. Carvajal",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Dakonam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Davinchi",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "Juanmi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Mangala",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Terrats",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Uche",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 12.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 12.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 5,
+   "draws": 0,
+   "away_wins": 1,
+   "goals_avg": 1.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.192059424050857,
+    "A": 0.3976152742617207
+   },
+   "saison": {
+    "home": {
+     "pour": 2.49,
+     "contre": 0.95
+    },
+    "away": {
+     "pour": 0.78,
+     "contre": 1.56
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 22.0,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 12.0,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.08,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.8911828989539398,
+    "D": 0.07200810673534429,
+    "A": 0.03680899431071597
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.8355421999728314,
+    "D": 0.1338003746224068,
+    "A": 0.030657425404761893
+   },
+   "plus_de_2_5": 0.4789574934166906,
+   "les_deux_marquent": 0.21025889769524586,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Real Madrid",
+   "prob": 0.836
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 18,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.8355,
+   "label": "Victoire Real Madrid"
+  },
+  "N": {
+   "p": 0.1338,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0307,
+   "label": "Victoire Getafe"
+  },
+  "1N": {
+   "p": 0.9693,
+   "label": "Real Madrid ou nul"
+  },
+  "N2": {
+   "p": 0.1645,
+   "label": "Nul ou Getafe"
+  },
+  "12": {
+   "p": 0.8662,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9229,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7326,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.479,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2617,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2674,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.521,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7383,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8789,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.2103,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.7897,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9012,
+   "label": "Real Madrid marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.232,
+   "label": "Getafe marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-31T03:44:37+00:00",
+ "sha256": "4b35e68371fe9bc9d6cc4b606e4a64b8be80aeafd53ee45ca1ae42503171ffff"
+}
