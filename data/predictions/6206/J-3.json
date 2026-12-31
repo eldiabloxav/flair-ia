@@ -1,0 +1,452 @@
+{
+ "match_id": 6206,
+ "match": {
+  "id": 6206,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Malaga",
+  "away": "Elche",
+  "home_crest": "https://media.api-sports.io/football/teams/535.png",
+  "away_crest": "https://media.api-sports.io/football/teams/797.png",
+  "utc_date": "2027-01-03T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3195762089302438,
+  "D": 0.2558840887964129,
+  "A": 0.4245397022733433
+ },
+ "final_probs": {
+  "H": 0.3195762089302438,
+  "D": 0.2558840887964129,
+  "A": 0.4245397022733433
+ },
+ "market_probs": {
+  "H": 0.3718925001805858,
+  "D": 0.2659286097181723,
+  "A": 0.36217889010124205
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "La insólita confusión del Chacho Coudet en su presentación como DT del Elche",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/insolita-confusion-chacho-coudet-presentacion-dt-elche_0_NpTwcKRPFL.html",
+    "published": "2026-12-30T23:39:36+00:00"
+   },
+   {
+    "title": "Aznou se une a la lista de descartes del Málaga",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/malaga/20261230/1004268286/aznou-une-lista-descartes-malaga.html",
+    "published": "2026-12-30T11:02:39+00:00"
+   },
+   {
+    "title": "Hasta diez jugadores del Elche podrán negociar su futuro con otros clubs a partir de enero",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/elche-cf/20261230/1004268296/diez-jugadores-elche-podran-negociar-futuro-otros-clubs-partir-enero.html",
+    "published": "2026-12-30T11:20:00+00:00"
+   },
+   {
+    "title": "Ya hay día y hora para el Málaga -Real Madrid",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261229/1004267924/hay-dia-hora-malaga-real-madrid.html",
+    "published": "2026-12-29T14:00:00+00:00"
+   },
+   {
+    "title": "Al-Thani, tras los pasos de una impugnación de la Junta del Málaga",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/al-thani-tras-los-pasos-de-una-impugnacion-de-la-junta-del-malaga-f202612-n/",
+    "published": "2026-12-29T12:27:40+00:00"
+   },
+   {
+    "title": "La primera foto del Chacho Coudet en funciones como técnico del Elche",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/espana/chacho-coudet-elche-espana-practica-foto_0_cZbSFpZyXr.html",
+    "published": "2026-12-28T10:28:09+00:00"
+   },
+   {
+    "title": "Coudet ya está en Elche para inicia su nueva aventura",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/coudet-ya-esta-en-elche-para-inicia-su-nueva-aventura-f202612-n/",
+    "published": "2026-12-27T16:45:39+00:00"
+   },
+   {
+    "title": "El Málaga busca un jefe",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/el-malaga-busca-un-jefe-f202612-n/",
+    "published": "2026-12-27T11:37:49+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1943380453223684,
+  "A": 1.6300457062115095
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 49,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Malaga joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Elche (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Malaga : 8 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Elche : 4 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Elche : 4 blessés ou suspendus.",
+  "Elche (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Le favori du marché n'est pas celui du modèle."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Malaga 0 pts, Elche 2 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.6.",
+  "Blessés ou suspendus : Malaga 8, Elche 4.",
+  "Météo au coup d'envoi : Partiellement nuageux, 20 °C, pluie 0 mm, vent 19 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDDDD",
+    "points_sur_15": 0,
+    "matchs": [
+     "D 2-3 vs Vallecano",
+     "D 0-6 vs Barcelona",
+     "D 1-6 vs Sevilla",
+     "D 3-4 vs Ath Bilbao",
+     "D 0-1 vs Osasuna"
+    ]
+   },
+   "away": {
+    "serie": "DNDDN",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 0-2 vs Alaves",
+     "N 0-0 vs Sevilla",
+     "D 0-2 vs Osasuna",
+     "D 2-3 vs Ath Madrid",
+     "N 1-1 vs Levante"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "H. Abaida",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Dotor",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Garrido",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Lobete",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Lorenzo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Ochoa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Puga",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "J. Salinas",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "F. Buonanotte",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "T. Lemar",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Redondo Solari",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "Y. Santiago",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 19.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 19.0,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1943380453223684,
+    "A": 1.6300457062115095
+   },
+   "saison": {
+    "home": {
+     "pour": 1.05,
+     "contre": 1.98
+    },
+    "away": {
+     "pour": 1.07,
+     "contre": 1.72
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.57,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.55,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.4,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.68,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.89,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.3718925001805858,
+    "D": 0.2659286097181723,
+    "A": 0.36217889010124205
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.3195762089302438,
+    "D": 0.2558840887964129,
+    "A": 0.4245397022733433
+   },
+   "plus_de_2_5": 0.5363380403538158,
+   "les_deux_marquent": 0.5707334943664454,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Elche",
+   "prob": 0.425
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 49,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Elche",
+    "prob": 0.425,
+    "best_price": 2.57,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.36,
+    "edge_pct": 9.1
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3196,
+   "label": "Victoire Malaga"
+  },
+  "N": {
+   "p": 0.2559,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4245,
+   "label": "Victoire Elche"
+  },
+  "1N": {
+   "p": 0.5755,
+   "label": "Malaga ou nul"
+  },
+  "N2": {
+   "p": 0.6804,
+   "label": "Nul ou Elche"
+  },
+  "12": {
+   "p": 0.7441,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.937,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7766,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5363,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3135,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2234,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4637,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6865,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8439,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5707,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4293,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7253,
+   "label": "Malaga marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7825,
+   "label": "Elche marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-31T05:42:05+00:00",
+ "sha256": "9c8402435504d04b59faf1e702ae013c1ce84d5406a678c1fb85a9199273c698"
+}

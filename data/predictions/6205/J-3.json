@@ -1,0 +1,413 @@
+{
+ "match_id": 6205,
+ "match": {
+  "id": 6205,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Santander",
+  "away": "Ath Bilbao",
+  "home_crest": "https://media.api-sports.io/football/teams/4665.png",
+  "away_crest": "https://media.api-sports.io/football/teams/531.png",
+  "utc_date": "2027-01-03T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.27089869749498086,
+  "D": 0.20844658189366647,
+  "A": 0.5206547206113528
+ },
+ "final_probs": {
+  "H": 0.27089869749498086,
+  "D": 0.20844658189366647,
+  "A": 0.5206547206113528
+ },
+ "market_probs": {
+  "H": 0.22806120967507768,
+  "D": 0.21299108568773775,
+  "A": 0.5589477046371847
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Londrina anuncia Alexandre Pena, ex-Athletic, como reforço para 2027",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/12/30/londrina-anuncia-alexandre-pena-ex-athletic-como-reforco-para-2027.ghtml",
+    "published": "2026-12-30T18:21:19+00:00"
+   },
+   {
+    "title": "Los tocados del Athletic siguen al margen del grupo",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261230/1004268452/tocados-athletic-siguen-margen-grupo.html",
+    "published": "2026-12-30T17:52:37+00:00"
+   },
+   {
+    "title": "El Athletic siente el calor de la afición con 20.000 personas en San Mamés",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261230/1004268242/titu.html",
+    "published": "2026-12-30T11:41:37+00:00"
+   },
+   {
+    "title": "Eder García está de regreso en el Athletic: \"Es algo único\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261230/1004268341/eder-garcia-regreso-athletic-unico.html",
+    "published": "2026-12-30T13:07:32+00:00"
+   },
+   {
+    "title": "Lembra dele? Ex-Cruzeiro, São Paulo e Flu, Hudson é o novo diretor de futebol do Athletic",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/29/lembra-dele-ex-cruzeiro-sao-paulo-e-flu-hudson-e-o-novo-diretor-de-futebol-do-athletic.ghtml",
+    "published": "2026-12-29T12:09:01+00:00"
+   },
+   {
+    "title": "Real Madrid: Talent Pitarch vor Wechsel zu Racing Santander",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/leihe-fix-real-talent-pitarch-findet-abhilfe-in-santander-seit-mourinho-kaum-noch-thema/view/news/493102",
+    "published": "2026-12-29T10:17:03+00:00"
+   },
+   {
+    "title": "Mercato : le Real Madrid prête son jeune milieu Thiago Pitarch à Santander",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Mercato-le-real-madrid-prete-son-jeune-milieu-thiago-pitarch-a-santander/1753671#at_medium=RSS_feeds",
+    "published": "2026-12-29T10:44:30+00:00"
+   },
+   {
+    "title": "Real Madrid : Thiago Pitarch est prêté au Racing Santander",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a3925529670842486464-real-madrid-thiago-pitarch-est-prete-au-racing-santander",
+    "published": "2026-12-29T09:55:22+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-2",
+ "expected_goals": {
+  "H": 1.4028311753728113,
+  "A": 2.339191269169196
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 17,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Santander : 5 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Ath Bilbao : 3 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Bruine forte) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Ath Bilbao : 3 blessés ou suspendus.",
+  "Santander : 5 blessés ou suspendus.",
+  "Météo (Bruine forte) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Ath Bilbao est nettement mieux classé à l'Elo (+62 points, terrain compris).",
+  "Forme sur 5 matchs : Santander 7 pts, Ath Bilbao 11 pts.",
+  "Buts attendus par le modèle : 1.4 – 2.3.",
+  "Blessés ou suspendus : Santander 5, Ath Bilbao 3.",
+  "Météo au coup d'envoi : Bruine forte, 8 °C, pluie 1.1 mm, vent 7 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDVV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-4 vs Sevilla",
+     "N 1-1 vs Betis",
+     "D 1-2 vs La Coruna",
+     "V 3-1 vs Levante",
+     "V 3-2 vs Sociedad"
+    ]
+   },
+   "away": {
+    "serie": "VNVNV",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-1 vs Betis",
+     "N 1-1 vs La Coruna",
+     "V 5-0 vs Vallecano",
+     "N 1-1 vs Real Madrid",
+     "V 4-3 vs Malaga"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "P. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gueye",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Mantilla",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Martin",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ramon",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "Y. Alvarez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "U. Egiluz",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Guruzeta",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine forte",
+   "temp_c": 7.9,
+   "pluie_mm": 1.1,
+   "vent_kmh": 6.8,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.4028311753728113,
+    "A": 2.339191269169196
+   },
+   "saison": {
+    "home": {
+     "pour": 1.51,
+     "contre": 2.33
+    },
+    "away": {
+     "pour": 1.75,
+     "contre": 1.11
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.66,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 4.2,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.15,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.22806120967507768,
+    "D": 0.21299108568773775,
+    "A": 0.5589477046371847
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.27089869749498086,
+    "D": 0.20844658189366647,
+    "A": 0.5206547206113528
+   },
+   "plus_de_2_5": 0.7216037604645658,
+   "les_deux_marquent": 0.6998963464416879,
+   "score_probable": "1-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Ath Bilbao",
+   "prob": 0.521
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 17,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Santander",
+    "prob": 0.271,
+    "best_price": 4.15,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 3.69,
+    "edge_pct": 12.4
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2709,
+   "label": "Victoire Santander"
+  },
+  "N": {
+   "p": 0.2084,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5207,
+   "label": "Victoire Ath Bilbao"
+  },
+  "1N": {
+   "p": 0.4793,
+   "label": "Santander ou nul"
+  },
+  "N2": {
+   "p": 0.7291,
+   "label": "Nul ou Ath Bilbao"
+  },
+  "12": {
+   "p": 0.7916,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9739,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.89,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7216,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.5146,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.11,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2784,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.4854,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6791,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6999,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3001,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7863,
+   "label": "Santander marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8874,
+   "label": "Ath Bilbao marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-31T05:42:04+00:00",
+ "sha256": "7b94577225e9a7919b1f446abb1aa22496ebe3ec4413fad93772c97f7b90186b"
+}
