@@ -1,0 +1,352 @@
+{
+ "match_id": 6839,
+ "match": {
+  "id": 6839,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Lens",
+  "away": "Paris SG",
+  "home_crest": "https://media.api-sports.io/football/teams/116.png",
+  "away_crest": "https://media.api-sports.io/football/teams/85.png",
+  "utc_date": "2027-01-03T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.1873507564678332,
+  "D": 0.20364176255361727,
+  "A": 0.6090074809785495
+ },
+ "final_probs": {
+  "H": 0.1873507564678332,
+  "D": 0.20364176255361727,
+  "A": 0.6090074809785495
+ },
+ "market_probs": {
+  "H": 0.19530976548827444,
+  "D": 0.207910395519776,
+  "A": 0.5967798389919496
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Yildiz e un silenzio che fa rumore. E alimenta le speranze del Paris Saint-Germain",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/yildiz-silenzio-rumore-alimenta-speranze-paris-saint-germain-2308142",
+    "published": "2026-12-29T23:53:04+00:00"
+   },
+   {
+    "title": "Ismaëlo Ganiou : Le défenseur franco-burkinabé ne se projette pas sur un départ de Lens",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/ismaelo-ganiou-le-defenseur-franco-burkinabe-ne-se-projette-pas-sur-un-depart-de-lens/",
+    "published": "2026-12-29T10:33:58+00:00"
+   },
+   {
+    "title": "Ligue 1: après la vidéo polémique, Clément Turpin ne sera finalement pas le 4e arbitre de Lens-PSG",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/ligue-1/ligue-1-apres-la-video-polemique-clement-turpin-ne-sera-finalement-pas-le-4e-arbitre-de-lens-psg_AV-202612290225.html",
+    "published": "2026-12-29T10:26:03+00:00"
+   },
+   {
+    "title": "Milan, il Lens spara alle stelle per Ganiou. Sylla scala posizioni, ma c'è il nodo passaporto",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-lens-spara-stelle-ganiou-sylla-scala-posizioni-nodo-passaporto-2307978",
+    "published": "2026-12-29T09:45:41+00:00"
+   },
+   {
+    "title": "Yildiz finisce nel mirino del Paris Saint-Germain. La Juve è pronta a fare muro",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/yildiz-finisce-mirino-paris-saint-germain-juve-pronta-muro-2307927",
+    "published": "2026-12-28T23:56:53+00:00"
+   },
+   {
+    "title": "Lens : la réponse cash d’Ismaëlo Ganiou sur son avenir",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8100057713902349024-lens-la-reponse-cash-dismaelo-ganiou-sur-son-avenir",
+    "published": "2026-12-28T22:27:34+00:00"
+   },
+   {
+    "title": "RC Lens : Florian Thauvin a rejeté une offre d’un club étranger !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a73723874467678785-rc-lens-florian-thauvin-a-rejete-une-offre-dun-club-etranger",
+    "published": "2026-12-28T18:30:13+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2652245750392392,
+  "A": 1.851525872020461
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 8,
+  "level": "normal",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 8,
+    "text": "Les deux modèles internes divergent (16.3 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 61%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Les deux modèles internes divergent (16.3 pts)."
+ ],
+ "why": [
+  "Paris SG est nettement mieux classé à l'Elo (+208 points, terrain compris).",
+  "Forme sur 5 matchs : Lens 9 pts, Paris SG 11 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.9.",
+  "Météo au coup d'envoi : Bruine légère, 1 °C, pluie 0.1 mm, vent 9 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVDVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 2-1 vs Nice",
+     "V 4-0 vs Bodø/Glimt",
+     "D 0-1 vs Le Havre",
+     "V 5-2 vs Angers",
+     "D 1-3 vs RB Leipzig"
+    ]
+   },
+   "away": {
+    "serie": "VNVVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-0 vs Paris FC",
+     "N 1-1 vs Aston Villa",
+     "V 2-0 vs Toulouse",
+     "V 2-0 vs Lorient",
+     "N 2-2 vs Roma"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 1.4,
+   "pluie_mm": 0.1,
+   "vent_kmh": 8.7,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 6,
+   "goals_avg": 2.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2652245750392392,
+    "A": 1.851525872020461
+   },
+   "saison": {
+    "home": {
+     "pour": 1.82,
+     "contre": 1.37
+    },
+    "away": {
+     "pour": 2.52,
+     "contre": 1.12
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.57,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.5,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.6,
+     "book": "Unibet (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.19530976548827444,
+    "D": 0.207910395519776,
+    "A": 0.5967798389919496
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.1873507564678332,
+    "D": 0.20364176255361727,
+    "A": 0.6090074809785495
+   },
+   "plus_de_2_5": 0.6024460945762172,
+   "les_deux_marquent": 0.5588220753786188,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Paris SG",
+   "prob": 0.609
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 8,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1874,
+   "label": "Victoire Lens"
+  },
+  "N": {
+   "p": 0.2036,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.609,
+   "label": "Victoire Paris SG"
+  },
+  "1N": {
+   "p": 0.391,
+   "label": "Lens ou nul"
+  },
+  "N2": {
+   "p": 0.8126,
+   "label": "Nul ou Paris SG"
+  },
+  "12": {
+   "p": 0.7964,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9555,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8178,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6024,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3789,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1822,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3976,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6211,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7953,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5588,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4412,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6423,
+   "label": "Lens marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8721,
+   "label": "Paris SG marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-31T08:13:16+00:00",
+ "sha256": "86fc81aa458f79cc928ca1ae20fd906cbc2e08de8521790b0a154249224a6334"
+}
