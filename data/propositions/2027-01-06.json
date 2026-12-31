@@ -84,6 +84,30 @@
    "prob": 0.371,
    "price": 3.27,
    "noted_at": "2026-12-31T07:21:05+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6007,
+   "match": "Fulham - Tottenham",
+   "competition": "Premier League",
+   "utc_date": "2027-01-06T19:30:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.59,
+   "price": 1.93,
+   "noted_at": "2026-12-31T19:42:10+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6010,
+   "match": "Leeds - Man City",
+   "competition": "Premier League",
+   "utc_date": "2027-01-06T20:15:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.54,
+   "price": 1.95,
+   "noted_at": "2026-12-31T19:42:10+00:00"
   }
  ],
  "combos": []

@@ -48,6 +48,18 @@
    "prob": 0.277,
    "price": 3.83,
    "noted_at": "2026-12-31T16:42:25+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6002,
+   "match": "Arsenal - Brentford",
+   "competition": "Premier League",
+   "utc_date": "2027-01-05T19:30:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.486,
+   "price": 2.23,
+   "noted_at": "2026-12-31T19:42:10+00:00"
   }
  ],
  "combos": []
