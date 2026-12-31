@@ -1,0 +1,422 @@
+{
+ "match_id": 6431,
+ "match": {
+  "id": 6431,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Fiorentina",
+  "away": "Lazio",
+  "home_crest": "https://media.api-sports.io/football/teams/502.png",
+  "away_crest": "https://media.api-sports.io/football/teams/487.png",
+  "utc_date": "2027-01-02T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.21605468072544207,
+  "D": 0.22162389123921117,
+  "A": 0.5623214280353468
+ },
+ "final_probs": {
+  "H": 0.22042968072544206,
+  "D": 0.22162389123921117,
+  "A": 0.5579464280353468
+ },
+ "market_probs": {
+  "H": 0.274487467618247,
+  "D": 0.24345245243527935,
+  "A": 0.48206007994647365
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Milan, Rabiot salta anche il Monza. Amorim spera di recuperarlo per la Fiorentina",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-rabiot-salta-monza-amorim-spera-recuperarlo-fiorentina-2308663",
+    "published": "2026-12-31T12:52:27+00:00"
+   },
+   {
+    "title": "Fiorentina contestata: sputano carote e letame fuori dal Viola Park. Lo striscione durissimo: \"Buon anno conigli\"",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/31-153607477/fiorentina_contestata_sputano_carote_e_letame_fuori_dal_viola_park_lo_striscione_durissimo_buon_anno_conigli/",
+    "published": "2026-12-31T11:31:30+00:00"
+   },
+   {
+    "title": "Lazio, si avvicina Deket, le cifre. Il vicepresidente del Borac: \"Vicini ad un accordo\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/lazio-avvicina-deket-cifre-vicepresidente-borac-vicini-accordo-2308593",
+    "published": "2026-12-31T10:15:00+00:00"
+   },
+   {
+    "title": "Vanoli si allinea a Paratici: \"Fiorentina sopra a tutti\". Mastantuono contro la Lazio rischia l’esclusione",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/fiorentina/2026/12/31-153604550/vanoli_si_allinea_a_paratici_fiorentina_sopra_a_tutti_mastantuono_contro_la_lazio_rischia_lesclusione/",
+    "published": "2026-12-31T09:57:41+00:00"
+   },
+   {
+    "title": "Deket si avvicina alla Lazio: chi è il gioiello bosniaco che piace a Gattuso",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/lazio/2026/12/31-153604754/deket_si_avvicina_alla_lazio_chi_il_gioiello_bosniaco_che_piace_a_gattuso/",
+    "published": "2026-12-31T09:33:04+00:00"
+   },
+   {
+    "title": "Sirene inglesi per Isaksen ma la Lazio è chiara: Lotito lo blinda",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/31-153605339/sirene_inglesi_per_isaksen_ma_la_lazio_chiara_lotito_lo_blinda/",
+    "published": "2026-12-31T09:45:27+00:00"
+   },
+   {
+    "title": "Franco Ceravolo: \"Juve, Yildiz via? Un calciatore non fa una squadra. Lazio, resta così. E la B...\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/a-tu-per-tu/franco-ceravolo-juve-yildiz-via-calciatore-squadra-lazio-resta-cosi-b-2308527",
+    "published": "2026-12-30T23:07:35+00:00"
+   },
+   {
+    "title": "Palmeiras want Napoli’s David Neres to replace former Lazio and West Ham winger",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/palmeiras-want-napolis-david-neres-anderson/",
+    "published": "2026-12-30T16:40:09+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1801300194543831,
+  "A": 1.6838677399772108
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 28,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fiorentina joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Lazio : 3 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 56%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Lazio : 3 blessés ou suspendus.",
+  "Fiorentina joue le maintien (motivation forte).",
+  "Écart notable avec le marché (8 pts).",
+  "Confrontations directes : l'outsider a gagné 4 des 6 derniers duels."
+ ],
+ "why": [
+  "Lazio est nettement mieux classé à l'Elo (+159 points, terrain compris).",
+  "Forme sur 5 matchs : Fiorentina 3 pts, Lazio 13 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.7.",
+  "Blessés ou suspendus : Fiorentina 1, Lazio 3.",
+  "Météo au coup d'envoi : Pluie faible, 14 °C, pluie 1.9 mm, vent 15 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-3 vs Bologna",
+     "D 0-1 vs Parma",
+     "V 3-1 vs Cagliari",
+     "D 0-1 vs Udinese",
+     "D 0-3 vs Monza"
+    ]
+   },
+   "away": {
+    "serie": "VVNVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 6-2 vs Frosinone",
+     "V 2-1 vs Roma",
+     "N 2-2 vs Atalanta",
+     "V 2-1 vs Torino",
+     "V 3-0 vs Lecce"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "R. Sottil",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "D. Doekhi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Furlanetto",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Przyborek",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Cancellieri",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "N. Rovella",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "J. Sutalo",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 14.0,
+   "pluie_mm": 1.9,
+   "vent_kmh": 15.3,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1801300194543831,
+    "A": 1.6838677399772108
+   },
+   "saison": {
+    "home": {
+     "pour": 1.65,
+     "contre": 1.39
+    },
+    "away": {
+     "pour": 1.68,
+     "contre": 1.37
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.02,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.9,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.42,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.51,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.15,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.274487467618247,
+    "D": 0.24345245243527935,
+    "A": 0.48206007994647365
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.22042968072544206,
+    "D": 0.22162389123921117,
+    "A": 0.5579464280353468
+   },
+   "plus_de_2_5": 0.5456586682862772,
+   "les_deux_marquent": 0.5349557998262929,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Lazio",
+   "prob": 0.558
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 28,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Lazio",
+    "prob": 0.558,
+    "best_price": 2.02,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.79,
+    "edge_pct": 12.7
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2204,
+   "label": "Victoire Fiorentina"
+  },
+  "N": {
+   "p": 0.2216,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5579,
+   "label": "Victoire Lazio"
+  },
+  "1N": {
+   "p": 0.4421,
+   "label": "Fiorentina ou nul"
+  },
+  "N2": {
+   "p": 0.7796,
+   "label": "Nul ou Lazio"
+  },
+  "12": {
+   "p": 0.7784,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9454,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7772,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5457,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3223,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2228,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4543,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6777,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8376,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.535,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.465,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6419,
+   "label": "Fiorentina marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8384,
+   "label": "Lazio marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-31T14:11:14+00:00",
+ "sha256": "d9e26f193ae2cea23a45572bdd744fcaa8fef61bc51928e7f1ae48ad040246d6"
+}
