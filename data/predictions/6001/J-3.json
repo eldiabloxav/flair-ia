@@ -1,0 +1,400 @@
+{
+ "match_id": 6001,
+ "match": {
+  "id": 6001,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Man City",
+  "away": "Tottenham",
+  "home_crest": "https://media.api-sports.io/football/teams/50.png",
+  "away_crest": "https://media.api-sports.io/football/teams/47.png",
+  "utc_date": "2027-01-03T16:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6874337730111408,
+  "D": 0.2044539228800969,
+  "A": 0.10811230410876238
+ },
+ "final_probs": {
+  "H": 0.6874337730111408,
+  "D": 0.2044539228800969,
+  "A": 0.10811230410876238
+ },
+ "market_probs": {
+  "H": 0.5670913621845495,
+  "D": 0.22259660945561754,
+  "A": 0.21031202835983293
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 25
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Arsenal profiteert van misstap Man City en sluit 2026 af met gat van zes punten",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/arsenal-profiteert-van-misstap-man-city-en-sluit-2026-af-met-gat-van-zes-punten",
+    "published": "2026-12-30T21:21:59+00:00"
+   },
+   {
+    "title": "Dall'Inghilterra: Ausilio tenta lo sgarbo all'Inter. Tottenham, pronta una maxi-offerta per Thuram",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/inghilterra-ausilio-tenta-sgarbo-inter-tottenham-pronta-maxi-offerta-thuram-2308523",
+    "published": "2026-12-30T22:37:00+00:00"
+   },
+   {
+    "title": "Vainqueur à Fulham sans briller, Arsenal reprend 6 points d'avance sur Manchester City en tête de la Premier League",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Vainqueur-a-fulham-sans-briller-arsenal-reprend-6-points-d-avance-sur-manchester-city/1753943#at_medium=RSS_feeds",
+    "published": "2026-12-30T21:41:08+00:00"
+   },
+   {
+    "title": "Juventus, il Manchester City insiste: vuole una cessione definitiva di Ait Nouri a gennaio",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/juventus-manchester-city-insiste-vuole-cessione-definitiva-ait-nouri-gennaio-2308493",
+    "published": "2026-12-30T20:27:31+00:00"
+   },
+   {
+    "title": "Tottenham : De Zerbi s’active pour faire venir une révélation de Serie A à 30 M€",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a1844042132995011661-tottenham-de-zerbi-sactive-pour-faire-venir-une-revelation-de-serie-a-a-30-meur",
+    "published": "2026-12-30T18:07:35+00:00"
+   },
+   {
+    "title": "En quête d’un 9, Tottenham craque pour un Français",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a6731328955958493611-en-quete-dun-9-tottenham-craque-pour-un-francais",
+    "published": "2026-12-30T19:01:05+00:00"
+   },
+   {
+    "title": "“Before matches he'd say, ‘Confidence! Play with freedom and don’t worry about anything’ That stuck with me” Felipe Anderson on the ex-Manchester City and West Ham United boss he considers the best manager he ever had",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had",
+    "published": "2026-12-30T17:00:00+00:00"
+   },
+   {
+    "title": "Gianluigi Donnarumma open to leaving Manchester City with Inter expected to explore deal in 2027",
+    "source": "cbssports.com",
+    "link": "https://www.cbssports.com/soccer/news/gianluigi-donnarumma-open-to-leaving-manchester-city-inter-expected-to-explore-deal/",
+    "published": "2026-12-30T16:52:50+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 25
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.8558274396637884,
+  "A": 0.8394207119781006
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 19,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Tottenham : 6 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 12 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 69%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Le marché voit le match autrement (écart de 12 pts).",
+  "Tottenham : 6 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Man City est nettement mieux classé à l'Elo (+279 points, terrain compris).",
+  "Forme sur 5 matchs : Man City 8 pts, Tottenham 5 pts.",
+  "Buts attendus par le modèle : 1.9 – 0.8.",
+  "Blessés ou suspendus : Man City 0, Tottenham 6.",
+  "Météo au coup d'envoi : Bruine légère, 3 °C, pluie 0.3 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVND",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 0-0 vs Everton",
+     "V 2-1 vs Newcastle",
+     "V 2-1 vs Hull",
+     "N 3-3 vs Chelsea",
+     "D 1-2 vs Barcelona"
+    ]
+   },
+   "away": {
+    "serie": "NVDDN",
+    "points_sur_15": 5,
+    "matchs": [
+     "N 1-1 vs Brighton",
+     "V 1-0 vs Bournemouth",
+     "D 1-2 vs Liverpool",
+     "D 0-2 vs Hull",
+     "N 1-1 vs Arsenal"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "T. Adarabioyo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Dubravka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Mudryk",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Odobert",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Savio",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "X. Simons",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 3.3,
+   "pluie_mm": 0.3,
+   "vent_kmh": 11.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 2,
+   "away_wins": 2,
+   "goals_avg": 3.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.8558274396637884,
+    "A": 0.8394207119781006
+   },
+   "saison": {
+    "home": {
+     "pour": 2.01,
+     "contre": 1.22
+    },
+    "away": {
+     "pour": 1.34,
+     "contre": 1.11
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.4,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 4.1,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.64,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5670913621845495,
+    "D": 0.22259660945561754,
+    "A": 0.21031202835983293
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6874337730111408,
+    "D": 0.2044539228800969,
+    "A": 0.10811230410876238
+   },
+   "plus_de_2_5": 0.5052051635249615,
+   "les_deux_marquent": 0.42046839463558733,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Man City",
+   "prob": 0.687
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 19,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Man City",
+    "prob": 0.687,
+    "best_price": 1.64,
+    "bookmaker": "Winamax (FR)",
+    "fair_price": 1.45,
+    "edge_pct": 12.7
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6874,
+   "label": "Victoire Man City"
+  },
+  "N": {
+   "p": 0.2045,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1081,
+   "label": "Victoire Tottenham"
+  },
+  "1N": {
+   "p": 0.8919,
+   "label": "Man City ou nul"
+  },
+  "N2": {
+   "p": 0.3126,
+   "label": "Nul ou Tottenham"
+  },
+  "12": {
+   "p": 0.7955,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9265,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7565,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5052,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2849,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2435,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4948,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7151,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8636,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4205,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5795,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8676,
+   "label": "Man City marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.4794,
+   "label": "Tottenham marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2026-12-31T04:44:06+00:00",
+ "sha256": "aec8c6aedd6c3056ef75939347c25045e5b83e8824eedf3010f722ca89d62bed"
+}
