@@ -1,0 +1,373 @@
+{
+ "match_id": 6424,
+ "match": {
+  "id": 6424,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Roma",
+  "away": "Frosinone",
+  "home_crest": "https://media.api-sports.io/football/teams/497.png",
+  "away_crest": "https://media.api-sports.io/football/teams/512.png",
+  "utc_date": "2027-01-02T17:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7182049148189801,
+  "D": 0.1362193140867379,
+  "A": 0.1455757710942821
+ },
+ "final_probs": {
+  "H": 0.7182049148189801,
+  "D": 0.1362193140867379,
+  "A": 0.1455757710942821
+ },
+ "market_probs": {
+  "H": 0.6614202034901445,
+  "D": 0.17121870515879628,
+  "A": 0.16736109135105912
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Malen akkoord met AS Roma over contractverlenging, Napoli strikt 20-jarige Braziliaanse middenvelder",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/malen-akkoord-met-as-roma-over-contractverlenging-napoli-strikt-20-jarige-braziliaanse-middenvelder~abfbf81f/",
+    "published": "2026-12-31T14:21:00+00:00"
+   },
+   {
+    "title": "Roma, nuovo prestito per Litti: dopo il Lecco riparte dalla Folgore Caratese",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-c/roma-prestito-litti-lecco-riparte-folgore-caratese-2308705",
+    "published": "2026-12-31T15:19:40+00:00"
+   },
+   {
+    "title": "Alla ripresa del campionato il Frosinone perde uno dei titolarissimi: il report medico su Oyono",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/ripresa-campionato-frosinone-perde-titolarissimi-report-medico-oyono-2308713",
+    "published": "2026-12-31T15:46:49+00:00"
+   },
+   {
+    "title": "Dorgu ancora titolare, lo United manda un altro messaggio a Juve e Roma",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/2026/12/31-153611554/dorgu_ancora_titolare_lo_united_manda_un_altro_messaggio_a_juve_e_roma/",
+    "published": "2026-12-31T16:25:45+00:00"
+   },
+   {
+    "title": "'Malen akkoord met AS Roma over contractverlenging’, Arsenal beloont talent Dowman (17) met eerste profcontract",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/malen-akkoord-met-as-roma-over-contractverlenging-arsenal-beloont-talent-dowman-17-met-eerste-profcontract~abfbf81f/",
+    "published": "2026-12-31T14:21:00+00:00"
+   },
+   {
+    "title": "Roma-Frosinone, le probabili formazioni: Mora in vantaggio su Dybala, a sinistra si rivede Wesley",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/probabili-formazioni/roma-frosinone-probabili-formazioni-mora-vantaggio-dybala-sinistra-rivede-wesley-2308639",
+    "published": "2026-12-31T15:04:00+00:00"
+   },
+   {
+    "title": "Nuova partnership commerciale per la Roma: la nota del club giallorosso",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/31-153610961/nuova_partnership_commerciale_per_la_roma_la_nota_del_club_giallorosso/",
+    "published": "2026-12-31T14:48:14+00:00"
+   },
+   {
+    "title": "AS Roma gaat contract van doelpuntenmachine Malen verlengen",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/as-roma-gaat-contract-van-doelpuntenmachine-malen-verlengen",
+    "published": "2026-12-31T12:27:36+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "3-1",
+ "expected_goals": {
+  "H": 3.287467343400364,
+  "A": 1.615972344231811
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 20,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Roma (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Roma (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 72%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Roma (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Roma (favori) a peu d'enjeu au classement.",
+  "Météo (Pluie) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Roma est nettement mieux classé à l'Elo (+237 points, terrain compris).",
+  "Forme sur 5 matchs : Roma 4 pts, Frosinone 7 pts.",
+  "Buts attendus par le modèle : 3.3 – 1.6.",
+  "Blessés ou suspendus : Roma 0, Frosinone 1.",
+  "Météo au coup d'envoi : Pluie, 13 °C, pluie 3.9 mm, vent 17 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNDV",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-3 vs Juventus",
+     "D 1-2 vs Lazio",
+     "N 0-0 vs Sporting CP",
+     "D 0-1 vs Bologna",
+     "V 4-0 vs Monza"
+    ]
+   },
+   "away": {
+    "serie": "DVNVD",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 2-6 vs Lazio",
+     "V 3-2 vs Udinese",
+     "N 4-4 vs Inter",
+     "V 3-0 vs Parma",
+     "D 1-5 vs Milan"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "O. Fayed",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie",
+   "temp_c": 13.2,
+   "pluie_mm": 3.9,
+   "vent_kmh": 16.6,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 2,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 3.287467343400364,
+    "A": 1.615972344231811
+   },
+   "saison": {
+    "home": {
+     "pour": 2.37,
+     "contre": 1.4
+    },
+    "away": {
+     "pour": 1.86,
+     "contre": 2.0
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.8,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 5.6,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.41,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6614202034901445,
+    "D": 0.17121870515879628,
+    "A": 0.16736109135105912
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7182049148189801,
+    "D": 0.1362193140867379,
+    "A": 0.1455757710942821
+   },
+   "plus_de_2_5": 0.8668816611613448,
+   "les_deux_marquent": 0.7611856225919016,
+   "score_probable": "3-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Roma",
+   "prob": 0.718
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 20,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7182,
+   "label": "Victoire Roma"
+  },
+  "N": {
+   "p": 0.1362,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1456,
+   "label": "Victoire Frosinone"
+  },
+  "1N": {
+   "p": 0.8544,
+   "label": "Roma ou nul"
+  },
+  "N2": {
+   "p": 0.2818,
+   "label": "Nul ou Frosinone"
+  },
+  "12": {
+   "p": 0.8638,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9934,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.9553,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.8669,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.721,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.0447,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.1331,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.279,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.4579,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.7612,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.2388,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9646,
+   "label": "Roma marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.79,
+   "label": "Frosinone marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2026-12-31T17:41:56+00:00",
+ "sha256": "05b7b3c984af19950ce4f230857766646784ef1c2fc2544ae380e153b6aba79c"
+}

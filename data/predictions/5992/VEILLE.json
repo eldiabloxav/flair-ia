@@ -1,0 +1,530 @@
+{
+ "match_id": 5992,
+ "match": {
+  "id": 5992,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Leeds",
+  "away": "Everton",
+  "home_crest": "https://media.api-sports.io/football/teams/63.png",
+  "away_crest": "https://media.api-sports.io/football/teams/45.png",
+  "utc_date": "2027-01-01T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5707889046353432,
+  "D": 0.26308738572271373,
+  "A": 0.1661237096419433
+ },
+ "final_probs": {
+  "H": 0.52,
+  "D": 0.28,
+  "A": 0.2
+ },
+ "market_probs": {
+  "H": 0.5266080661201948,
+  "D": 0.2676681883041875,
+  "A": 0.20572374557561754
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.52,
+   "D": 0.28,
+   "A": 0.2
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.52,
+     "D": 0.28,
+     "A": 0.2
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -8,
+      "data_ref": "elo.probs.H",
+      "reason": "Leeds a un avantage Elo significatif (1579 vs 1476) mais la fatigue liée aux 3 jours de repos réduit légèrement l'impact."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Les cotes sans marge suggèrent une probabilité de match nul proche de la moyenne."
+     },
+     {
+      "direction": "away",
+      "points": -4,
+      "data_ref": "risque_surprise.score",
+      "reason": "Les deux équipes partagent une fatigue similaire, limitant les chances d'une surprise."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Leeds, malgré une forme irrégulière, domine Everton en Elo et en xG (1.54 vs 0.79).",
+     "Les absences de Aaronson et Joseph affaiblissent l'attaque de Leeds, mais Farke a prolongé son contrat, ce qui peut motiver l'équipe.",
+     "Everton, en milieu de tableau, a une forme défensive fragile (4 matchs sans victoire, 5 buts encaissés en 5 matchs)."
+    ],
+    "doubts": [
+     "La fatigue des deux équipes (3 jours de repos) pourrait réduire l'intensité du match.",
+     "Les confrontations récentes (1 victoire à domicile, 1 nul) ne montrent pas de domination claire.",
+     "Les absences clés (Norgaard, Aaronson) pourraient déséquilibrer les compositions."
+    ],
+    "summary": "Leeds, malgré une forme en dents de scie (2 victoires, 1 nul, 2 défaites), domine Everton en xG (1.54 vs 0.79) et en Elo (1579 vs 1476). Everton, en crise (4 matchs sans victoire, 5 buts encaissés), peine à convertir ses occasions. Les absences de Aaronson et Joseph (Leeds) et Norgaard (Everton) pourraient peser, mais la motivation de Farke (nouveau contrat) et la fatigue partagée (3 jours de repos) limitent les écarts. Le score le plus probable est un match serré (1-1), avec une probabilité élevée de plus de 1.5 buts (68%) et des deux équipes marquantes (52%).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.45,
+     "BTTS": 0.52
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.52,
+     "D": 0.28,
+     "A": 0.2
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -8,
+      "data_ref": "elo.probs.H",
+      "reason": "Leeds a un avantage Elo significatif (1579 vs 1476) mais la fatigue liée aux 3 jours de repos réduit légèrement l'impact."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Les cotes sans marge suggèrent une probabilité de match nul proche de la moyenne."
+     },
+     {
+      "direction": "away",
+      "points": -4,
+      "data_ref": "risque_surprise.score",
+      "reason": "Les deux équipes partagent une fatigue similaire, limitant les chances d'une surprise."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Leeds, malgré une forme irrégulière, domine Everton en Elo et en xG (1.54 vs 0.79).",
+     "Les absences de Aaronson et Joseph affaiblissent l'attaque de Leeds, mais Farke a prolongé son contrat, ce qui peut motiver l'équipe.",
+     "Everton, en milieu de tableau, a une forme défensive fragile (4 matchs sans victoire, 5 buts encaissés en 5 matchs)."
+    ],
+    "doubts": [
+     "La fatigue des deux équipes (3 jours de repos) pourrait réduire l'intensité du match.",
+     "Les confrontations récentes (1 victoire à domicile, 1 nul) ne montrent pas de domination claire.",
+     "Les absences clés (Norgaard, Aaronson) pourraient déséquilibrer les compositions."
+    ],
+    "summary": "Leeds, malgré une forme en dents de scie (2 victoires, 1 nul, 2 défaites), domine Everton en xG (1.54 vs 0.79) et en Elo (1579 vs 1476). Everton, en crise (4 matchs sans victoire, 5 buts encaissés), peine à convertir ses occasions. Les absences de Aaronson et Joseph (Leeds) et Norgaard (Everton) pourraient peser, mais la motivation de Farke (nouveau contrat) et la fatigue partagée (3 jours de repos) limitent les écarts. Le score le plus probable est un match serré (1-1), avec une probabilité élevée de plus de 1.5 buts (68%) et des deux équipes marquantes (52%).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.45,
+     "BTTS": 0.52
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.52,
+   "D": 0.28,
+   "A": 0.2
+  },
+  "raw_average": {
+   "H": 0.52,
+   "D": 0.28,
+   "A": 0.2
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Leeds en Farke toosten vlak voor jaarwisseling op nieuw contract",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/leeds-en-farke-toosten-vlak-voor-jaarwisseling-op-nieuw-contract",
+    "published": "2026-12-31T15:25:00+00:00"
+   },
+   {
+    "title": "Leeds, Farke dopo il rinnovo fino al 2029: \"È un grande onore lavorare per questo club\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/leeds-farke-rinnovo-2029-e-onore-lavorare-club-2308694",
+    "published": "2026-12-31T15:31:02+00:00"
+   },
+   {
+    "title": "OFICIAL: Leeds renova com o treinador Daniel Farke",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/inglaterra/internacional/oficial-leeds-renova-com-o-treinador-daniel-farke",
+    "published": "2026-12-31T15:15:24+00:00"
+   },
+   {
+    "title": "Beeindruckender Fünfter: Leeds verlängert mit Erfolgstrainer Farke",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/beeindruckender-fuenfter-leeds-verlaengert-mit-erfolgstrainer-farke-1285235/artikel#omrss",
+    "published": "2026-12-31T15:44:10+00:00"
+   },
+   {
+    "title": "L'entraîneur de Leeds Daniel Farke prolonge jusqu'en 2029",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/L-entraineur-de-leeds-daniel-farke-prolonge-jusqu-en-2029/1754030#at_medium=RSS_feeds",
+    "published": "2026-12-31T15:09:24+00:00"
+   },
+   {
+    "title": "Daniel Farke's new contract gives him the chance to mould Leeds United his way",
+    "source": "nytimes.com",
+    "link": "https://www.nytimes.com/athletic/7396416/2026/12/31/daniel-farke-leeds-new-contract/",
+    "published": "2026-12-31T14:30:43+00:00"
+   },
+   {
+    "title": "Leeds United, avanti con Farke: il tecnico tedesco ha rinnovato fino al 2029",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/leeds-united-farke-tecnico-tedesco-rinnovato-2029-2308688",
+    "published": "2026-12-31T14:26:28+00:00"
+   },
+   {
+    "title": "Farke erhält neuen Vertrag in Leeds – Beste Saison seit einem Vierteljahrhundert",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/farke-erhalt-neuen-vertrag-in-leeds-beste-saison-seit-einem-vierteljahrhundert/view/news/493273",
+    "published": "2026-12-31T14:28:27+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.5388570324510698,
+  "A": 0.7926302149525387
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 16,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Leeds : seulement 3.0 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Everton : seulement 3.0 jours de repos"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 57%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Leeds : seulement 3.0 jours de repos.",
+  "Everton : seulement 3.0 jours de repos."
+ ],
+ "why": [
+  "Leeds est nettement mieux classé à l'Elo (+162 points, terrain compris).",
+  "Forme sur 5 matchs : Leeds 10 pts, Everton 2 pts.",
+  "Attention : Leeds : seulement 3.0 jours de repos.",
+  "Blessés ou suspendus : Leeds 2, Everton 1.",
+  "Météo au coup d'envoi : Ciel dégagé, 2 °C, pluie 0 mm, vent 10 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDVNV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 5-0 vs Hull",
+     "D 0-2 vs Aston Villa",
+     "V 3-0 vs Fulham",
+     "N 0-0 vs Liverpool",
+     "V 2-1 vs Ipswich"
+    ]
+   },
+   "away": {
+    "serie": "NDDDN",
+    "points_sur_15": 2,
+    "matchs": [
+     "N 0-0 vs Man City",
+     "D 0-2 vs Sunderland",
+     "D 1-2 vs Nott'm Forest",
+     "D 1-2 vs Brighton",
+     "N 2-2 vs Fulham"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "B. Aaronson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Joseph",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Norgaard",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 2.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.5388570324510698,
+    "A": 0.7926302149525387
+   },
+   "saison": {
+    "home": {
+     "pour": 1.58,
+     "contre": 1.09
+    },
+    "away": {
+     "pour": 1.28,
+     "contre": 1.58
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.5,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.78,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.85,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.71,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5266080661201948,
+    "D": 0.2676681883041875,
+    "A": 0.20572374557561754
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.52,
+    "D": 0.28,
+    "A": 0.2
+   },
+   "plus_de_2_5": 0.4122928782333959,
+   "les_deux_marquent": 0.4223872902059036,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Leeds",
+   "prob": 0.52
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 16,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Leeds, malgré une forme en dents de scie (2 victoires, 1 nul, 2 défaites), domine Everton en xG (1.54 vs 0.79) et en Elo (1579 vs 1476). Everton, en crise (4 matchs sans victoire, 5 buts encaissés), peine à convertir ses occasions. Les absences de Aaronson et Joseph (Leeds) et Norgaard (Everton) pourraient peser, mais la motivation de Farke (nouveau contrat) et la fatigue partagée (3 jours de repos) limitent les écarts. Le score le plus probable est un match serré (1-1), avec une probabilité élevée de plus de 1.5 buts (68%) et des deux équipes marquantes (52%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.52,
+   "label": "Victoire Leeds"
+  },
+  "N": {
+   "p": 0.28,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2,
+   "label": "Victoire Everton"
+  },
+  "1N": {
+   "p": 0.8,
+   "label": "Leeds ou nul"
+  },
+  "N2": {
+   "p": 0.48,
+   "label": "Nul ou Everton"
+  },
+  "12": {
+   "p": 0.72,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8961,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.683,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4123,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2071,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.317,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5877,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7929,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9125,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4224,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5776,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7963,
+   "label": "Leeds marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5223,
+   "label": "Everton marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.52,
+   "N": 0.28,
+   "2": 0.2,
+   "1N": 0.8,
+   "N2": 0.48,
+   "12": 0.72,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.52,
+   "BTTS_N": 0.48
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2026-12-31T17:41:53+00:00",
+ "sha256": "0e21cd2ad2eb44981619011717edd38e3ac37a8ef88e6628259884af363e31ea"
+}
