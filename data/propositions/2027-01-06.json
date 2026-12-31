@@ -48,6 +48,42 @@
    "prob": 0.697,
    "price": 1.51,
    "noted_at": "2026-12-30T20:10:44+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6008,
+   "match": "Crystal Palace - Chelsea",
+   "competition": "Premier League",
+   "utc_date": "2027-01-06T19:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Crystal Palace",
+   "prob": 0.275,
+   "price": 3.95,
+   "noted_at": "2026-12-31T07:21:05+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6009,
+   "match": "Ipswich - Coventry",
+   "competition": "Premier League",
+   "utc_date": "2027-01-06T19:30:00+00:00",
+   "selection": "A",
+   "label": "Victoire Coventry",
+   "prob": 0.389,
+   "price": 3.12,
+   "noted_at": "2026-12-31T07:21:05+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6007,
+   "match": "Fulham - Tottenham",
+   "competition": "Premier League",
+   "utc_date": "2027-01-06T19:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Fulham",
+   "prob": 0.371,
+   "price": 3.27,
+   "noted_at": "2026-12-31T07:21:05+00:00"
   }
  ],
  "combos": []
