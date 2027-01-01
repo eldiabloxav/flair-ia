@@ -1,0 +1,550 @@
+{
+ "match_id": 6835,
+ "match": {
+  "id": 6835,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Monaco",
+  "away": "Nice",
+  "home_crest": "https://media.api-sports.io/football/teams/91.png",
+  "away_crest": "https://media.api-sports.io/football/teams/84.png",
+  "utc_date": "2027-01-02T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6169053516096685,
+  "D": 0.20257403790151723,
+  "A": 0.18052061048881402
+ },
+ "final_probs": {
+  "H": 0.58,
+  "D": 0.24,
+  "A": 0.18
+ },
+ "market_probs": {
+  "H": 0.4961172496399876,
+  "D": 0.253253569842402,
+  "A": 0.2506291805176103
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.58,
+   "D": 0.24,
+   "A": 0.18
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.58,
+     "D": 0.24,
+     "A": 0.18
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (144 points) et l'avantage à domicile renforcent Monaco malgré les absences."
+     },
+     {
+      "direction": "draw",
+      "points": 3,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le derby et les incertitudes à Nice (3 absents clés) pourraient limiter la victoire monégasque."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "forme_exterieur.0",
+      "reason": "La forme récente de Nice à l'extérieur est médiocre (3 défaites en 5 matchs)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Monaco domine l'Elo (1639 vs 1495) et a un avantage à domicile marqué.",
+     "Nice perd 3 joueurs clés (Abergel, Bombito, Mendy) et est en crise interne (mercato, rumeurs).",
+     "Les confrontations récentes sont équilibrées (2-2-2), mais Monaco a marqué 2,67 buts en moyenne."
+    ],
+    "doubts": [
+     "Les absences à Monaco (Brunner) pourraient affaiblir la défense.",
+     "L'effet derby est imprévisible et pourrait neutraliser l'avantage Elo.",
+     "Les rumeurs de mercato à Nice pourraient perturber la concentration des joueurs."
+    ],
+    "summary": "Monaco, en difficulté en Ligue 1 (5e), mise sur son effectif pour ce derby face à Nice (11e). Les absences côté niçois (3 blessés) et les tensions internes (mercato) fragilisent l'équipe. Les stats Elo (1639 vs 1495) et les xG (1.92 vs 1.21) favorisent Monaco, mais le derby et les incertitudes limitent la confiance. Le marché (marche_sans_marge) donne Monaco à 49,6%, Nice à 25,1%. Verdict : victoire monégasque probable (58%), mais avec un score serré (2-1) et une marge de buts étroite.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.38,
+     "BTTS": 0.65
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.58,
+     "D": 0.24,
+     "A": 0.18
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (144 points) et l'avantage à domicile renforcent Monaco malgré les absences."
+     },
+     {
+      "direction": "draw",
+      "points": 3,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le derby et les incertitudes à Nice (3 absents clés) pourraient limiter la victoire monégasque."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "forme_exterieur.0",
+      "reason": "La forme récente de Nice à l'extérieur est médiocre (3 défaites en 5 matchs)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Monaco domine l'Elo (1639 vs 1495) et a un avantage à domicile marqué.",
+     "Nice perd 3 joueurs clés (Abergel, Bombito, Mendy) et est en crise interne (mercato, rumeurs).",
+     "Les confrontations récentes sont équilibrées (2-2-2), mais Monaco a marqué 2,67 buts en moyenne."
+    ],
+    "doubts": [
+     "Les absences à Monaco (Brunner) pourraient affaiblir la défense.",
+     "L'effet derby est imprévisible et pourrait neutraliser l'avantage Elo.",
+     "Les rumeurs de mercato à Nice pourraient perturber la concentration des joueurs."
+    ],
+    "summary": "Monaco, en difficulté en Ligue 1 (5e), mise sur son effectif pour ce derby face à Nice (11e). Les absences côté niçois (3 blessés) et les tensions internes (mercato) fragilisent l'équipe. Les stats Elo (1639 vs 1495) et les xG (1.92 vs 1.21) favorisent Monaco, mais le derby et les incertitudes limitent la confiance. Le marché (marche_sans_marge) donne Monaco à 49,6%, Nice à 25,1%. Verdict : victoire monégasque probable (58%), mais avec un score serré (2-1) et une marge de buts étroite.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.38,
+     "BTTS": 0.65
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.58,
+   "D": 0.24,
+   "A": 0.18
+  },
+  "raw_average": {
+   "H": 0.58,
+   "D": 0.24,
+   "A": 0.18
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Nice : INEOS prêt à sacrifier Hicham Boudaoui cet hiver",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4710523851871553768-nice-ineos-pret-a-sacrifier-hicham-boudaoui-cet-hiver",
+    "published": "2027-01-01T14:03:31+00:00"
+   },
+   {
+    "title": "Nice : \"Des agents font courir des bruits\" lors du mercato dénonce Pantaloni",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/transferts/video-nice-des-agents-font-courir-des-bruits-lors-du-mercato-denonce-pantaloni_VN-202701010230.html",
+    "published": "2027-01-01T12:51:14+00:00"
+   },
+   {
+    "title": "Fin des montagnes russes et gros dossier mercato: les enjeux du début d'année de l'AS Monaco",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/ligue-1/fin-des-montagnes-russes-et-gros-dossier-mercato-les-enjeux-du-debut-d-annee-de-l-as-monaco_AV-202701010214.html",
+    "published": "2027-01-01T11:52:54+00:00"
+   },
+   {
+    "title": "Bayern Monaco, contatti ufficiali con il Liverpool per Rio Ngumoha: operazione complicata",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/bayern-monaco-contatti-ufficiali-liverpool-rio-ngumoha-operazione-complicata-2308727",
+    "published": "2026-12-31T22:08:02+00:00"
+   },
+   {
+    "title": "Juventus, Balogun ormai è sfumato. Il Fenerbahçe avvia le trattative col Monaco",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/juventus-balogun-ormai-sfumato-fenerbahce-avvia-trattative-monaco-2308599",
+    "published": "2026-12-31T10:38:00+00:00"
+   },
+   {
+    "title": "Woltemade si sta prendendo la Juventus. E il Bayern Monaco ci pensa per giugno",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/woltemade-prendendo-juventus-bayern-monaco-pensa-giugno-2308559",
+    "published": "2026-12-31T08:23:11+00:00"
+   },
+   {
+    "title": "Cédric Carrasso vers un nouveau rôle à l’OGC Nice",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a5550503930459107121-cedric-carrasso-vers-un-nouveau-role-a-logc-nice",
+    "published": "2026-12-30T14:47:20+00:00"
+   },
+   {
+    "title": "Cédric Carrasso pourrait devenir directeur général de la section féminine de l'OGC Nice",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Cedric-carrasso-pourrait-devenir-directeur-general-de-la-section-feminine-de-l-ogc-nice/1753876#at_medium=RSS_feeds",
+    "published": "2026-12-30T16:39:01+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.916894662260989,
+  "A": 1.2062854003502317
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 29,
+  "level": "normal",
+  "items": [
+   {
+    "item": "derby",
+    "points": 10,
+    "text": "Derby : les écarts de niveau comptent moins"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Nice : 3 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 12 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 62%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Le marché voit le match autrement (écart de 12 pts).",
+  "Derby : les écarts de niveau comptent moins.",
+  "Nice : 3 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Monaco est nettement mieux classé à l'Elo (+203 points, terrain compris).",
+  "Forme sur 5 matchs : Monaco 10 pts, Nice 6 pts.",
+  "Buts attendus par le modèle : 1.9 – 1.2.",
+  "Blessés ou suspendus : Monaco 1, Nice 3.",
+  "Météo au coup d'envoi : Plutôt dégagé, 12 °C, pluie 0 mm, vent 14 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDNVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 6-0 vs Lincoln Red Imps FC",
+     "D 2-4 vs Rennes",
+     "N 2-2 vs Brighton",
+     "V 2-1 vs Angers",
+     "V 3-1 vs Lyon"
+    ]
+   },
+   "away": {
+    "serie": "DDVDV",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 1-2 vs Lens",
+     "D 0-1 vs Marseille",
+     "V 4-1 vs Troyes",
+     "D 2-3 vs Paris SG",
+     "V 2-0 vs Angers"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "P. Brunner",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "L. Abergel",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Bombito",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Mendy",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 12.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 13.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 2,
+   "away_wins": 2,
+   "goals_avg": 2.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.916894662260989,
+    "A": 1.2062854003502317
+   },
+   "saison": {
+    "home": {
+     "pour": 1.3,
+     "contre": 1.34
+    },
+    "away": {
+     "pour": 1.43,
+     "contre": 1.7
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.65,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.7,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.9,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.57,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.05,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4961172496399876,
+    "D": 0.253253569842402,
+    "A": 0.2506291805176103
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.58,
+    "D": 0.24,
+    "A": 0.18
+   },
+   "plus_de_2_5": 0.6038279497892869,
+   "les_deux_marquent": 0.5588977269185109,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Monaco",
+   "prob": 0.58
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 29,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Monaco",
+    "prob": 0.58,
+    "best_price": 1.9,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 1.72,
+    "edge_pct": 10.2
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Monaco, en difficulté en Ligue 1 (5e), mise sur son effectif pour ce derby face à Nice (11e). Les absences côté niçois (3 blessés) et les tensions internes (mercato) fragilisent l'équipe. Les stats Elo (1639 vs 1495) et les xG (1.92 vs 1.21) favorisent Monaco, mais le derby et les incertitudes limitent la confiance. Le marché (marche_sans_marge) donne Monaco à 49,6%, Nice à 25,1%. Verdict : victoire monégasque probable (58%), mais avec un score serré (2-1) et une marge de buts étroite."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.58,
+   "label": "Victoire Monaco"
+  },
+  "N": {
+   "p": 0.24,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.18,
+   "label": "Victoire Nice"
+  },
+  "1N": {
+   "p": 0.82,
+   "label": "Monaco ou nul"
+  },
+  "N2": {
+   "p": 0.42,
+   "label": "Nul ou Nice"
+  },
+  "12": {
+   "p": 0.76,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9558,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8187,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6038,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3803,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1813,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3962,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6197,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7942,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5589,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4411,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8754,
+   "label": "Monaco marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6393,
+   "label": "Nice marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.58,
+   "N": 0.24,
+   "2": 0.18,
+   "1N": 0.82,
+   "N2": 0.42,
+   "12": 0.76,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.38,
+   "+3.5": 0.62,
+   "BTTS_O": 0.65,
+   "BTTS_N": 0.35
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-01T17:17:06+00:00",
+ "sha256": "36dcb8ad8594f0dd60b2e70f1c0a93507d7adee19ec74360bceff0fbaeaf44c5"
+}

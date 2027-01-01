@@ -1,0 +1,398 @@
+{
+ "match_id": 6001,
+ "match": {
+  "id": 6001,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Man City",
+  "away": "Tottenham",
+  "home_crest": "https://media.api-sports.io/football/teams/50.png",
+  "away_crest": "https://media.api-sports.io/football/teams/47.png",
+  "utc_date": "2027-01-03T16:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6883754672103848,
+  "D": 0.20214203393067093,
+  "A": 0.10948249885894439
+ },
+ "final_probs": {
+  "H": 0.6883754672103848,
+  "D": 0.20214203393067093,
+  "A": 0.10948249885894439
+ },
+ "market_probs": {
+  "H": 0.572231808589819,
+  "D": 0.22754629565101037,
+  "A": 0.2002218957591706
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 25
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Tottenham react after Barcelona launch audacious move for Spurs talisman",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/tottenham-react-barcelona-launch-audacious-move-spurs-talisman",
+    "published": "2027-01-01T14:41:01+00:00"
+   },
+   {
+    "title": "Haaland: I gave Beckham a Man City shirt, 'he wasn't too happy'",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50929948/erling-haaland-david-beckham-man-city",
+    "published": "2027-01-02T01:19:03+00:00"
+   },
+   {
+    "title": "Haaland: I gave Beckham a Man City shirt, 'he wasn't too happy'",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
+    "published": "2027-01-01T14:02:30+00:00"
+   },
+   {
+    "title": "Maresca on Foden's lack of minutes at Man City: 'It's a matter of time'",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50937519/enzo-maresca-phil-foden-minutes-manchester-city",
+    "published": "2027-01-01T14:02:30+00:00"
+   },
+   {
+    "title": "Are Tottenham fans the new Arsenal fans after the brain-melting weirdness of Spurs’ 2026?",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/tottenham-fans-new-arsenal-brain-melting-2026",
+    "published": "2027-01-01T09:25:05+00:00"
+   },
+   {
+    "title": "Arrivé cet été et malgré ses 19 ans, Ayyoub Bouaddi fait déjà le mûr à Manchester City : « Il se fiche de qui tu es. S'il voit quelque chose de travers, il te le dit »",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/Arrive-cet-ete-et-malgre-ses-19-ans-ayyoub-bouaddi-fait-deja-le-mur-a-manchester-city-il-se-fiche-de-qui-tu-es-s-il-voit-quelque-chose-de-travers-il-te-le-dit/1754013#at_medium=RSS_feeds",
+    "published": "2027-01-01T09:30:00+00:00"
+   },
+   {
+    "title": "Big Weekend: Manchester City v Tottenham, Man Utd, Taylor Harwood-Bellis, Xabi Alonso",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/premier-league-preview-manchester-city-tottenham-man-utd-harwood-bellis-alonso",
+    "published": "2027-01-01T07:15:14+00:00"
+   },
+   {
+    "title": "Premier League predictions: Spurs vs Man City, Chelsea vs Newcastle and the rest of GW19",
+    "source": "nytimes.com",
+    "link": "https://www.nytimes.com/athletic/7900827/2027/01/01/premier-league-predictions-gw19/",
+    "published": "2027-01-01T05:05:07+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 25
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.882882084287871,
+  "A": 0.8608976158143696
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 11,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Tottenham : 6 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (12 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 69%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Écart notable avec le marché (12 pts).",
+  "Tottenham : 6 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Man City est nettement mieux classé à l'Elo (+279 points, terrain compris).",
+  "Forme sur 5 matchs : Man City 8 pts, Tottenham 5 pts.",
+  "Buts attendus par le modèle : 1.9 – 0.9.",
+  "Blessés ou suspendus : Man City 0, Tottenham 6.",
+  "Météo au coup d'envoi : Bruine légère, 3 °C, pluie 0.1 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVND",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 0-0 vs Everton",
+     "V 2-1 vs Newcastle",
+     "V 2-1 vs Hull",
+     "N 3-3 vs Chelsea",
+     "D 1-2 vs Barcelona"
+    ]
+   },
+   "away": {
+    "serie": "NVDDN",
+    "points_sur_15": 5,
+    "matchs": [
+     "N 1-1 vs Brighton",
+     "V 1-0 vs Bournemouth",
+     "D 1-2 vs Liverpool",
+     "D 0-2 vs Hull",
+     "N 1-1 vs Arsenal"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "T. Adarabioyo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Dubravka",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Mudryk",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "W. Odobert",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Savio",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "X. Simons",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 3.0,
+   "pluie_mm": 0.1,
+   "vent_kmh": 11.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 2,
+   "away_wins": 2,
+   "goals_avg": 3.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.882882084287871,
+    "A": 0.8608976158143696
+   },
+   "saison": {
+    "home": {
+     "pour": 1.93,
+     "contre": 1.2
+    },
+    "away": {
+     "pour": 1.39,
+     "contre": 1.13
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.6,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.1,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.64,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.572231808589819,
+    "D": 0.22754629565101037,
+    "A": 0.2002218957591706
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6883754672103848,
+    "D": 0.20214203393067093,
+    "A": 0.10948249885894439
+   },
+   "plus_de_2_5": 0.5170321804843916,
+   "les_deux_marquent": 0.43067463606337414,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Man City",
+   "prob": 0.688
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 11,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Man City",
+    "prob": 0.688,
+    "best_price": 1.64,
+    "bookmaker": "Winamax (FR)",
+    "fair_price": 1.45,
+    "edge_pct": 12.9
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6884,
+   "label": "Victoire Man City"
+  },
+  "N": {
+   "p": 0.2021,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1095,
+   "label": "Victoire Tottenham"
+  },
+  "1N": {
+   "p": 0.8905,
+   "label": "Man City ou nul"
+  },
+  "N2": {
+   "p": 0.3116,
+   "label": "Nul ou Tottenham"
+  },
+  "12": {
+   "p": 0.7979,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9298,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7651,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.517,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2956,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2349,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.483,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7044,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8563,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4307,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5693,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8714,
+   "label": "Man City marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.4891,
+   "label": "Tottenham marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2027-01-01T17:17:45+00:00",
+ "sha256": "7d6c0a096df9ab80877344be719c808e6c377011b22381d02a87b16ba09b53e3"
+}

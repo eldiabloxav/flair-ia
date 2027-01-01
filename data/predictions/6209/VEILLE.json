@@ -1,0 +1,544 @@
+{
+ "match_id": 6209,
+ "match": {
+  "id": 6209,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Espanol",
+  "away": "Barcelona",
+  "home_crest": "https://media.api-sports.io/football/teams/540.png",
+  "away_crest": "https://media.api-sports.io/football/teams/529.png",
+  "utc_date": "2027-01-02T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.08176704409174565,
+  "D": 0.15157297076995502,
+  "A": 0.7666599851382994
+ },
+ "final_probs": {
+  "H": 0.05,
+  "D": 0.12,
+  "A": 0.83
+ },
+ "market_probs": {
+  "H": 0.06142317812607252,
+  "D": 0.11645120695572587,
+  "A": 0.8221256149182015
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.05,
+   "D": 0.12,
+   "A": 0.83
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.05,
+     "D": 0.12,
+     "A": 0.83
+    },
+    "likely_score": "0-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 6.5,
+      "data_ref": "elo.probs.A",
+      "reason": "écart Elo très favorable à Barcelone (1871 vs 1476) avec une différence de -334.4 points."
+     },
+     {
+      "direction": "away",
+      "points": 5.8,
+      "data_ref": "buts_attendus.A",
+      "reason": "xG attendu largement en faveur de Barcelone (2.39 contre 0.86 pour l'Espanyol)."
+     },
+     {
+      "direction": "draw",
+      "points": -3.2,
+      "data_ref": "risque_surprise.score",
+      "reason": "risque de surprise modéré (20%) lié au statut de derby et à la forme récente de l'Espanyol."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "home",
+      "points": -1.8,
+      "data_ref": "forme_domicile[4]",
+      "reason": "dernière victoire à domicile contre Ath Bilbao (1-0) mais contexte défavorable avec 4 absences majeures."
+     }
+    ],
+    "arguments": [
+     "Barcelone arrive en tête de LaLiga avec une dynamique offensive marquée (6 victoires consécutives en déplacement).",
+     "L'Espanyol, malgré une forme récente correcte (2 victoires, 3 matchs nuls), subit un déficit défensif avec 4 absences clés en défense.",
+     "Le statut de derby peut réduire l'écart de niveau, mais les absences et l'expérience de Barcelone favorisent une victoire à l'extérieur."
+    ],
+    "doubts": [
+     "Retour de Lamine Yamal en titularité pour Barcelone, ce qui pourrait renforcer leur attaque.",
+     "Météo couverte sans pluie, conditions neutres pour un match à haut rythme.",
+     "L'Espanyol a montré une résistance défensive notable (3 matchs nuls consécutifs en LaLiga)."
+    ],
+    "summary": "Barcelone domine largement en xG (2.39 vs 0.86) et en Elo (1871 vs 1476), malgré le statut de derby. L'Espanyol, invaincu sur 4 matchs, souffre de 4 absences défensives majeures. Les cotes marchent sans marge donnent une probabilité de 82.2% pour la victoire de Barcelone. Verdict : victoire à l'extérieur probable (0-2), avec un risque de surprise modéré lié au derby et à la forme récente de l'Espanyol.",
+    "goals": {
+     "O1.5": 0.88,
+     "U3.5": 0.72,
+     "BTTS": 0.65
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.05,
+     "D": 0.12,
+     "A": 0.83
+    },
+    "likely_score": "0-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 6.5,
+      "data_ref": "elo.probs.A",
+      "reason": "écart Elo très favorable à Barcelone (1871 vs 1476) avec une différence de -334.4 points."
+     },
+     {
+      "direction": "away",
+      "points": 5.8,
+      "data_ref": "buts_attendus.A",
+      "reason": "xG attendu largement en faveur de Barcelone (2.39 contre 0.86 pour l'Espanyol)."
+     },
+     {
+      "direction": "draw",
+      "points": -3.2,
+      "data_ref": "risque_surprise.score",
+      "reason": "risque de surprise modéré (20%) lié au statut de derby et à la forme récente de l'Espanyol."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "home",
+      "points": -1.8,
+      "data_ref": "forme_domicile[4]",
+      "reason": "dernière victoire à domicile contre Ath Bilbao (1-0) mais contexte défavorable avec 4 absences majeures."
+     }
+    ],
+    "arguments": [
+     "Barcelone arrive en tête de LaLiga avec une dynamique offensive marquée (6 victoires consécutives en déplacement).",
+     "L'Espanyol, malgré une forme récente correcte (2 victoires, 3 matchs nuls), subit un déficit défensif avec 4 absences clés en défense.",
+     "Le statut de derby peut réduire l'écart de niveau, mais les absences et l'expérience de Barcelone favorisent une victoire à l'extérieur."
+    ],
+    "doubts": [
+     "Retour de Lamine Yamal en titularité pour Barcelone, ce qui pourrait renforcer leur attaque.",
+     "Météo couverte sans pluie, conditions neutres pour un match à haut rythme.",
+     "L'Espanyol a montré une résistance défensive notable (3 matchs nuls consécutifs en LaLiga)."
+    ],
+    "summary": "Barcelone domine largement en xG (2.39 vs 0.86) et en Elo (1871 vs 1476), malgré le statut de derby. L'Espanyol, invaincu sur 4 matchs, souffre de 4 absences défensives majeures. Les cotes marchent sans marge donnent une probabilité de 82.2% pour la victoire de Barcelone. Verdict : victoire à l'extérieur probable (0-2), avec un risque de surprise modéré lié au derby et à la forme récente de l'Espanyol.",
+    "goals": {
+     "O1.5": 0.88,
+     "U3.5": 0.72,
+     "BTTS": 0.65
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.05,
+   "D": 0.12,
+   "A": 0.83
+  },
+  "raw_average": {
+   "H": 0.05,
+   "D": 0.12,
+   "A": 0.83
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Tottenham react after Barcelona launch audacious move for Spurs talisman",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/tottenham-react-barcelona-launch-audacious-move-spurs-talisman",
+    "published": "2027-01-01T14:41:01+00:00"
+   },
+   {
+    "title": "Lamine Yamal está recuperado y podría volver de titular en el clásico ante el Espanyol",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/espana/yamal-regreso-barcelona-lesion-clasico-espanyol_0_HDnVIUAqQJ.html",
+    "published": "2027-01-01T15:47:17+00:00"
+   },
+   {
+    "title": "'Mourinho moet met Real Madrid een antwoord vinden op Barcelona'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/mourinho-moet-met-real-madrid-een-antwoord-vinden-op-barcelona",
+    "published": "2027-01-01T14:16:39+00:00"
+   },
+   {
+    "title": "Frenkie de Jong staat voor rentree bij FC Barcelona: Oranje-international kan groepstraining bijna hervatten",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/frenkie-de-jong-staat-voor-rentree-bij-fc-barcelona-oranje-international-kan-groepstraining-bijna-hervatten~a7c4932d/",
+    "published": "2027-01-01T15:17:55+00:00"
+   },
+   {
+    "title": "Barcelona kann wieder auf Lamine Yamal setzen",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/barcelona-kann-wieder-auf-lamine-yamal-setzen-1285306/artikel#omrss",
+    "published": "2027-01-01T14:15:34+00:00"
+   },
+   {
+    "title": "La última hora del Barça antes del derbi : Flick despeja dudas",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268894/ultima-hora-barca-derbi-flick-despeja-dudas.html",
+    "published": "2027-01-01T14:27:20+00:00"
+   },
+   {
+    "title": "Rueda de prensa de Sarabia, en directo | Última hora del Espanyol - Barça",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20270101/1004268667/rueda-prensa-sarabia-directo-ultima-hora-espanyol-barca.html",
+    "published": "2027-01-01T14:52:49+00:00"
+   },
+   {
+    "title": "Las imágenes del último entrenamiento del Barça antes del derbi",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268906/imagenes-ultimo-entrenamiento-barca-derbi.html",
+    "published": "2027-01-01T15:18:51+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "0-2",
+ "expected_goals": {
+  "H": 0.8618356481645738,
+  "A": 2.3852658839677803
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 20,
+  "level": "normal",
+  "items": [
+   {
+    "item": "derby",
+    "points": 10,
+    "text": "Derby : les écarts de niveau comptent moins"
+   },
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Espanol est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Espanol : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 77%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Derby : les écarts de niveau comptent moins.",
+  "Espanol est invaincu sur ses 4 derniers matchs.",
+  "Espanol : 4 blessés ou suspendus."
+ ],
+ "why": [
+  "Barcelona est nettement mieux classé à l'Elo (+334 points, terrain compris).",
+  "Forme sur 5 matchs : Espanol 9 pts, Barcelona 15 pts.",
+  "Buts attendus par le modèle : 0.9 – 2.4.",
+  "Blessés ou suspendus : Espanol 4, Barcelona 0.",
+  "Météo au coup d'envoi : Couvert, 13 °C, pluie 0 mm, vent 9 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNNNV",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 2-0 vs Valencia",
+     "N 1-1 vs Celta",
+     "N 2-2 vs Alaves",
+     "N 0-0 vs Getafe",
+     "V 1-0 vs Ath Bilbao"
+    ]
+   },
+   "away": {
+    "serie": "VVVVV",
+    "points_sur_15": 15,
+    "matchs": [
+     "V 3-0 vs Sociedad",
+     "V 6-0 vs Malaga",
+     "V 2-1 vs Man City",
+     "V 4-1 vs Celta",
+     "V 2-1 vs Ath Madrid"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Calatrava",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Exposito",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "K. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Moscardo",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 12.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 8.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 4,
+   "goals_avg": 3.25
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.8618356481645738,
+    "A": 2.3852658839677803
+   },
+   "saison": {
+    "home": {
+     "pour": 1.09,
+     "contre": 1.26
+    },
+    "away": {
+     "pour": 3.25,
+     "contre": 1.04
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.15,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 8.0,
+     "book": "PMU (FR)"
+    },
+    "H": {
+     "price": 14.0,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.06142317812607252,
+    "D": 0.11645120695572587,
+    "A": 0.8221256149182015
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.05,
+    "D": 0.12,
+    "A": 0.83
+   },
+   "plus_de_2_5": 0.6298111993652649,
+   "les_deux_marquent": 0.46483868319625127,
+   "score_probable": "0-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Barcelona",
+   "prob": 0.83
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 20,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Barcelone domine largement en xG (2.39 vs 0.86) et en Elo (1871 vs 1476), malgré le statut de derby. L'Espanyol, invaincu sur 4 matchs, souffre de 4 absences défensives majeures. Les cotes marchent sans marge donnent une probabilité de 82.2% pour la victoire de Barcelone. Verdict : victoire à l'extérieur probable (0-2), avec un risque de surprise modéré lié au derby et à la forme récente de l'Espanyol."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.05,
+   "label": "Victoire Espanol"
+  },
+  "N": {
+   "p": 0.12,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.83,
+   "label": "Victoire Barcelona"
+  },
+  "1N": {
+   "p": 0.17,
+   "label": "Espanol ou nul"
+  },
+  "N2": {
+   "p": 0.95,
+   "label": "Nul ou Barcelona"
+  },
+  "12": {
+   "p": 0.88,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9586,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8373,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6298,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4079,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1627,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3702,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5921,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7722,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4648,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5352,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.503,
+   "label": "Espanol marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.9205,
+   "label": "Barcelona marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.05,
+   "N": 0.12,
+   "2": 0.83,
+   "1N": 0.17,
+   "N2": 0.95,
+   "12": 0.88,
+   "+1.5": 0.88,
+   "-1.5": 0.12,
+   "-3.5": 0.72,
+   "+3.5": 0.28,
+   "BTTS_O": 0.65,
+   "BTTS_N": 0.35
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-01T17:17:15+00:00",
+ "sha256": "26c3a989ee9fbc7213b4d50944efab561555a116f49285c38de055ec311824b0"
+}

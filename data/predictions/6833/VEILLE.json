@@ -1,0 +1,552 @@
+{
+ "match_id": 6833,
+ "match": {
+  "id": 6833,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Troyes",
+  "away": "Rennes",
+  "home_crest": "https://media.api-sports.io/football/teams/110.png",
+  "away_crest": "https://media.api-sports.io/football/teams/94.png",
+  "utc_date": "2027-01-02T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.2826558022283065,
+  "D": 0.21257471649047652,
+  "A": 0.5047694812812168
+ },
+ "final_probs": {
+  "H": 0.224375,
+  "D": 0.2,
+  "A": 0.5756249999999999
+ },
+ "market_probs": {
+  "H": 0.2692728266812466,
+  "D": 0.24603608529250956,
+  "A": 0.48469108802624383
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.22,
+   "D": 0.2,
+   "A": 0.58
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.22,
+     "D": 0.2,
+     "A": 0.58
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 8,
+      "data_ref": "elo.probs.A",
+      "reason": "Avantage Elo significatif pour Rennes (1576 vs 1420) malgré la différence de repos réduite."
+     },
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Troyes affiche 7 absences majeures et une motivation forte pour le maintien, ce qui peut perturber les pronostics."
+     },
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "actualite",
+      "reason": "Rennes est en pleine instabilité sportive et médiatique, mais cette situation pourrait aussi motiver une réaction."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Troyes, en lutte pour le maintien, a une forme irrégulière avec 2 victoires et 3 défaites sur les 5 derniers matchs. Rennes, 6e, est à 1 point de l'Europe mais traverse une période de transition avec plusieurs rumeurs de départs.",
+     "Les absences massives à Troyes (7 joueurs blessés) affaiblissent significativement l'effectif, tandis que Rennes conserve une profondeur de banc malgré ses incertitudes.",
+     "Le modèle Elo et les buts attendus favorisent clairement Rennes (1.97 contre 1.59 pour Troyes), malgré un écart de repos minimal."
+    ],
+    "doubts": [
+     "L'instabilité sportive et médiatique de Rennes pourrait nuire à sa concentration, tandis que Troyes pourrait surmonter ses absences grâce à une forte motivation.",
+     "Les données de confrontations sont vides (n=0), ce qui limite la fiabilité des tendances historiques.",
+     "La météo (3.5°C, partiellement nuageux) pourrait influencer un jeu plus physique, avantageux pour Troyes."
+    ],
+    "summary": "Troyes, 14e et en lutte pour le maintien, affiche une forme contrastée (2V-3D sur 5 matchs) mais souffre de 7 absences majeures. Rennes, 6e et proche de l'Europe, traverse une période de transition avec plusieurs rumeurs de départs. Les modèles statistiques (Elo, buts attendus) penchent clairement pour une victoire rennaise (1.97 contre 1.59), malgré un écart de repos minimal. Les ajustements intègrent l'instabilité rennaise et la motivation troyenne. Verdict : Rennes favori avec une probabilité de victoire à 58 %, mais Troyes pourrait surprendre grâce à sa détermination. Probabilité de plus de 1.5 buts : 68 %.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.22,
+     "D": 0.2,
+     "A": 0.58
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 8,
+      "data_ref": "elo.probs.A",
+      "reason": "Avantage Elo significatif pour Rennes (1576 vs 1420) malgré la différence de repos réduite."
+     },
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Troyes affiche 7 absences majeures et une motivation forte pour le maintien, ce qui peut perturber les pronostics."
+     },
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "actualite",
+      "reason": "Rennes est en pleine instabilité sportive et médiatique, mais cette situation pourrait aussi motiver une réaction."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Troyes, en lutte pour le maintien, a une forme irrégulière avec 2 victoires et 3 défaites sur les 5 derniers matchs. Rennes, 6e, est à 1 point de l'Europe mais traverse une période de transition avec plusieurs rumeurs de départs.",
+     "Les absences massives à Troyes (7 joueurs blessés) affaiblissent significativement l'effectif, tandis que Rennes conserve une profondeur de banc malgré ses incertitudes.",
+     "Le modèle Elo et les buts attendus favorisent clairement Rennes (1.97 contre 1.59 pour Troyes), malgré un écart de repos minimal."
+    ],
+    "doubts": [
+     "L'instabilité sportive et médiatique de Rennes pourrait nuire à sa concentration, tandis que Troyes pourrait surmonter ses absences grâce à une forte motivation.",
+     "Les données de confrontations sont vides (n=0), ce qui limite la fiabilité des tendances historiques.",
+     "La météo (3.5°C, partiellement nuageux) pourrait influencer un jeu plus physique, avantageux pour Troyes."
+    ],
+    "summary": "Troyes, 14e et en lutte pour le maintien, affiche une forme contrastée (2V-3D sur 5 matchs) mais souffre de 7 absences majeures. Rennes, 6e et proche de l'Europe, traverse une période de transition avec plusieurs rumeurs de départs. Les modèles statistiques (Elo, buts attendus) penchent clairement pour une victoire rennaise (1.97 contre 1.59), malgré un écart de repos minimal. Les ajustements intègrent l'instabilité rennaise et la motivation troyenne. Verdict : Rennes favori avec une probabilité de victoire à 58 %, mais Troyes pourrait surprendre grâce à sa détermination. Probabilité de plus de 1.5 buts : 68 %.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.22,
+   "D": 0.2,
+   "A": 0.58
+  },
+  "raw_average": {
+   "H": 0.22,
+   "D": 0.2,
+   "A": 0.58
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Rennes : plusieurs gros noms sur le départ",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a1864553578862267935-rennes-plusieurs-gros-noms-sur-le-depart",
+    "published": "2027-01-01T10:55:35+00:00"
+   },
+   {
+    "title": "En U19 avec Désiré Doué, Jérémy Jacquet et Andy Diouf à Rennes, ils n'ont pas signé pro : « En voyant les compos, je me demande ce que je fous là ! »",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/En-u19-avec-desire-doue-jeremy-jacquet-et-andy-diouf-a-rennes-ils-n-ont-pas-signe-pro-en-voyant-les-compos-je-me-demande-ce-que-je-fous-la/1754045#at_medium=RSS_feeds",
+    "published": "2027-01-01T10:30:00+00:00"
+   },
+   {
+    "title": "Alexis Sanchez bientôt libre, une lessive hivernale à Rennes et les conséquences de la blessure d’Endrick…Les dix rumeurs mercato du vendredi 1er janvier 2027",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/transferts/alexis-sanchez-bientot-libre-une-lessive-hivernale-a-rennes-et-les-consequences-de-la-blessure-d-endrick-les-dix-rumeurs-mercato-du-vendredi-1er-janvier-2027_AV-202701010157.html",
+    "published": "2027-01-01T08:56:13+00:00"
+   },
+   {
+    "title": "PSG : Rennes parmi les prétendants de Lucas Chevalier ?",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7175070075736226403-psg-rennes-parmi-les-pretendants-de-lucas-chevalier",
+    "published": "2026-12-31T15:51:11+00:00"
+   },
+   {
+    "title": "Flop à Rennes, Fabian Rieder pourrait rejoindre Arsenal pour un montant record",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7256724196160638296-flop-a-rennes-fabian-rieder-pourrait-rejoindre-arsenal-pour-un-montant-record",
+    "published": "2026-12-30T21:13:32+00:00"
+   },
+   {
+    "title": "Mercato : Rennes lorgne le milieu ivoirien Amadou Koné",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football/mercato-rennes-lorgne-sur-le-milieu-ivoirien-amadou-kone/",
+    "published": "2026-12-30T10:16:03+00:00"
+   },
+   {
+    "title": "Leverkusen : le Stade Rennais entre dans la course pour Eliesse Ben Seghir",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/leverkusen-le-stade-rennais-entre-dans-la-course-pour-eliesse-ben-seghir/",
+    "published": "2026-12-30T07:24:17+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.5935509360342979,
+  "A": 1.9671110095667628
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 12,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Troyes joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Troyes : 7 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 50%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Troyes joue le maintien (motivation forte).",
+  "Troyes : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Rennes est nettement mieux classé à l'Elo (+96 points, terrain compris).",
+  "Forme sur 5 matchs : Troyes 6 pts, Rennes 9 pts.",
+  "Buts attendus par le modèle : 1.6 – 2.0.",
+  "Blessés ou suspendus : Troyes 7, Rennes 0.",
+  "Météo au coup d'envoi : Partiellement nuageux, 4 °C, pluie 0 mm, vent 5 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDDVD",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 1-0 vs Brest",
+     "D 1-2 vs Lyon",
+     "D 1-4 vs Nice",
+     "V 3-1 vs Le Havre",
+     "D 0-1 vs Paris SG"
+    ]
+   },
+   "away": {
+    "serie": "VVVDD",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 4-2 vs Monaco",
+     "V 2-1 vs Dinamo Zagreb",
+     "V 4-3 vs Brest",
+     "D 2-3 vs Toulouse",
+     "D 1-3 vs NEC Nijmegen"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "I. Boura",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Donkor",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Gozzi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Kone",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Le Douaron",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Phliponeau",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Titi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Ripart",
+     "motif": "Incertain"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 3.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 5.0,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.5935509360342979,
+    "A": 1.9671110095667628
+   },
+   "saison": {
+    "home": {
+     "pour": 1.32,
+     "contre": 1.57
+    },
+    "away": {
+     "pour": 2.0,
+     "contre": 2.01
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.94,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.85,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.45,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.51,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.14,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.2692728266812466,
+    "D": 0.24603608529250956,
+    "A": 0.48469108802624383
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.224375,
+    "D": 0.2,
+    "A": 0.5756249999999999
+   },
+   "plus_de_2_5": 0.6902234200135836,
+   "les_deux_marquent": 0.6775058928538884,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Rennes",
+   "prob": 0.576
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 12,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Rennes",
+    "prob": 0.576,
+    "best_price": 1.94,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.74,
+    "edge_pct": 11.7
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Troyes, 14e et en lutte pour le maintien, affiche une forme contrastée (2V-3D sur 5 matchs) mais souffre de 7 absences majeures. Rennes, 6e et proche de l'Europe, traverse une période de transition avec plusieurs rumeurs de départs. Les modèles statistiques (Elo, buts attendus) penchent clairement pour une victoire rennaise (1.97 contre 1.59), malgré un écart de repos minimal. Les ajustements intègrent l'instabilité rennaise et la motivation troyenne. Verdict : Rennes favori avec une probabilité de victoire à 58 %, mais Troyes pourrait surprendre grâce à sa détermination. Probabilité de plus de 1.5 buts : 68 %."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2244,
+   "label": "Victoire Troyes"
+  },
+  "N": {
+   "p": 0.2,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5756,
+   "label": "Victoire Rennes"
+  },
+  "1N": {
+   "p": 0.4244,
+   "label": "Troyes ou nul"
+  },
+  "N2": {
+   "p": 0.7756,
+   "label": "Nul ou Rennes"
+  },
+  "12": {
+   "p": 0.8,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9714,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8705,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6902,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4764,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1295,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3098,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5236,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.714,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6775,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3225,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7772,
+   "label": "Troyes marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8718,
+   "label": "Rennes marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.22,
+   "N": 0.2,
+   "2": 0.58,
+   "1N": 0.42,
+   "N2": 0.78,
+   "12": 0.8,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-01T17:16:57+00:00",
+ "sha256": "76abc3e0a4bb8d9d8ac69aa51fb295ef4ebed862e0125094c502d29f47f54d99"
+}

@@ -1,0 +1,558 @@
+{
+ "match_id": 6834,
+ "match": {
+  "id": 6834,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Toulouse",
+  "away": "Angers",
+  "home_crest": "https://media.api-sports.io/football/teams/96.png",
+  "away_crest": "https://media.api-sports.io/football/teams/77.png",
+  "utc_date": "2027-01-02T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6586353710661823,
+  "D": 0.20980792530934927,
+  "A": 0.1315567036244685
+ },
+ "final_probs": {
+  "H": 0.63875,
+  "D": 0.22,
+  "A": 0.14125
+ },
+ "market_probs": {
+  "H": 0.6446010785104667,
+  "D": 0.20572374846078725,
+  "A": 0.14967517302874614
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.63,
+   "D": 0.22,
+   "A": 0.15
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.63,
+     "D": 0.22,
+     "A": 0.15
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (1520 vs 1367) et les buts attendus (1.88 vs 0.76) suggèrent un avantage marqué pour Toulouse."
+     },
+     {
+      "direction": "away",
+      "points": 2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Angers, en zone rouge, pourrait jouer avec une motivation accrue face à un Toulouse peu enjeu."
+     },
+     {
+      "direction": "draw",
+      "points": 1,
+      "data_ref": "forme_domicile.2",
+      "reason": "La forme récente de Toulouse (3 victoires en 5 matchs) limite légèrement le risque de victoire large."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Toulouse est favori avec un avantage Elo significatif (1520 vs 1367) et des buts attendus élevés (1.88 vs 0.76).",
+     "Angers, en difficulté au classement, pourrait compenser par une intensité défensive ou des contre-attaques.",
+     "Les absences à Toulouse (3 joueurs clés) pourraient réduire leur capacité offensive, mais leur effectif reste solide."
+    ],
+    "doubts": [
+     "La motivation de Toulouse, peu enjeu au classement, pourrait réduire leur intensité.",
+     "Les absences de Nicolaisen et Bakhouche Piernas pourraient fragiliser la défense toulousaine.",
+     "Angers pourrait adopter une stratégie ultra-défensive, limitant les occasions de but."
+    ],
+    "summary": "Toulouse arrive avec une forme contrastée (3V-1N-1D) mais reste solide à domicile. Angers, en zone rouge, a perdu 4 de ses 5 derniers matchs à l'extérieur. Les absences à Toulouse (Nicolaisen, Bakhouche Piernas) pourraient peser, mais leur avantage Elo et buts attendus restent déterminants. Le score le plus probable est 2-1 pour Toulouse, avec une probabilité modérée de plus de 1.5 buts (68%) et une faible probabilité de moins de 3.5 buts (75%).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.75,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.63,
+     "D": 0.22,
+     "A": 0.15
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (1520 vs 1367) et les buts attendus (1.88 vs 0.76) suggèrent un avantage marqué pour Toulouse."
+     },
+     {
+      "direction": "away",
+      "points": 2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Angers, en zone rouge, pourrait jouer avec une motivation accrue face à un Toulouse peu enjeu."
+     },
+     {
+      "direction": "draw",
+      "points": 1,
+      "data_ref": "forme_domicile.2",
+      "reason": "La forme récente de Toulouse (3 victoires en 5 matchs) limite légèrement le risque de victoire large."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Toulouse est favori avec un avantage Elo significatif (1520 vs 1367) et des buts attendus élevés (1.88 vs 0.76).",
+     "Angers, en difficulté au classement, pourrait compenser par une intensité défensive ou des contre-attaques.",
+     "Les absences à Toulouse (3 joueurs clés) pourraient réduire leur capacité offensive, mais leur effectif reste solide."
+    ],
+    "doubts": [
+     "La motivation de Toulouse, peu enjeu au classement, pourrait réduire leur intensité.",
+     "Les absences de Nicolaisen et Bakhouche Piernas pourraient fragiliser la défense toulousaine.",
+     "Angers pourrait adopter une stratégie ultra-défensive, limitant les occasions de but."
+    ],
+    "summary": "Toulouse arrive avec une forme contrastée (3V-1N-1D) mais reste solide à domicile. Angers, en zone rouge, a perdu 4 de ses 5 derniers matchs à l'extérieur. Les absences à Toulouse (Nicolaisen, Bakhouche Piernas) pourraient peser, mais leur avantage Elo et buts attendus restent déterminants. Le score le plus probable est 2-1 pour Toulouse, avec une probabilité modérée de plus de 1.5 buts (68%) et une faible probabilité de moins de 3.5 buts (75%).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.75,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.63,
+   "D": 0.22,
+   "A": 0.15
+  },
+  "raw_average": {
+   "H": 0.63,
+   "D": 0.22,
+   "A": 0.15
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "What channel is Rangers vs Celtic? Live stream, TV and kickoff details for the Premiership clash",
+    "source": "dailyrecord.co.uk",
+    "link": "https://www.dailyrecord.co.uk/sport/football/football-news/what-channel-rangers-vs-celtic-38029711",
+    "published": "2027-01-01T13:10:38+00:00"
+   },
+   {
+    "title": "Rangers half season awards as Record Sport crowns best player, best signing and moment of campaign so far",
+    "source": "dailyrecord.co.uk",
+    "link": "https://www.dailyrecord.co.uk/sport/football/football-news/rangers-half-season-awards-record-38029441",
+    "published": "2027-01-01T11:38:58+00:00"
+   },
+   {
+    "title": "Tony Watt is out of order as Celtic icon put on Hotline blast for 'disgraceful' Rangers claim",
+    "source": "dailyrecord.co.uk",
+    "link": "https://www.dailyrecord.co.uk/sport/football/football-news/tony-watt-out-order-celtic-38029451",
+    "published": "2027-01-01T12:00:00+00:00"
+   },
+   {
+    "title": "Toulouse : encore « trop tôt » pour un retour de Rasmus Nicolaisen contre Angers",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Toulouse-encore-trop-tot-pour-un-retour-de-rasmus-nicolaisen-contre-angers/1754114#at_medium=RSS_feeds",
+    "published": "2027-01-01T11:46:19+00:00"
+   },
+   {
+    "title": "Tra Celtic e Rangers più d’un derby",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calcio-estero/2027/01/01-153604753/tra_celtic_e_rangers_pi_dun_derby/",
+    "published": "2027-01-01T09:22:55+00:00"
+   },
+   {
+    "title": "L'intérêt ne manque pas autour de Raskin : les Rangers ont pris leur décision pour leur capitaine",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2026-12-31/linteret-ne-manque-pas-autour-de-raskin-les-rangers-ont-pris-leur-decision-pour-leur-capitaine",
+    "published": "2026-12-31T06:30:00+00:00"
+   },
+   {
+    "title": "Rangers vs Celtic: Manager thoughts, RefCam, key stats, score predictor & more!",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13627098/rangers-vs-celtic-predict-the-score-as-old-firm-meet-in-scottish-premiership-for-the-first-time-in-2027",
+    "published": "2026-12-31T15:30:00+00:00"
+   },
+   {
+    "title": "Kim shines as table-topping Rangers beat Dundee to extend winning run",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/rangers-vs-dundee/report/558457",
+    "published": "2026-12-30T21:35:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.8824751626779754,
+  "A": 0.756646180703535
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 23,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Toulouse (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Angers joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Toulouse : 3 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 66%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Toulouse : 3 blessés ou suspendus.",
+  "Angers joue le maintien (motivation forte).",
+  "Toulouse (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 2 des 4 derniers duels."
+ ],
+ "why": [
+  "Toulouse est nettement mieux classé à l'Elo (+213 points, terrain compris).",
+  "Forme sur 5 matchs : Toulouse 8 pts, Angers 3 pts.",
+  "Buts attendus par le modèle : 1.9 – 0.8.",
+  "Blessés ou suspendus : Toulouse 3, Angers 2.",
+  "Météo au coup d'envoi : Couvert, 7 °C, pluie 0 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDVNV",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs Auxerre",
+     "D 0-2 vs Paris SG",
+     "V 3-2 vs Rennes",
+     "N 1-1 vs Lens",
+     "V 3-1 vs Strasbourg"
+    ]
+   },
+   "away": {
+    "serie": "VDDDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "V 1-0 vs Strasbourg",
+     "D 1-2 vs Monaco",
+     "D 2-5 vs Lens",
+     "D 0-4 vs Paris FC",
+     "D 0-2 vs Nice"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "G. Bakhouche Piernas",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Nicolaisen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Odogu",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Diatta",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Gernigon",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Biumla",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 6.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 12.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 2,
+   "goals_avg": 2.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.8824751626779754,
+    "A": 0.756646180703535
+   },
+   "saison": {
+    "home": {
+     "pour": 1.71,
+     "contre": 1.37
+    },
+    "away": {
+     "pour": 1.18,
+     "contre": 1.74
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.75,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.7,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.49,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.5,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.2,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6446010785104667,
+    "D": 0.20572374846078725,
+    "A": 0.14967517302874614
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.63875,
+    "D": 0.22,
+    "A": 0.14125
+   },
+   "plus_de_2_5": 0.4913437519151965,
+   "les_deux_marquent": 0.43703682174860026,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Toulouse",
+   "prob": 0.639
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 23,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.509,
+    "best_price": 2.2,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.97,
+    "edge_pct": 11.9
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Toulouse arrive avec une forme contrastée (3V-1N-1D) mais reste solide à domicile. Angers, en zone rouge, a perdu 4 de ses 5 derniers matchs à l'extérieur. Les absences à Toulouse (Nicolaisen, Bakhouche Piernas) pourraient peser, mais leur avantage Elo et buts attendus restent déterminants. Le score le plus probable est 2-1 pour Toulouse, avec une probabilité modérée de plus de 1.5 buts (68%) et une faible probabilité de moins de 3.5 buts (75%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6388,
+   "label": "Victoire Toulouse"
+  },
+  "N": {
+   "p": 0.22,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1412,
+   "label": "Victoire Angers"
+  },
+  "1N": {
+   "p": 0.8588,
+   "label": "Toulouse ou nul"
+  },
+  "N2": {
+   "p": 0.3612,
+   "label": "Nul ou Angers"
+  },
+  "12": {
+   "p": 0.78,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9284,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7402,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4913,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2725,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2598,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5087,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7275,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8718,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.437,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.563,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8535,
+   "label": "Toulouse marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5119,
+   "label": "Angers marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.63,
+   "N": 0.22,
+   "2": 0.15,
+   "1N": 0.85,
+   "N2": 0.37,
+   "12": 0.78,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.75,
+   "+3.5": 0.25,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-01T17:16:46+00:00",
+ "sha256": "41c16b2ee2b3fa4f62fa516aafb9ac74fe3bf0be90b4ab54586aa5169c125e8b"
+}

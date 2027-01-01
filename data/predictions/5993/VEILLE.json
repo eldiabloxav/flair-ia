@@ -1,0 +1,520 @@
+{
+ "match_id": 5993,
+ "match": {
+  "id": 5993,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Brighton",
+  "away": "Man United",
+  "home_crest": "https://media.api-sports.io/football/teams/51.png",
+  "away_crest": "https://media.api-sports.io/football/teams/33.png",
+  "utc_date": "2027-01-02T12:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6089503452055511,
+  "D": 0.21149795315325826,
+  "A": 0.1795517016411906
+ },
+ "final_probs": {
+  "H": 0.58,
+  "D": 0.22,
+  "A": 0.2
+ },
+ "market_probs": {
+  "H": 0.5266579973992198,
+  "D": 0.23407022106631994,
+  "A": 0.23927178153446038
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.58,
+   "D": 0.22,
+   "A": 0.2
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.58,
+     "D": 0.22,
+     "A": 0.2
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -3.1,
+      "data_ref": "elo.probs.H",
+      "reason": "Écart de 8 points entre le modèle statistique et le marché sans marge en faveur de Brighton."
+     },
+     {
+      "direction": "away",
+      "points": 2.0,
+      "data_ref": "risque_surprise.score",
+      "reason": "Man United a une motivation forte pour le maintien et seulement 2.7 jours de repos."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Brighton est favori selon les modèles (60.9% de victoire) et domine les confrontations directes (3 victoires contre 0 pour Man United).",
+     "Man United affiche une forme irrégulière à l'extérieur avec 2 défaites et 1 nul sur les 5 derniers matchs, malgré une victoire contre Sunderland.",
+     "L'écart Elo est significatif (1648 vs 1538), mais le manque de repos de Man United pourrait réduire cet avantage."
+    ],
+    "doubts": [
+     "La motivation de Brighton pourrait être limitée en milieu de tableau, réduisant leur intensité offensive.",
+     "Man United a des joueurs clés comme Mainoo en forme, ce qui pourrait compenser le manque de repos.",
+     "L'absence de Tzimas (Brighton) pourrait affaiblir leur attaque, mais son impact est incertain."
+    ],
+    "summary": "Brighton arrive en forme avec 3 victoires et 2 nuls sur les 5 derniers matchs, dont un 4-0 contre Fulham et Ipswich. Man United, 15e, a une forme mitigée (2 victoires, 2 défaites, 1 nul) mais une motivation accrue pour le maintien. Les confrontations directes penchent en faveur de Brighton (3 victoires contre 0), avec une moyenne de 3.67 buts par match. Les modèles Elo et statistiques donnent un avantage clair à Brighton (62.8% vs 17.5%), mais le manque de repos de Man United et leur motivation pourraient créer une surprise. Verdict : Brighton l'emporte probablement (58%), mais avec un score serré (2-1) et un risque de match ouvert (72% de plus de 1.5 buts).",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.65,
+     "BTTS": 0.68
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.58,
+     "D": 0.22,
+     "A": 0.2
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -3.1,
+      "data_ref": "elo.probs.H",
+      "reason": "Écart de 8 points entre le modèle statistique et le marché sans marge en faveur de Brighton."
+     },
+     {
+      "direction": "away",
+      "points": 2.0,
+      "data_ref": "risque_surprise.score",
+      "reason": "Man United a une motivation forte pour le maintien et seulement 2.7 jours de repos."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Brighton est favori selon les modèles (60.9% de victoire) et domine les confrontations directes (3 victoires contre 0 pour Man United).",
+     "Man United affiche une forme irrégulière à l'extérieur avec 2 défaites et 1 nul sur les 5 derniers matchs, malgré une victoire contre Sunderland.",
+     "L'écart Elo est significatif (1648 vs 1538), mais le manque de repos de Man United pourrait réduire cet avantage."
+    ],
+    "doubts": [
+     "La motivation de Brighton pourrait être limitée en milieu de tableau, réduisant leur intensité offensive.",
+     "Man United a des joueurs clés comme Mainoo en forme, ce qui pourrait compenser le manque de repos.",
+     "L'absence de Tzimas (Brighton) pourrait affaiblir leur attaque, mais son impact est incertain."
+    ],
+    "summary": "Brighton arrive en forme avec 3 victoires et 2 nuls sur les 5 derniers matchs, dont un 4-0 contre Fulham et Ipswich. Man United, 15e, a une forme mitigée (2 victoires, 2 défaites, 1 nul) mais une motivation accrue pour le maintien. Les confrontations directes penchent en faveur de Brighton (3 victoires contre 0), avec une moyenne de 3.67 buts par match. Les modèles Elo et statistiques donnent un avantage clair à Brighton (62.8% vs 17.5%), mais le manque de repos de Man United et leur motivation pourraient créer une surprise. Verdict : Brighton l'emporte probablement (58%), mais avec un score serré (2-1) et un risque de match ouvert (72% de plus de 1.5 buts).",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.65,
+     "BTTS": 0.68
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.58,
+   "D": 0.22,
+   "A": 0.2
+  },
+  "raw_average": {
+   "H": 0.58,
+   "D": 0.22,
+   "A": 0.2
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Le Real Madrid s'offre l'un des plus grands espoirs de Manchester United",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2027-01-01/le-real-madrid-soffre-lun-des-plus-grands-espoirs-de-manchester-united",
+    "published": "2027-01-01T00:40:00+00:00"
+   },
+   {
+    "title": "Brighton vs Man Utd prediction: The Seagulls to give Pochettino’s side a reality check",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/brighton-vs-man-utd-prediction-the-seagulls-to-give-pochettinos-side-a-reality-check",
+    "published": "2027-01-01T14:10:17+00:00"
+   },
+   {
+    "title": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+    "published": "2027-01-02T01:16:36+00:00"
+   },
+   {
+    "title": "Pochettino: Man United still need signings despite easing relegation fears",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
+    "published": "2027-01-02T03:55:14+00:00"
+   },
+   {
+    "title": "Mainoo 'one of the best' midfielders in the world - Man United boss Pochettino",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino",
+    "published": "2027-01-02T01:19:03+00:00"
+   },
+   {
+    "title": "After a frustrating year, Man United finally have reason for hope in 2027",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league",
+    "published": "2026-12-31T15:25:14+00:00"
+   },
+   {
+    "title": "Key transfer questions Man United must answer this January",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
+    "published": "2026-12-31T15:25:14+00:00"
+   },
+   {
+    "title": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+    "published": "2027-01-01T10:19:32+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 2.1030223056693402,
+  "A": 1.1450302176878153
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 25,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Man United : seulement 2.7 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Brighton (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Man United joue le maintien (motivation forte)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 61%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Man United joue le maintien (motivation forte).",
+  "Écart notable avec le marché (8 pts).",
+  "Brighton (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Brighton est nettement mieux classé à l'Elo (+170 points, terrain compris).",
+  "Forme sur 5 matchs : Brighton 11 pts, Man United 7 pts.",
+  "Attention : Man United : seulement 2.7 jours de repos.",
+  "Blessés ou suspendus : Brighton 1, Man United 0.",
+  "Météo au coup d'envoi : Plutôt dégagé, 5 °C, pluie 0 mm, vent 15 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVNV",
+    "points_sur_15": 11,
+    "matchs": [
+     "N 1-1 vs Tottenham",
+     "V 4-0 vs Fulham",
+     "V 4-0 vs Ipswich",
+     "N 1-1 vs Panathinaikos",
+     "V 2-1 vs Everton"
+    ]
+   },
+   "away": {
+    "serie": "VVDDN",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 2-0 vs Sunderland",
+     "V 2-0 vs Nott'm Forest",
+     "D 2-3 vs Arsenal",
+     "D 1-2 vs Crystal Palace",
+     "N 1-1 vs RB Leipzig"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Tzimas",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 4.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 14.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 0,
+   "away_wins": 3,
+   "goals_avg": 3.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.1030223056693402,
+    "A": 1.1450302176878153
+   },
+   "saison": {
+    "home": {
+     "pour": 2.01,
+     "contre": 1.33
+    },
+    "away": {
+     "pour": 1.77,
+     "contre": 1.79
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.1,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 4.0,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.79,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.45,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.28,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5266579973992198,
+    "D": 0.23407022106631994,
+    "A": 0.23927178153446038
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.58,
+    "D": 0.22,
+    "A": 0.2
+   },
+   "plus_de_2_5": 0.6300283215239554,
+   "les_deux_marquent": 0.5934788537351523,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Brighton",
+   "prob": 0.58
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 25,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Brighton arrive en forme avec 3 victoires et 2 nuls sur les 5 derniers matchs, dont un 4-0 contre Fulham et Ipswich. Man United, 15e, a une forme mitigée (2 victoires, 2 défaites, 1 nul) mais une motivation accrue pour le maintien. Les confrontations directes penchent en faveur de Brighton (3 victoires contre 0), avec une moyenne de 3.67 buts par match. Les modèles Elo et statistiques donnent un avantage clair à Brighton (62.8% vs 17.5%), mais le manque de repos de Man United et leur motivation pourraient créer une surprise. Verdict : Brighton l'emporte probablement (58%), mais avec un score serré (2-1) et un risque de match ouvert (72% de plus de 1.5 buts)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.58,
+   "label": "Victoire Brighton"
+  },
+  "N": {
+   "p": 0.22,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2,
+   "label": "Victoire Man United"
+  },
+  "1N": {
+   "p": 0.8,
+   "label": "Brighton ou nul"
+  },
+  "N2": {
+   "p": 0.42,
+   "label": "Nul ou Man United"
+  },
+  "12": {
+   "p": 0.78,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9559,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8403,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.63,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4082,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1597,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.37,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5918,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.772,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5935,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4065,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8836,
+   "label": "Brighton marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6658,
+   "label": "Man United marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.58,
+   "N": 0.22,
+   "2": 0.2,
+   "1N": 0.8,
+   "N2": 0.42,
+   "12": 0.78,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.65,
+   "+3.5": 0.35,
+   "BTTS_O": 0.68,
+   "BTTS_N": 0.32
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-01T17:12:36+00:00",
+ "sha256": "c789f07e6481d22380dd2bd205deb62089ac8f19e1ee582c40a7604f0c3e5dfe"
+}

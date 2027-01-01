@@ -1,0 +1,564 @@
+{
+ "match_id": 6428,
+ "match": {
+  "id": 6428,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Monza",
+  "away": "Milan",
+  "home_crest": "https://media.api-sports.io/football/teams/1579.png",
+  "away_crest": "https://media.api-sports.io/football/teams/489.png",
+  "utc_date": "2027-01-02T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.18239398213084496,
+  "D": 0.19858099093445092,
+  "A": 0.6190250269347042
+ },
+ "final_probs": {
+  "H": 0.163125,
+  "D": 0.2,
+  "A": 0.6368750000000001
+ },
+ "market_probs": {
+  "H": 0.23003013832719404,
+  "D": 0.2548491795677597,
+  "A": 0.5151206821050462
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.15,
+   "D": 0.2,
+   "A": 0.65
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.15,
+     "D": 0.2,
+     "A": 0.65
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3.1,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo (1650 vs 1383) et la probabilité Elo (67.3%) suggèrent un avantage marqué pour Milan."
+     },
+     {
+      "direction": "away",
+      "points": 12.0,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Le risque de surprise (score 17) et l'écart marché (10 pts) renforcent l'avantage Milan."
+     },
+     {
+      "direction": "home",
+      "points": -2.5,
+      "data_ref": "absences",
+      "reason": "5 absences majeures à Monza, dont des titulaires réguliers, affaiblissent significativement l'équipe."
+     },
+     {
+      "direction": "away",
+      "points": 1.8,
+      "data_ref": "buts_attendus.A",
+      "reason": "Milan affiche un xG attendu de 1.88, supérieur à la moyenne de Monza (1.21)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Milan est largement favori selon le modèle Elo (67.3%) et les cotes marché (51.5% sans marge).",
+     "Monza subit 5 absences majeures, dont des joueurs clés, ce qui réduit ses chances de résistance.",
+     "Les confrontations directes (3 victoires de Milan en 4 matchs) et la forme récente (Milan invaincu depuis 5 matchs) confirment l'avantage."
+    ],
+    "doubts": [
+     "La motivation de Milan pourrait être limitée en raison de son statut de favori et de son objectif de titre.",
+     "La météo (brouillard) pourrait perturber le jeu technique de Milan et favoriser Monza.",
+     "Les absences à Monza pourraient être compensées par des jeunes, mais leur expérience reste un point d'interrogation."
+    ],
+    "summary": "Milan arrive en forme (5 matchs sans défaite) avec un xG attendu élevé (1.88), tandis que Monza, malgré une bonne dynamique récente, subit 5 absences majeures. Les confrontations directes (3 victoires de Milan en 4 matchs) et l'écart Elo (1650 vs 1383) confirment l'avantage des Rossoneri. La météo (brouillard) pourrait perturber le jeu technique de Milan, mais leur statut de favori et leur objectif de titre (Scudetto) restent des atouts majeurs. Verdict : victoire probable de Milan (1-2) avec une probabilité de 65%, mais avec un risque de surprise modéré (score 17).",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.45,
+     "BTTS": 0.52
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.15,
+     "D": 0.2,
+     "A": 0.65
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3.1,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo (1650 vs 1383) et la probabilité Elo (67.3%) suggèrent un avantage marqué pour Milan."
+     },
+     {
+      "direction": "away",
+      "points": 12.0,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Le risque de surprise (score 17) et l'écart marché (10 pts) renforcent l'avantage Milan."
+     },
+     {
+      "direction": "home",
+      "points": -2.5,
+      "data_ref": "absences",
+      "reason": "5 absences majeures à Monza, dont des titulaires réguliers, affaiblissent significativement l'équipe."
+     },
+     {
+      "direction": "away",
+      "points": 1.8,
+      "data_ref": "buts_attendus.A",
+      "reason": "Milan affiche un xG attendu de 1.88, supérieur à la moyenne de Monza (1.21)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Milan est largement favori selon le modèle Elo (67.3%) et les cotes marché (51.5% sans marge).",
+     "Monza subit 5 absences majeures, dont des joueurs clés, ce qui réduit ses chances de résistance.",
+     "Les confrontations directes (3 victoires de Milan en 4 matchs) et la forme récente (Milan invaincu depuis 5 matchs) confirment l'avantage."
+    ],
+    "doubts": [
+     "La motivation de Milan pourrait être limitée en raison de son statut de favori et de son objectif de titre.",
+     "La météo (brouillard) pourrait perturber le jeu technique de Milan et favoriser Monza.",
+     "Les absences à Monza pourraient être compensées par des jeunes, mais leur expérience reste un point d'interrogation."
+    ],
+    "summary": "Milan arrive en forme (5 matchs sans défaite) avec un xG attendu élevé (1.88), tandis que Monza, malgré une bonne dynamique récente, subit 5 absences majeures. Les confrontations directes (3 victoires de Milan en 4 matchs) et l'écart Elo (1650 vs 1383) confirment l'avantage des Rossoneri. La météo (brouillard) pourrait perturber le jeu technique de Milan, mais leur statut de favori et leur objectif de titre (Scudetto) restent des atouts majeurs. Verdict : victoire probable de Milan (1-2) avec une probabilité de 65%, mais avec un risque de surprise modéré (score 17).",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.45,
+     "BTTS": 0.52
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.15,
+   "D": 0.2,
+   "A": 0.65
+  },
+  "raw_average": {
+   "H": 0.15,
+   "D": 0.2,
+   "A": 0.65
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Il caotico 2026 del Milan: dall'addio ad Allegri ai sogni tricolori con Amorim",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/caotico-2026-milan-addio-allegri-sogni-tricolori-amorim-2308646",
+    "published": "2027-01-01T15:30:00+00:00"
+   },
+   {
+    "title": "Amorim lancia la sfida: \"Milan, voglio un trofeo. Mercato? Non sarà fatto tanto per...\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/milan/2027/01/01-153615277/amorim_lancia_la_sfida_milan_voglio_un_trofeo_mercato_non_sar_fatto_tanto_per_/",
+    "published": "2027-01-01T15:10:52+00:00"
+   },
+   {
+    "title": "Come cambia il mercato del Milan dopo l'infortunio di Endrick, la spiegazione di Amorim: \"Non compreremo tanto per farlo\"",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/milan/2027/01/01-153614788/come_cambia_il_mercato_del_milan_dopo_l_infortunio_di_endrick_la_spiegazione_di_amorim_non_compreremo_tanto_per_farlo/",
+    "published": "2027-01-01T14:28:58+00:00"
+   },
+   {
+    "title": "Milan, Amorim: “Obiettivo 2027 vincere lo Scudetto. Mercato? Non cambieremo troppo”",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-amorim-obiettivo-2027-vincere-scudetto-mercato-cambieremo-troppo-2308798",
+    "published": "2027-01-01T13:50:56+00:00"
+   },
+   {
+    "title": "Milan: 2026 in review – Collapse, clear-out and the Amorim revolution",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/milan-2026-in-review-collapse-clear-out-amorim/",
+    "published": "2027-01-01T14:00:00+00:00"
+   },
+   {
+    "title": "Monza-Milan: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153614470/monza-milan_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2027-01-01T13:54:50+00:00"
+   },
+   {
+    "title": "L’AC Milan a trouvé son plan B après la blessure d’Endrick",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a9193093931211890427-lac-milan-a-trouve-son-plan-b-apres-la-blessure-dendrick",
+    "published": "2027-01-01T12:58:11+00:00"
+   },
+   {
+    "title": "Ba: \"È un Milan da scudetto, Ganiou un top. Maldini? Dura che rientri\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/milan/2027/01/01-153606799/ba_un_milan_da_scudetto_ganiou_un_top_maldini_dura_che_rientri/",
+    "published": "2027-01-01T10:35:53+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.206141339146822,
+  "A": 1.8842192825014565
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 17,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Milan (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Monza : 4 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (10 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 62%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Écart notable avec le marché (10 pts).",
+  "Milan (favori) a peu d'enjeu au classement.",
+  "Monza : 4 blessés ou suspendus."
+ ],
+ "why": [
+  "Milan est nettement mieux classé à l'Elo (+207 points, terrain compris).",
+  "Forme sur 5 matchs : Monza 12 pts, Milan 11 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.9.",
+  "Blessés ou suspendus : Monza 4, Milan 0.",
+  "Météo au coup d'envoi : Brouillard, 4 °C, pluie 0 mm, vent 2 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVDV",
+    "points_sur_15": 12,
+    "matchs": [
+     "V 2-1 vs Venezia",
+     "V 2-1 vs Juventus",
+     "V 2-0 vs Como",
+     "D 0-4 vs Roma",
+     "V 3-0 vs Fiorentina"
+    ]
+   },
+   "away": {
+    "serie": "NNVVV",
+    "points_sur_15": 11,
+    "matchs": [
+     "N 1-1 vs Como",
+     "N 1-1 vs Napoli",
+     "V 3-0 vs Sunderland",
+     "V 1-0 vs Parma",
+     "V 1-0 vs Cagliari"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Birindelli",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ciurria",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Folorunsho",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Ngonge",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Akinsanmiro",
+     "motif": "Incertain"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Brouillard",
+   "temp_c": 4.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 2.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 1,
+   "draws": 0,
+   "away_wins": 3,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.206141339146822,
+    "A": 1.8842192825014565
+   },
+   "saison": {
+    "home": {
+     "pour": 1.43,
+     "contre": 1.54
+    },
+    "away": {
+     "pour": 1.63,
+     "contre": 1.24
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.78,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 3.75,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.4,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.67,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.91,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.23003013832719404,
+    "D": 0.2548491795677597,
+    "A": 0.5151206821050462
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.163125,
+    "D": 0.2,
+    "A": 0.6368750000000001
+   },
+   "plus_de_2_5": 0.5967410995102687,
+   "les_deux_marquent": 0.5493953526122224,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Milan",
+   "prob": 0.637
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 17,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Milan",
+    "prob": 0.637,
+    "best_price": 1.78,
+    "bookmaker": "Winamax (FR)",
+    "fair_price": 1.57,
+    "edge_pct": 13.4
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Milan arrive en forme (5 matchs sans défaite) avec un xG attendu élevé (1.88), tandis que Monza, malgré une bonne dynamique récente, subit 5 absences majeures. Les confrontations directes (3 victoires de Milan en 4 matchs) et l'écart Elo (1650 vs 1383) confirment l'avantage des Rossoneri. La météo (brouillard) pourrait perturber le jeu technique de Milan, mais leur statut de favori et leur objectif de titre (Scudetto) restent des atouts majeurs. Verdict : victoire probable de Milan (1-2) avec une probabilité de 65%, mais avec un risque de surprise modéré (score 17)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1631,
+   "label": "Victoire Monza"
+  },
+  "N": {
+   "p": 0.2,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.6369,
+   "label": "Victoire Milan"
+  },
+  "1N": {
+   "p": 0.3631,
+   "label": "Monza ou nul"
+  },
+  "N2": {
+   "p": 0.8369,
+   "label": "Nul ou Milan"
+  },
+  "12": {
+   "p": 0.8,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9567,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8117,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5967,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.373,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1883,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4033,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.627,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7999,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5494,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4506,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6332,
+   "label": "Monza marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8729,
+   "label": "Milan marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.15,
+   "N": 0.2,
+   "2": 0.65,
+   "1N": 0.35,
+   "N2": 0.85,
+   "12": 0.8,
+   "+1.5": 0.78,
+   "-1.5": 0.22,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.52,
+   "BTTS_N": 0.48
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-01T17:16:01+00:00",
+ "sha256": "77893605b03f93929aee6aec5cc5f76fd5f0e219b0d67980db2d2bc4425a2d21"
+}

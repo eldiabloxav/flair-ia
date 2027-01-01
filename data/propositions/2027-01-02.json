@@ -408,6 +408,78 @@
    "prob": 0.818,
    "price": null,
    "noted_at": "2027-01-01T10:16:36+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5997,
+   "match": "Liverpool - Coventry",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.86,
+   "price": null,
+   "noted_at": "2027-01-01T17:11:21+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5995,
+   "match": "Arsenal - Ipswich",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "1",
+   "label": "Victoire Arsenal",
+   "prob": 0.85,
+   "price": null,
+   "noted_at": "2027-01-01T17:11:21+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5994,
+   "match": "Brentford - Crystal Palace",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "1N",
+   "label": "Brentford ou nul",
+   "prob": 0.8431,
+   "price": null,
+   "noted_at": "2027-01-01T17:11:21+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6209,
+   "match": "Espanol - Barcelona",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "2",
+   "label": "Victoire Barcelona",
+   "prob": 0.83,
+   "price": null,
+   "noted_at": "2027-01-01T17:11:21+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6211,
+   "match": "Vallecano - Ath Madrid",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-02T13:00:00+00:00",
+   "selection": "N2",
+   "label": "Nul ou Ath Madrid",
+   "prob": 0.82,
+   "price": null,
+   "noted_at": "2027-01-01T17:11:21+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6833,
+   "match": "Troyes - Rennes",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "A",
+   "label": "Victoire Rennes",
+   "prob": 0.576,
+   "price": 1.94,
+   "noted_at": "2027-01-01T17:11:21+00:00"
   }
  ],
  "combos": [
@@ -785,6 +857,56 @@
    ],
    "prob": 0.61,
    "noted_at": "2027-01-01T16:13:04+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5997,
+     "12"
+    ],
+    [
+     5995,
+     "1"
+    ],
+    [
+     5994,
+     "1N"
+    ],
+    [
+     6424,
+     "1N"
+    ],
+    [
+     6209,
+     "2"
+    ],
+    [
+     6211,
+     "N2"
+    ]
+   ],
+   "prob": 0.35,
+   "noted_at": "2027-01-01T17:11:21+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     5997,
+     "HD"
+    ],
+    [
+     5994,
+     "HD"
+    ],
+    [
+     6425,
+     "DA"
+    ]
+   ],
+   "prob": 0.665,
+   "noted_at": "2027-01-01T17:11:21+00:00"
   }
  ]
 }

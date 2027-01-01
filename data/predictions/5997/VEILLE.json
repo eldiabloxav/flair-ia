@@ -1,0 +1,540 @@
+{
+ "match_id": 5997,
+ "match": {
+  "id": 5997,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Liverpool",
+  "away": "Coventry",
+  "home_crest": "https://media.api-sports.io/football/teams/40.png",
+  "away_crest": "https://media.api-sports.io/football/teams/1346.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7941707435614305,
+  "D": 0.13102035903192794,
+  "A": 0.07480889740664183
+ },
+ "final_probs": {
+  "H": 0.7975,
+  "D": 0.14,
+  "A": 0.0625
+ },
+ "market_probs": {
+  "H": 0.7690728432827086,
+  "D": 0.14116608723985108,
+  "A": 0.08976106947744031
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.78,
+   "D": 0.14,
+   "A": 0.08
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.78,
+     "D": 0.14,
+     "A": 0.08
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": -15,
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "Écart Elo favorable à Liverpool réduit par la fatigue similaire des deux équipes (2.8 jours de repos)."
+     },
+     {
+      "direction": "away",
+      "points": -10,
+      "data_ref": "risque_surprise.score",
+      "reason": "Coventry, en lutte pour le maintien, pourrait profiter des absences et de la motivation accrue."
+     },
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "forme_domicile.4",
+      "reason": "Dernière défaite à domicile contre FC Porto (1-2) malgré un match à enjeu faible."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Liverpool domine largement en Elo (1658 vs 1394) et en xG (2.93 vs 0.90).",
+     "Coventry, 17e, a 4 absents majeurs (dont Awoniyi et Onyeka) et une forme très faible à l'extérieur (4 défaites en 5 matchs).",
+     "Les deux équipes partagent une fatigue similaire (2.8 jours de repos), limitant l'avantage de Liverpool."
+    ],
+    "doubts": [
+     "La motivation de Liverpool pourrait être limitée (milieu de tableau, peu d'enjeu).",
+     "Les absences à Coventry pourraient désorganiser leur jeu offensif.",
+     "Les rumeurs de transferts (Chiesa, Frimpong) pourraient perturber l'équipe."
+    ],
+    "summary": "Liverpool arrive avec une forme contrastée (2 victoires, 2 nuls, 1 défaite en 5 matchs) mais reste favori grâce à son Elo et son xG. Coventry, 17e, enchaîne les défaites (4 en 5 matchs) et compte 4 absents, dont Awoniyi et Onyeka. Le match s'annonce ouvert malgré la domination statistique des Reds. Les cotes (1.30 pour la victoire de Liverpool) reflètent cette hiérarchie, mais la fatigue similaire et les absences pourraient limiter l'écart. Verdict : victoire probable de Liverpool (2-1), avec un risque de surprise modéré.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.68,
+     "BTTS": 0.65
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.78,
+     "D": 0.14,
+     "A": 0.08
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": -15,
+      "data_ref": "elo.diff_with_home_advantage",
+      "reason": "Écart Elo favorable à Liverpool réduit par la fatigue similaire des deux équipes (2.8 jours de repos)."
+     },
+     {
+      "direction": "away",
+      "points": -10,
+      "data_ref": "risque_surprise.score",
+      "reason": "Coventry, en lutte pour le maintien, pourrait profiter des absences et de la motivation accrue."
+     },
+     {
+      "direction": "home",
+      "points": -5,
+      "data_ref": "forme_domicile.4",
+      "reason": "Dernière défaite à domicile contre FC Porto (1-2) malgré un match à enjeu faible."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Liverpool domine largement en Elo (1658 vs 1394) et en xG (2.93 vs 0.90).",
+     "Coventry, 17e, a 4 absents majeurs (dont Awoniyi et Onyeka) et une forme très faible à l'extérieur (4 défaites en 5 matchs).",
+     "Les deux équipes partagent une fatigue similaire (2.8 jours de repos), limitant l'avantage de Liverpool."
+    ],
+    "doubts": [
+     "La motivation de Liverpool pourrait être limitée (milieu de tableau, peu d'enjeu).",
+     "Les absences à Coventry pourraient désorganiser leur jeu offensif.",
+     "Les rumeurs de transferts (Chiesa, Frimpong) pourraient perturber l'équipe."
+    ],
+    "summary": "Liverpool arrive avec une forme contrastée (2 victoires, 2 nuls, 1 défaite en 5 matchs) mais reste favori grâce à son Elo et son xG. Coventry, 17e, enchaîne les défaites (4 en 5 matchs) et compte 4 absents, dont Awoniyi et Onyeka. Le match s'annonce ouvert malgré la domination statistique des Reds. Les cotes (1.30 pour la victoire de Liverpool) reflètent cette hiérarchie, mais la fatigue similaire et les absences pourraient limiter l'écart. Verdict : victoire probable de Liverpool (2-1), avec un risque de surprise modéré.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.68,
+     "BTTS": 0.65
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.78,
+   "D": 0.14,
+   "A": 0.08
+  },
+  "raw_average": {
+   "H": 0.78,
+   "D": 0.14,
+   "A": 0.08
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 100,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 100,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Liverpool, Iraola su Chiesa: \"A gennaio chi gioca poco normalmente vuole andare via\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/liverpool-iraola-chiesa-a-gennaio-gioca-normalmente-vuole-andare-via-2308816",
+    "published": "2027-01-01T15:53:18+00:00"
+   },
+   {
+    "title": "Lamine Camara chooses between Liverpool and Chelsea with deal AGREED",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/lamine-camara-chooses-between-liverpool-chelsea-deal-agreed",
+    "published": "2027-01-01T13:13:09+00:00"
+   },
+   {
+    "title": "Chiesa points to 'professionalism' after crucial Liverpool goalscoring touch",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50928925/federico-chiesa-liverpool-aston-villa",
+    "published": "2027-01-02T01:19:03+00:00"
+   },
+   {
+    "title": "Chiesa could still leave Liverpool despite key goal - Iraola",
+    "source": "espn.com",
+    "link": "https://www.espn.com/soccer/story/_/id/50937712/federico-chiesa-liverpool-leave",
+    "published": "2027-01-01T14:02:30+00:00"
+   },
+   {
+    "title": "Ngumoha vindt het heerlijk om met Frimpong te spelen bij Liverpool",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/ngumoha-vindt-het-heerlijk-om-met-frimpong-te-spelen-bij-liverpool",
+    "published": "2027-01-01T13:15:00+00:00"
+   },
+   {
+    "title": "Roma e Fiorentina su Chiesa? L'attaccante ritrova il gol con il Liverpool: \"Gioco in un club straordinario\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/roma-fiorentina-chiesa-attaccante-ritrova-gol-liverpool-gioco-club-straordinario-2308795",
+    "published": "2027-01-01T13:45:13+00:00"
+   },
+   {
+    "title": "Liverpool : Frimpong bientôt de retour en Bundesliga ?",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a3712619891144512119-liverpool-frimpong-bientot-de-retour-en-bundesliga",
+    "published": "2027-01-01T11:38:00+00:00"
+   },
+   {
+    "title": "Liverpool react as Virgil van Dijk reaches decision on future",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
+    "published": "2027-01-01T09:46:16+00:00"
+   }
+  ],
+  "applied_points_home": 1.8
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 100,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.92960684270653,
+  "A": 0.9001186570418853
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 34,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Liverpool : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Coventry : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Liverpool (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Coventry joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Coventry : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 79%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Liverpool : seulement 2.8 jours de repos.",
+  "Coventry joue le maintien (motivation forte).",
+  "Liverpool (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Liverpool est nettement mieux classé à l'Elo (+324 points, terrain compris).",
+  "Forme sur 5 matchs : Liverpool 8 pts, Coventry 1 pts.",
+  "Attention : Liverpool : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Liverpool 0, Coventry 4.",
+  "Météo au coup d'envoi : Plutôt dégagé, 5 °C, pluie 0 mm, vent 13 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVND",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 5-2 vs Aston Villa",
+     "N 1-1 vs Hull",
+     "V 2-1 vs Tottenham",
+     "N 0-0 vs Leeds",
+     "D 1-2 vs FC Porto"
+    ]
+   },
+   "away": {
+    "serie": "DDNDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 1-3 vs Brentford",
+     "D 1-3 vs Chelsea",
+     "N 1-1 vs Bournemouth",
+     "D 0-6 vs Aston Villa",
+     "D 1-3 vs Man United"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "T. Awoniyi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Eccles",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Onyeka",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "H. Wright",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 5.1,
+   "pluie_mm": 0.0,
+   "vent_kmh": 13.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.92960684270653,
+    "A": 0.9001186570418853
+   },
+   "saison": {
+    "home": {
+     "pour": 1.97,
+     "contre": 1.35
+    },
+    "away": {
+     "pour": 1.11,
+     "contre": 1.82
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 10.5,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 6.6,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.23,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7690728432827086,
+    "D": 0.14116608723985108,
+    "A": 0.08976106947744031
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7975,
+    "D": 0.14,
+    "A": 0.0625
+   },
+   "plus_de_2_5": 0.7357996876243642,
+   "les_deux_marquent": 0.5505117681165166,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Liverpool",
+   "prob": 0.797
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 34,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Liverpool arrive avec une forme contrastée (2 victoires, 2 nuls, 1 défaite en 5 matchs) mais reste favori grâce à son Elo et son xG. Coventry, 17e, enchaîne les défaites (4 en 5 matchs) et compte 4 absents, dont Awoniyi et Onyeka. Le match s'annonce ouvert malgré la domination statistique des Reds. Les cotes (1.30 pour la victoire de Liverpool) reflètent cette hiérarchie, mais la fatigue similaire et les absences pourraient limiter l'écart. Verdict : victoire probable de Liverpool (2-1), avec un risque de surprise modéré."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7975,
+   "label": "Victoire Liverpool"
+  },
+  "N": {
+   "p": 0.14,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0625,
+   "label": "Victoire Coventry"
+  },
+  "1N": {
+   "p": 0.9375,
+   "label": "Liverpool ou nul"
+  },
+  "N2": {
+   "p": 0.2025,
+   "label": "Nul ou Coventry"
+  },
+  "12": {
+   "p": 0.86,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.975,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8983,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7358,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.5325,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1017,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2642,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.4675,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6622,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5505,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4495,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9486,
+   "label": "Liverpool marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5769,
+   "label": "Coventry marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.78,
+   "N": 0.14,
+   "2": 0.08,
+   "1N": 0.92,
+   "N2": 0.22,
+   "12": 0.86,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.68,
+   "+3.5": 0.32,
+   "BTTS_O": 0.65,
+   "BTTS_N": 0.35
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-01T17:14:06+00:00",
+ "sha256": "9465807affe5161fb7547a2f5a241cb908d0b7b142bf0609b5c3fe930d94fd1f"
+}

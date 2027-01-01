@@ -1,0 +1,501 @@
+{
+ "match_id": 6837,
+ "match": {
+  "id": 6837,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Lorient",
+  "away": "Auxerre",
+  "home_crest": "https://media.api-sports.io/football/teams/97.png",
+  "away_crest": "https://media.api-sports.io/football/teams/108.png",
+  "utc_date": "2027-01-02T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.569864060647429,
+  "D": 0.24537102328899668,
+  "A": 0.18476491606357445
+ },
+ "final_probs": {
+  "H": 0.5643750000000001,
+  "D": 0.25,
+  "A": 0.185625
+ },
+ "market_probs": {
+  "H": 0.5628958595149789,
+  "D": 0.2554566961387239,
+  "A": 0.18164744434629712
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.56,
+   "D": 0.25,
+   "A": 0.19
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.56,
+     "D": 0.25,
+     "A": 0.19
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [],
+    "rejected_adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "risque_surprise/elements",
+      "reason": "Auxerre joue le maintien avec une motivation forte, ce qui pourrait influencer le résultat."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "absences/0/team_side",
+      "reason": "Absence de I. Balde (talon) pour Lorient, un défenseur clé."
+     },
+     {
+      "direction": "away",
+      "points": 4,
+      "data_ref": "actualite/0",
+      "reason": "Danny Namaso (Auxerre) pourrait être absent longtemps à cause d'une blessure à la cheville."
+     }
+    ],
+    "arguments": [
+     "Lorient a une forme récente solide (3 victoires, 1 nul en 5 matchs) mais perd un défenseur clé.",
+     "Auxerre, en lutte pour le maintien, montre une forme irrégulière mais avec une motivation élevée.",
+     "Les confrontations directes sont équilibrées (1 nul, 1 défaite à l'extérieur pour Lorient) avec une moyenne de 2,5 buts."
+    ],
+    "doubts": [
+     "La forme à domicile de Lorient cache des matchs contre des équipes du top 5 (PSG, Rennes).",
+     "Auxerre pourrait être perturbé par des rumeurs de départs (Sinaly Diomandé) et des absences (Namaso).",
+     "Le marché des transferts récent (départ de Mendy pour Angers) pourrait affecter la cohésion d'équipe."
+    ],
+    "summary": "['Lorient aligne 3 victoires consécutives à domicile mais perd un défenseur clé (Balde).', 'Auxerre, 16e, montre une forme mitigée (1 nul, 3 défaites en 5 matchs) mais avec une forte motivation pour le maintien.', 'Les confrontations directes penchent légèrement vers un match ouvert (2,5 buts en moyenne, 1 BTTS sur 2 matchs).', \"Les cotes implicites (1.78 pour Lorient) suggèrent un léger avantage pour les locaux, mais le contexte de maintien d'Auxerre et les absences pourraient réduire l'écart.\", 'Verdict : Match serré avec une probabilité modérée de BTTS et un score probable entre 1-1 et 2-1 pour Lorient, avec une confiance moyenne.']",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.35,
+     "BTTS": 0.52
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.56,
+     "D": 0.25,
+     "A": 0.19
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [],
+    "rejected_adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "risque_surprise/elements",
+      "reason": "Auxerre joue le maintien avec une motivation forte, ce qui pourrait influencer le résultat."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "absences/0/team_side",
+      "reason": "Absence de I. Balde (talon) pour Lorient, un défenseur clé."
+     },
+     {
+      "direction": "away",
+      "points": 4,
+      "data_ref": "actualite/0",
+      "reason": "Danny Namaso (Auxerre) pourrait être absent longtemps à cause d'une blessure à la cheville."
+     }
+    ],
+    "arguments": [
+     "Lorient a une forme récente solide (3 victoires, 1 nul en 5 matchs) mais perd un défenseur clé.",
+     "Auxerre, en lutte pour le maintien, montre une forme irrégulière mais avec une motivation élevée.",
+     "Les confrontations directes sont équilibrées (1 nul, 1 défaite à l'extérieur pour Lorient) avec une moyenne de 2,5 buts."
+    ],
+    "doubts": [
+     "La forme à domicile de Lorient cache des matchs contre des équipes du top 5 (PSG, Rennes).",
+     "Auxerre pourrait être perturbé par des rumeurs de départs (Sinaly Diomandé) et des absences (Namaso).",
+     "Le marché des transferts récent (départ de Mendy pour Angers) pourrait affecter la cohésion d'équipe."
+    ],
+    "summary": "['Lorient aligne 3 victoires consécutives à domicile mais perd un défenseur clé (Balde).', 'Auxerre, 16e, montre une forme mitigée (1 nul, 3 défaites en 5 matchs) mais avec une forte motivation pour le maintien.', 'Les confrontations directes penchent légèrement vers un match ouvert (2,5 buts en moyenne, 1 BTTS sur 2 matchs).', \"Les cotes implicites (1.78 pour Lorient) suggèrent un léger avantage pour les locaux, mais le contexte de maintien d'Auxerre et les absences pourraient réduire l'écart.\", 'Verdict : Match serré avec une probabilité modérée de BTTS et un score probable entre 1-1 et 2-1 pour Lorient, avec une confiance moyenne.']",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.35,
+     "BTTS": 0.52
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.56,
+   "D": 0.25,
+   "A": 0.19
+  },
+  "raw_average": {
+   "H": 0.56,
+   "D": 0.25,
+   "A": 0.19
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Auxerre : Danny Namaso vers une absence de longue durée à cause de sa blessure à une cheville",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Auxerre-danny-namaso-vers-une-absence-de-longue-duree-a-cause-de-sa-blessure-a-une-cheville/1754122#at_medium=RSS_feeds",
+    "published": "2027-01-01T13:23:09+00:00"
+   },
+   {
+    "title": "Auxerre : Sinaly Diomandé vers un départ en Turquie ?",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/auxerre-sinaly-diomande-vers-un-depart-en-turquie/",
+    "published": "2026-12-30T11:10:19+00:00"
+   },
+   {
+    "title": "Angers, rinforzo per la difesa. Dal Lorient arriva in prestito Formose Mendy",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/angers-rinforzo-difesa-lorient-arriva-prestito-formose-mendy-2307895",
+    "published": "2026-12-28T23:11:34+00:00"
+   },
+   {
+    "title": "Mercato : Formose Mendy quitte Lorient et rejoint Angers en prêt",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/mercato-formose-mendy-quitte-lorient-et-rejoint-angers-en-pret/",
+    "published": "2026-12-28T20:20:19+00:00"
+   },
+   {
+    "title": "Formose Mendy, défenseur du FC Lorient, est prêté à Angers jusqu'à la fin de saison",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Formose-mendy-defenseur-du-fc-lorient-est-prete-a-angers-jusqu-a-la-fin-de-saison/1753613#at_medium=RSS_feeds",
+    "published": "2026-12-28T20:55:21+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.638348741234599,
+  "A": 0.8185373265671112
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 8,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Auxerre joue le maintien (motivation forte)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 57%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Auxerre joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Lorient est nettement mieux classé à l'Elo (+142 points, terrain compris).",
+  "Forme sur 5 matchs : Lorient 10 pts, Auxerre 3 pts.",
+  "Buts attendus par le modèle : 1.6 – 0.8.",
+  "Blessés ou suspendus : Lorient 1, Auxerre 1.",
+  "Météo au coup d'envoi : Bruine légère, 4 °C, pluie 0.1 mm, vent 9 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVDNV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 2-0 vs Lille",
+     "V 2-0 vs Strasbourg",
+     "D 0-2 vs Paris SG",
+     "N 1-1 vs Rennes",
+     "V 2-0 vs Le Havre"
+    ]
+   },
+   "away": {
+    "serie": "NNDND",
+    "points_sur_15": 3,
+    "matchs": [
+     "N 1-1 vs Toulouse",
+     "N 1-1 vs Lille",
+     "D 0-2 vs Marseille",
+     "N 1-1 vs Monaco",
+     "D 0-1 vs Paris FC"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "I. Balde",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Okoh",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 4.5,
+   "pluie_mm": 0.1,
+   "vent_kmh": 8.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 0,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.638348741234599,
+    "A": 0.8185373265671112
+   },
+   "saison": {
+    "home": {
+     "pour": 1.43,
+     "contre": 1.2
+    },
+    "away": {
+     "pour": 1.23,
+     "contre": 2.18
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.1,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 3.9,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.7,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.89,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.67,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5628958595149789,
+    "D": 0.2554566961387239,
+    "A": 0.18164744434629712
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5643750000000001,
+    "D": 0.25,
+    "A": 0.185625
+   },
+   "plus_de_2_5": 0.4450800542825876,
+   "les_deux_marquent": 0.4497124271107526,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Lorient",
+   "prob": 0.564
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 8,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "['Lorient aligne 3 victoires consécutives à domicile mais perd un défenseur clé (Balde).', 'Auxerre, 16e, montre une forme mitigée (1 nul, 3 défaites en 5 matchs) mais avec une forte motivation pour le maintien.', 'Les confrontations directes penchent légèrement vers un match ouvert (2,5 buts en moyenne, 1 BTTS sur 2 matchs).', \"Les cotes implicites (1.78 pour Lorient) suggèrent un léger avantage pour les locaux, mais le contexte de maintien d'Auxerre et les absences pourraient réduire l'écart.\", 'Verdict : Match serré avec une probabilité modérée de BTTS et un score probable entre 1-1 et 2-1 pour Lorient, avec une confiance moyenne.']"
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5644,
+   "label": "Victoire Lorient"
+  },
+  "N": {
+   "p": 0.25,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1856,
+   "label": "Victoire Auxerre"
+  },
+  "1N": {
+   "p": 0.8144,
+   "label": "Lorient ou nul"
+  },
+  "N2": {
+   "p": 0.4356,
+   "label": "Nul ou Auxerre"
+  },
+  "12": {
+   "p": 0.75,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9141,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7039,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4451,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2332,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2961,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5549,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7668,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8969,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4497,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5503,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8063,
+   "label": "Lorient marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5575,
+   "label": "Auxerre marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.56,
+   "N": 0.25,
+   "2": 0.19,
+   "1N": 0.81,
+   "N2": 0.44,
+   "12": 0.75,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.35,
+   "+3.5": 0.65,
+   "BTTS_O": 0.52,
+   "BTTS_N": 0.48
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-01T17:16:37+00:00",
+ "sha256": "096489fea84cbccd6b29fe022ce585d13e3c2e71d3f38a73d80f9d4d43e7ba19"
+}

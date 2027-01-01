@@ -1,0 +1,550 @@
+{
+ "match_id": 6426,
+ "match": {
+  "id": 6426,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Cagliari",
+  "away": "Genoa",
+  "home_crest": "https://media.api-sports.io/football/teams/490.png",
+  "away_crest": "https://media.api-sports.io/football/teams/495.png",
+  "utc_date": "2027-01-02T11:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.37899538735896643,
+  "D": 0.30199821915462266,
+  "A": 0.3190063934864109
+ },
+ "final_probs": {
+  "H": 0.36,
+  "D": 0.32,
+  "A": 0.32
+ },
+ "market_probs": {
+  "H": 0.349183567832102,
+  "D": 0.317232130252694,
+  "A": 0.333584301915204
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.36,
+   "D": 0.32,
+   "A": 0.32
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.36,
+     "D": 0.32,
+     "A": 0.32
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Match attendu très fermé avec seulement 2.0 buts attendus, augmentant la probabilité d'un score nul."
+     },
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "absences",
+      "reason": "Genoa perd 3 joueurs clés (Colombo, Messias, Nuredini), ce qui peut déséquilibrer son attaque."
+     },
+     {
+      "direction": "home",
+      "points": -2,
+      "data_ref": "forme_domicile",
+      "reason": "Cagliari a perdu 2 de ses 3 derniers matchs, malgré un avantage Elo."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Cagliari, favori Elo (1410 vs 1440), a un léger avantage à domicile mais peu d'enjeu au classement.",
+     "Genoa, en difficulté offensive avec 3 absences majeures, pourrait manquer de créativité.",
+     "Les confrontations récentes (6 matchs, 3 nuls) et les buts attendus proches (1.02 vs 0.98) suggèrent un match équilibré."
+    ],
+    "doubts": [
+     "L'arrivée récente de Lucca au Genoa pourrait dynamiser l'attaque et fausser les pronostics.",
+     "La météo couverte et les conditions venteuses pourraient favoriser un jeu plus physique et moins technique.",
+     "L'absence de données sur les compositions exactes limite la précision du pronostic."
+    ],
+    "summary": "Cagliari arrive avec une forme irrégulière (2 défaites en 3 matchs) mais conserve un avantage Elo face à un Genoa affaibli par 3 absences majeures. Les confrontations récentes (3 nuls en 6 matchs) et les xG très proches (1.02 vs 0.98) confirment un match serré. La météo couverte et venteuse pourrait limiter les occasions nettes. Verdict : match probablement équilibré avec une légère tendance vers le nul (1-1), mais le risque d'un résultat ouvert reste présent en cas de surprise tactique ou de performance individuelle.",
+    "goals": {
+     "O1.5": 0.55,
+     "U3.5": 0.65,
+     "BTTS": 0.5
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.36,
+     "D": 0.32,
+     "A": 0.32
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Match attendu très fermé avec seulement 2.0 buts attendus, augmentant la probabilité d'un score nul."
+     },
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "absences",
+      "reason": "Genoa perd 3 joueurs clés (Colombo, Messias, Nuredini), ce qui peut déséquilibrer son attaque."
+     },
+     {
+      "direction": "home",
+      "points": -2,
+      "data_ref": "forme_domicile",
+      "reason": "Cagliari a perdu 2 de ses 3 derniers matchs, malgré un avantage Elo."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Cagliari, favori Elo (1410 vs 1440), a un léger avantage à domicile mais peu d'enjeu au classement.",
+     "Genoa, en difficulté offensive avec 3 absences majeures, pourrait manquer de créativité.",
+     "Les confrontations récentes (6 matchs, 3 nuls) et les buts attendus proches (1.02 vs 0.98) suggèrent un match équilibré."
+    ],
+    "doubts": [
+     "L'arrivée récente de Lucca au Genoa pourrait dynamiser l'attaque et fausser les pronostics.",
+     "La météo couverte et les conditions venteuses pourraient favoriser un jeu plus physique et moins technique.",
+     "L'absence de données sur les compositions exactes limite la précision du pronostic."
+    ],
+    "summary": "Cagliari arrive avec une forme irrégulière (2 défaites en 3 matchs) mais conserve un avantage Elo face à un Genoa affaibli par 3 absences majeures. Les confrontations récentes (3 nuls en 6 matchs) et les xG très proches (1.02 vs 0.98) confirment un match serré. La météo couverte et venteuse pourrait limiter les occasions nettes. Verdict : match probablement équilibré avec une légère tendance vers le nul (1-1), mais le risque d'un résultat ouvert reste présent en cas de surprise tactique ou de performance individuelle.",
+    "goals": {
+     "O1.5": 0.55,
+     "U3.5": 0.65,
+     "BTTS": 0.5
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.36,
+   "D": 0.32,
+   "A": 0.32
+  },
+  "raw_average": {
+   "H": 0.36,
+   "D": 0.32,
+   "A": 0.32
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Quattro scontri diretti su sei partite e il nodo mercato: Genoa, sarà un gennaio di fuoco",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/scontri-diretti-partite-nodo-mercato-genoa-gennaio-fuoco-2308499",
+    "published": "2027-01-01T11:15:00+00:00"
+   },
+   {
+    "title": "Cagliari-Genoa: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153613305/cagliari-genoa_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2027-01-01T12:01:01+00:00"
+   },
+   {
+    "title": "Cagliari, gennaio di fuoco: sei appuntamenti per iniziare il 2027",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/cagliari-gennaio-fuoco-appuntamenti-iniziare-2027-2308519",
+    "published": "2027-01-01T08:45:00+00:00"
+   },
+   {
+    "title": "Cagliari, Melis punge Giulini: \"Mai vicini al salto di qualità, ma fondamentale restare in Serie A\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/cagliari-melis-punge-giulini-mai-vicini-salto-qualita-fondamentale-restare-serie-a-2308735",
+    "published": "2026-12-31T22:55:27+00:00"
+   },
+   {
+    "title": "Calciomercato Genoa, De Rossi felice: \"Lucca può già giocare. Sì, l’ho sempre voluto\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/genoa/2026/12/31-153604435/calciomercato_genoa_de_rossi_felice_lucca_pu_gi_giocare_s_lho_sempre_voluto/",
+    "published": "2026-12-31T09:40:36+00:00"
+   },
+   {
+    "title": "Marcandalli, la Fiorentina si fa avanti: De Rossi fa resistenza e vuole tenerlo al Genoa",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/fiorentina/2026/12/31-153603745/marcandalli_la_fiorentina_si_fa_avanti_de_rossi_fa_resistenza_e_vuole_tenerlo_al_genoa/",
+    "published": "2026-12-31T07:31:48+00:00"
+   },
+   {
+    "title": "Genoa verlost voormalig Ajacied Lucca uit zijn Napoli-lijden",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/genoa-verlost-voormalig-ajacied-lucca-uit-zijn-napoli-lijden",
+    "published": "2026-12-30T19:22:06+00:00"
+   },
+   {
+    "title": "Official: Genoa sign Lucca from Napoli",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/official-genoa-sign-lucca-from-napoli/",
+    "published": "2026-12-30T19:10:36+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.021543487970289,
+  "A": 0.976684138056275
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 33,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Cagliari (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Cagliari (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Genoa : 3 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.0 buts attendus) : un seul but peut tout changer"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Cagliari (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Match attendu fermé (2.0 buts attendus) : un seul but peut tout changer.",
+  "Cagliari (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Cagliari 1 pts, Genoa 4 pts.",
+  "Buts attendus par le modèle : 1.0 – 1.0.",
+  "Blessés ou suspendus : Cagliari 1, Genoa 3.",
+  "Météo au coup d'envoi : Couvert, 16 °C, pluie 0.1 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-1 vs Torino",
+     "N 0-0 vs Venezia",
+     "D 1-3 vs Fiorentina",
+     "D 0-1 vs Milan",
+     "D 0-2 vs Como"
+    ]
+   },
+   "away": {
+    "serie": "DDNDV",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-2 vs Udinese",
+     "D 0-3 vs Atalanta",
+     "N 2-2 vs Torino",
+     "D 0-4 vs Inter",
+     "V 2-0 vs Sassuolo"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "Riyad Idrissi",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "L. Colombo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Junior Messias",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Nuredini",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 16.3,
+   "pluie_mm": 0.1,
+   "vent_kmh": 18.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 3,
+   "away_wins": 2,
+   "goals_avg": 3.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.021543487970289,
+    "A": 0.976684138056275
+   },
+   "saison": {
+    "home": {
+     "pour": 1.05,
+     "contre": 1.7
+    },
+    "away": {
+     "pour": 0.97,
+     "contre": 1.49
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.82,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.0,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.6,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 2.25,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.47,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.349183567832102,
+    "D": 0.317232130252694,
+    "A": 0.333584301915204
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.36,
+    "D": 0.32,
+    "A": 0.32
+   },
+   "plus_de_2_5": 0.3228438384065518,
+   "les_deux_marquent": 0.3947584296939064,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Cagliari",
+   "prob": 0.36
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 33,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Cagliari arrive avec une forme irrégulière (2 défaites en 3 matchs) mais conserve un avantage Elo face à un Genoa affaibli par 3 absences majeures. Les confrontations récentes (3 nuls en 6 matchs) et les xG très proches (1.02 vs 0.98) confirment un match serré. La météo couverte et venteuse pourrait limiter les occasions nettes. Verdict : match probablement équilibré avec une légère tendance vers le nul (1-1), mais le risque d'un résultat ouvert reste présent en cas de surprise tactique ou de performance individuelle."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.36,
+   "label": "Victoire Cagliari"
+  },
+  "N": {
+   "p": 0.32,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.32,
+   "label": "Victoire Genoa"
+  },
+  "1N": {
+   "p": 0.68,
+   "label": "Cagliari ou nul"
+  },
+  "N2": {
+   "p": 0.64,
+   "label": "Nul ou Genoa"
+  },
+  "12": {
+   "p": 0.68,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8673,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.5906,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3228,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1426,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.4094,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6772,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8574,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9475,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.3948,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.6052,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6522,
+   "label": "Cagliari marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6099,
+   "label": "Genoa marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.36,
+   "N": 0.32,
+   "2": 0.32,
+   "1N": 0.68,
+   "N2": 0.64,
+   "12": 0.68,
+   "+1.5": 0.55,
+   "-1.5": 0.45,
+   "-3.5": 0.65,
+   "+3.5": 0.35,
+   "BTTS_O": 0.5,
+   "BTTS_N": 0.5
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-01T17:12:24+00:00",
+ "sha256": "84ddd19dcbec5b523bbfab7be7412e54846937ee416652b8b96ff759d2e74650"
+}

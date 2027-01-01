@@ -1,0 +1,565 @@
+{
+ "match_id": 5996,
+ "match": {
+  "id": 5996,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Sunderland",
+  "away": "Hull",
+  "home_crest": "https://media.api-sports.io/football/teams/746.png",
+  "away_crest": "https://media.api-sports.io/football/teams/64.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.37766115030028724,
+  "D": 0.3027743924715012,
+  "A": 0.3195644572282115
+ },
+ "final_probs": {
+  "H": 0.39875,
+  "D": 0.31,
+  "A": 0.29125
+ },
+ "market_probs": {
+  "H": 0.470870899939156,
+  "D": 0.2948310194147907,
+  "A": 0.23429808064605348
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.39,
+   "D": 0.31,
+   "A": 0.3
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.39,
+     "D": 0.31,
+     "A": 0.3
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (28) et l'écart notable avec le marché (9 pts) justifient une légère hausse de la probabilité de match nul."
+     },
+     {
+      "direction": "away",
+      "points": -3,
+      "data_ref": "elo.rating_home",
+      "reason": "L'écart Elo défavorable à domicile (1461 vs 1498) et la forme mitigée de Sunderland réduisent légèrement la probabilité de victoire à domicile."
+     },
+     {
+      "direction": "home",
+      "points": 2,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Le marché sans marge donne une probabilité de victoire à domicile plus élevée que le modèle statistique."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Sunderland, en lutte pour le maintien, a une forme irrégulière avec seulement 2 victoires en 5 matchs à domicile.",
+     "Hull, malgré 7 absences majeures, montre une forme plus stable à l'extérieur avec 3 victoires en 5 matchs récents.",
+     "L'absence de Robinio Vaz et les déclarations du staff créent une incertitude supplémentaire sur la composition de Hull."
+    ],
+    "doubts": [
+     "L'état de forme de Hull pourrait être sous-estimé malgré les absences, notamment avec des joueurs clés comme Vaz potentiellement disponibles.",
+     "La fatigue de Sunderland (2.8 jours de repos) pourrait impacter leur performance offensive.",
+     "Les confrontations historiques inexistantes rendent l'analyse des tendances très limitée."
+    ],
+    "summary": "Sunderland, 16e et en difficulté, affiche une forme contrastée à domicile (2V-3N-0D sur les 5 derniers matchs) avec des matchs nuls contre des équipes de milieu de tableau. Hull, 11e, montre une meilleure dynamique à l'extérieur (3V-1N-1D) malgré 7 absences majeures, dont celle de Vaz. Les xG attendus sont proches (1.16 vs 1.07), suggérant un match équilibré. Le marché sans marge favorise légèrement Sunderland (47%), mais l'incertitude liée aux absences et à la fatigue des Magpies rend le pronostic incertain. Verdict : match ouvert avec une légère tendance vers un match nul (31%) ou une victoire à domicile (39%), mais sans excès de confiance.",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.55,
+     "BTTS": 0.48
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.39,
+     "D": 0.31,
+     "A": 0.3
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 5,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (28) et l'écart notable avec le marché (9 pts) justifient une légère hausse de la probabilité de match nul."
+     },
+     {
+      "direction": "away",
+      "points": -3,
+      "data_ref": "elo.rating_home",
+      "reason": "L'écart Elo défavorable à domicile (1461 vs 1498) et la forme mitigée de Sunderland réduisent légèrement la probabilité de victoire à domicile."
+     },
+     {
+      "direction": "home",
+      "points": 2,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Le marché sans marge donne une probabilité de victoire à domicile plus élevée que le modèle statistique."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Sunderland, en lutte pour le maintien, a une forme irrégulière avec seulement 2 victoires en 5 matchs à domicile.",
+     "Hull, malgré 7 absences majeures, montre une forme plus stable à l'extérieur avec 3 victoires en 5 matchs récents.",
+     "L'absence de Robinio Vaz et les déclarations du staff créent une incertitude supplémentaire sur la composition de Hull."
+    ],
+    "doubts": [
+     "L'état de forme de Hull pourrait être sous-estimé malgré les absences, notamment avec des joueurs clés comme Vaz potentiellement disponibles.",
+     "La fatigue de Sunderland (2.8 jours de repos) pourrait impacter leur performance offensive.",
+     "Les confrontations historiques inexistantes rendent l'analyse des tendances très limitée."
+    ],
+    "summary": "Sunderland, 16e et en difficulté, affiche une forme contrastée à domicile (2V-3N-0D sur les 5 derniers matchs) avec des matchs nuls contre des équipes de milieu de tableau. Hull, 11e, montre une meilleure dynamique à l'extérieur (3V-1N-1D) malgré 7 absences majeures, dont celle de Vaz. Les xG attendus sont proches (1.16 vs 1.07), suggérant un match équilibré. Le marché sans marge favorise légèrement Sunderland (47%), mais l'incertitude liée aux absences et à la fatigue des Magpies rend le pronostic incertain. Verdict : match ouvert avec une légère tendance vers un match nul (31%) ou une victoire à domicile (39%), mais sans excès de confiance.",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.55,
+     "BTTS": 0.48
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.39,
+   "D": 0.31,
+   "A": 0.3
+  },
+  "raw_average": {
+   "H": 0.39,
+   "D": 0.31,
+   "A": 0.3
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Derrière la « disparition » de Robinio Vaz, un échec à Hull et un départ très probable",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Derriere-la-disparition-de-robinio-vaz-un-echec-a-hull-et-un-depart-tres-probable/1754124#at_medium=RSS_feeds",
+    "published": "2027-01-01T14:10:33+00:00"
+   },
+   {
+    "title": "Vaz bleibt seit 2 Wochen Hull City fern – Trainer Jakirovic: „Sehr seltsame Situation“",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/vaz-bleibt-seit-2-wochen-hull-city-fern-trainer-jakirovic-sehr-seltsame-situation-quot-/view/news/493307",
+    "published": "2027-01-01T13:51:23+00:00"
+   },
+   {
+    "title": "Rätselraten bei Hull wegen Stürmer Vaz: \"Ich weiß nicht, wo er ist\"",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/raetselraten-bei-hull-wegen-stuermer-vaz-ich-weiss-nicht-wo-er-ist-1285293/artikel#omrss",
+    "published": "2027-01-01T12:52:52+00:00"
+   },
+   {
+    "title": "Sorprendente confesión del técnico del Hull: \"No sé dónde está Robinio Vaz, no lo veo desde el 19 de diciembre\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/20270101/1004268840/sorprendente-confesion-tecnico-hull-no-robinio-vaz-no-veo-19-diciembre.html",
+    "published": "2027-01-01T10:11:46+00:00"
+   },
+   {
+    "title": "Hull City is speler kwijt: 'Heb hem sinds 19 december niet meer gezien'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/hull-city-is-speler-kwijt-heb-hem-sinds-19-december-niet-meer-gezien",
+    "published": "2027-01-01T09:35:50+00:00"
+   },
+   {
+    "title": "Hull City à la recherche d'un de ses joueurs: l'ancien marseillais Robinio Vaz est introuvable depuis plusieurs jours",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/hull-city-a-la-recherche-d-un-de-ses-joueurs-l-ancien-marseillais-robinio-vaz-est-introuvable-depuis-plusieurs-jours_AV-202701010156.html",
+    "published": "2027-01-01T08:53:46+00:00"
+   },
+   {
+    "title": "Top Man Utd target watches Sunderland win from directors’ box as ‘concrete offer’ claim is made",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-van-bommel-sunderland-directors-box-concrete-offer-psv",
+    "published": "2026-12-31T07:46:01+00:00"
+   },
+   {
+    "title": "Man Utd beat Sunderland for back-to-back wins",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sounds/play/p0pwqjvv?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T23:23:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.164025587981064,
+  "A": 1.0739526603167124
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 28,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Sunderland : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Hull : 7 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (9 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Sunderland : seulement 2.8 jours de repos.",
+  "Écart notable avec le marché (9 pts).",
+  "Pas de favori net : résultat très ouvert."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Sunderland 5 pts, Hull 7 pts.",
+  "Attention : Sunderland : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Sunderland 0, Hull 7.",
+  "Météo au coup d'envoi : Ciel dégagé, 4 °C, pluie 0 mm, vent 17 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVNND",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 0-2 vs Man United",
+     "V 2-0 vs Everton",
+     "N 2-2 vs Crystal Palace",
+     "N 2-2 vs Nott'm Forest",
+     "D 0-3 vs Milan"
+    ]
+   },
+   "away": {
+    "serie": "DNDVV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-5 vs Leeds",
+     "N 1-1 vs Liverpool",
+     "D 1-2 vs Man City",
+     "V 2-0 vs Tottenham",
+     "V 2-0 vs Bournemouth"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "T. Iroegbunam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Matazo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. McBurnie",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Mendy",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Morita",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Stroud",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Targett",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 3.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 17.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.164025587981064,
+    "A": 1.0739526603167124
+   },
+   "saison": {
+    "home": {
+     "pour": 1.28,
+     "contre": 1.6
+    },
+    "away": {
+     "pour": 1.05,
+     "contre": 1.64
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.9,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.35,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.96,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 2.07,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.56,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.470870899939156,
+    "D": 0.2948310194147907,
+    "A": 0.23429808064605348
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.39875,
+    "D": 0.31,
+    "A": 0.29125
+   },
+   "plus_de_2_5": 0.3874512731612132,
+   "les_deux_marquent": 0.45985274036097334,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Sunderland",
+   "prob": 0.399
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 28,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Hull",
+    "prob": 0.291,
+    "best_price": 3.9,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 3.43,
+    "edge_pct": 13.6
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Sunderland, 16e et en difficulté, affiche une forme contrastée à domicile (2V-3N-0D sur les 5 derniers matchs) avec des matchs nuls contre des équipes de milieu de tableau. Hull, 11e, montre une meilleure dynamique à l'extérieur (3V-1N-1D) malgré 7 absences majeures, dont celle de Vaz. Les xG attendus sont proches (1.16 vs 1.07), suggérant un match équilibré. Le marché sans marge favorise légèrement Sunderland (47%), mais l'incertitude liée aux absences et à la fatigue des Magpies rend le pronostic incertain. Verdict : match ouvert avec une légère tendance vers un match nul (31%) ou une victoire à domicile (39%), mais sans excès de confiance."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3987,
+   "label": "Victoire Sunderland"
+  },
+  "N": {
+   "p": 0.31,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2913,
+   "label": "Victoire Hull"
+  },
+  "1N": {
+   "p": 0.7087,
+   "label": "Sunderland ou nul"
+  },
+  "N2": {
+   "p": 0.6013,
+   "label": "Nul ou Hull"
+  },
+  "12": {
+   "p": 0.69,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8858,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6621,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3875,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1882,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3379,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6125,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8118,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9233,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4599,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5401,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6918,
+   "label": "Sunderland marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6538,
+   "label": "Hull marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.39,
+   "N": 0.31,
+   "2": 0.3,
+   "1N": 0.7,
+   "N2": 0.61,
+   "12": 0.69,
+   "+1.5": 0.62,
+   "-1.5": 0.38,
+   "-3.5": 0.55,
+   "+3.5": 0.45,
+   "BTTS_O": 0.48,
+   "BTTS_N": 0.52
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-01T17:13:31+00:00",
+ "sha256": "f692df21881704a4b5663ae8d33148b114c482acdc65e7e470a71dad8a2a74fe"
+}

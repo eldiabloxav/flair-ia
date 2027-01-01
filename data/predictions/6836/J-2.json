@@ -1,0 +1,399 @@
+{
+ "match_id": 6836,
+ "match": {
+  "id": 6836,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Paris FC",
+  "away": "Le Havre",
+  "home_crest": "https://media.api-sports.io/football/teams/114.png",
+  "away_crest": "https://media.api-sports.io/football/teams/111.png",
+  "utc_date": "2027-01-03T16:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6783092260547313,
+  "D": 0.19904038893215598,
+  "A": 0.12265038501311276
+ },
+ "final_probs": {
+  "H": 0.6826842260547313,
+  "D": 0.19904038893215598,
+  "A": 0.11827538501311276
+ },
+ "market_probs": {
+  "H": 0.719358177158556,
+  "D": 0.17305923831103504,
+  "A": 0.10758258453040905
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "'Paris FC wil op termijn de concurrentie aangaan met PSG'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/paris-fc-wil-op-termijn-de-concurrentie-aangaan-met-psg",
+    "published": "2027-01-01T09:36:11+00:00"
+   },
+   {
+    "title": "Paris Saint Germain, quasi 1,5 miliardi di acquisti. Per poi vincere con il progetto",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/paris-saint-germain-1-5-acquisti-vincere-progetto-2308388",
+    "published": "2026-12-31T19:45:42+00:00"
+   },
+   {
+    "title": "Le Havre cible l’explosif Landry Dimata",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a6008669833508716629-le-havre-cible-lexplosif-landry-dimata",
+    "published": "2026-12-31T17:08:15+00:00"
+   },
+   {
+    "title": "Man Utd centre-back transfer approved as INEOS accelerate contract talks for Paris star",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-transfer-approved-sylla-paris-accelerate-contract-talks",
+    "published": "2026-12-31T14:18:21+00:00"
+   },
+   {
+    "title": "Arsenal beloont talent Dowman (17) met profcontract, Paris FC wil PSV aftroeven in strijd om krabbel De Bruyne",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/arsenal-beloont-talent-dowman-17-met-profcontract-paris-fc-wil-psv-aftroeven-in-strijd-om-krabbel-de-bruyne~abfbf81f/",
+    "published": "2026-12-31T12:20:00+00:00"
+   },
+   {
+    "title": "Le PSG veut chiper un international U17 français au Paris FC",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7918978774849428020-le-psg-veut-chiper-un-international-u17-francais-au-paris-fc",
+    "published": "2026-12-30T18:39:29+00:00"
+   },
+   {
+    "title": "Quand le PSG s'intéresse à Mohamed Sylla, parmi les jeunes les plus prometteurs du Paris FC",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Quand-le-psg-s-interesse-a-mohamed-sylla-parmi-les-jeunes-les-plus-prometteurs-du-paris-fc/1753897#at_medium=RSS_feeds",
+    "published": "2026-12-30T18:14:08+00:00"
+   },
+   {
+    "title": "Un départ ou une relance ? Moins utilisé cette saison, Moustapha Mbow devrait agiter le mercato d'hiver du Paris FC",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Un-depart-ou-une-relance-declasse-cette-saison-moustapha-mbow-devrait-agiter-le-mercato-d-hiver-du-paris-fc/1753879#at_medium=RSS_feeds",
+    "published": "2026-12-30T16:54:14+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.963656885502885,
+  "A": 0.76963543759274
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Paris FC (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Le Havre joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Paris FC (favori) a perdu 2 de ses 3 derniers matchs"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 68%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Paris FC (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Le Havre joue le maintien (motivation forte).",
+  "Paris FC (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Paris FC est nettement mieux classé à l'Elo (+231 points, terrain compris).",
+  "Forme sur 5 matchs : Paris FC 7 pts, Le Havre 6 pts.",
+  "Buts attendus par le modèle : 2.0 – 0.8.",
+  "Blessés ou suspendus : Paris FC 1, Le Havre 1.",
+  "Météo au coup d'envoi : Couvert, 4 °C, pluie 0 mm, vent 5 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDVV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-2 vs Paris SG",
+     "N 0-0 vs Le Mans",
+     "D 0-1 vs Brest",
+     "V 4-0 vs Angers",
+     "V 1-0 vs Auxerre"
+    ]
+   },
+   "away": {
+    "serie": "VVDDD",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 2-0 vs Le Mans",
+     "V 1-0 vs Lens",
+     "D 1-3 vs Strasbourg",
+     "D 1-3 vs Troyes",
+     "D 0-2 vs Lorient"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Chergui",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Camara",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "Stephan Zagadou",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 4.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 5.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.963656885502885,
+    "A": 0.76963543759274
+   },
+   "saison": {
+    "home": {
+     "pour": 1.82,
+     "contre": 1.11
+    },
+    "away": {
+     "pour": 1.32,
+     "contre": 2.02
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 8.5,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 5.4,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.33,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.44,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.3,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.719358177158556,
+    "D": 0.17305923831103504,
+    "A": 0.10758258453040905
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6826842260547313,
+    "D": 0.19904038893215598,
+    "A": 0.11827538501311276
+   },
+   "plus_de_2_5": 0.5144910048616538,
+   "les_deux_marquent": 0.44310492681348124,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Paris FC",
+   "prob": 0.683
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.486,
+    "best_price": 2.3,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 2.06,
+    "edge_pct": 11.7
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6827,
+   "label": "Victoire Paris FC"
+  },
+  "N": {
+   "p": 0.199,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1183,
+   "label": "Victoire Le Havre"
+  },
+  "1N": {
+   "p": 0.8817,
+   "label": "Paris FC ou nul"
+  },
+  "N2": {
+   "p": 0.3173,
+   "label": "Nul ou Le Havre"
+  },
+  "12": {
+   "p": 0.801,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9348,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7575,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5145,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2933,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2425,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4855,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7067,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8579,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4431,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5569,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8668,
+   "label": "Paris FC marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5112,
+   "label": "Le Havre marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2027-01-01T17:17:45+00:00",
+ "sha256": "d6a2b791c75d75ddd8fae95f2cc4bb023bf5d79130189ddba44cd47b441c2f89"
+}
