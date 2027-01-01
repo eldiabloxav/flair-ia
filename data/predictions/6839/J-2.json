@@ -1,0 +1,362 @@
+{
+ "match_id": 6839,
+ "match": {
+  "id": 6839,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Lens",
+  "away": "Paris SG",
+  "home_crest": "https://media.api-sports.io/football/teams/116.png",
+  "away_crest": "https://media.api-sports.io/football/teams/85.png",
+  "utc_date": "2027-01-03T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.18735834613433877,
+  "D": 0.2036426963561227,
+  "A": 0.6089989575095386
+ },
+ "final_probs": {
+  "H": 0.20048334613433877,
+  "D": 0.2036426963561227,
+  "A": 0.5958739575095386
+ },
+ "market_probs": {
+  "H": 0.19251366829236025,
+  "D": 0.2060305854277813,
+  "A": 0.6014557462798584
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 75,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "« Je ne veux pas former des anges » : la nouvelle vie de Serge Aurier à Lens",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7957365509069262195-je-ne-veux-pas-former-des-anges-la-nouvelle-vie-de-serge-aurier-a-lens",
+    "published": "2027-01-01T16:36:13+00:00"
+   },
+   {
+    "title": "Lens : Thorgan Hazard également sur le départ",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a9137711047120473208-lens-thorgan-hazard-egalement-sur-le-depart",
+    "published": "2027-01-01T17:02:45+00:00"
+   },
+   {
+    "title": "C'est déjà terminé à Lens pour Franjo Ivanovic : retour à la case départ pour l'ancien attaquant de l'Union",
+    "source": "walfoot.be",
+    "link": "https://www.walfoot.be/news/2027-01-01/cest-deja-termine-a-lens-pour-franjo-ivanovic-retour-a-la-case-depart-pour-lancien-attaquant-de-lunion",
+    "published": "2027-01-01T00:20:00+00:00"
+   },
+   {
+    "title": "Transferts : fin du prêt au RC Lens de Franjo Ivanovic, de retour à Benfica",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Transferts-fin-du-pret-au-rc-lens-de-franjo-ivanovic-de-retour-a-benfica/1754119#at_medium=RSS_feeds",
+    "published": "2027-01-01T12:51:30+00:00"
+   },
+   {
+    "title": "Le RC Lens casse le prêt du flop Franjo Ivanović",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8156058116875052398-le-rc-lens-casse-le-pret-du-flop-franjo-ivanovic",
+    "published": "2027-01-01T11:26:47+00:00"
+   },
+   {
+    "title": "Ligue 1 : Le programme de la 15e journée avec Lens-PSG, premiers matches de 2027",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/ligue-1/video-ligue-1-le-programme-de-la-15e-journee-avec-lens-psg-premiers-matches-de-2027_VN-202701010163.html",
+    "published": "2027-01-01T09:11:56+00:00"
+   },
+   {
+    "title": "Paris Saint Germain, quasi 1,5 miliardi di acquisti. Per poi vincere con il progetto",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/paris-saint-germain-1-5-acquisti-vincere-progetto-2308388",
+    "published": "2026-12-31T19:45:42+00:00"
+   },
+   {
+    "title": "RC Lens : le piège de janvier pour Didier Digard",
+    "source": "livefoot.fr",
+    "link": "https://www.livefoot.fr/actualite/rc-lens-le-piege-de-janvier-pour-didier-digard-250152.html",
+    "published": "2026-12-31T08:00:59+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2652719753782804,
+  "A": 1.8514761572980596
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 12,
+  "level": "normal",
+  "items": [
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Bruine forte) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "qualité des données",
+    "points": 8,
+    "text": "Les deux modèles internes divergent (16.3 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 61%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Les deux modèles internes divergent (16.3 pts).",
+  "Météo (Bruine forte) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Paris SG est nettement mieux classé à l'Elo (+208 points, terrain compris).",
+  "Forme sur 5 matchs : Lens 9 pts, Paris SG 11 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.9.",
+  "Météo au coup d'envoi : Bruine forte, 2 °C, pluie 1.1 mm, vent 16 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVDVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 2-1 vs Nice",
+     "V 4-0 vs Bodø/Glimt",
+     "D 0-1 vs Le Havre",
+     "V 5-2 vs Angers",
+     "D 1-3 vs RB Leipzig"
+    ]
+   },
+   "away": {
+    "serie": "VNVVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-0 vs Paris FC",
+     "N 1-1 vs Aston Villa",
+     "V 2-0 vs Toulouse",
+     "V 2-0 vs Lorient",
+     "N 2-2 vs Roma"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine forte",
+   "temp_c": 1.5,
+   "pluie_mm": 1.1,
+   "vent_kmh": 15.5,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 6,
+   "goals_avg": 2.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2652719753782804,
+    "A": 1.8514761572980596
+   },
+   "saison": {
+    "home": {
+     "pour": 1.82,
+     "contre": 1.37
+    },
+    "away": {
+     "pour": 2.52,
+     "contre": 1.12
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.6,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.5,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.75,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.19251366829236025,
+    "D": 0.2060305854277813,
+    "A": 0.6014557462798584
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.20048334613433877,
+    "D": 0.2036426963561227,
+    "A": 0.5958739575095386
+   },
+   "plus_de_2_5": 0.6024455967619659,
+   "les_deux_marquent": 0.5588238236739906,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Paris SG",
+   "prob": 0.596
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 12,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2005,
+   "label": "Victoire Lens"
+  },
+  "N": {
+   "p": 0.2036,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5959,
+   "label": "Victoire Paris SG"
+  },
+  "1N": {
+   "p": 0.4041,
+   "label": "Lens ou nul"
+  },
+  "N2": {
+   "p": 0.7995,
+   "label": "Nul ou Paris SG"
+  },
+  "12": {
+   "p": 0.7964,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9555,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8178,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6024,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3789,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1822,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3976,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6211,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7953,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5588,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4412,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6423,
+   "label": "Lens marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8721,
+   "label": "Paris SG marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2027-01-01T20:14:12+00:00",
+ "sha256": "8a8976cff5769db31ee9950984ab06cae395e2ab27924584c203ea95f0d7a851"
+}

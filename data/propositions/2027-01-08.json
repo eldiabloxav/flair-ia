@@ -1,0 +1,30 @@
+{
+ "day": "2027-01-08",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 6657,
+   "match": "Dortmund - Mainz",
+   "competition": "Bundesliga",
+   "utc_date": "2027-01-08T19:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Dortmund",
+   "prob": 0.704,
+   "price": 1.57,
+   "noted_at": "2027-01-01T20:11:25+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6213,
+   "match": "Elche - Getafe",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-08T20:00:00+00:00",
+   "selection": "U25",
+   "label": "Moins de 2,5 buts",
+   "prob": 0.726,
+   "price": 1.56,
+   "noted_at": "2027-01-01T20:11:25+00:00"
+  }
+ ],
+ "combos": []
+}

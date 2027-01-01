@@ -120,6 +120,18 @@
    "prob": 0.34,
    "price": 3.1,
    "noted_at": "2026-12-31T20:41:08+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6441,
+   "match": "Lecce - Parma",
+   "competition": "Serie A",
+   "utc_date": "2027-01-06T14:00:00+00:00",
+   "selection": "A",
+   "label": "Victoire Parma",
+   "prob": 0.294,
+   "price": 3.6,
+   "noted_at": "2027-01-01T20:11:25+00:00"
   }
  ],
  "combos": []

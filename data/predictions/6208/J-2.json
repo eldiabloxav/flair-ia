@@ -1,0 +1,380 @@
+{
+ "match_id": 6208,
+ "match": {
+  "id": 6208,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Celta",
+  "away": "La Coruna",
+  "home_crest": "https://media.api-sports.io/football/teams/538.png",
+  "away_crest": "https://media.api-sports.io/football/teams/544.png",
+  "utc_date": "2027-01-03T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4737526600556199,
+  "D": 0.2788067449208437,
+  "A": 0.24744059502353638
+ },
+ "final_probs": {
+  "H": 0.4737526600556199,
+  "D": 0.2788067449208437,
+  "A": 0.24744059502353638
+ },
+ "market_probs": {
+  "H": 0.496103791773779,
+  "D": 0.2702241323907455,
+  "A": 0.2336720758354756
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "A Aubameyang le encanta el Celta",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/a-aubameyang-le-encanta-el-celta-f202701-n/",
+    "published": "2027-01-01T16:30:00+00:00"
+   },
+   {
+    "title": "Polémica con Marcos Alonso ante del derbi contra el Deportivo: \"Arriba España\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/celta-vigo/20270101/1004268913/polemica-marcos-alonso-derbi-deportivo-espana.html",
+    "published": "2027-01-01T15:54:27+00:00"
+   },
+   {
+    "title": "Los dos jugadores del Deportivo libres para negociar su futuro",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/deportivo-coruna/20270101/1004268883/dos-jugadores-deportivo-libres-negociar-futuro.html",
+    "published": "2027-01-01T12:59:21+00:00"
+   },
+   {
+    "title": "Marcos Alonso: “Hala Celta y Arriba España”",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/marcos-alonso-hala-celta-y-arriba-espana-f202701-n/",
+    "published": "2027-01-01T13:17:09+00:00"
+   },
+   {
+    "title": "El agente de Lukaku desmiente un acuerdo con el Celta",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/celta-vigo/20270101/1004268832/agente-lukaku-desmiente-acuerdo-celta.html",
+    "published": "2027-01-01T09:41:20+00:00"
+   },
+   {
+    "title": "El éxodo de Deportivo Morón y el descontento de sus figuras",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-ascenso/deportivomoron-primeranacional-walterotta-francofagundez-santiagokubiszyn_0_etSOmMUnsi.html",
+    "published": "2026-12-31T19:14:53+00:00"
+   },
+   {
+    "title": "Ολυμπιακός: Επιμένει για τον Ρότζερ Ινόχο, σύμφωνα με τη Mundo Deportivo",
+    "source": "gazzetta.gr",
+    "link": "https://www.gazzetta.gr/football/superleague/2599407/olympiakos-epimenei-gia-ton-rotzer-inoho-symfona-me-ti-mundo-deportivo",
+    "published": "2026-12-31T16:49:32+00:00"
+   },
+   {
+    "title": "El campeón de Libertadores con River que desmintió su llegada a Deportivo Madryn",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/deportivo-madryn/gabriel-mercado-campeon-libertadores-river-desmintio-llegada-deportivo-madryn_0_IU94PwiBk7.html",
+    "published": "2026-12-31T11:30:24+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.442271761523083,
+  "A": 0.897328679798972
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 4,
+  "level": "normal",
+  "items": [
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 47%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Celta est nettement mieux classé à l'Elo (+71 points, terrain compris).",
+  "Forme sur 5 matchs : Celta 2 pts, La Coruna 4 pts.",
+  "Buts attendus par le modèle : 1.4 – 0.9.",
+  "Blessés ou suspendus : Celta 0, La Coruna 2.",
+  "Météo au coup d'envoi : Pluie faible, 15 °C, pluie 1.1 mm, vent 21 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNNDD",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 0-2 vs Ath Madrid",
+     "N 1-1 vs Espanol",
+     "N 1-1 vs Marseille",
+     "D 1-4 vs Barcelona",
+     "D 1-2 vs Villarreal"
+    ]
+   },
+   "away": {
+    "serie": "DNVDD",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-3 vs Real Madrid",
+     "N 1-1 vs Ath Bilbao",
+     "V 2-1 vs Santander",
+     "D 1-5 vs Barcelona",
+     "D 1-3 vs Alaves"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "N. Carrillo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Z. Eddahchouri",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Ede",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "D. Mella",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 14.7,
+   "pluie_mm": 1.1,
+   "vent_kmh": 21.2,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.442271761523083,
+    "A": 0.897328679798972
+   },
+   "saison": {
+    "home": {
+     "pour": 1.11,
+     "contre": 1.48
+    },
+    "away": {
+     "pour": 1.09,
+     "contre": 1.55
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.0,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.5,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.9,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.92,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.66,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.496103791773779,
+    "D": 0.2702241323907455,
+    "A": 0.2336720758354756
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4737526600556199,
+    "D": 0.2788067449208437,
+    "A": 0.24744059502353638
+   },
+   "plus_de_2_5": 0.41443432734099916,
+   "les_deux_marquent": 0.4621188363811932,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Celta",
+   "prob": 0.474
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 4,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4738,
+   "label": "Victoire Celta"
+  },
+  "N": {
+   "p": 0.2788,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2474,
+   "label": "Victoire La Coruna"
+  },
+  "1N": {
+   "p": 0.7526,
+   "label": "Celta ou nul"
+  },
+  "N2": {
+   "p": 0.5262,
+   "label": "Nul ou La Coruna"
+  },
+  "12": {
+   "p": 0.7212,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8997,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6821,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4144,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2088,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3179,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5856,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7912,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9116,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4621,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5379,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.754,
+   "label": "Celta marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6079,
+   "label": "La Coruna marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2027-01-01T20:14:13+00:00",
+ "sha256": "d2978c5c8fa50c3dc4d578f98dff8a9b7ee4bfa2d2aff0346b8b3dbfbe9e7cb8"
+}

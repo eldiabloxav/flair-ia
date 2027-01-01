@@ -540,6 +540,30 @@
    "prob": 0.8015,
    "price": null,
    "noted_at": "2027-01-01T18:12:23+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5997,
+   "match": "Liverpool - Coventry",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "1",
+   "label": "Victoire Liverpool",
+   "prob": 0.8116,
+   "price": null,
+   "noted_at": "2027-01-01T20:11:25+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5996,
+   "match": "Sunderland - Hull",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "+0.5",
+   "label": "Plus de 0,5 buts",
+   "prob": 0.8858,
+   "price": null,
+   "noted_at": "2027-01-01T20:11:25+00:00"
   }
  ],
  "combos": [
@@ -998,6 +1022,37 @@
    ],
    "prob": 0.303,
    "noted_at": "2027-01-01T18:12:23+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5995,
+     "+1.5"
+    ],
+    [
+     6427,
+     "1N"
+    ],
+    [
+     5993,
+     "1N"
+    ],
+    [
+     5994,
+     "12"
+    ],
+    [
+     5997,
+     "1"
+    ],
+    [
+     5996,
+     "+0.5"
+    ]
+   ],
+   "prob": 0.325,
+   "noted_at": "2027-01-01T20:11:25+00:00"
   }
  ]
 }

@@ -1,0 +1,408 @@
+{
+ "match_id": 6833,
+ "match": {
+  "id": 6833,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Troyes",
+  "away": "Rennes",
+  "home_crest": "https://media.api-sports.io/football/teams/110.png",
+  "away_crest": "https://media.api-sports.io/football/teams/94.png",
+  "utc_date": "2027-01-02T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.2826676067321572,
+  "D": 0.21257463049495467,
+  "A": 0.5047577627728881
+ },
+ "final_probs": {
+  "H": 0.2870426067321572,
+  "D": 0.21257463049495467,
+  "A": 0.5003827627728881
+ },
+ "market_probs": {
+  "H": 0.2692728266812466,
+  "D": 0.24603608529250956,
+  "A": 0.48469108802624383
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Renaud Ripart, Alexandre Phliponeau et Paolo Gozzi réintègrent le groupe de Troyes pour la réception de Rennes en Ligue 1",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Renaud-ripart-alexandre-phliponeau-et-paolo-gozzi-reintegrent-le-groupe-de-troyes-pour-la-reception-de-rennes-en-ligue-1/1754189#at_medium=RSS_feeds",
+    "published": "2027-01-01T18:59:16+00:00"
+   },
+   {
+    "title": "Nouveau souffle, première de Regragui en Ligue 1 et mercato: ce qui attend le Stade Rennais pour démarrer 2027",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/ligue-1/nouveau-souffle-premiere-de-regragui-en-ligue-1-et-mercato-ce-qui-attend-le-stade-rennais-pour-demarrer-2027_AV-202701010289.html",
+    "published": "2027-01-01T16:45:18+00:00"
+   },
+   {
+    "title": "Rennes : plusieurs gros noms sur le départ",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a1864553578862267935-rennes-plusieurs-gros-noms-sur-le-depart",
+    "published": "2027-01-01T10:55:35+00:00"
+   },
+   {
+    "title": "En U19 avec Désiré Doué, Jérémy Jacquet et Andy Diouf à Rennes, ils n'ont pas signé pro : « En voyant les compos, je me demande ce que je fous là ! »",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/En-u19-avec-desire-doue-jeremy-jacquet-et-andy-diouf-a-rennes-ils-n-ont-pas-signe-pro-en-voyant-les-compos-je-me-demande-ce-que-je-fous-la/1754045#at_medium=RSS_feeds",
+    "published": "2027-01-01T10:30:00+00:00"
+   },
+   {
+    "title": "Alexis Sanchez bientôt libre, une lessive hivernale à Rennes et les conséquences de la blessure d’Endrick…Les dix rumeurs mercato du vendredi 1er janvier 2027",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/transferts/alexis-sanchez-bientot-libre-une-lessive-hivernale-a-rennes-et-les-consequences-de-la-blessure-d-endrick-les-dix-rumeurs-mercato-du-vendredi-1er-janvier-2027_AV-202701010157.html",
+    "published": "2027-01-01T08:56:13+00:00"
+   },
+   {
+    "title": "PSG : Rennes parmi les prétendants de Lucas Chevalier ?",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7175070075736226403-psg-rennes-parmi-les-pretendants-de-lucas-chevalier",
+    "published": "2026-12-31T15:51:11+00:00"
+   },
+   {
+    "title": "Flop à Rennes, Fabian Rieder pourrait rejoindre Arsenal pour un montant record",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7256724196160638296-flop-a-rennes-fabian-rieder-pourrait-rejoindre-arsenal-pour-un-montant-record",
+    "published": "2026-12-30T21:13:32+00:00"
+   },
+   {
+    "title": "Mercato : Rennes lorgne le milieu ivoirien Amadou Koné",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football/mercato-rennes-lorgne-sur-le-milieu-ivoirien-amadou-kone/",
+    "published": "2026-12-30T10:16:03+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.5936394311503645,
+  "A": 1.967054420866755
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 16,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Troyes joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Troyes : 7 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 50%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Troyes joue le maintien (motivation forte).",
+  "Troyes : 7 blessés ou suspendus.",
+  "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Rennes est nettement mieux classé à l'Elo (+96 points, terrain compris).",
+  "Forme sur 5 matchs : Troyes 6 pts, Rennes 9 pts.",
+  "Buts attendus par le modèle : 1.6 – 2.0.",
+  "Blessés ou suspendus : Troyes 7, Rennes 0.",
+  "Météo au coup d'envoi : Pluie faible, 3 °C, pluie 2.55 mm, vent 10 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDDVD",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 1-0 vs Brest",
+     "D 1-2 vs Lyon",
+     "D 1-4 vs Nice",
+     "V 3-1 vs Le Havre",
+     "D 0-1 vs Paris SG"
+    ]
+   },
+   "away": {
+    "serie": "VVVDD",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 4-2 vs Monaco",
+     "V 2-1 vs Dinamo Zagreb",
+     "V 4-3 vs Brest",
+     "D 2-3 vs Toulouse",
+     "D 1-3 vs NEC Nijmegen"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "I. Boura",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Donkor",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Gozzi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Kone",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Le Douaron",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Phliponeau",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Titi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Ripart",
+     "motif": "Incertain"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 3.0,
+   "pluie_mm": 2.55,
+   "vent_kmh": 9.9,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.5936394311503645,
+    "A": 1.967054420866755
+   },
+   "saison": {
+    "home": {
+     "pour": 1.32,
+     "contre": 1.57
+    },
+    "away": {
+     "pour": 2.0,
+     "contre": 2.01
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.94,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.85,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.45,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.51,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.16,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.2692728266812466,
+    "D": 0.24603608529250956,
+    "A": 0.48469108802624383
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.2870426067321572,
+    "D": 0.21257463049495467,
+    "A": 0.5003827627728881
+   },
+   "plus_de_2_5": 0.6902291682350439,
+   "les_deux_marquent": 0.6775122510861292,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Rennes",
+   "prob": 0.5
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 16,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.287,
+   "label": "Victoire Troyes"
+  },
+  "N": {
+   "p": 0.2126,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5004,
+   "label": "Victoire Rennes"
+  },
+  "1N": {
+   "p": 0.4996,
+   "label": "Troyes ou nul"
+  },
+  "N2": {
+   "p": 0.713,
+   "label": "Nul ou Rennes"
+  },
+  "12": {
+   "p": 0.7874,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9714,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8705,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6902,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4764,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1295,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3098,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5236,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7139,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6775,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3225,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7772,
+   "label": "Troyes marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8718,
+   "label": "Rennes marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-01T20:14:07+00:00",
+ "sha256": "6dc76b186811645a94c6a14e30d4d9b04b8d14b66990d3f377cd3e4bee68b0ce"
+}
