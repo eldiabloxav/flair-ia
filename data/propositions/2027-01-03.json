@@ -228,6 +228,30 @@
    "prob": 0.253,
    "price": 4.8,
    "noted_at": "2027-01-01T17:11:21+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 6206,
+   "match": "Malaga - Elche",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-03T17:30:00+00:00",
+   "selection": "A",
+   "label": "Elche gagne",
+   "prob": 0.425,
+   "price": 2.7,
+   "noted_at": "2027-01-01T18:12:23+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 6205,
+   "match": "Santander - Ath Bilbao",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-03T17:30:00+00:00",
+   "selection": "H",
+   "label": "Santander gagne",
+   "prob": 0.271,
+   "price": 4.35,
+   "noted_at": "2027-01-01T18:12:23+00:00"
   }
  ],
  "combos": []

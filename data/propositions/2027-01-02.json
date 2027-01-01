@@ -480,6 +480,66 @@
    "prob": 0.576,
    "price": 1.94,
    "noted_at": "2027-01-01T17:11:21+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6209,
+   "match": "Espanol - Barcelona",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8373,
+   "price": null,
+   "noted_at": "2027-01-01T18:12:23+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6427,
+   "match": "Torino - Venezia",
+   "competition": "Serie A",
+   "utc_date": "2027-01-02T14:00:00+00:00",
+   "selection": "1N",
+   "label": "Torino ou nul",
+   "prob": 0.8019,
+   "price": null,
+   "noted_at": "2027-01-01T18:12:23+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5993,
+   "match": "Brighton - Man United",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T12:30:00+00:00",
+   "selection": "1N",
+   "label": "Brighton ou nul",
+   "prob": 0.8204,
+   "price": null,
+   "noted_at": "2027-01-01T18:12:23+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6428,
+   "match": "Monza - Milan",
+   "competition": "Serie A",
+   "utc_date": "2027-01-02T19:45:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.8014,
+   "price": null,
+   "noted_at": "2027-01-01T18:12:23+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5994,
+   "match": "Brentford - Crystal Palace",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.8015,
+   "price": null,
+   "noted_at": "2027-01-01T18:12:23+00:00"
   }
  ],
  "combos": [
@@ -907,6 +967,37 @@
    ],
    "prob": 0.665,
    "noted_at": "2027-01-01T17:11:21+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6209,
+     "+1.5"
+    ],
+    [
+     5995,
+     "+1.5"
+    ],
+    [
+     6427,
+     "1N"
+    ],
+    [
+     5993,
+     "1N"
+    ],
+    [
+     6428,
+     "12"
+    ],
+    [
+     5994,
+     "12"
+    ]
+   ],
+   "prob": 0.303,
+   "noted_at": "2027-01-01T18:12:23+00:00"
   }
  ]
 }

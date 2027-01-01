@@ -1,0 +1,377 @@
+{
+ "match_id": 5999,
+ "match": {
+  "id": 5999,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Bournemouth",
+  "away": "Aston Villa",
+  "home_crest": "https://media.api-sports.io/football/teams/35.png",
+  "away_crest": "https://media.api-sports.io/football/teams/66.png",
+  "utc_date": "2027-01-02T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4545762207558138,
+  "D": 0.24514711613734402,
+  "A": 0.3002766631068421
+ },
+ "final_probs": {
+  "H": 0.44145122075581383,
+  "D": 0.24514711613734405,
+  "A": 0.31340166310684214
+ },
+ "market_probs": {
+  "H": 0.44125865983582696,
+  "D": 0.2609594224835536,
+  "A": 0.29778191768061946
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -100,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -100,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Alejandro Garnacho agrees deal with Serie A giants to escape Aston Villa – journalist",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/alejandro-garnacho-agrees-deal-roma-aston-villa-escape",
+    "published": "2027-01-01T15:20:06+00:00"
+   },
+   {
+    "title": "Aston Villa : Modou Kéba Cissé suscite des convoitises",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a3400550754917999521-aston-villa-modou-keba-cisse-suscite-des-convoitises",
+    "published": "2027-01-01T15:53:36+00:00"
+   },
+   {
+    "title": "Aston Villa : Unai Emery dénonce le manque de cohérence de l’arbitrage",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8629222667919490193-aston-villa-unai-emery-denonce-le-manque-de-coherence-de-larbitrage",
+    "published": "2027-01-01T08:06:02+00:00"
+   },
+   {
+    "title": "Jersey sign homegrown ex-Bournemouth striker Pitman",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T16:07:04+00:00"
+   },
+   {
+    "title": "Plus de peur que de mal: des nouvelles plutôt rassurantes pour Bradley Barcola après sa blessure lors du match Aston Villa-Liverpool",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/plus-de-peur-que-de-mal-des-nouvelles-plutot-rassurantes-pour-bradley-barcola-apres-sa-blessure-lors-du-match-aston-villa-liverpool_AV-202612310354.html",
+    "published": "2026-12-31T14:08:23+00:00"
+   },
+   {
+    "title": "Nouvelles rassurantes pour Bradley Barcola après sa sortie sur blessure contre Aston Villa",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Nouvelles-rassurantes-pour-bradley-barcola-apres-sa-sortie-sur-blessure-contre-aston-villa/1754007#at_medium=RSS_feeds",
+    "published": "2026-12-31T13:17:24+00:00"
+   },
+   {
+    "title": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
+    "published": "2026-12-31T12:33:55+00:00"
+   },
+   {
+    "title": "Aston Villa va casser le prêt d’Alejandro Garnacho",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a5063897476161106691-aston-villa-va-casser-le-pret-dalejandro-garnacho",
+    "published": "2026-12-31T11:50:43+00:00"
+   }
+  ],
+  "applied_points_home": -1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -100,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.713556404058309,
+  "A": 1.4165616064198003
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 22,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Bournemouth : seulement 2.9 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Aston Villa : seulement 2.9 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Bournemouth (favori) a peu d'enjeu au classement"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 45%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Bournemouth : seulement 2.9 jours de repos.",
+  "Bournemouth (favori) a peu d'enjeu au classement.",
+  "Aston Villa : seulement 2.9 jours de repos.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Bournemouth est nettement mieux classé à l'Elo (+60 points, terrain compris).",
+  "Forme sur 5 matchs : Bournemouth 4 pts, Aston Villa 10 pts.",
+  "Attention : Bournemouth : seulement 2.9 jours de repos.",
+  "Météo au coup d'envoi : Partiellement nuageux, 4 °C, pluie 0 mm, vent 11 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDNDD",
+    "points_sur_15": 4,
+    "matchs": [
+     "V 2-0 vs Crystal Palace",
+     "D 0-1 vs Tottenham",
+     "N 1-1 vs Coventry",
+     "D 1-4 vs Arsenal",
+     "D 2-3 vs Plzen"
+    ]
+   },
+   "away": {
+    "serie": "DVVVN",
+    "points_sur_15": 10,
+    "matchs": [
+     "D 2-5 vs Liverpool",
+     "V 2-0 vs Leeds",
+     "V 2-0 vs Chelsea",
+     "V 6-0 vs Coventry",
+     "N 1-1 vs Paris SG"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 4.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 3,
+   "away_wins": 3,
+   "goals_avg": 2.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.713556404058309,
+    "A": 1.4165616064198003
+   },
+   "saison": {
+    "home": {
+     "pour": 1.85,
+     "contre": 1.33
+    },
+    "away": {
+     "pour": 1.63,
+     "contre": 1.59
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.85,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.65,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.25,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.5,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.17,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.44125865983582696,
+    "D": 0.2609594224835536,
+    "A": 0.29778191768061946
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.44145122075581383,
+    "D": 0.24514711613734405,
+    "A": 0.31340166310684214
+   },
+   "plus_de_2_5": 0.6053202949633485,
+   "les_deux_marquent": 0.6246523709113603,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Bournemouth",
+   "prob": 0.441
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 22,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4415,
+   "label": "Victoire Bournemouth"
+  },
+  "N": {
+   "p": 0.2451,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3134,
+   "label": "Victoire Aston Villa"
+  },
+  "1N": {
+   "p": 0.6866,
+   "label": "Bournemouth ou nul"
+  },
+  "N2": {
+   "p": 0.5585,
+   "label": "Nul ou Aston Villa"
+  },
+  "12": {
+   "p": 0.7549,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9503,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8255,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6053,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3819,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1745,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3947,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6181,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7929,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6247,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3753,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8253,
+   "label": "Bournemouth marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7497,
+   "label": "Aston Villa marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-01T18:12:46+00:00",
+ "sha256": "40c8b701aa68accd53059d3148c8b007cc410445300e617048fbeb8e2d49d94b"
+}
