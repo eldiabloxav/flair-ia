@@ -396,6 +396,18 @@
    "prob": 0.8544,
    "price": null,
    "noted_at": "2026-12-31T23:40:19+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6428,
+   "match": "Monza - Milan",
+   "competition": "Serie A",
+   "utc_date": "2027-01-02T19:45:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Milan (N2)",
+   "prob": 0.818,
+   "price": null,
+   "noted_at": "2027-01-01T10:16:36+00:00"
   }
  ],
  "combos": [
