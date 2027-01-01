@@ -143,6 +143,24 @@
    ],
    "prob": 0.68,
    "noted_at": "2026-12-31T15:11:16+00:00"
+  },
+  {
+   "source": "dix",
+   "nom": "9. Value bet",
+   "legs": [
+    [
+     5992,
+     "H"
+    ]
+   ],
+   "prob": 0.571,
+   "labels": [
+    "Victoire Leeds (Leeds - Everton)"
+   ],
+   "dates": [
+    "2027-01-01T20:00:00+00:00"
+   ],
+   "noted_at": "2027-01-01T08:43:42+00:00"
   }
  ]
 }
