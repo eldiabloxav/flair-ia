@@ -1,0 +1,380 @@
+{
+ "match_id": 6211,
+ "match": {
+  "id": 6211,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Vallecano",
+  "away": "Ath Madrid",
+  "home_crest": "https://media.api-sports.io/football/teams/728.png",
+  "away_crest": "https://media.api-sports.io/football/teams/530.png",
+  "utc_date": "2027-01-02T13:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.20316324907355765,
+  "D": 0.23341754549315283,
+  "A": 0.5634192054332895
+ },
+ "final_probs": {
+  "H": 0.20316324907355765,
+  "D": 0.23341754549315283,
+  "A": 0.5634192054332895
+ },
+ "market_probs": {
+  "H": 0.19408554243706835,
+  "D": 0.23621630652706616,
+  "A": 0.5696981510358654
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Atletico Madrid, oltre un miliardo speso dal 2018. Restare competitivi è difficile",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/atletico-madrid-miliardo-speso-2018-restare-competitivi-difficile-2308378",
+    "published": "2026-12-31T18:45:44+00:00"
+   },
+   {
+    "title": "El tremendo elogio del DT del Rayo Vallecano a Julián Álvarez: \"Es un jugador total\"",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/espana/julianalvarez-rayovallecano-atleticodemadrid-benatsanjose-diegosimeone_0_py3yLKOs1e.html",
+    "published": "2026-12-31T15:42:29+00:00"
+   },
+   {
+    "title": "Del Atlético de Madrid a mejor jugador de la liga de Brasil",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261231/1004268682/atletico-madrid-mejor-jugador-liga-brasil.html",
+    "published": "2026-12-31T12:53:32+00:00"
+   },
+   {
+    "title": "El Rayo Vallecano firma un temporadón pese a quedarse sin la Conference",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/rayo-vallecano/20261231/1004266627/rayo-vallecano-firma-temporadon-pese-quedarse-conference.html",
+    "published": "2026-12-31T06:30:00+00:00"
+   },
+   {
+    "title": "El equipo de Arabia Saudita que le haría una millonaria oferta al Cholo Simeone para que deje al Atlético de Madrid",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/espana/millonaria-oferta-hilal-cholo-simeone-arabia-atletico-madrid_0_pLxNlOJHuC.html",
+    "published": "2026-12-30T17:55:11+00:00"
+   },
+   {
+    "title": "El Atlético de Madrid da un paso pionero en el fútbol mundial relacionado con la IA",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261230/1004268262/atletico-madrid-da-paso-pionero-futbol-mundial.html",
+    "published": "2026-12-30T10:07:05+00:00"
+   },
+   {
+    "title": "Van Bommel impresionó a la expedición del Atleti",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/van-bommel-impresiono-a-la-expedicion-del-atleti-f202612-n/",
+    "published": "2026-12-29T18:03:42+00:00"
+   },
+   {
+    "title": "¡Ya están los cuartos: Juve-Atleti, Madrid-Villarreal, PSG-Barça y Espanyol-Betis!",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/ya-estan-los-cuartos-juve-atleti-madrid-villarreal-psg-barca-y-espanyol-betis-f202612-n/",
+    "published": "2026-12-28T14:04:01+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.0463637211187191,
+  "A": 1.8160683789906236
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 6,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Ath Madrid (favori) a peu d'enjeu au classement"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 56%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Ath Madrid (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Ath Madrid est nettement mieux classé à l'Elo (+137 points, terrain compris).",
+  "Forme sur 5 matchs : Vallecano 9 pts, Ath Madrid 5 pts.",
+  "Buts attendus par le modèle : 1.0 – 1.8.",
+  "Blessés ou suspendus : Vallecano 2, Ath Madrid 0.",
+  "Météo au coup d'envoi : Couvert, 10 °C, pluie 0 mm, vent 20 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDDVV",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 3-2 vs Malaga",
+     "D 0-2 vs Villarreal",
+     "D 0-5 vs Ath Bilbao",
+     "V 2-1 vs Levante",
+     "V 1-0 vs Betis"
+    ]
+   },
+   "away": {
+    "serie": "VNNDD",
+    "points_sur_15": 5,
+    "matchs": [
+     "V 2-0 vs Celta",
+     "N 2-2 vs Valencia",
+     "N 1-1 vs PSV",
+     "D 5-6 vs Betis",
+     "D 1-2 vs Barcelona"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Batalla",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Luiz Felipe",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Lejeune",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "F. Perez",
+     "motif": "Incertain"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 10.1,
+   "pluie_mm": 0.0,
+   "vent_kmh": 20.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 4,
+   "goals_avg": 3.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.0463637211187191,
+    "A": 1.8160683789906236
+   },
+   "saison": {
+    "home": {
+     "pour": 1.38,
+     "contre": 1.58
+    },
+    "away": {
+     "pour": 1.74,
+     "contre": 1.17
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.67,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.95,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.65,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.56,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.05,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.19408554243706835,
+    "D": 0.23621630652706616,
+    "A": 0.5696981510358654
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.20316324907355765,
+    "D": 0.23341754549315283,
+    "A": 0.5634192054332895
+   },
+   "plus_de_2_5": 0.5452924516608284,
+   "les_deux_marquent": 0.5411622445501828,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Ath Madrid",
+   "prob": 0.563
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 6,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2032,
+   "label": "Victoire Vallecano"
+  },
+  "N": {
+   "p": 0.2334,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5634,
+   "label": "Victoire Ath Madrid"
+  },
+  "1N": {
+   "p": 0.4366,
+   "label": "Vallecano ou nul"
+  },
+  "N2": {
+   "p": 0.7968,
+   "label": "Nul ou Ath Madrid"
+  },
+  "12": {
+   "p": 0.7666,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9395,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7827,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5453,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.322,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2173,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4547,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.678,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8378,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5412,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4588,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.639,
+   "label": "Vallecano marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8417,
+   "label": "Ath Madrid marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-01T13:11:15+00:00",
+ "sha256": "94d53e4df743e9ef995dc436a3a6e39e8c5c110c07b72b7cc71824a1c0df5fa2"
+}

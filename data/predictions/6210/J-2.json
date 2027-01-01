@@ -1,0 +1,423 @@
+{
+ "match_id": 6210,
+ "match": {
+  "id": 6210,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Villarreal",
+  "away": "Sevilla",
+  "home_crest": "https://media.api-sports.io/football/teams/533.png",
+  "away_crest": "https://media.api-sports.io/football/teams/536.png",
+  "utc_date": "2027-01-03T13:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6126579948712537,
+  "D": 0.21158128417495808,
+  "A": 0.17576072095378803
+ },
+ "final_probs": {
+  "H": 0.6126579948712538,
+  "D": 0.21158128417495814,
+  "A": 0.17576072095378806
+ },
+ "market_probs": {
+  "H": 0.5073818816998155,
+  "D": 0.24349231006197175,
+  "A": 0.24912580823821273
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "El Sevilla recupera a una de las revelaciones de LaLiga",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/el-sevilla-recupera-a-una-de-las-revelaciones-de-laliga-f202612-n/",
+    "published": "2026-12-31T18:51:04+00:00"
+   },
+   {
+    "title": "Gorosabel, opción que gusta en el Sevilla para el lateral derecho",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261231/1004268668/gorosabel-opcion-gusta-sevilla-lateral-derecho.html",
+    "published": "2026-12-31T12:24:25+00:00"
+   },
+   {
+    "title": "El Sevilla cerca a Gorosabel",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/el-sevilla-cerca-a-gorosabel-f202612-n/",
+    "published": "2026-12-31T12:13:43+00:00"
+   },
+   {
+    "title": "Cambuur-recordverkoop Hamache verklaart keuze voor Villarreal",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/cambuur-recordverkoop-hamache-verklaart-keuze-voor-villarreal",
+    "published": "2026-12-31T09:42:48+00:00"
+   },
+   {
+    "title": "Rubén Vargas no descarta quedarse en el Sevilla",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/sevilla/20261231/1004268611/ruben-vargas-no-descarta-quedarse-sevilla.html",
+    "published": "2026-12-31T10:32:41+00:00"
+   },
+   {
+    "title": "Fofana, loco por el Sevilla",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/fofana-loco-por-el-sevilla-f202612-n/",
+    "published": "2026-12-31T09:19:10+00:00"
+   },
+   {
+    "title": "Hamache: \"Había otras opciones, pero tuve claro que el Villarreal era mi mejor opción\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/villarreal/20261230/1004268342/hamache-habia-opciones-tuve-claro-villarreal-mi-mejor-opcion.html",
+    "published": "2026-12-30T13:12:57+00:00"
+   },
+   {
+    "title": "Mercato : Ilias Akhomach quitte Villarreal et rejoint Valence",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/mercato-ilias-akhomach-quitte-villarreal-et-rejoint-valence/",
+    "published": "2026-12-30T07:53:53+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.9911074633995067,
+  "A": 1.0998657148200364
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 21,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Sevilla est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Sevilla : 6 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (11 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 61%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Écart notable avec le marché (11 pts).",
+  "Sevilla est invaincu sur ses 4 derniers matchs.",
+  "Sevilla : 6 blessés ou suspendus."
+ ],
+ "why": [
+  "Villarreal est nettement mieux classé à l'Elo (+181 points, terrain compris).",
+  "Forme sur 5 matchs : Villarreal 15 pts, Sevilla 11 pts.",
+  "Buts attendus par le modèle : 2.0 – 1.1.",
+  "Blessés ou suspendus : Villarreal 0, Sevilla 6.",
+  "Météo au coup d'envoi : Pluie faible, 15 °C, pluie 0.1 mm, vent 21 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVVV",
+    "points_sur_15": 15,
+    "matchs": [
+     "V 3-1 vs Osasuna",
+     "V 2-0 vs Vallecano",
+     "V 4-2 vs Sabah FK",
+     "V 3-1 vs Sociedad",
+     "V 2-1 vs Celta"
+    ]
+   },
+   "away": {
+    "serie": "VNVVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 4-0 vs Santander",
+     "N 0-0 vs Elche",
+     "V 6-1 vs Malaga",
+     "V 4-2 vs Sociedad",
+     "N 1-1 vs Betis"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "L. Agoume",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "F. Cardoso",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Carmona",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Fernandez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Gonzalez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Guillen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Marcao",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "M. Sierra",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 15.3,
+   "pluie_mm": 0.1,
+   "vent_kmh": 21.0,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 4.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.9911074633995067,
+    "A": 1.0998657148200364
+   },
+   "saison": {
+    "home": {
+     "pour": 1.87,
+     "contre": 1.25
+    },
+    "away": {
+     "pour": 1.35,
+     "contre": 1.17
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.55,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.85,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.88,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.51,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.15,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5073818816998155,
+    "D": 0.24349231006197175,
+    "A": 0.24912580823821273
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6126579948712538,
+    "D": 0.21158128417495814,
+    "A": 0.17576072095378806
+   },
+   "plus_de_2_5": 0.5968749784262244,
+   "les_deux_marquent": 0.5607575079030451,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Villarreal",
+   "prob": 0.613
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 21,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Villarreal",
+    "prob": 0.613,
+    "best_price": 1.88,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.63,
+    "edge_pct": 15.2
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6127,
+   "label": "Victoire Villarreal"
+  },
+  "N": {
+   "p": 0.2116,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1758,
+   "label": "Victoire Sevilla"
+  },
+  "1N": {
+   "p": 0.8242,
+   "label": "Villarreal ou nul"
+  },
+  "N2": {
+   "p": 0.3873,
+   "label": "Nul ou Sevilla"
+  },
+  "12": {
+   "p": 0.7884,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9514,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8171,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5969,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3731,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1829,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4031,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6269,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7998,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5608,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4392,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8737,
+   "label": "Villarreal marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6385,
+   "label": "Sevilla marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2027-01-01T13:11:19+00:00",
+ "sha256": "08321de79c891038bc9820112ea98510df6a1b9ece4e85596a24e6264bf6691d"
+}

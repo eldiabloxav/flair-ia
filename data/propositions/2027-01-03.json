@@ -132,6 +132,18 @@
    "prob": 0.839,
    "price": 1.21,
    "noted_at": "2027-01-01T12:12:41+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6210,
+   "match": "Villarreal - Sevilla",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-03T13:00:00+00:00",
+   "selection": "HD",
+   "label": "Villarreal ou nul (1N)",
+   "prob": 0.824,
+   "price": null,
+   "noted_at": "2027-01-01T13:11:01+00:00"
   }
  ],
  "combos": []
