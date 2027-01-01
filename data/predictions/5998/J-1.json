@@ -1,0 +1,408 @@
+{
+ "match_id": 5998,
+ "match": {
+  "id": 5998,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Nott'm Forest",
+  "away": "Fulham",
+  "home_crest": "https://media.api-sports.io/football/teams/65.png",
+  "away_crest": "https://media.api-sports.io/football/teams/36.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5215826037844482,
+  "D": 0.26276931232877676,
+  "A": 0.2156480838867748
+ },
+ "final_probs": {
+  "H": 0.5172076037844483,
+  "D": 0.2627693123287768,
+  "A": 0.22002308388677486
+ },
+ "market_probs": {
+  "H": 0.5099161376232867,
+  "D": 0.271383938791105,
+  "A": 0.21869992358560833
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Fulham, Carrick possibile candidato per la panchina: Arbeloa rischia l'esonero",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/fulham-carrick-possibile-candidato-panchina-arbeloa-rischia-esonero-2308635",
+    "published": "2026-12-31T11:56:02+00:00"
+   },
+   {
+    "title": "Arsenal edge past Fulham to go six clear as pressure heaps on Arbeloa",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/fulham-vs-arsenal/report/559618",
+    "published": "2026-12-30T21:28:00+00:00"
+   },
+   {
+    "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T22:42:19+00:00"
+   },
+   {
+    "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T22:28:49+00:00"
+   },
+   {
+    "title": "Nottingham Forest négocie une arrivée à 47 M€",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8106881086158459129-nottingham-forest-negocie-une-arrivee-a-47-meur",
+    "published": "2026-12-30T21:19:16+00:00"
+   },
+   {
+    "title": "Fulham-Arsenal: la relance à la main totalement dingue de Raya pour offrir un but aux Gunners",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/fulham-arsenal-la-relance-a-la-main-totalement-dingue-de-raya-pour-offrir-un-but-aux-gunners_AV-202612300540.html",
+    "published": "2026-12-30T22:01:33+00:00"
+   },
+   {
+    "title": "Vainqueur à Fulham sans briller, Arsenal reprend 6 points d'avance sur Manchester City en tête de la Premier League",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Vainqueur-a-fulham-sans-briller-arsenal-reprend-6-points-d-avance-sur-manchester-city/1753943#at_medium=RSS_feeds",
+    "published": "2026-12-30T21:41:08+00:00"
+   },
+   {
+    "title": "De arco a arco, con el gran aporte de Raya: el golazo de contra del Arsenal ante Fulham",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/arco-arco-gran-aporte-david-raya-golazo-arsenal-fulham-premier-league_0_FHFrZUdRxL.html",
+    "published": "2026-12-30T20:55:38+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.5982908725170824,
+  "A": 0.9589080327222274
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 34,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Nott'm Forest : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Fulham : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Nott'm Forest (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fulham joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Fulham : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Nott'm Forest : seulement 2.8 jours de repos.",
+  "Fulham joue le maintien (motivation forte).",
+  "Nott'm Forest (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 4 des 6 derniers duels."
+ ],
+ "why": [
+  "Nott'm Forest est nettement mieux classé à l'Elo (+112 points, terrain compris).",
+  "Forme sur 5 matchs : Nott'm Forest 6 pts, Fulham 1 pts.",
+  "Attention : Nott'm Forest : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Nott'm Forest 1, Fulham 4.",
+  "Météo au coup d'envoi : Ciel dégagé, 4 °C, pluie 0 mm, vent 8 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDVNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "N 2-2 vs Newcastle",
+     "D 0-2 vs Man United",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton"
+    ]
+   },
+   "away": {
+    "serie": "DDDDN",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 1-2 vs Arsenal",
+     "D 0-4 vs Brighton",
+     "D 0-3 vs Leeds",
+     "D 0-2 vs Brentford",
+     "N 2-2 vs Everton"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "O. Bobb",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. King",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Lecomte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Sessegnon",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 4.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 8.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 4,
+   "goals_avg": 2.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.5982908725170824,
+    "A": 0.9589080327222274
+   },
+   "saison": {
+    "home": {
+     "pour": 1.65,
+     "contre": 1.32
+    },
+    "away": {
+     "pour": 1.28,
+     "contre": 1.79
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.05,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.85,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.88,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.7,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5099161376232867,
+    "D": 0.271383938791105,
+    "A": 0.21869992358560833
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5172076037844483,
+    "D": 0.2627693123287768,
+    "A": 0.22002308388677486
+   },
+   "plus_de_2_5": 0.47077260653190417,
+   "les_deux_marquent": 0.49672365680442965,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Nott'm Forest",
+   "prob": 0.517
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 34,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5172,
+   "label": "Victoire Nott'm Forest"
+  },
+  "N": {
+   "p": 0.2628,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.22,
+   "label": "Victoire Fulham"
+  },
+  "1N": {
+   "p": 0.78,
+   "label": "Nott'm Forest ou nul"
+  },
+  "N2": {
+   "p": 0.4828,
+   "label": "Nul ou Fulham"
+  },
+  "12": {
+   "p": 0.7372,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9158,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.731,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4708,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2547,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.269,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5292,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7453,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8834,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4967,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5033,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7999,
+   "label": "Nott'm Forest marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6126,
+   "label": "Fulham marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-01T15:13:42+00:00",
+ "sha256": "9e2efc394a7b672834e42daea3eeacb24aa6e68b8c60ea41ada919cbe118171a"
+}

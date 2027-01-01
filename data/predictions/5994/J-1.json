@@ -1,0 +1,416 @@
+{
+ "match_id": 5994,
+ "match": {
+  "id": 5994,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Brentford",
+  "away": "Crystal Palace",
+  "home_crest": "https://media.api-sports.io/football/teams/55.png",
+  "away_crest": "https://media.api-sports.io/football/teams/52.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6503808504915003,
+  "D": 0.19853374551846664,
+  "A": 0.15108540399003328
+ },
+ "final_probs": {
+  "H": 0.6635058504915002,
+  "D": 0.1985337455184666,
+  "A": 0.13796040399003326
+ },
+ "market_probs": {
+  "H": 0.6005408723977492,
+  "D": 0.21974336467281277,
+  "A": 0.17971576292943797
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "El Brentford se acerca a Europa a costa del Coventry",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268508/brentford-acerca-europa-costa-coventry.html",
+    "published": "2026-12-30T21:51:41+00:00"
+   },
+   {
+    "title": "El Crystal Palace vuelve a las andadas",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268514/crystal-palace-vuelve-andadas.html",
+    "published": "2026-12-30T22:13:50+00:00"
+   },
+   {
+    "title": "Thiago plays key role as Brentford overcome 10-man Coventry",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/coventry-city-vs-brentford/report/559615",
+    "published": "2026-12-30T21:30:00+00:00"
+   },
+   {
+    "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T22:33:08+00:00"
+   },
+   {
+    "title": "Brentford get back to winning ways after beating Coventry",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T22:28:43+00:00"
+   },
+   {
+    "title": "Premier League : Arsenal prend le large, Manchester United enchaîne enfin, Crystal Palace perd encore",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7750250942898610559-premier-league-arsenal-prend-le-large-manchester-united-enchaine-enfin-crystal-palace-perd-encore",
+    "published": "2026-12-30T21:33:09+00:00"
+   },
+   {
+    "title": "Out Calafiori e Zirkzee, Kayode dal 1': da Arsenal a Man United e Brentford, le formazioni ufficiali",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/out-calafiori-zirkzee-kayode-1-arsenal-manchester-united-brentford-formazioni-2308457",
+    "published": "2026-12-30T18:33:40+00:00"
+   },
+   {
+    "title": "Coventry City - Brentford, en directo | Premier League",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268117/coventry-city-brentford-directo-premier-league.html",
+    "published": "2026-12-30T18:30:00+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 2.235176006428168,
+  "A": 1.040345434132228
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 36,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Brentford : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Crystal Palace : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Crystal Palace joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Brentford : 6 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 65%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Brentford : seulement 2.8 jours de repos.",
+  "Brentford : 6 blessés ou suspendus.",
+  "Crystal Palace joue le maintien (motivation forte).",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Brentford est nettement mieux classé à l'Elo (+197 points, terrain compris).",
+  "Forme sur 5 matchs : Brentford 8 pts, Crystal Palace 6 pts.",
+  "Attention : Brentford : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Brentford 6, Crystal Palace 0.",
+  "Météo au coup d'envoi : Ciel dégagé, 5 °C, pluie 0 mm, vent 11 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNDVN",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 3-1 vs Coventry",
+     "N 0-0 vs Ipswich",
+     "D 1-4 vs Newcastle",
+     "V 2-0 vs Fulham",
+     "N 1-1 vs Man City"
+    ]
+   },
+   "away": {
+    "serie": "DNNVN",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 0-2 vs Bournemouth",
+     "N 1-1 vs Arsenal",
+     "N 2-2 vs Sunderland",
+     "V 2-1 vs Man United",
+     "N 2-2 vs Jagiellonia"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "N. Collins",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Henry",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Hickey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Jensen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Schuster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Wilson",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 5.3,
+   "pluie_mm": 0.0,
+   "vent_kmh": 11.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 2,
+   "away_wins": 2,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.235176006428168,
+    "A": 1.040345434132228
+   },
+   "saison": {
+    "home": {
+     "pour": 1.68,
+     "contre": 1.59
+    },
+    "away": {
+     "pour": 1.24,
+     "contre": 2.08
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.0,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.6,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.5,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.18,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6005408723977492,
+    "D": 0.21974336467281277,
+    "A": 0.17971576292943797
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6635058504915002,
+    "D": 0.1985337455184666,
+    "A": 0.13796040399003326
+   },
+   "plus_de_2_5": 0.6356245132631257,
+   "les_deux_marquent": 0.5752953620254483,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Brentford",
+   "prob": 0.664
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 36,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Brentford",
+    "prob": 0.664,
+    "best_price": 1.6,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.51,
+    "edge_pct": 6.2
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6635,
+   "label": "Victoire Brentford"
+  },
+  "N": {
+   "p": 0.1985,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.138,
+   "label": "Victoire Crystal Palace"
+  },
+  "1N": {
+   "p": 0.862,
+   "label": "Brentford ou nul"
+  },
+  "N2": {
+   "p": 0.3365,
+   "label": "Nul ou Crystal Palace"
+  },
+  "12": {
+   "p": 0.8015,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9572,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8434,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6356,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4142,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1566,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3644,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5858,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7671,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5753,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4247,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8959,
+   "label": "Brentford marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6366,
+   "label": "Crystal Palace marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-01T15:13:42+00:00",
+ "sha256": "f22c893cbc48c7410812486ff49bd453fdb78e6fa86a2e8deb5b97700726804c"
+}

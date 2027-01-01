@@ -1,0 +1,419 @@
+{
+ "match_id": 5996,
+ "match": {
+  "id": 5996,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Sunderland",
+  "away": "Hull",
+  "home_crest": "https://media.api-sports.io/football/teams/746.png",
+  "away_crest": "https://media.api-sports.io/football/teams/64.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3776611499877718,
+  "D": 0.3027743928118266,
+  "A": 0.3195644572004015
+ },
+ "final_probs": {
+  "H": 0.39078614998777184,
+  "D": 0.30277439281182666,
+  "A": 0.30643945720040155
+ },
+ "market_probs": {
+  "H": 0.470870899939156,
+  "D": 0.2948310194147907,
+  "A": 0.23429808064605348
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": -50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": -50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Vaz bleibt seit 2 Wochen Hull City fern – Trainer Jakirovic: „Sehr seltsame Situation“",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/vaz-bleibt-seit-2-wochen-hull-city-fern-trainer-jakirovic-sehr-seltsame-situation-quot-/view/news/493307",
+    "published": "2027-01-01T13:51:23+00:00"
+   },
+   {
+    "title": "Rätselraten bei Hull wegen Stürmer Vaz: \"Ich weiß nicht, wo er ist\"",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/raetselraten-bei-hull-wegen-stuermer-vaz-ich-weiss-nicht-wo-er-ist-1285293/artikel#omrss",
+    "published": "2027-01-01T12:52:52+00:00"
+   },
+   {
+    "title": "Sorprendente confesión del técnico del Hull: \"No sé dónde está Robinio Vaz, no lo veo desde el 19 de diciembre\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/20270101/1004268840/sorprendente-confesion-tecnico-hull-no-robinio-vaz-no-veo-19-diciembre.html",
+    "published": "2027-01-01T10:11:46+00:00"
+   },
+   {
+    "title": "Hull City is speler kwijt: 'Heb hem sinds 19 december niet meer gezien'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/hull-city-is-speler-kwijt-heb-hem-sinds-19-december-niet-meer-gezien",
+    "published": "2027-01-01T09:35:50+00:00"
+   },
+   {
+    "title": "Hull City à la recherche d'un de ses joueurs: l'ancien marseillais Robinio Vaz est introuvable depuis plusieurs jours",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/hull-city-a-la-recherche-d-un-de-ses-joueurs-l-ancien-marseillais-robinio-vaz-est-introuvable-depuis-plusieurs-jours_AV-202701010156.html",
+    "published": "2027-01-01T08:53:46+00:00"
+   },
+   {
+    "title": "Top Man Utd target watches Sunderland win from directors’ box as ‘concrete offer’ claim is made",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-van-bommel-sunderland-directors-box-concrete-offer-psv",
+    "published": "2026-12-31T07:46:01+00:00"
+   },
+   {
+    "title": "Man Utd beat Sunderland for back-to-back wins",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sounds/play/p0pwqjvv?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T23:23:00+00:00"
+   },
+   {
+    "title": "Man Utd beat Sunderland to ease relegation fears",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/manchester-united-vs-sunderland/report/559621",
+    "published": "2026-12-30T21:30:00+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": -50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1640255851810906,
+  "A": 1.0739526590142734
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 28,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Sunderland : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Hull : 7 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (9 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Sunderland : seulement 2.8 jours de repos.",
+  "Écart notable avec le marché (9 pts).",
+  "Pas de favori net : résultat très ouvert."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Sunderland 5 pts, Hull 7 pts.",
+  "Attention : Sunderland : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Sunderland 0, Hull 7.",
+  "Météo au coup d'envoi : Ciel dégagé, 4 °C, pluie 0 mm, vent 17 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVNND",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 0-2 vs Man United",
+     "V 2-0 vs Everton",
+     "N 2-2 vs Crystal Palace",
+     "N 2-2 vs Nott'm Forest",
+     "D 0-3 vs Milan"
+    ]
+   },
+   "away": {
+    "serie": "DNDVV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-5 vs Leeds",
+     "N 1-1 vs Liverpool",
+     "D 1-2 vs Man City",
+     "V 2-0 vs Tottenham",
+     "V 2-0 vs Bournemouth"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "T. Iroegbunam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Matazo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. McBurnie",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Mendy",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Morita",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Stroud",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Targett",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 3.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 16.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1640255851810906,
+    "A": 1.0739526590142734
+   },
+   "saison": {
+    "home": {
+     "pour": 1.28,
+     "contre": 1.6
+    },
+    "away": {
+     "pour": 1.05,
+     "contre": 1.64
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.9,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.35,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.96,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 2.07,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.56,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.470870899939156,
+    "D": 0.2948310194147907,
+    "A": 0.23429808064605348
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.39078614998777184,
+    "D": 0.30277439281182666,
+    "A": 0.30643945720040155
+   },
+   "plus_de_2_5": 0.3874512720652924,
+   "les_deux_marquent": 0.45985273947668037,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Sunderland",
+   "prob": 0.391
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 28,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Hull",
+    "prob": 0.306,
+    "best_price": 3.9,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 3.26,
+    "edge_pct": 19.5
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3908,
+   "label": "Victoire Sunderland"
+  },
+  "N": {
+   "p": 0.3028,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3064,
+   "label": "Victoire Hull"
+  },
+  "1N": {
+   "p": 0.6936,
+   "label": "Sunderland ou nul"
+  },
+  "N2": {
+   "p": 0.6092,
+   "label": "Nul ou Hull"
+  },
+  "12": {
+   "p": 0.6972,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8858,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6621,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3875,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1882,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3379,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6125,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8118,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9233,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4599,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5401,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6918,
+   "label": "Sunderland marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6538,
+   "label": "Hull marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-01T15:13:41+00:00",
+ "sha256": "07f2f6c798458130502c7ab55297d4d61a69c488b40901cb87d3f16753db7d96"
+}
