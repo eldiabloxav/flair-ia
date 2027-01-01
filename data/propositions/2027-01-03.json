@@ -120,6 +120,18 @@
    "prob": 0.486,
    "price": 2.3,
    "noted_at": "2026-12-30T16:40:51+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 6429,
+   "match": "Inter - Sassuolo",
+   "competition": "Serie A",
+   "utc_date": "2027-01-03T11:30:00+00:00",
+   "selection": "H",
+   "label": "Inter gagne",
+   "prob": 0.839,
+   "price": 1.21,
+   "noted_at": "2027-01-01T12:12:41+00:00"
   }
  ],
  "combos": []
