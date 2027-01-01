@@ -564,6 +564,18 @@
    "prob": 0.8858,
    "price": null,
    "noted_at": "2027-01-01T20:11:25+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6834,
+   "match": "Toulouse - Angers",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "HD",
+   "label": "Toulouse ou nul (1N)",
+   "prob": 0.873,
+   "price": null,
+   "noted_at": "2027-01-01T22:12:03+00:00"
   }
  ],
  "combos": [
@@ -1053,6 +1065,25 @@
    ],
    "prob": 0.325,
    "noted_at": "2027-01-01T20:11:25+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     5997,
+     "HD"
+    ],
+    [
+     6834,
+     "HD"
+    ],
+    [
+     5994,
+     "HD"
+    ]
+   ],
+   "prob": 0.69,
+   "noted_at": "2027-01-01T22:12:03+00:00"
   }
  ]
 }
