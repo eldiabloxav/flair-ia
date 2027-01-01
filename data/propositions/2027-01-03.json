@@ -264,6 +264,18 @@
    "prob": 0.306,
    "price": 3.9,
    "noted_at": "2027-01-01T20:11:25+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 6000,
+   "match": "Chelsea - Newcastle",
+   "competition": "Premier League",
+   "utc_date": "2027-01-03T14:00:00+00:00",
+   "selection": "A",
+   "label": "Newcastle gagne",
+   "prob": 0.307,
+   "price": 4.2,
+   "noted_at": "2027-01-01T21:12:02+00:00"
   }
  ],
  "combos": []
