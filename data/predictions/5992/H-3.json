@@ -1,0 +1,393 @@
+{
+ "match_id": 5992,
+ "match": {
+  "id": 5992,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Leeds",
+  "away": "Everton",
+  "home_crest": "https://media.api-sports.io/football/teams/63.png",
+  "away_crest": "https://media.api-sports.io/football/teams/45.png",
+  "utc_date": "2027-01-01T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5707840399421139,
+  "D": 0.2630820316179933,
+  "A": 0.16613392843989283
+ },
+ "final_probs": {
+  "H": 0.5707840399421139,
+  "D": 0.2630820316179933,
+  "A": 0.16613392843989283
+ },
+ "market_probs": {
+  "H": 0.5191043448173595,
+  "D": 0.2741337551282685,
+  "A": 0.206761900054372
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Everton eye new owners in place before 2027/28 season - reports",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50931535/everton-premier-league-ownership-takeover",
+    "published": "2027-01-02T01:19:03+00:00"
+   },
+   {
+    "title": "Everton offer to pay Roberto Fernandez release clause as Man Utd, Arsenal chances of hijack revealed",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/everton-offer-pay-fernandez-release-clause-man-utd-arsenal-chances-hijack-revealed",
+    "published": "2026-12-31T19:12:31+00:00"
+   },
+   {
+    "title": "'Everton verwacht snel van eigenaar te wisselen'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/everton-verwacht-snel-van-eigenaar-te-wisselen",
+    "published": "2026-12-31T19:51:46+00:00"
+   },
+   {
+    "title": "Everton to open talks with Espanyol striker Fernandez",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T20:03:49+00:00"
+   },
+   {
+    "title": "Leeds vs Everton prediction: Moyes can keep a lid on in-form hosts in 2027 opener",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/leeds-vs-everton-prediction-moyes-can-keep-a-lid-on-in-form-hosts-in-2027-opener",
+    "published": "2026-12-31T18:24:38+00:00"
+   },
+   {
+    "title": "Leeds hit five, Chelsea score four and Man United show bite. Who won the Premier League gameweek?",
+    "source": "nytimes.com",
+    "link": "https://www.nytimes.com/athletic/7900404/2026/12/31/premier-league-performance-table-rankings-leeds-chelsea-man-united/",
+    "published": "2026-12-31T18:00:09+00:00"
+   },
+   {
+    "title": "Everton aiming to have new owners by summer 2027",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T17:01:59+00:00"
+   },
+   {
+    "title": "Leeds en Farke toosten vlak voor jaarwisseling op nieuw contract",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/leeds-en-farke-toosten-vlak-voor-jaarwisseling-op-nieuw-contract",
+    "published": "2026-12-31T15:25:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.538905914609693,
+  "A": 0.7927399074987754
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 16,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Leeds : seulement 3.0 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Everton : seulement 3.0 jours de repos"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 57%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Leeds : seulement 3.0 jours de repos.",
+  "Everton : seulement 3.0 jours de repos."
+ ],
+ "why": [
+  "Leeds est nettement mieux classé à l'Elo (+162 points, terrain compris).",
+  "Forme sur 5 matchs : Leeds 10 pts, Everton 2 pts.",
+  "Attention : Leeds : seulement 3.0 jours de repos.",
+  "Blessés ou suspendus : Leeds 2, Everton 1.",
+  "Météo au coup d'envoi : Ciel dégagé, 2 °C, pluie 0 mm, vent 7 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDVNV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 5-0 vs Hull",
+     "D 0-2 vs Aston Villa",
+     "V 3-0 vs Fulham",
+     "N 0-0 vs Liverpool",
+     "V 2-1 vs Ipswich"
+    ]
+   },
+   "away": {
+    "serie": "NDDDN",
+    "points_sur_15": 2,
+    "matchs": [
+     "N 0-0 vs Man City",
+     "D 0-2 vs Sunderland",
+     "D 1-2 vs Nott'm Forest",
+     "D 1-2 vs Brighton",
+     "N 2-2 vs Fulham"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "B. Aaronson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Joseph",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "C. Norgaard",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 2.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 6.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.538905914609693,
+    "A": 0.7927399074987754
+   },
+   "saison": {
+    "home": {
+     "pour": 1.58,
+     "contre": 1.09
+    },
+    "away": {
+     "pour": 1.28,
+     "contre": 1.58
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.6,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.45,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.84,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.93,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.65,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5191043448173595,
+    "D": 0.2741337551282685,
+    "A": 0.206761900054372
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5707840399421139,
+    "D": 0.2630820316179933,
+    "A": 0.16613392843989283
+   },
+   "plus_de_2_5": 0.4123347489670804,
+   "les_deux_marquent": 0.4224279221167961,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Leeds",
+   "prob": 0.571
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 16,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Leeds",
+    "prob": 0.571,
+    "best_price": 1.84,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 1.75,
+    "edge_pct": 5.0
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5708,
+   "label": "Victoire Leeds"
+  },
+  "N": {
+   "p": 0.2631,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1661,
+   "label": "Victoire Everton"
+  },
+  "1N": {
+   "p": 0.8339,
+   "label": "Leeds ou nul"
+  },
+  "N2": {
+   "p": 0.4292,
+   "label": "Nul ou Everton"
+  },
+  "12": {
+   "p": 0.7369,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8962,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6831,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4123,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2071,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3169,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5877,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7929,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9125,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4224,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5776,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7963,
+   "label": "Leeds marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5223,
+   "label": "Everton marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2027-01-01T14:13:11+00:00",
+ "sha256": "922c6146a102c86f2d2e25a2428635444fe709057d388f92cd271c2a363a4bab"
+}

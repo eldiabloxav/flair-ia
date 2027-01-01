@@ -1,0 +1,414 @@
+{
+ "match_id": 6427,
+ "match": {
+  "id": 6427,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Torino",
+  "away": "Venezia",
+  "home_crest": "https://media.api-sports.io/football/teams/503.png",
+  "away_crest": "https://media.api-sports.io/football/teams/517.png",
+  "utc_date": "2027-01-02T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5636460134999982,
+  "D": 0.23822423148392122,
+  "A": 0.1981297550160807
+ },
+ "final_probs": {
+  "H": 0.5636460134999981,
+  "D": 0.23822423148392116,
+  "A": 0.19812975501608066
+ },
+ "market_probs": {
+  "H": 0.41666353404656825,
+  "D": 0.29779939703328345,
+  "A": 0.28553706892014824
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Venezia, Nicola: \"Produciamo tanto, ma dobbiamo trasformare le occasioni in gol\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/venezia-nicola-produciamo-tanto-dobbiamo-trasformare-occasioni-gol-2308787",
+    "published": "2027-01-01T13:15:09+00:00"
+   },
+   {
+    "title": "Torino-Venezia: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153613692/torino-venezia_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2027-01-01T12:48:44+00:00"
+   },
+   {
+    "title": "Il Venezia cede Panada in prestito alla Carrarese. I comunicati delle società",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/venezia-cede-panada-prestito-carrarese-comunicati-societa-dettagli-2308774",
+    "published": "2027-01-01T11:52:13+00:00"
+   },
+   {
+    "title": "Torino-Venezia, le probabili formazioni: torna Comuzzo in difesa, Bella-Kotchap al posto di Juan Jesus",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/probabili-formazioni/torino-venezia-probabili-formazioni-torna-comuzzo-difesa-bella-kotchap-juan-jesus-2308633",
+    "published": "2026-12-31T15:03:00+00:00"
+   },
+   {
+    "title": "Gineitis, il Bologna bussa: la posizione del Torino",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/31-153605631/gineitis_il_bologna_bussa_la_posizione_del_torino/",
+    "published": "2026-12-31T11:05:00+00:00"
+   },
+   {
+    "title": "Torino, scoppia il caso Comert: \"Non gioco e non so perché\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/30-153585382/torino_scoppia_il_caso_comert_non_gioco_e_non_so_perch/",
+    "published": "2026-12-30T11:07:28+00:00"
+   },
+   {
+    "title": "Il Psg prepara l’assalto a Yildiz senza un'offerta shock: la Juve ha alzato un muro. Gli scenari e l’attesa tra Parigi e Torino",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/juventus/2026/12/29-153565978/il_psg_prepara_lassalto_a_yildiz_senza_un_offerta_shock_la_juve_ha_alzato_un_muro_gli_scenari_e_lattesa_tra_parigi_e_torino/",
+    "published": "2026-12-29T06:39:20+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.4593076504758657,
+  "A": 1.0134217297581314
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 33,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Torino (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Venezia joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Venezia : 6 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 15 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 56%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Le marché voit le match autrement (écart de 15 pts).",
+  "Venezia joue le maintien (motivation forte).",
+  "Torino (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Torino est nettement mieux classé à l'Elo (+176 points, terrain compris).",
+  "Forme sur 5 matchs : Torino 5 pts, Venezia 5 pts.",
+  "Buts attendus par le modèle : 1.5 – 1.0.",
+  "Blessés ou suspendus : Torino 1, Venezia 6.",
+  "Météo au coup d'envoi : Ciel dégagé, 8 °C, pluie 0 mm, vent 2 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNNDD",
+    "points_sur_15": 5,
+    "matchs": [
+     "V 1-0 vs Cagliari",
+     "N 3-3 vs Inter",
+     "N 2-2 vs Genoa",
+     "D 1-2 vs Lazio",
+     "D 0-1 vs Napoli"
+    ]
+   },
+   "away": {
+    "serie": "DNVND",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 1-2 vs Monza",
+     "N 0-0 vs Cagliari",
+     "V 2-1 vs Sassuolo",
+     "N 0-0 vs Bologna",
+     "D 0-4 vs Juventus"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "P. Pellegri",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "B. Franjic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Juan Jesus",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "K. Perez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Sohm",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Sverko",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Yeboah",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 7.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 2.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.4593076504758657,
+    "A": 1.0134217297581314
+   },
+   "saison": {
+    "home": {
+     "pour": 1.13,
+     "contre": 1.51
+    },
+    "away": {
+     "pour": 1.49,
+     "contre": 1.73
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.15,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 3.25,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.22,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.83,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.73,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.41666353404656825,
+    "D": 0.29779939703328345,
+    "A": 0.28553706892014824
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5636460134999981,
+    "D": 0.23822423148392116,
+    "A": 0.19812975501608066
+   },
+   "plus_de_2_5": 0.44917183368225405,
+   "les_deux_marquent": 0.44841546422954787,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Torino",
+   "prob": 0.564
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 33,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Torino",
+    "prob": 0.564,
+    "best_price": 2.22,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.77,
+    "edge_pct": 25.1
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5636,
+   "label": "Victoire Torino"
+  },
+  "N": {
+   "p": 0.2382,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1981,
+   "label": "Victoire Venezia"
+  },
+  "1N": {
+   "p": 0.8019,
+   "label": "Torino ou nul"
+  },
+  "N2": {
+   "p": 0.4364,
+   "label": "Nul ou Venezia"
+  },
+  "12": {
+   "p": 0.7618,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9183,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7044,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4492,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2366,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2956,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5508,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7634,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8948,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4484,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5516,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8026,
+   "label": "Torino marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5642,
+   "label": "Venezia marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-01T14:13:12+00:00",
+ "sha256": "5b9f1c97c9bd283b03e951a152727b6b855adbc544fd3d9b4a1ce551e1e5976f"
+}

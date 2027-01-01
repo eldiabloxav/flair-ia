@@ -1,0 +1,384 @@
+{
+ "match_id": 6423,
+ "match": {
+  "id": 6423,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Como",
+  "away": "Lecce",
+  "home_crest": "https://media.api-sports.io/football/teams/895.png",
+  "away_crest": "https://media.api-sports.io/football/teams/867.png",
+  "utc_date": "2027-01-03T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7753208709569844,
+  "D": 0.16037844145757799,
+  "A": 0.06430068758543751
+ },
+ "final_probs": {
+  "H": 0.7709458709569845,
+  "D": 0.160378441457578,
+  "A": 0.06867568758543753
+ },
+ "market_probs": {
+  "H": 0.7637596088479841,
+  "D": 0.1453681430737855,
+  "A": 0.09087224807823042
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "La historia de Santiago Espíndola como MVP de un torneo juvenil a los diez años",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/river-plate/river-santiagoespindola-mvp-argentinoderojas-leonardoponzio-racing-sanlorenzo_0_X0XAavQSSn.html",
+    "published": "2027-01-01T13:09:36+00:00"
+   },
+   {
+    "title": "Daniel Garnero asumió por tercera vez como DT de Libertad de Paraguay",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/garnero-nuevo-dt-libertad-paraguay_0_c4gJeBlnL4.html",
+    "published": "2027-01-01T13:33:02+00:00"
+   },
+   {
+    "title": "Campeão da Libertadores pelo Corinthians, Leandro Castán fará estreia como técnico na Copinha",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/sp/tem-esporte/futebol/copa-sp-de-futebol-junior/noticia/2027/01/01/campeao-da-libertadores-pelo-corinthians-leandro-castan-fara-estreia-como-tecnico-na-copinha.ghtml",
+    "published": "2027-01-01T14:00:01+00:00"
+   },
+   {
+    "title": "Alexis Sánchez, disponible como agente libre",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/20270101/1004268829/alexis-sanchez-disponible-agente-libre.html",
+    "published": "2027-01-01T09:16:14+00:00"
+   },
+   {
+    "title": "Como, Fabregas traccia il futuro italiano con Cassano e Albini. Ma non sono i soli",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/como-fabregas-traccia-via-italiano-cassano-albini-soli-2308734",
+    "published": "2027-01-01T06:15:26+00:00"
+   },
+   {
+    "title": "Raphinha ya sabe cómo empezar el año marcando",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268664/raphinha-como-empezar-ano-marcando.html",
+    "published": "2027-01-01T06:00:00+00:00"
+   },
+   {
+    "title": "Por qué Paredes generó un reconocimiento unánime en el 2026 y se consagró como el mejor de todos",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/boca-juniors/leandroparedes-mejorjugadordeamerica-boca-premiosolimpia-faustinooro-copasudamericana-seleccionargentina-lionelscaloni_0_mizjh1Z5U5.html",
+    "published": "2026-12-31T20:49:23+00:00"
+   },
+   {
+    "title": "Como, gli Hartono spendono e spandono. In quattro sessioni c'è un -267 milioni",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/como-hartono-spendono-spandono-sessioni-267-2308389",
+    "published": "2026-12-31T20:00:51+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.939652986084189,
+  "A": 0.5841714864086188
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 16,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Lecce joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Lecce : 4 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Averses) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 78%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Lecce joue le maintien (motivation forte).",
+  "Lecce : 4 blessés ou suspendus.",
+  "Météo (Averses) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Como est nettement mieux classé à l'Elo (+371 points, terrain compris).",
+  "Forme sur 5 matchs : Como 8 pts, Lecce 3 pts.",
+  "Buts attendus par le modèle : 1.9 – 0.6.",
+  "Blessés ou suspendus : Como 0, Lecce 4.",
+  "Météo au coup d'envoi : Averses, 19 °C, pluie 2.9 mm, vent 2 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVNDV",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs Milan",
+     "V 2-1 vs Bologna",
+     "N 0-0 vs Betis",
+     "D 0-2 vs Monza",
+     "V 3-0 vs Juventus"
+    ]
+   },
+   "away": {
+    "serie": "DDVDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-5 vs Inter",
+     "D 0-1 vs Sassuolo",
+     "V 1-0 vs Napoli",
+     "D 1-2 vs Atalanta",
+     "D 0-3 vs Lazio"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "M. Berisha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Gandelman",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Ilic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Pierotti",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Averses",
+   "temp_c": 19.2,
+   "pluie_mm": 2.9,
+   "vent_kmh": 2.0,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 4,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.939652986084189,
+    "A": 0.5841714864086188
+   },
+   "saison": {
+    "home": {
+     "pour": 1.56,
+     "contre": 1.28
+    },
+    "away": {
+     "pour": 1.26,
+     "contre": 1.82
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 10.0,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 6.25,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.25,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7637596088479841,
+    "D": 0.1453681430737855,
+    "A": 0.09087224807823042
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7709458709569845,
+    "D": 0.160378441457578,
+    "A": 0.06867568758543753
+   },
+   "plus_de_2_5": 0.46227473070742386,
+   "les_deux_marquent": 0.28301177886114515,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Como",
+   "prob": 0.771
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 16,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7709,
+   "label": "Victoire Como"
+  },
+  "N": {
+   "p": 0.1604,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0687,
+   "label": "Victoire Lecce"
+  },
+  "1N": {
+   "p": 0.9313,
+   "label": "Como ou nul"
+  },
+  "N2": {
+   "p": 0.2291,
+   "label": "Nul ou Lecce"
+  },
+  "12": {
+   "p": 0.8396,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9218,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7156,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4623,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2475,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2844,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5377,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7525,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.888,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.283,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.717,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8785,
+   "label": "Como marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.3263,
+   "label": "Lecce marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2027-01-01T14:13:17+00:00",
+ "sha256": "8133f773edd9893faa23c97a6cf8fd1d1aad076c988076117899702ebcd90d6a"
+}

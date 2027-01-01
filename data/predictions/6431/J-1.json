@@ -1,0 +1,421 @@
+{
+ "match_id": 6431,
+ "match": {
+  "id": 6431,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Fiorentina",
+  "away": "Lazio",
+  "home_crest": "https://media.api-sports.io/football/teams/502.png",
+  "away_crest": "https://media.api-sports.io/football/teams/487.png",
+  "utc_date": "2027-01-02T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.2160546807253863,
+  "D": 0.2216238912388611,
+  "A": 0.5623214280357525
+ },
+ "final_probs": {
+  "H": 0.21167968072538634,
+  "D": 0.22162389123886111,
+  "A": 0.5666964280357526
+ },
+ "market_probs": {
+  "H": 0.26697816479059844,
+  "D": 0.24107729805718217,
+  "A": 0.49194453715221936
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Lazio, Gattuso carico in conferenza: \"Follia parlare di scudetto. Prima o poi perderemo? Sti cazzi\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/lazio-gattuso-carico-conferenza-follia-parlare-scudetto-perderemo-sti-cazzi-2308788",
+    "published": "2027-01-01T13:08:18+00:00"
+   },
+   {
+    "title": "Roma e Fiorentina su Chiesa? L'attaccante ritrova il gol con il Liverpool: \"Gioco in un club straordinario\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/roma-fiorentina-chiesa-attaccante-ritrova-gol-liverpool-gioco-club-straordinario-2308795",
+    "published": "2027-01-01T13:45:13+00:00"
+   },
+   {
+    "title": "Fiorentina, Commisso incontra la squadra al Viola Park: oggi la contestazione dei tifosi",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/fiorentina-commisso-incontra-squadra-viola-park-contestazione-tifosi-2308796",
+    "published": "2027-01-01T13:53:42+00:00"
+   },
+   {
+    "title": "Fiorentina-Lazio: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153613694/fiorentina-lazio_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2027-01-01T12:20:44+00:00"
+   },
+   {
+    "title": "Gattuso riparte più carico che mai: \"Prima o poi perderemo? Sti cazz...\". Poi svela cosa successe davvero con la Fiorentina e Nico Gonzalez",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2027/01/01-153613312/gattuso_riparte_pi_carico_che_mai_prima_o_poi_perderemo_sti_cazz_poi_svela_cosa_successe_davvero_con_la_fiorentina_e_n/",
+    "published": "2027-01-01T12:23:05+00:00"
+   },
+   {
+    "title": "Fiorentina nel caos, contestazione durissima: carote e letame davanti al Viola Park",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/fiorentina/2027/01/01-153612301/fiorentina_nel_caos_contestazione_durissima_carote_e_letame_davanti_al_viola_park/",
+    "published": "2027-01-01T10:07:27+00:00"
+   },
+   {
+    "title": "Capello previews 2027 for Serie A’s biggest clubs and says only one thing can stop Lazio",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/capello-previews-2027-serie-a-biggest-clubs/",
+    "published": "2027-01-01T09:00:00+00:00"
+   },
+   {
+    "title": "Lazio reject €40m Isaksen offer as Premier League clubs circle",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/lazio-reject-e40m-isaksen-offer-premier-league/",
+    "published": "2026-12-31T17:00:00+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1801300194569309,
+  "A": 1.683867739981035
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 28,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fiorentina joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Lazio : 3 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (7 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 56%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Lazio : 3 blessés ou suspendus.",
+  "Fiorentina joue le maintien (motivation forte).",
+  "Écart notable avec le marché (7 pts).",
+  "Confrontations directes : l'outsider a gagné 4 des 6 derniers duels."
+ ],
+ "why": [
+  "Lazio est nettement mieux classé à l'Elo (+159 points, terrain compris).",
+  "Forme sur 5 matchs : Fiorentina 3 pts, Lazio 13 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.7.",
+  "Blessés ou suspendus : Fiorentina 1, Lazio 3.",
+  "Météo au coup d'envoi : Pluie faible, 14 °C, pluie 1.48 mm, vent 9 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-3 vs Bologna",
+     "D 0-1 vs Parma",
+     "V 3-1 vs Cagliari",
+     "D 0-1 vs Udinese",
+     "D 0-3 vs Monza"
+    ]
+   },
+   "away": {
+    "serie": "VVNVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 6-2 vs Frosinone",
+     "V 2-1 vs Roma",
+     "N 2-2 vs Atalanta",
+     "V 2-1 vs Torino",
+     "V 3-0 vs Lecce"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "R. Sottil",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "D. Doekhi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Furlanetto",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Przyborek",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Cancellieri",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "N. Rovella",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "J. Sutalo",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 13.5,
+   "pluie_mm": 1.48,
+   "vent_kmh": 8.9,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1801300194569309,
+    "A": 1.683867739981035
+   },
+   "saison": {
+    "home": {
+     "pour": 1.65,
+     "contre": 1.39
+    },
+    "away": {
+     "pour": 1.68,
+     "contre": 1.37
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.98,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 3.85,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.45,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.49,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.2,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.26697816479059844,
+    "D": 0.24107729805718217,
+    "A": 0.49194453715221936
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.21167968072538634,
+    "D": 0.22162389123886111,
+    "A": 0.5666964280357526
+   },
+   "plus_de_2_5": 0.5456586682877679,
+   "les_deux_marquent": 0.5349557998273841,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Lazio",
+   "prob": 0.567
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 28,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Lazio",
+    "prob": 0.567,
+    "best_price": 1.98,
+    "bookmaker": "Winamax (FR)",
+    "fair_price": 1.76,
+    "edge_pct": 12.2
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2117,
+   "label": "Victoire Fiorentina"
+  },
+  "N": {
+   "p": 0.2216,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5667,
+   "label": "Victoire Lazio"
+  },
+  "1N": {
+   "p": 0.4333,
+   "label": "Fiorentina ou nul"
+  },
+  "N2": {
+   "p": 0.7883,
+   "label": "Nul ou Lazio"
+  },
+  "12": {
+   "p": 0.7784,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9454,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7772,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5457,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3223,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2228,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4543,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6777,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8376,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.535,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.465,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6419,
+   "label": "Fiorentina marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8384,
+   "label": "Lazio marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-01T14:13:13+00:00",
+ "sha256": "f98b2937d243748dd478d42d420c69a037357c114316445244827aad7c73d035"
+}

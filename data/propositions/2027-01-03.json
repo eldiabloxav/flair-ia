@@ -144,6 +144,30 @@
    "prob": 0.824,
    "price": null,
    "noted_at": "2027-01-01T13:11:01+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 6423,
+   "match": "Como - Lecce",
+   "competition": "Serie A",
+   "utc_date": "2027-01-03T14:00:00+00:00",
+   "selection": "H",
+   "label": "Como gagne",
+   "prob": 0.771,
+   "price": 1.25,
+   "noted_at": "2027-01-01T14:12:58+00:00"
+  },
+  {
+   "source": "risque",
+   "match_id": 6831,
+   "match": "Le Mans - Lyon",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-03T14:00:00+00:00",
+   "selection": "H",
+   "label": "Le Mans gagne",
+   "prob": 0.284,
+   "price": 3.8,
+   "noted_at": "2027-01-01T14:12:58+00:00"
   }
  ],
  "combos": []
