@@ -168,6 +168,30 @@
    "prob": 0.284,
    "price": 3.8,
    "noted_at": "2027-01-01T14:12:58+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 6202,
+   "match": "Real Madrid - Getafe",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-03T15:15:00+00:00",
+   "selection": "H",
+   "label": "Real Madrid gagne",
+   "prob": 0.822,
+   "price": 1.08,
+   "noted_at": "2027-01-01T16:13:04+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 6836,
+   "match": "Paris FC - Le Havre",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-03T16:15:00+00:00",
+   "selection": "H",
+   "label": "Paris FC gagne",
+   "prob": 0.683,
+   "price": 1.33,
+   "noted_at": "2027-01-01T16:13:04+00:00"
   }
  ],
  "combos": []

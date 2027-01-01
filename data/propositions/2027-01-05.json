@@ -60,6 +60,18 @@
    "prob": 0.486,
    "price": 2.23,
    "noted_at": "2026-12-31T19:42:10+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6005,
+   "match": "Everton - Aston Villa",
+   "competition": "Premier League",
+   "utc_date": "2027-01-05T19:30:00+00:00",
+   "selection": "A",
+   "label": "Victoire Aston Villa",
+   "prob": 0.449,
+   "price": 2.35,
+   "noted_at": "2027-01-01T16:13:04+00:00"
   }
  ],
  "combos": []
