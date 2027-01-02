@@ -1,0 +1,404 @@
+{
+ "match_id": 6426,
+ "match": {
+  "id": 6426,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Cagliari",
+  "away": "Genoa",
+  "home_crest": "https://media.api-sports.io/football/teams/490.png",
+  "away_crest": "https://media.api-sports.io/football/teams/495.png",
+  "utc_date": "2027-01-02T11:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3789953873500598,
+  "D": 0.3019982191413694,
+  "A": 0.31900639350857096
+ },
+ "final_probs": {
+  "H": 0.37462038735005976,
+  "D": 0.3019982191413694,
+  "A": 0.323381393508571
+ },
+ "market_probs": {
+  "H": 0.3480669481657473,
+  "D": 0.32049728890509405,
+  "A": 0.33143576292915866
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Cagliari, Pisacane sulle esclusioni di Mina e Nzola: \"Anche Kevin Carlos non ha rispettato le attese\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/cagliari-pisacane-esclusioni-mina-nzola-anche-kevin-carlos-rispettato-attese-2308830",
+    "published": "2027-01-01T21:37:27+00:00"
+   },
+   {
+    "title": "Cagliari, Pisacane aspetta Vitinha: \"Mi piace anche se ha fatto pochi gol. Sarebbe una freccia in più\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/cagliari-pisacane-aspetta-vitinha-mi-piace-pochi-gol-freccia-piu-2308827",
+    "published": "2027-01-01T17:23:21+00:00"
+   },
+   {
+    "title": "Giugliano, rinforzo tra i pali: preso Iliev dal Cagliari",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-c/giugliano-rinforzo-pali-preso-iliev-cagliari-2308846",
+    "published": "2027-01-01T17:42:45+00:00"
+   },
+   {
+    "title": "Cagliari-Genoa: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153613305/cagliari-genoa_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2027-01-01T12:01:01+00:00"
+   },
+   {
+    "title": "Calciomercato Genoa, De Rossi felice: \"Lucca può già giocare. Sì, l’ho sempre voluto\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/genoa/2026/12/31-153604435/calciomercato_genoa_de_rossi_felice_lucca_pu_gi_giocare_s_lho_sempre_voluto/",
+    "published": "2026-12-31T09:40:36+00:00"
+   },
+   {
+    "title": "Marcandalli, la Fiorentina si fa avanti: De Rossi fa resistenza e vuole tenerlo al Genoa",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/fiorentina/2026/12/31-153603745/marcandalli_la_fiorentina_si_fa_avanti_de_rossi_fa_resistenza_e_vuole_tenerlo_al_genoa/",
+    "published": "2026-12-31T07:31:48+00:00"
+   },
+   {
+    "title": "Genoa verlost voormalig Ajacied Lucca uit zijn Napoli-lijden",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/genoa-verlost-voormalig-ajacied-lucca-uit-zijn-napoli-lijden",
+    "published": "2026-12-30T19:22:06+00:00"
+   },
+   {
+    "title": "Official: Genoa sign Lucca from Napoli",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/official-genoa-sign-lucca-from-napoli/",
+    "published": "2026-12-30T19:10:36+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.0215434879777052,
+  "A": 0.976684138209353
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 33,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Cagliari (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Cagliari (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Genoa : 3 blessés ou suspendus"
+   },
+   {
+    "item": "style",
+    "points": 8,
+    "text": "Match attendu fermé (2.0 buts attendus) : un seul but peut tout changer"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 38%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Cagliari (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Match attendu fermé (2.0 buts attendus) : un seul but peut tout changer.",
+  "Cagliari (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Cagliari 1 pts, Genoa 4 pts.",
+  "Buts attendus par le modèle : 1.0 – 1.0.",
+  "Blessés ou suspendus : Cagliari 1, Genoa 3.",
+  "Météo au coup d'envoi : Couvert, 17 °C, pluie 0 mm, vent 22 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-1 vs Torino",
+     "N 0-0 vs Venezia",
+     "D 1-3 vs Fiorentina",
+     "D 0-1 vs Milan",
+     "D 0-2 vs Como"
+    ]
+   },
+   "away": {
+    "serie": "DDNDV",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-2 vs Udinese",
+     "D 0-3 vs Atalanta",
+     "N 2-2 vs Torino",
+     "D 0-4 vs Inter",
+     "V 2-0 vs Sassuolo"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "Riyad Idrissi",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "L. Colombo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Junior Messias",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Nuredini",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 17.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 21.7,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 3,
+   "away_wins": 2,
+   "goals_avg": 3.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.0215434879777052,
+    "A": 0.976684138209353
+   },
+   "saison": {
+    "home": {
+     "pour": 1.05,
+     "contre": 1.7
+    },
+    "away": {
+     "pour": 0.97,
+     "contre": 1.49
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.85,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.0,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.65,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 2.25,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.47,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.3480669481657473,
+    "D": 0.32049728890509405,
+    "A": 0.33143576292915866
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.37462038735005976,
+    "D": 0.3019982191413694,
+    "A": 0.323381393508571
+   },
+   "plus_de_2_5": 0.3228438384499928,
+   "les_deux_marquent": 0.3947584297324727,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Cagliari",
+   "prob": 0.375
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 33,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3746,
+   "label": "Victoire Cagliari"
+  },
+  "N": {
+   "p": 0.302,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.3234,
+   "label": "Victoire Genoa"
+  },
+  "1N": {
+   "p": 0.6766,
+   "label": "Cagliari ou nul"
+  },
+  "N2": {
+   "p": 0.6254,
+   "label": "Nul ou Genoa"
+  },
+  "12": {
+   "p": 0.698,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8673,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.5906,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3228,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1426,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.4094,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6772,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8574,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.9475,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.3948,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.6052,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6522,
+   "label": "Cagliari marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6099,
+   "label": "Genoa marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2027-01-02T05:53:56+00:00",
+ "sha256": "5a2287203153de005aafcafafc43d0c5b60e97064626b6f74dffecfb59f38440"
+}

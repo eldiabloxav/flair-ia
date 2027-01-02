@@ -1,0 +1,437 @@
+{
+ "match_id": 6434,
+ "match": {
+  "id": 6434,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Genoa",
+  "away": "Monza",
+  "home_crest": "https://media.api-sports.io/football/teams/495.png",
+  "away_crest": "https://media.api-sports.io/football/teams/1579.png",
+  "utc_date": "2027-01-05T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.4717980571539144,
+  "D": 0.23972915703359793,
+  "A": 0.2884727858124876
+ },
+ "final_probs": {
+  "H": 0.47179805715391443,
+  "D": 0.23972915703359796,
+  "A": 0.28847278581248764
+ },
+ "market_probs": {
+  "H": 0.3995614329154062,
+  "D": 0.2893793408084306,
+  "A": 0.31105922627616317
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Juric per la storia: a Monza mai 4 vittorie di fila in A",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/monza/2027/01/02-153618101/juric_per_la_storia_a_monza_mai_4_vittorie_di_fila_in_a/",
+    "published": "2027-01-02T05:15:00+00:00"
+   },
+   {
+    "title": "Milan, si ferma anche Torriani. A Monza due portieri classe 2008 alle spalle di Maignan",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-ferma-torriani-monza-portieri-classe-2008-spalle-maignan-2308851",
+    "published": "2027-01-01T21:22:36+00:00"
+   },
+   {
+    "title": "Il Parma non si ferma più: dopo Zwarts e Zanotti è in arrivo anche Colpani dal Monza",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/parma-ferma-piu-zwarts-zanotti-arrivo-colpani-monza-2308849",
+    "published": "2027-01-01T18:15:11+00:00"
+   },
+   {
+    "title": "Monza, i convocati per il Milan: c'è Colpani nonostante il Parma. Fuori Folorunsho e Ciurria",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/monza-convocati-milan-colpani-parma-folorunsho-ciurria-2308861",
+    "published": "2027-01-01T19:38:41+00:00"
+   },
+   {
+    "title": "Monza-Milan: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153614470/monza-milan_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2027-01-01T13:54:50+00:00"
+   },
+   {
+    "title": "Cagliari-Genoa: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153613305/cagliari-genoa_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2027-01-01T12:01:01+00:00"
+   },
+   {
+    "title": "Marcandalli, la Fiorentina si fa avanti: De Rossi fa resistenza e vuole tenerlo al Genoa",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/fiorentina/2026/12/31-153603745/marcandalli_la_fiorentina_si_fa_avanti_de_rossi_fa_resistenza_e_vuole_tenerlo_al_genoa/",
+    "published": "2026-12-31T07:31:48+00:00"
+   },
+   {
+    "title": "Genoa verlost voormalig Ajacied Lucca uit zijn Napoli-lijden",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/genoa-verlost-voormalig-ajacied-lucca-uit-zijn-napoli-lijden",
+    "published": "2026-12-30T19:22:06+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.3345365482738623,
+  "A": 1.3988904186057747
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 44,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Genoa (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Genoa (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 9,
+    "text": "Genoa : 3 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Monza : 5 blessés ou suspendus"
+   },
+   {
+    "item": "qualité des données",
+    "points": 8,
+    "text": "Les deux modèles internes divergent (18.0 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (7 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 47%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Genoa (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Genoa : 3 blessés ou suspendus.",
+  "Les deux modèles internes divergent (18.0 pts).",
+  "Confrontations directes : l'outsider a gagné 2 des 4 derniers duels."
+ ],
+ "why": [
+  "Genoa est nettement mieux classé à l'Elo (+117 points, terrain compris).",
+  "Forme sur 5 matchs : Genoa 4 pts, Monza 12 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.4.",
+  "Blessés ou suspendus : Genoa 3, Monza 5.",
+  "Météo au coup d'envoi : Plutôt dégagé, 8 °C, pluie 0 mm, vent 9 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNDV",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-2 vs Udinese",
+     "D 0-3 vs Atalanta",
+     "N 2-2 vs Torino",
+     "D 0-4 vs Inter",
+     "V 2-0 vs Sassuolo"
+    ]
+   },
+   "away": {
+    "serie": "VVVDV",
+    "points_sur_15": 12,
+    "matchs": [
+     "V 2-1 vs Venezia",
+     "V 2-1 vs Juventus",
+     "V 2-0 vs Como",
+     "D 0-4 vs Roma",
+     "V 3-0 vs Fiorentina"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "L. Colombo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Junior Messias",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Nuredini",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "S. Birindelli",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ciurria",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Folorunsho",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Lucchesi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Ngonge",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 7.6,
+   "pluie_mm": 0.0,
+   "vent_kmh": 9.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 2,
+   "draws": 0,
+   "away_wins": 2,
+   "goals_avg": 2.25
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.3345365482738623,
+    "A": 1.3988904186057747
+   },
+   "saison": {
+    "home": {
+     "pour": 0.97,
+     "contre": 1.49
+    },
+    "away": {
+     "pour": 1.43,
+     "contre": 1.54
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.1,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.25,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.93,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.64,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.3995614329154062,
+    "D": 0.2893793408084306,
+    "A": 0.31105922627616317
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.47179805715391443,
+    "D": 0.23972915703359796,
+    "A": 0.28847278581248764
+   },
+   "plus_de_2_5": 0.5145274074551155,
+   "les_deux_marquent": 0.5320842939438497,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Genoa",
+   "prob": 0.472
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 44,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Genoa",
+    "prob": 0.472,
+    "best_price": 2.25,
+    "bookmaker": "Winamax (FR)",
+    "fair_price": 2.12,
+    "edge_pct": 6.2
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4718,
+   "label": "Victoire Genoa"
+  },
+  "N": {
+   "p": 0.2397,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2885,
+   "label": "Victoire Monza"
+  },
+  "1N": {
+   "p": 0.7115,
+   "label": "Genoa ou nul"
+  },
+  "N2": {
+   "p": 0.5282,
+   "label": "Nul ou Monza"
+  },
+  "12": {
+   "p": 0.7603,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9376,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7547,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5145,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2933,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2453,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4855,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7067,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8579,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5321,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4679,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7882,
+   "label": "Genoa marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6815,
+   "label": "Monza marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2027-01-02T05:54:04+00:00",
+ "sha256": "df7277a83ee5e15757866747edabcce16f7316d0e543b958aaec588510358611"
+}
