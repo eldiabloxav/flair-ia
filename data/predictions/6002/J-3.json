@@ -1,0 +1,401 @@
+{
+ "match_id": 6002,
+ "match": {
+  "id": 6002,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Arsenal",
+  "away": "Brentford",
+  "home_crest": "https://media.api-sports.io/football/teams/42.png",
+  "away_crest": "https://media.api-sports.io/football/teams/55.png",
+  "utc_date": "2027-01-05T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6441740233986727,
+  "D": 0.2194557262922771,
+  "A": 0.13637025030905026
+ },
+ "final_probs": {
+  "H": 0.6354240233986727,
+  "D": 0.2194557262922771,
+  "A": 0.14512025030905026
+ },
+ "market_probs": {
+  "H": 0.6137432034081262,
+  "D": 0.21234418867915078,
+  "A": 0.17391260791272314
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -50,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Moyes sacked, Manchester City relegated, Arsenal ‘pain’ repeated and other football predictions for 2027",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/moyes-sacked-manchester-city-relegated-arsenal-pain-2027-predictions",
+    "published": "2027-01-02T07:07:10+00:00"
+   },
+   {
+    "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-02T06:33:31+00:00"
+   },
+   {
+    "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+    "published": "2027-01-01T22:30:00+00:00"
+   },
+   {
+    "title": "Lewis Skelly is ‘surplus’ at Arsenal as Arteta told ‘huge amount’ can go on new No.9",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/myles-lewis-skelly-surplus-arsenal-mikel-arteta-huge-amount",
+    "published": "2027-01-01T16:41:05+00:00"
+   },
+   {
+    "title": "Kenan Yildiz recale Arsenal et ne veut que le PSG !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a5648053853335475091-mercato-ligue-1-kenan-yildiz-recale-arsenal-et-ne-veut-que-le-psg",
+    "published": "2027-01-01T18:06:01+00:00"
+   },
+   {
+    "title": "Manchester City : \"8 ans après Wenger, Arsenal a gagné la PL\" Maresca et l'impossible succession de Pep",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/video-manchester-city-8-ans-apres-wenger-arsenal-a-gagne-la-pl-maresca-et-l-impossible-succession-de-pep_VN-202701010293.html",
+    "published": "2027-01-01T16:35:30+00:00"
+   },
+   {
+    "title": "January transfer window: Shopping lists for Arsenal, PSG, Real Madrid and more Champions League contenders",
+    "source": "cbssports.com",
+    "link": "https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders/",
+    "published": "2027-01-01T14:21:10+00:00"
+   },
+   {
+    "title": "Arsenal : Mikel Arteta ferme la porte à un départ de Myles Lewis-Skelly",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a752444884924926795-arsenal-mikel-arteta-ferme-la-porte-a-un-depart-de-myles-lewis-skelly",
+    "published": "2027-01-01T14:16:07+00:00"
+   }
+  ],
+  "applied_points_home": -0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.800139112204078,
+  "A": 0.9250066749419451
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 4,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Brentford : 6 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 64%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Brentford : 6 blessés ou suspendus.",
+  "3 nuls sur les 7 dernières confrontations."
+ ],
+ "why": [
+  "Arsenal est nettement mieux classé à l'Elo (+234 points, terrain compris).",
+  "Forme sur 5 matchs : Arsenal 10 pts, Brentford 8 pts.",
+  "Buts attendus par le modèle : 1.8 – 0.9.",
+  "Blessés ou suspendus : Arsenal 0, Brentford 6.",
+  "Météo au coup d'envoi : Couvert, 7 °C, pluie 0 mm, vent 11 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVVD",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 2-1 vs Fulham",
+     "N 1-1 vs Crystal Palace",
+     "V 3-2 vs Man United",
+     "V 4-1 vs Bournemouth",
+     "D 2-4 vs Real Madrid"
+    ]
+   },
+   "away": {
+    "serie": "VNDVN",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 3-1 vs Coventry",
+     "N 0-0 vs Ipswich",
+     "D 1-4 vs Newcastle",
+     "V 2-0 vs Fulham",
+     "N 1-1 vs Man City"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "N. Collins",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Henry",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Hickey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Jensen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Schuster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Wilson",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 7.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 7,
+   "home_wins": 4,
+   "draws": 3,
+   "away_wins": 0,
+   "goals_avg": 2.29
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.800139112204078,
+    "A": 0.9250066749419451
+   },
+   "saison": {
+    "home": {
+     "pour": 1.8,
+     "contre": 1.09
+    },
+    "away": {
+     "pour": 1.68,
+     "contre": 1.59
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.5,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 4.3,
+     "book": "PMU (FR)"
+    },
+    "H": {
+     "price": 1.5,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.48,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.23,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6137432034081262,
+    "D": 0.21234418867915078,
+    "A": 0.17391260791272314
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6354240233986727,
+    "D": 0.2194557262922771,
+    "A": 0.14512025030905026
+   },
+   "plus_de_2_5": 0.512511401716474,
+   "les_deux_marquent": 0.46341518043652463,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Arsenal",
+   "prob": 0.635
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 4,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.487,
+    "best_price": 2.23,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 2.05,
+    "edge_pct": 8.7
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6354,
+   "label": "Victoire Arsenal"
+  },
+  "N": {
+   "p": 0.2195,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1451,
+   "label": "Victoire Brentford"
+  },
+  "1N": {
+   "p": 0.8549,
+   "label": "Arsenal ou nul"
+  },
+  "N2": {
+   "p": 0.3646,
+   "label": "Nul ou Brentford"
+  },
+  "12": {
+   "p": 0.7805,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9283,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.762,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5125,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2915,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.238,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4875,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7085,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8591,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4634,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5366,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8569,
+   "label": "Arsenal marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5348,
+   "label": "Brentford marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2027-01-02T07:44:00+00:00",
+ "sha256": "9e4ecd3011c794dc797f2176da43a73f26bf2ddb22d09589c09b85f40481d618"
+}

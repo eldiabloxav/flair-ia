@@ -1,0 +1,421 @@
+{
+ "match_id": 6004,
+ "match": {
+  "id": 6004,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Nott'm Forest",
+  "away": "Hull",
+  "home_crest": "https://media.api-sports.io/football/teams/65.png",
+  "away_crest": "https://media.api-sports.io/football/teams/64.png",
+  "utc_date": "2027-01-05T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.46755488115818866,
+  "D": 0.277104706047577,
+  "A": 0.2553404127942343
+ },
+ "final_probs": {
+  "H": 0.4719298811581887,
+  "D": 0.277104706047577,
+  "A": 0.2509654127942343
+ },
+ "market_probs": {
+  "H": 0.6053882886935396,
+  "D": 0.22902641283104988,
+  "A": 0.16558529847541062
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Por onde anda Robinio Vaz? O treinador do Hull não o vê desde 19 de dezembro",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/inglaterra/hull-city/por-onde-anda-robinio-vaz-o-treinador-do-hull-nao-o-ve-desde-19-de-dezembro",
+    "published": "2027-01-01T17:32:00+00:00"
+   },
+   {
+    "title": "Derrière la « disparition » de Robinio Vaz, un échec à Hull et un départ très probable",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Derriere-la-disparition-de-robinio-vaz-un-echec-a-hull-et-un-depart-tres-probable/1754124#at_medium=RSS_feeds",
+    "published": "2027-01-01T14:10:33+00:00"
+   },
+   {
+    "title": "Vaz bleibt seit 2 Wochen Hull City fern – Trainer Jakirovic: „Sehr seltsame Situation“",
+    "source": "transfermarkt.de",
+    "link": "https://www.transfermarkt.de/vaz-bleibt-seit-2-wochen-hull-city-fern-trainer-jakirovic-sehr-seltsame-situation-quot-/view/news/493307",
+    "published": "2027-01-01T13:51:23+00:00"
+   },
+   {
+    "title": "Rätselraten bei Hull wegen Stürmer Vaz: \"Ich weiß nicht, wo er ist\"",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/raetselraten-bei-hull-wegen-stuermer-vaz-ich-weiss-nicht-wo-er-ist-1285293/artikel#omrss",
+    "published": "2027-01-01T12:52:52+00:00"
+   },
+   {
+    "title": "Sorprendente confesión del técnico del Hull: \"No sé dónde está Robinio Vaz, no lo veo desde el 19 de diciembre\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/20270101/1004268840/sorprendente-confesion-tecnico-hull-no-robinio-vaz-no-veo-19-diciembre.html",
+    "published": "2027-01-01T10:11:46+00:00"
+   },
+   {
+    "title": "Hull City is speler kwijt: 'Heb hem sinds 19 december niet meer gezien'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/hull-city-is-speler-kwijt-heb-hem-sinds-19-december-niet-meer-gezien",
+    "published": "2027-01-01T09:35:50+00:00"
+   },
+   {
+    "title": "Hull City à la recherche d'un de ses joueurs: l'ancien marseillais Robinio Vaz est introuvable depuis plusieurs jours",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/hull-city-a-la-recherche-d-un-de-ses-joueurs-l-ancien-marseillais-robinio-vaz-est-introuvable-depuis-plusieurs-jours_AV-202701010156.html",
+    "published": "2027-01-01T08:53:46+00:00"
+   },
+   {
+    "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T22:42:19+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.470592023880188,
+  "A": 1.009176583385804
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 25,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Nott'm Forest (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Hull : 7 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 14 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 47%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Le marché voit le match autrement (écart de 14 pts).",
+  "Nott'm Forest (favori) a peu d'enjeu au classement.",
+  "Hull : 7 blessés ou suspendus."
+ ],
+ "why": [
+  "Nott'm Forest est nettement mieux classé à l'Elo (+73 points, terrain compris).",
+  "Forme sur 5 matchs : Nott'm Forest 6 pts, Hull 7 pts.",
+  "Buts attendus par le modèle : 1.5 – 1.0.",
+  "Blessés ou suspendus : Nott'm Forest 1, Hull 7.",
+  "Météo au coup d'envoi : Bruine légère, 6 °C, pluie 0.1 mm, vent 15 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDVNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "N 2-2 vs Newcastle",
+     "D 0-2 vs Man United",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton"
+    ]
+   },
+   "away": {
+    "serie": "DNDVV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-5 vs Leeds",
+     "N 1-1 vs Liverpool",
+     "D 1-2 vs Man City",
+     "V 2-0 vs Tottenham",
+     "V 2-0 vs Bournemouth"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "T. Iroegbunam",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Matazo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. McBurnie",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Mendy",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Morita",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Stroud",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Targett",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 5.9,
+   "pluie_mm": 0.1,
+   "vent_kmh": 14.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 1,
+   "home_wins": 0,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 2.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.470592023880188,
+    "A": 1.009176583385804
+   },
+   "saison": {
+    "home": {
+     "pour": 1.65,
+     "contre": 1.32
+    },
+    "away": {
+     "pour": 1.05,
+     "contre": 1.64
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 6.0,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.9,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 1.53,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.71,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.85,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6053882886935396,
+    "D": 0.22902641283104988,
+    "A": 0.16558529847541062
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.4719298811581887,
+    "D": 0.277104706047577,
+    "A": 0.2509654127942343
+   },
+   "plus_de_2_5": 0.4509865706398182,
+   "les_deux_marquent": 0.4973850061464551,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Nott'm Forest",
+   "prob": 0.472
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 25,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "D",
+    "label": "Match nul",
+    "prob": 0.277,
+    "best_price": 3.9,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 3.61,
+    "edge_pct": 8.1
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4719,
+   "label": "Victoire Nott'm Forest"
+  },
+  "N": {
+   "p": 0.2771,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.251,
+   "label": "Victoire Hull"
+  },
+  "1N": {
+   "p": 0.749,
+   "label": "Nott'm Forest ou nul"
+  },
+  "N2": {
+   "p": 0.5281,
+   "label": "Nul ou Hull"
+  },
+  "12": {
+   "p": 0.7229,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9092,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7155,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.451,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2381,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2845,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.549,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7619,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8939,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4974,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5026,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7686,
+   "label": "Nott'm Forest marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.638,
+   "label": "Hull marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2027-01-02T07:44:57+00:00",
+ "sha256": "b66d9469d30a823096cebecc09ff705348232a1ef943cca4ff3c590540d79081"
+}

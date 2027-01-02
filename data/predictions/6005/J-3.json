@@ -1,0 +1,380 @@
+{
+ "match_id": 6005,
+ "match": {
+  "id": 6005,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Everton",
+  "away": "Aston Villa",
+  "home_crest": "https://media.api-sports.io/football/teams/45.png",
+  "away_crest": "https://media.api-sports.io/football/teams/66.png",
+  "utc_date": "2027-01-05T19:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.2826212619709515,
+  "D": 0.2554664630933815,
+  "A": 0.4619122749356669
+ },
+ "final_probs": {
+  "H": 0.28262126197095155,
+  "D": 0.25546646309338156,
+  "A": 0.46191227493566694
+ },
+ "market_probs": {
+  "H": 0.3352178822462989,
+  "D": 0.26836263044998654,
+  "A": 0.39641948730371446
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": -25
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Calvert-Lewin scoort tegen oude club Everton: 'Ik stond daar namens mijn familie'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/calvert-lewin-scoort-tegen-oude-club-everton-ik-stond-daar-namens-mijn-familie",
+    "published": "2027-01-02T07:34:26+00:00"
+   },
+   {
+    "title": "Dominic Calvert-Lewin: 'My family received death threats' after I left Everton",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50941138/dominic-calvert-lewin-my-family-received-death-threats",
+    "published": "2027-01-02T21:19:19+00:00"
+   },
+   {
+    "title": "No alcanzó con el gol de Alcaraz: Everton perdió el primer partido de 2027 en la Premier",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/leeds-everton-premier-league-goleada-2027_0_qxWk8NLBDA.html",
+    "published": "2027-01-01T22:14:16+00:00"
+   },
+   {
+    "title": "Leeds United, Everton’ı ilk yarıda yıktı!",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2027/01/01/leeds-united-evertoni-ilk-yarida-yikti",
+    "published": "2027-01-01T22:27:24+00:00"
+   },
+   {
+    "title": "Calvert-Lewin marca ao Everton e lembra ameaças: \"Hoje foi mais do que futebol\"",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/inglaterra/leeds/calvert-lewin-revela-ameacas-de-morte-a-familia-hoje-foi-mais-do-que-futebol",
+    "published": "2027-01-01T23:30:00+00:00"
+   },
+   {
+    "title": "3-1: El Leeds duerme en puestos Champions tras pasar por encima del Everton",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20270101/1004268997/leeds-duerme-puestos-champions-pasar-encima-everton.html",
+    "published": "2027-01-01T22:05:31+00:00"
+   },
+   {
+    "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+    "published": "2027-01-01T22:04:00+00:00"
+   },
+   {
+    "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+    "published": "2027-01-01T22:17:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": -25
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.316942172329954,
+  "A": 1.5672204312916518
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 4,
+  "level": "normal",
+  "items": [
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Bruine forte) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 46%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Météo (Bruine forte) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Aston Villa est nettement mieux classé à l'Elo (+79 points, terrain compris).",
+  "Forme sur 5 matchs : Everton 1 pts, Aston Villa 10 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.6.",
+  "Blessés ou suspendus : Everton 1, Aston Villa 0.",
+  "Météo au coup d'envoi : Bruine forte, 6 °C, pluie 1.0 mm, vent 15 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 1-3 vs Leeds",
+     "N 0-0 vs Man City",
+     "D 0-2 vs Sunderland",
+     "D 1-2 vs Nott'm Forest",
+     "D 1-2 vs Brighton"
+    ]
+   },
+   "away": {
+    "serie": "DVVVN",
+    "points_sur_15": 10,
+    "matchs": [
+     "D 2-5 vs Liverpool",
+     "V 2-0 vs Leeds",
+     "V 2-0 vs Chelsea",
+     "V 6-0 vs Coventry",
+     "N 1-1 vs Paris SG"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "C. Norgaard",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine forte",
+   "temp_c": 6.2,
+   "pluie_mm": 1.0,
+   "vent_kmh": 14.8,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 7,
+   "home_wins": 1,
+   "draws": 2,
+   "away_wins": 4,
+   "goals_avg": 2.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.316942172329954,
+    "A": 1.5672204312916518
+   },
+   "saison": {
+    "home": {
+     "pour": 1.28,
+     "contre": 1.58
+    },
+    "away": {
+     "pour": 1.63,
+     "contre": 1.59
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.35,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.4,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 2.77,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.64,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.94,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.3352178822462989,
+    "D": 0.26836263044998654,
+    "A": 0.39641948730371446
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.28262126197095155,
+    "D": 0.25546646309338156,
+    "A": 0.46191227493566694
+   },
+   "plus_de_2_5": 0.5503628042805955,
+   "les_deux_marquent": 0.5789268448713271,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Aston Villa",
+   "prob": 0.462
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 4,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Aston Villa",
+    "prob": 0.462,
+    "best_price": 2.35,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 2.16,
+    "edge_pct": 8.5
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2826,
+   "label": "Victoire Everton"
+  },
+  "N": {
+   "p": 0.2555,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4619,
+   "label": "Victoire Aston Villa"
+  },
+  "1N": {
+   "p": 0.5381,
+   "label": "Everton ou nul"
+  },
+  "N2": {
+   "p": 0.7174,
+   "label": "Nul ou Aston Villa"
+  },
+  "12": {
+   "p": 0.7445,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9376,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7894,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5504,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3268,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2106,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4496,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6732,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8343,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5789,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4211,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7101,
+   "label": "Everton marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8064,
+   "label": "Aston Villa marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2027-01-02T07:44:56+00:00",
+ "sha256": "bd7b8717021ede486f29f7fc7bbff1bb91290e0f34637263cf3937ce03b035d5"
+}
