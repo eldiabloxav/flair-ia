@@ -1,0 +1,389 @@
+{
+ "match_id": 5997,
+ "match": {
+  "id": 5997,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Liverpool",
+  "away": "Coventry",
+  "home_crest": "https://media.api-sports.io/football/teams/40.png",
+  "away_crest": "https://media.api-sports.io/football/teams/1346.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.794040221136755,
+  "D": 0.13124211345330422,
+  "A": 0.07471766540994096
+ },
+ "final_probs": {
+  "H": 0.8027902211367548,
+  "D": 0.1312421134533042,
+  "A": 0.06596766540994094
+ },
+ "market_probs": {
+  "H": 0.779234270983688,
+  "D": 0.1387059556164886,
+  "A": 0.08205977339982332
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 50,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Hull City perd Nobel Mendy, touché aux ischio-jambiers contre Liverpool",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/hull-city-perd-nobel-mendy-touche-aux-ischio-jambiers-contre-liverpool/",
+    "published": "2027-01-02T08:28:47+00:00"
+   },
+   {
+    "title": "Chiesa could still leave Liverpool despite key goal - Iraola",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50937712/federico-chiesa-liverpool-leave",
+    "published": "2027-01-02T20:16:15+00:00"
+   },
+   {
+    "title": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
+    "published": "2027-01-01T22:33:02+00:00"
+   },
+   {
+    "title": "Il Leeds di Muharemovic stende l'Everton e aggancia il Liverpool al 4° posto: Alcaraz non basta a Moyes",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/2027/01/01-153619076/il_leeds_di_muharemovic_stende_l_everton_e_aggancia_il_liverpool_al_4_posto_alcaraz_non_basta_a_moyes/",
+    "published": "2027-01-01T22:10:47+00:00"
+   },
+   {
+    "title": "Leeds déroule face à Everton et s'installe provisoirement à la quatrième place devant Liverpool",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Leeds-deroule-face-a-everton-et-s-installe-provisoirement-a-la-quatrieme-place-devant-liverpool/1754230#at_medium=RSS_feeds",
+    "published": "2027-01-01T22:01:48+00:00"
+   },
+   {
+    "title": "Ryan Gravenberch offered to Bayern Munich amid two Liverpool exit routes – report",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/ryan-gravenberch-offered-bayern-munich-liverpool-exit",
+    "published": "2027-01-01T21:03:10+00:00"
+   },
+   {
+    "title": "Leeds dendert ook in 2027 door en passeert Liverpool",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/calvert-lewin-doet-oude-liefde-pijn-en-houdt-europese-droom-leeds-levend",
+    "published": "2027-01-01T21:54:56+00:00"
+   },
+   {
+    "title": "Il Leeds batte l'Everton 3-1 e aggancia il Liverpool: decisivo Okafor",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-estero/premier-league/2027/01/01-153619070/il_leeds_batte_l_everton_3-1_e_aggancia_il_liverpool_decisivo_okafor/",
+    "published": "2027-01-01T21:59:29+00:00"
+   }
+  ],
+  "applied_points_home": 0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.9233751538201664,
+  "A": 0.8967795206846375
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 28,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Liverpool : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Coventry : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Coventry joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Coventry : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 79%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Liverpool : seulement 2.8 jours de repos.",
+  "Coventry joue le maintien (motivation forte).",
+  "Coventry : seulement 2.8 jours de repos."
+ ],
+ "why": [
+  "Liverpool est nettement mieux classé à l'Elo (+324 points, terrain compris).",
+  "Forme sur 5 matchs : Liverpool 8 pts, Coventry 1 pts.",
+  "Attention : Liverpool : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Liverpool 0, Coventry 4.",
+  "Météo au coup d'envoi : Ciel dégagé, 5 °C, pluie 0 mm, vent 13 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVND",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 5-2 vs Aston Villa",
+     "N 1-1 vs Hull",
+     "V 2-1 vs Tottenham",
+     "N 0-0 vs Leeds",
+     "D 1-2 vs FC Porto"
+    ]
+   },
+   "away": {
+    "serie": "DDNDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 1-3 vs Brentford",
+     "D 1-3 vs Chelsea",
+     "N 1-1 vs Bournemouth",
+     "D 0-6 vs Aston Villa",
+     "D 1-3 vs Man United"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "T. Awoniyi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Eccles",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "F. Onyeka",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "H. Wright",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 4.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 13.0,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.9233751538201664,
+    "A": 0.8967795206846375
+   },
+   "saison": {
+    "home": {
+     "pour": 1.97,
+     "contre": 1.35
+    },
+    "away": {
+     "pour": 1.11,
+     "contre": 1.82
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 11.5,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 7.0,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 1.22,
+     "book": "Unibet (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.779234270983688,
+    "D": 0.1387059556164886,
+    "A": 0.08205977339982332
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.8027902211367548,
+    "D": 0.1312421134533042,
+    "A": 0.06596766540994094
+   },
+   "plus_de_2_5": 0.73427287468677,
+   "les_deux_marquent": 0.548971302874275,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Liverpool",
+   "prob": 0.803
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 28,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.8028,
+   "label": "Victoire Liverpool"
+  },
+  "N": {
+   "p": 0.1312,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.066,
+   "label": "Victoire Coventry"
+  },
+  "1N": {
+   "p": 0.934,
+   "label": "Liverpool ou nul"
+  },
+  "N2": {
+   "p": 0.1972,
+   "label": "Nul ou Coventry"
+  },
+  "12": {
+   "p": 0.8688,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9748,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8975,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7343,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.5305,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1025,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2657,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.4695,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6641,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.549,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.451,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9483,
+   "label": "Liverpool marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5755,
+   "label": "Coventry marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2027-01-02T09:44:06+00:00",
+ "sha256": "5bbd5c3c1618d2146546f4a4e899c100817377ca006d1dba0a3a8d11811df11f"
+}
