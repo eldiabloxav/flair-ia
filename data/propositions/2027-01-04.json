@@ -1,0 +1,18 @@
+{
+ "day": "2027-01-04",
+ "items": [
+  {
+   "source": "moyen",
+   "match_id": 6207,
+   "match": "Betis - Alaves",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-04T20:00:00+00:00",
+   "selection": "HD",
+   "label": "Betis ou nul (1N)",
+   "prob": 0.795,
+   "price": null,
+   "noted_at": "2027-01-02T20:10:56+00:00"
+  }
+ ],
+ "combos": []
+}

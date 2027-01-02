@@ -1,0 +1,396 @@
+{
+ "match_id": 6207,
+ "match": {
+  "id": 6207,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Betis",
+  "away": "Alaves",
+  "home_crest": "https://media.api-sports.io/football/teams/543.png",
+  "away_crest": "https://media.api-sports.io/football/teams/542.png",
+  "utc_date": "2027-01-04T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5753145209173007,
+  "D": 0.22010097659316283,
+  "A": 0.20458450248953647
+ },
+ "final_probs": {
+  "H": 0.5753145209173007,
+  "D": 0.22010097659316283,
+  "A": 0.20458450248953647
+ },
+ "market_probs": {
+  "H": 0.5684852322225582,
+  "D": 0.22632901517057355,
+  "A": 0.20518575260686817
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Pellegrini habla abiertamente sobre su renovación en el Betis",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/betis/20270102/1004269119/pellegrini-habla-abiertamente-sobre-renovacion-betis.html",
+    "published": "2027-01-02T12:10:56+00:00"
+   },
+   {
+    "title": "Le Betis réclame 60 M€ pour Abde Ezzalzouli",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a5878324326167992065-le-betis-reclame-60-meur-pour-abde-ezzalzouli",
+    "published": "2027-01-02T13:22:11+00:00"
+   },
+   {
+    "title": "Lo Celso aumenta las cargas de trabajo en el primer entrenamiento del año del Betis",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/betis/20270101/1004268971/celso-aumenta-cargas-trabajo-primer-entrenamiento-ano-betis.html",
+    "published": "2027-01-01T20:40:04+00:00"
+   },
+   {
+    "title": "El Betis, tranquilo ante el ruido sobre el futuro de Antony",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/betis/20270101/1004268965/betis-tranquilo-ruido-sobre-futuro-antony.html",
+    "published": "2027-01-01T19:51:42+00:00"
+   },
+   {
+    "title": "Deossa cierra 2026 siendo el mejor jugador del Betis en diciembre",
+    "source": "feeds.as.com",
+    "link": "https://colombia.as.com/futbol/colombianos-por-el-mundo/deossa-cierra-2026-siendo-el-mejor-jugador-del-betis-en-diciembre-f202612-n/",
+    "published": "2026-12-31T21:07:17+00:00"
+   },
+   {
+    "title": "El Betis vuelve al trabajo sin Antony ni Ceballos",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/el-betis-vuelve-al-trabajo-sin-antony-ni-ceballos-f202612-n/",
+    "published": "2026-12-30T10:44:45+00:00"
+   },
+   {
+    "title": "El Betis logra la triple corona",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/el-betis-logra-la-triple-corona-f202612-n/",
+    "published": "2026-12-29T20:03:22+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7801150209263965,
+  "A": 1.281877742224597
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Betis (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Alaves est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Alaves : 5 blessés ou suspendus"
+   },
+   {
+    "item": "qualité des données",
+    "points": 8,
+    "text": "Les deux modèles internes divergent (15.4 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 58%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Les deux modèles internes divergent (15.4 pts).",
+  "Betis (favori) a peu d'enjeu au classement.",
+  "Alaves est invaincu sur ses 4 derniers matchs.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Betis est nettement mieux classé à l'Elo (+179 points, terrain compris).",
+  "Forme sur 5 matchs : Betis 5 pts, Alaves 11 pts.",
+  "Buts attendus par le modèle : 1.8 – 1.3.",
+  "Blessés ou suspendus : Betis 0, Alaves 5.",
+  "Météo au coup d'envoi : Ciel dégagé, 16 °C, pluie 0 mm, vent 3 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNNVD",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 1-2 vs Ath Bilbao",
+     "N 1-1 vs Santander",
+     "N 0-0 vs Como",
+     "V 6-5 vs Ath Madrid",
+     "D 0-1 vs Vallecano"
+    ]
+   },
+   "away": {
+    "serie": "VNNVV",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-0 vs Elche",
+     "N 3-3 vs Levante",
+     "N 2-2 vs Espanol",
+     "V 2-1 vs Real Madrid",
+     "V 3-1 vs La Coruna"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "F. Garces",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Guevara",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "H. Novoa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Rebbach",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Rodriguez",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 16.3,
+   "pluie_mm": 0.0,
+   "vent_kmh": 3.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 3,
+   "away_wins": 2,
+   "goals_avg": 1.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.7801150209263965,
+    "A": 1.281877742224597
+   },
+   "saison": {
+    "home": {
+     "pour": 1.61,
+     "contre": 1.84
+    },
+    "away": {
+     "pour": 1.59,
+     "contre": 1.33
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.5,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 4.2,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.68,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.57,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.04,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5684852322225582,
+    "D": 0.22632901517057355,
+    "A": 0.20518575260686817
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5753145209173007,
+    "D": 0.22010097659316283,
+    "A": 0.20458450248953647
+   },
+   "plus_de_2_5": 0.5905507265267724,
+   "les_deux_marquent": 0.5684038002074545,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Betis",
+   "prob": 0.575
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5753,
+   "label": "Victoire Betis"
+  },
+  "N": {
+   "p": 0.2201,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2046,
+   "label": "Victoire Alaves"
+  },
+  "1N": {
+   "p": 0.7954,
+   "label": "Betis ou nul"
+  },
+  "N2": {
+   "p": 0.4247,
+   "label": "Nul ou Alaves"
+  },
+  "12": {
+   "p": 0.7799,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9499,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8132,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5906,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3666,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1868,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4094,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6334,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8047,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5684,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4316,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8593,
+   "label": "Betis marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.659,
+   "label": "Alaves marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-2",
+ "published_at": "2027-01-02T20:15:10+00:00",
+ "sha256": "f5084e1e09b9fd9fdb837d99e24631f84229a5d304f4f1c4dcf592066891f45e"
+}

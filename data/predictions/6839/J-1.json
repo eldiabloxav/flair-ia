@@ -1,0 +1,356 @@
+{
+ "match_id": 6839,
+ "match": {
+  "id": 6839,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Lens",
+  "away": "Paris SG",
+  "home_crest": "https://media.api-sports.io/football/teams/116.png",
+  "away_crest": "https://media.api-sports.io/football/teams/85.png",
+  "utc_date": "2027-01-03T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.18734532496349654,
+  "D": 0.20363961241715328,
+  "A": 0.6090150626193502
+ },
+ "final_probs": {
+  "H": 0.18734532496349654,
+  "D": 0.20363961241715328,
+  "A": 0.6090150626193502
+ },
+ "market_probs": {
+  "H": 0.18888084207184594,
+  "D": 0.20024504211351302,
+  "A": 0.610874115814641
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "PSG : pas de sentiment de revanche pour Luis Enrique face à Lens",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8329367707573152160-psg-pas-de-sentiment-de-revanche-pour-luis-enrique-face-a-lens",
+    "published": "2027-01-02T16:24:15+00:00"
+   },
+   {
+    "title": "Thauvin confirme avoir refusé des offres pour quitter Lens cet hiver",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Video/Ligue-1-thauvin-confirme-avoir-refuse-des-offres-pour-quitter-le-club-cet-hiver/20248560#at_medium=RSS_feeds",
+    "published": "2027-01-02T15:39:00+00:00"
+   },
+   {
+    "title": "Mercato Lens : “On a eu des offres et on les a refusées”, Thauvin écarte les rumeurs de départ",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/transferts/video-mercato-lens-on-a-eu-des-offres-et-on-les-a-refusees-thauvin-ecarte-les-rumeurs-de-depart_VN-202701020192.html",
+    "published": "2027-01-02T13:50:10+00:00"
+   },
+   {
+    "title": "Mercato: Thauvin révèle avoir repoussé \"des offres\" cet hiver pour rester à Lens",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/clubs/rc-lens/mercato-thauvin-revele-avoir-repousse-des-offres-cet-hiver-pour-rester-a-lens_AV-202701020193.html",
+    "published": "2027-01-02T13:52:45+00:00"
+   },
+   {
+    "title": "Luis Enrique, avant le déplacement du PSG à Lens : « On va clairement voir qui a trop mangé à Noël »",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Luis-enrique-avant-le-deplacement-du-psg-a-lens-on-va-clairement-voir-qui-a-trop-mange-a-noel/1754274#at_medium=RSS_feeds",
+    "published": "2027-01-02T13:17:20+00:00"
+   },
+   {
+    "title": "Pas de nouveaux blessés dans l'effectif du PSG avant le déplacement à Lens en Ligue 1",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Pas-de-nouveaux-blesses-dans-l-effectif-du-psg-avant-le-deplacement-a-lens-en-ligue-1/1754254#at_medium=RSS_feeds",
+    "published": "2027-01-02T10:42:09+00:00"
+   },
+   {
+    "title": "DIRECT. PSG: suivez la conférence de presse de Luis Enrique avant le match contre Lens",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/direct-psg-suivez-la-conference-de-presse-de-luis-enrique-avant-le-match-contre-lens_LS-202701020114.html",
+    "published": "2027-01-02T09:18:43+00:00"
+   },
+   {
+    "title": "Ricordate Ivanovic? Il Lens si fece beffe della Lazio, ma dopo 6 mesi flop lo rimanda al Benfica",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/ricordate-ivanovic-lens-beffe-lazio-6-flop-rimanda-benfica-2308889",
+    "published": "2027-01-02T07:35:06+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2651974231118321,
+  "A": 1.8515792281564964
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 8,
+  "level": "normal",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 8,
+    "text": "Les deux modèles internes divergent (16.3 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 61%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Les deux modèles internes divergent (16.3 pts)."
+ ],
+ "why": [
+  "Paris SG est nettement mieux classé à l'Elo (+208 points, terrain compris).",
+  "Forme sur 5 matchs : Lens 9 pts, Paris SG 11 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.9.",
+  "Météo au coup d'envoi : Couvert, 2 °C, pluie 0 mm, vent 19 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVDVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 2-1 vs Nice",
+     "V 4-0 vs Bodø/Glimt",
+     "D 0-1 vs Le Havre",
+     "V 5-2 vs Angers",
+     "D 1-3 vs RB Leipzig"
+    ]
+   },
+   "away": {
+    "serie": "VNVVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-0 vs Paris FC",
+     "N 1-1 vs Aston Villa",
+     "V 2-0 vs Toulouse",
+     "V 2-0 vs Lorient",
+     "N 2-2 vs Roma"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 2.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 19.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 6,
+   "goals_avg": 2.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2651974231118321,
+    "A": 1.8515792281564964
+   },
+   "saison": {
+    "home": {
+     "pour": 1.82,
+     "contre": 1.37
+    },
+    "away": {
+     "pour": 2.52,
+     "contre": 1.12
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.53,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.7,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 5.0,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.18888084207184594,
+    "D": 0.20024504211351302,
+    "A": 0.610874115814641
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.18734532496349654,
+    "D": 0.20363961241715328,
+    "A": 0.6090150626193502
+   },
+   "plus_de_2_5": 0.6024517325571983,
+   "les_deux_marquent": 0.558824779873731,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Paris SG",
+   "prob": 0.609
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 8,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1873,
+   "label": "Victoire Lens"
+  },
+  "N": {
+   "p": 0.2036,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.609,
+   "label": "Victoire Paris SG"
+  },
+  "1N": {
+   "p": 0.391,
+   "label": "Lens ou nul"
+  },
+  "N2": {
+   "p": 0.8127,
+   "label": "Nul ou Paris SG"
+  },
+  "12": {
+   "p": 0.7964,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9555,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8178,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6025,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3789,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1822,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3975,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6211,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7953,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5588,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4412,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6423,
+   "label": "Lens marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8721,
+   "label": "Paris SG marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-02T20:13:42+00:00",
+ "sha256": "e5f1e564157b99a4c4e24dec80fe199bfd0821f5084f8399b4c51c413995b77d"
+}

@@ -1,0 +1,416 @@
+{
+ "match_id": 6430,
+ "match": {
+  "id": 6430,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Bologna",
+  "away": "Juventus",
+  "home_crest": "https://media.api-sports.io/football/teams/500.png",
+  "away_crest": "https://media.api-sports.io/football/teams/496.png",
+  "utc_date": "2027-01-03T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3064438805163588,
+  "D": 0.2705880698350085,
+  "A": 0.4229680496486327
+ },
+ "final_probs": {
+  "H": 0.3108188805163588,
+  "D": 0.2705880698350085,
+  "A": 0.4185930496486327
+ },
+ "market_probs": {
+  "H": 0.23587444864040602,
+  "D": 0.2818151116023456,
+  "A": 0.48231043975724824
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Pronostico Bologna-Juventus, Palladino sfida la storia: una sola vittoria negli ultimi 26 anni",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/scommesse/pronostici/pronostico-bologna-juventus-2309026",
+    "published": "2027-01-02T19:45:00+00:00"
+   },
+   {
+    "title": "« Personne ne l'a demandé » : malgré l'intérêt du PSG, Luciano Spalletti assure que la Juventus n'a pas été approchée pour un transfert de Kenan Yildiz",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/-personne-ne-l-a-demande-malgre-l-interet-du-psg-luciano-spalletti-assure-que-la-juventus-n-a-pas-ete-approchee-pour-un-transfert-de-kenan-yildiz/1754337#at_medium=RSS_feeds",
+    "published": "2027-01-02T17:44:01+00:00"
+   },
+   {
+    "title": "Torino, infortunio per Patterson: le prime sensazioni in vista del derby con la Juventus",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/torino-infortunio-patterson-prime-sensazioni-vista-derby-juventus-2309055",
+    "published": "2027-01-02T17:12:06+00:00"
+   },
+   {
+    "title": "Spalletti: ‘Nobody asked Juventus for Kenan Yildiz, he might start with Bologna’",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/spalletti-nobody-asked-juventus-kenan-yildiz/",
+    "published": "2027-01-02T16:27:15+00:00"
+   },
+   {
+    "title": "Spalletti: \"Yildiz? Non ce lo hanno chiesto ma vi spiego. Autodisciplina Juve, Bologna interroga\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2027/01/02-153624934/spalletti_yildiz_non_ce_lo_hanno_chiesto_ma_vi_spiego_autodisciplina_juve_bologna_interroga/",
+    "published": "2027-01-02T16:00:00+00:00"
+   },
+   {
+    "title": "Juventus : Luciano Spalletti refroidit le PSG dans le dossier Kenan Yildiz",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a5290189896029252241-juventus-luciano-spalletti-refroidit-le-psg-dans-le-dossier-kenan-yildiz",
+    "published": "2027-01-02T16:16:09+00:00"
+   },
+   {
+    "title": "Abate espulso al 45' di Torino-Venezia: il tecnico salterà il suo primo derby con la Juventus",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/abate-espulso-45-torino-venezia-tecnico-saltera-derby-juventus-2309022",
+    "published": "2027-01-02T14:53:48+00:00"
+   },
+   {
+    "title": "Spalletti, diretta conferenza Bologna-Juventus: le dichiarazioni",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2027/01/02-153624934/spalletti_diretta_conferenza_bologna-juventus_le_dichiarazioni/",
+    "published": "2027-01-02T14:30:02+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "0-1",
+ "expected_goals": {
+  "H": 1.030865551218709,
+  "A": 1.3379113359508503
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 22,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Juventus (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Bologna : 6 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (7 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Écart notable avec le marché (7 pts).",
+  "Juventus (favori) a peu d'enjeu au classement.",
+  "Pas de favori net : résultat très ouvert.",
+  "4 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Bologna 8 pts, Juventus 9 pts.",
+  "Buts attendus par le modèle : 1.0 – 1.3.",
+  "Blessés ou suspendus : Bologna 6, Juventus 0.",
+  "Météo au coup d'envoi : Partiellement nuageux, 4 °C, pluie 0 mm, vent 6 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDVNN",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 3-1 vs Fiorentina",
+     "D 1-2 vs Como",
+     "V 1-0 vs Roma",
+     "N 0-0 vs Venezia",
+     "N 1-1 vs Udinese"
+    ]
+   },
+   "away": {
+    "serie": "VDVVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 3-0 vs Roma",
+     "D 1-2 vs Monza",
+     "V 5-1 vs Hapoel Beer Sheva",
+     "V 4-0 vs Udinese",
+     "D 0-3 vs Como"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "R. Alhassane",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Dovbyk",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Enem",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Ferguson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Gillier",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Holm",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 4.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 6.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 4,
+   "away_wins": 2,
+   "goals_avg": 2.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.030865551218709,
+    "A": 1.3379113359508503
+   },
+   "saison": {
+    "home": {
+     "pour": 1.6,
+     "contre": 1.44
+    },
+    "away": {
+     "pour": 1.5,
+     "contre": 0.74
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.98,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.45,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.9,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 2.04,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.57,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.23587444864040602,
+    "D": 0.2818151116023456,
+    "A": 0.48231043975724824
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.3108188805163588,
+    "D": 0.2705880698350085,
+    "A": 0.4185930496486327
+   },
+   "plus_de_2_5": 0.42211277045156226,
+   "les_deux_marquent": 0.47433487998934765,
+   "score_probable": "0-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Juventus",
+   "prob": 0.419
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 22,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Bologna",
+    "prob": 0.311,
+    "best_price": 3.9,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 3.22,
+    "edge_pct": 21.2
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3108,
+   "label": "Victoire Bologna"
+  },
+  "N": {
+   "p": 0.2706,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4186,
+   "label": "Victoire Juventus"
+  },
+  "1N": {
+   "p": 0.5814,
+   "label": "Bologna ou nul"
+  },
+  "N2": {
+   "p": 0.6892,
+   "label": "Nul ou Juventus"
+  },
+  "12": {
+   "p": 0.7294,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9092,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6819,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4221,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2148,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3181,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5779,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7852,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.908,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4743,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5257,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.655,
+   "label": "Bologna marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7285,
+   "label": "Juventus marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-02T20:15:10+00:00",
+ "sha256": "a21f0b43a7eaa4773fb116aebbfcf1cffff5c6a1424263656175912ea62186f7"
+}
