@@ -348,6 +348,18 @@
    "prob": 0.8446,
    "price": null,
    "noted_at": "2027-01-01T23:11:53+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6000,
+   "match": "Chelsea - Newcastle",
+   "competition": "Premier League",
+   "utc_date": "2027-01-03T14:00:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8442,
+   "price": null,
+   "noted_at": "2027-01-02T02:12:33+00:00"
   }
  ],
  "combos": [
@@ -615,6 +627,37 @@
     "2027-01-03T14:00:00+00:00"
    ],
    "noted_at": "2027-01-01T23:11:53+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6430,
+     "-4.5"
+    ],
+    [
+     6208,
+     "+0.5"
+    ],
+    [
+     6205,
+     "EXT_MARQUE"
+    ],
+    [
+     6831,
+     "-4.5"
+    ],
+    [
+     6001,
+     "-4.5"
+    ],
+    [
+     6000,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.451,
+   "noted_at": "2027-01-02T02:12:33+00:00"
   }
  ]
 }

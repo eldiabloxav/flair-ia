@@ -576,6 +576,18 @@
    "prob": 0.873,
    "price": null,
    "noted_at": "2027-01-01T22:12:03+00:00"
+  },
+  {
+   "source": "sur",
+   "match_id": 5997,
+   "match": "Liverpool - Coventry",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "H",
+   "label": "Liverpool gagne",
+   "prob": 0.797,
+   "price": 1.22,
+   "noted_at": "2027-01-02T02:12:33+00:00"
   }
  ],
  "combos": [
@@ -1084,6 +1096,25 @@
    ],
    "prob": 0.69,
    "noted_at": "2027-01-01T22:12:03+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     6834,
+     "HD"
+    ],
+    [
+     5994,
+     "HD"
+    ],
+    [
+     6425,
+     "DA"
+    ]
+   ],
+   "prob": 0.619,
+   "noted_at": "2027-01-02T02:12:33+00:00"
   }
  ]
 }
