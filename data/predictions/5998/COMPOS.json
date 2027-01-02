@@ -1,0 +1,555 @@
+{
+ "match_id": 5998,
+ "match": {
+  "id": 5998,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Nott'm Forest",
+  "away": "Fulham",
+  "home_crest": "https://media.api-sports.io/football/teams/65.png",
+  "away_crest": "https://media.api-sports.io/football/teams/36.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5215543736193212,
+  "D": 0.2630708819298385,
+  "A": 0.21537474445084026
+ },
+ "final_probs": {
+  "H": 0.47562499999999996,
+  "D": 0.29,
+  "A": 0.234375
+ },
+ "market_probs": {
+  "H": 0.5122045876354804,
+  "D": 0.27558049644613175,
+  "A": 0.21221491591838773
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.48,
+   "D": 0.29,
+   "A": 0.23
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.48,
+     "D": 0.29,
+     "A": 0.23
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": -15,
+      "data_ref": "elo.rating_home",
+      "reason": "Fulham, en zone rouge, a une motivation forte pour éviter la relégation malgré des absences majeures."
+     },
+     {
+      "direction": "draw",
+      "points": 3,
+      "data_ref": "confrontations.btts",
+      "reason": "Les confrontations récentes montrent une tendance aux matchs avec plus de 2,5 buts."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "draw",
+      "points": 5,
+      "data_ref": "forme_domicile[4]",
+      "reason": "Nott'm Forest n'a pas gagné depuis 5 matchs et affiche une forme irrégulière à domicile."
+     }
+    ],
+    "arguments": [
+     "Nott'm Forest, favori, manque de rythme offensif (2 matchs nuls en 5) et n'a que 2,8 jours de repos.",
+     "Fulham, en difficulté au classement, a 4 absences majeures mais une forte motivation pour éviter la relégation.",
+     "Les deux équipes partagent une forme défensive fragile (confrontations avec 2,33 buts de moyenne)."
+    ],
+    "doubts": [
+     "L'absence de plusieurs joueurs clés pourrait déséquilibrer les compositions tactiques des deux équipes.",
+     "La fatigue accumulée (2,8 jours de repos) pourrait favoriser une rencontre ouverte et imprévisible.",
+     "Les rumeurs de changement d'entraîneur à Fulham pourraient perturber la préparation mentale de l'équipe."
+    ],
+    "summary": "Nott'm Forest, 13e, affiche une forme en dents de scie (2 nuls, 2 défaites, 1 victoire en 5 matchs) avec un manque de constance offensive. Fulham, 18e, en crise sportive et managériale, a perdu 4 joueurs importants mais doit absolument gagner pour éviter la relégation. Les xG (1.60 vs 0.96) favorisent Forest, mais les absences et la motivation de Fulham créent un équilibre incertain. Les cotes suggèrent un match serré (1.95 pour le nul) avec une probabilité élevée de buts (>1,5). Verdict : match tendu avec une légère préférence pour le nul, mais le score exact reste difficile à prédire.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.45,
+     "BTTS": 0.61
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.48,
+     "D": 0.29,
+     "A": 0.23
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": -15,
+      "data_ref": "elo.rating_home",
+      "reason": "Fulham, en zone rouge, a une motivation forte pour éviter la relégation malgré des absences majeures."
+     },
+     {
+      "direction": "draw",
+      "points": 3,
+      "data_ref": "confrontations.btts",
+      "reason": "Les confrontations récentes montrent une tendance aux matchs avec plus de 2,5 buts."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "draw",
+      "points": 5,
+      "data_ref": "forme_domicile[4]",
+      "reason": "Nott'm Forest n'a pas gagné depuis 5 matchs et affiche une forme irrégulière à domicile."
+     }
+    ],
+    "arguments": [
+     "Nott'm Forest, favori, manque de rythme offensif (2 matchs nuls en 5) et n'a que 2,8 jours de repos.",
+     "Fulham, en difficulté au classement, a 4 absences majeures mais une forte motivation pour éviter la relégation.",
+     "Les deux équipes partagent une forme défensive fragile (confrontations avec 2,33 buts de moyenne)."
+    ],
+    "doubts": [
+     "L'absence de plusieurs joueurs clés pourrait déséquilibrer les compositions tactiques des deux équipes.",
+     "La fatigue accumulée (2,8 jours de repos) pourrait favoriser une rencontre ouverte et imprévisible.",
+     "Les rumeurs de changement d'entraîneur à Fulham pourraient perturber la préparation mentale de l'équipe."
+    ],
+    "summary": "Nott'm Forest, 13e, affiche une forme en dents de scie (2 nuls, 2 défaites, 1 victoire en 5 matchs) avec un manque de constance offensive. Fulham, 18e, en crise sportive et managériale, a perdu 4 joueurs importants mais doit absolument gagner pour éviter la relégation. Les xG (1.60 vs 0.96) favorisent Forest, mais les absences et la motivation de Fulham créent un équilibre incertain. Les cotes suggèrent un match serré (1.95 pour le nul) avec une probabilité élevée de buts (>1,5). Verdict : match tendu avec une légère préférence pour le nul, mais le score exact reste difficile à prédire.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.45,
+     "BTTS": 0.61
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.48,
+   "D": 0.29,
+   "A": 0.23
+  },
+  "raw_average": {
+   "H": 0.48,
+   "D": 0.29,
+   "A": 0.23
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Watch Nottingham Forest vs Fulham: Free Streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-nottingham-forest-vs-fulham-premier-league-2026-27",
+    "published": "2027-01-02T12:25:00+00:00"
+   },
+   {
+    "title": "Fulham, Carrick possibile candidato per la panchina: Arbeloa rischia l'esonero",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/fulham-carrick-possibile-candidato-panchina-arbeloa-rischia-esonero-2308635",
+    "published": "2026-12-31T11:56:02+00:00"
+   },
+   {
+    "title": "Arsenal edge past Fulham to go six clear as pressure heaps on Arbeloa",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/fulham-vs-arsenal/report/559618",
+    "published": "2026-12-30T21:28:00+00:00"
+   },
+   {
+    "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T22:42:19+00:00"
+   },
+   {
+    "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T22:28:49+00:00"
+   },
+   {
+    "title": "Nottingham Forest négocie une arrivée à 47 M€",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8106881086158459129-nottingham-forest-negocie-une-arrivee-a-47-meur",
+    "published": "2026-12-30T21:19:16+00:00"
+   },
+   {
+    "title": "Fulham-Arsenal: la relance à la main totalement dingue de Raya pour offrir un but aux Gunners",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/fulham-arsenal-la-relance-a-la-main-totalement-dingue-de-raya-pour-offrir-un-but-aux-gunners_AV-202612300540.html",
+    "published": "2026-12-30T22:01:33+00:00"
+   },
+   {
+    "title": "Vainqueur à Fulham sans briller, Arsenal reprend 6 points d'avance sur Manchester City en tête de la Premier League",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Vainqueur-a-fulham-sans-briller-arsenal-reprend-6-points-d-avance-sur-manchester-city/1753943#at_medium=RSS_feeds",
+    "published": "2026-12-30T21:41:08+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.595843238484767,
+  "A": 0.9557140987350243
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 34,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Nott'm Forest : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Fulham : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Nott'm Forest (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fulham joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Fulham : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Nott'm Forest : seulement 2.8 jours de repos.",
+  "Fulham joue le maintien (motivation forte).",
+  "Nott'm Forest (favori) a peu d'enjeu au classement.",
+  "Confrontations directes : l'outsider a gagné 4 des 6 derniers duels."
+ ],
+ "why": [
+  "Nott'm Forest est nettement mieux classé à l'Elo (+112 points, terrain compris).",
+  "Forme sur 5 matchs : Nott'm Forest 6 pts, Fulham 1 pts.",
+  "Attention : Nott'm Forest : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Nott'm Forest 1, Fulham 4.",
+  "Météo au coup d'envoi : Couvert, 4 °C, pluie 0 mm, vent 7 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NDVNN",
+    "points_sur_15": 6,
+    "matchs": [
+     "N 2-2 vs Newcastle",
+     "D 0-2 vs Man United",
+     "V 2-1 vs Everton",
+     "N 2-2 vs Sunderland",
+     "N 0-0 vs Brighton"
+    ]
+   },
+   "away": {
+    "serie": "DDDDN",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 1-2 vs Arsenal",
+     "D 0-4 vs Brighton",
+     "D 0-3 vs Leeds",
+     "D 0-2 vs Brentford",
+     "N 2-2 vs Everton"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "N. Savona",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "O. Bobb",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. King",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Lecomte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Sessegnon",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 4.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 6.8,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 4,
+   "goals_avg": 2.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.595843238484767,
+    "A": 0.9557140987350243
+   },
+   "saison": {
+    "home": {
+     "pour": 1.65,
+     "contre": 1.32
+    },
+    "away": {
+     "pour": 1.28,
+     "contre": 1.79
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.25,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.5,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.87,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.85,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.71,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5122045876354804,
+    "D": 0.27558049644613175,
+    "A": 0.21221491591838773
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.47562499999999996,
+    "D": 0.29,
+    "A": 0.234375
+   },
+   "plus_de_2_5": 0.4693417858119807,
+   "les_deux_marquent": 0.4955122356536791,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Nott'm Forest",
+   "prob": 0.476
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 34,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Nott'm Forest, 13e, affiche une forme en dents de scie (2 nuls, 2 défaites, 1 victoire en 5 matchs) avec un manque de constance offensive. Fulham, 18e, en crise sportive et managériale, a perdu 4 joueurs importants mais doit absolument gagner pour éviter la relégation. Les xG (1.60 vs 0.96) favorisent Forest, mais les absences et la motivation de Fulham créent un équilibre incertain. Les cotes suggèrent un match serré (1.95 pour le nul) avec une probabilité élevée de buts (>1,5). Verdict : match tendu avec une légère préférence pour le nul, mais le score exact reste difficile à prédire."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4756,
+   "label": "Victoire Nott'm Forest"
+  },
+  "N": {
+   "p": 0.29,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2344,
+   "label": "Victoire Fulham"
+  },
+  "1N": {
+   "p": 0.7656,
+   "label": "Nott'm Forest ou nul"
+  },
+  "N2": {
+   "p": 0.5244,
+   "label": "Nul ou Fulham"
+  },
+  "12": {
+   "p": 0.71,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9153,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7298,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4693,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2535,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2702,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5307,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7465,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8842,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4955,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5045,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7993,
+   "label": "Nott'm Forest marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6115,
+   "label": "Fulham marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.48,
+   "N": 0.29,
+   "2": 0.23,
+   "1N": 0.77,
+   "N2": 0.52,
+   "12": 0.71,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.61,
+   "BTTS_N": 0.39
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2027-01-02T14:46:11+00:00",
+ "sha256": "036559eac0265808c230f8d6dbed53168edb7260310101b98e142c0485bb01f5"
+}

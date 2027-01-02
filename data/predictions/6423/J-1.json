@@ -1,0 +1,384 @@
+{
+ "match_id": 6423,
+ "match": {
+  "id": 6423,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Como",
+  "away": "Lecce",
+  "home_crest": "https://media.api-sports.io/football/teams/895.png",
+  "away_crest": "https://media.api-sports.io/football/teams/867.png",
+  "utc_date": "2027-01-03T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7753208709612014,
+  "D": 0.16037844146279498,
+  "A": 0.06430068757600356
+ },
+ "final_probs": {
+  "H": 0.7709458709612015,
+  "D": 0.160378441462795,
+  "A": 0.06867568757600358
+ },
+ "market_probs": {
+  "H": 0.763319907248556,
+  "D": 0.1459458396256723,
+  "A": 0.09073425312577177
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "OFICIAL: São Paulo anuncia Patrick como reforço para a defesa",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/mercado/transferencias/oficial-sao-paulo-anuncia-patrick-como-reforco-para-a-defesa",
+    "published": "2027-01-02T12:35:58+00:00"
+   },
+   {
+    "title": "Peio Canales ya está inscrito como jugador del primer equipo del Athletic",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20270102/1004269128/peio-canales-inscrito-jugador-primer-equipo-athletic.html",
+    "published": "2027-01-02T12:38:59+00:00"
+   },
+   {
+    "title": "Lecce, la conferenza stampa di Calabro alla vigilia della trasferta di Como",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/lecce-conferenza-stampa-calabro-vigilia-trasferta-como-2308931",
+    "published": "2027-01-02T11:30:00+00:00"
+   },
+   {
+    "title": "Con Stankovic, il Pisa si rilancia: occhi su Cristian Shpendi. E piace Dossena del Como",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-b/stankovic-pisa-rilancia-occhi-cristian-shpendi-piace-dossena-como-2308921",
+    "published": "2027-01-02T11:34:42+00:00"
+   },
+   {
+    "title": "Como-Lecce: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/02-153622429/como-lecce_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2027-01-02T08:41:37+00:00"
+   },
+   {
+    "title": "¿A qué hora es el Espanyol - Barcelona? Horario, TV, canal y cómo ver online LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/a-que-hora-es-el-espanyol-barcelona-horario-tv-canal-y-como-ver-online-laliga-ea-sports-f202701-n/",
+    "published": "2027-01-02T08:48:37+00:00"
+   },
+   {
+    "title": "“Como me defraudes, te suspendo”: Mou, Manzano, Funes… del aula al banquillo",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/como-me-defraudes-te-suspendo-mou-manzano-funes-del-aula-al-banquillo-f202701-n/",
+    "published": "2027-01-02T07:51:40+00:00"
+   },
+   {
+    "title": "Sem concessões: entenda como rigidez norteia negociações com elenco do Botafogo para 2027",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/02/sem-concessoes-entenda-como-rigidez-norteia-negociacoes-com-elenco-do-botafogo-para-2027.ghtml",
+    "published": "2027-01-02T07:00:00+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.939652986026331,
+  "A": 0.584171486299581
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 16,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Lecce joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Lecce : 4 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Bruine forte) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 78%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Lecce joue le maintien (motivation forte).",
+  "Lecce : 4 blessés ou suspendus.",
+  "Météo (Bruine forte) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Como est nettement mieux classé à l'Elo (+371 points, terrain compris).",
+  "Forme sur 5 matchs : Como 8 pts, Lecce 3 pts.",
+  "Buts attendus par le modèle : 1.9 – 0.6.",
+  "Blessés ou suspendus : Como 0, Lecce 4.",
+  "Météo au coup d'envoi : Bruine forte, 21 °C, pluie 1.2 mm, vent 4 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVNDV",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs Milan",
+     "V 2-1 vs Bologna",
+     "N 0-0 vs Betis",
+     "D 0-2 vs Monza",
+     "V 3-0 vs Juventus"
+    ]
+   },
+   "away": {
+    "serie": "DDVDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-5 vs Inter",
+     "D 0-1 vs Sassuolo",
+     "V 1-0 vs Napoli",
+     "D 1-2 vs Atalanta",
+     "D 0-3 vs Lazio"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "M. Berisha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Gandelman",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Ilic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Pierotti",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine forte",
+   "temp_c": 20.9,
+   "pluie_mm": 1.2,
+   "vent_kmh": 3.8,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 4,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.939652986026331,
+    "A": 0.584171486299581
+   },
+   "saison": {
+    "home": {
+     "pour": 1.56,
+     "contre": 1.28
+    },
+    "away": {
+     "pour": 1.26,
+     "contre": 1.82
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 9.75,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 6.25,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.25,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.763319907248556,
+    "D": 0.1459458396256723,
+    "A": 0.09073425312577177
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7709458709612015,
+    "D": 0.160378441462795,
+    "A": 0.06867568757600358
+   },
+   "plus_de_2_5": 0.4622747306648231,
+   "les_deux_marquent": 0.2830117788166657,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Como",
+   "prob": 0.771
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 16,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7709,
+   "label": "Victoire Como"
+  },
+  "N": {
+   "p": 0.1604,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0687,
+   "label": "Victoire Lecce"
+  },
+  "1N": {
+   "p": 0.9313,
+   "label": "Como ou nul"
+  },
+  "N2": {
+   "p": 0.2291,
+   "label": "Nul ou Lecce"
+  },
+  "12": {
+   "p": 0.8396,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9218,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7156,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4623,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2475,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2844,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5377,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7525,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.888,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.283,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.717,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8785,
+   "label": "Como marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.3263,
+   "label": "Lecce marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-02T14:47:12+00:00",
+ "sha256": "5fc1a8893b92227ac8c1d2071efec74fbc38010714d3e4cdd81d6718cfcd13ee"
+}

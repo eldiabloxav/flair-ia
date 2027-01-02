@@ -1,0 +1,400 @@
+{
+ "match_id": 6422,
+ "match": {
+  "id": 6422,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Udinese",
+  "away": "Atalanta",
+  "home_crest": "https://media.api-sports.io/football/teams/494.png",
+  "away_crest": "https://media.api-sports.io/football/teams/499.png",
+  "utc_date": "2027-01-03T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.23754318426790919,
+  "D": 0.2215174310220002,
+  "A": 0.5409393847100905
+ },
+ "final_probs": {
+  "H": 0.23316818426790922,
+  "D": 0.22151743102200022,
+  "A": 0.5453143847100906
+ },
+ "market_probs": {
+  "H": 0.276432456597869,
+  "D": 0.2615304373742642,
+  "A": 0.46203710602786674
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Udinese-Atalanta: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/02-153621372/udinese-atalanta_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2027-01-02T07:44:58+00:00"
+   },
+   {
+    "title": "Udinese, Zanetti traccia l'identikit del rinforzo: \"Ci manca l'attaccante forte di testa\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/udinese-zanetti-traccia-identikit-rinforzo-ci-manca-attaccante-forte-testa-2308858",
+    "published": "2027-01-01T22:58:04+00:00"
+   },
+   {
+    "title": "Udinese, Zanetti: \"Se qualcuno paga il giusto per Palma gli faremo i complimenti. Vale anche per Solet\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/udinese-zanetti-se-paga-giusto-palma-complimenti-solet-2308857",
+    "published": "2027-01-01T19:22:34+00:00"
+   },
+   {
+    "title": "Udinese, un gennaio complicato: due scontri diretti e diversi big match",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/udinese-gennaio-complicato-scontri-diretti-diversi-big-match-2308754",
+    "published": "2027-01-01T16:30:00+00:00"
+   },
+   {
+    "title": "Biglietti Udinese-Napoli, imposto un divieto di vendita per il settore ospiti: chi potrà entrare",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/31-153607860/biglietti_udinese-napoli_imposto_un_divieto_di_vendita_per_il_settore_ospiti_chi_potr_entrare/",
+    "published": "2026-12-31T11:52:26+00:00"
+   },
+   {
+    "title": "Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/nottingham-forest-push-for-araujo-ederson/",
+    "published": "2026-12-30T13:33:52+00:00"
+   },
+   {
+    "title": "Hibernian striker Elding on Bologna wish list after Atalanta report",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list/",
+    "published": "2026-12-29T19:59:27+00:00"
+   },
+   {
+    "title": "Keert hij dan toch nog terug? Bijna vier (!) jaar na kruisbandblessure hervat voormalig Spaans international Gerard Deulofeu groepstraining bij Udinese",
+    "source": "hln.be",
+    "link": "https://www.hln.be/buitenlands-voetbal/keert-hij-dan-toch-nog-terug-bijna-vier-jaar-na-kruisbandblessure-hervat-voormalig-spaans-international-gerard-deulofeu-groepstraining-bij-udinese~a241ce44/",
+    "published": "2026-12-29T17:21:31+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.212513580269986,
+  "A": 1.8053100772062127
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 21,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Udinese joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Atalanta (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 54%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Udinese joue le maintien (motivation forte).",
+  "Écart notable avec le marché (8 pts).",
+  "Atalanta (favori) a peu d'enjeu au classement.",
+  "3 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Atalanta est nettement mieux classé à l'Elo (+121 points, terrain compris).",
+  "Forme sur 5 matchs : Udinese 7 pts, Atalanta 11 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.8.",
+  "Blessés ou suspendus : Udinese 1, Atalanta 2.",
+  "Météo au coup d'envoi : Couvert, 6 °C, pluie 0 mm, vent 7 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDDVN",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 2-0 vs Genoa",
+     "D 2-3 vs Frosinone",
+     "D 0-4 vs Juventus",
+     "V 1-0 vs Fiorentina",
+     "N 1-1 vs Bologna"
+    ]
+   },
+   "away": {
+    "serie": "NVVVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "N 2-2 vs Napoli",
+     "V 4-0 vs Mjallby AIF",
+     "V 3-0 vs Genoa",
+     "V 6-1 vs Riga",
+     "N 2-2 vs Lazio"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "K. Davis",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "M. Carnesecchi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Hien",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 5.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 7.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 1,
+   "draws": 3,
+   "away_wins": 2,
+   "goals_avg": 2.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.212513580269986,
+    "A": 1.8053100772062127
+   },
+   "saison": {
+    "home": {
+     "pour": 1.18,
+     "contre": 1.87
+    },
+    "away": {
+     "pour": 1.74,
+     "contre": 1.8
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.02,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.65,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.33,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.51,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.15,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.276432456597869,
+    "D": 0.2615304373742642,
+    "A": 0.46203710602786674
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.23316818426790922,
+    "D": 0.22151743102200022,
+    "A": 0.5453143847100906
+   },
+   "plus_de_2_5": 0.5807894222495696,
+   "les_deux_marquent": 0.5759864380161643,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Atalanta",
+   "prob": 0.545
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 21,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Atalanta",
+    "prob": 0.545,
+    "best_price": 2.02,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.83,
+    "edge_pct": 10.2
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2332,
+   "label": "Victoire Udinese"
+  },
+  "N": {
+   "p": 0.2215,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5453,
+   "label": "Victoire Atalanta"
+  },
+  "1N": {
+   "p": 0.4547,
+   "label": "Udinese ou nul"
+  },
+  "N2": {
+   "p": 0.7668,
+   "label": "Nul ou Atalanta"
+  },
+  "12": {
+   "p": 0.7785,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9534,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8012,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5808,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3568,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1988,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4192,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6432,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8123,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.576,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.424,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6849,
+   "label": "Udinese marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8444,
+   "label": "Atalanta marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-02T14:47:12+00:00",
+ "sha256": "e31af3e3f82fc77dfbdec7dddbe2735f49617188c96171c4249b29bd1cf95f67"
+}

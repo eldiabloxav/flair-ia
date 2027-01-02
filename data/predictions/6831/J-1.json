@@ -1,0 +1,392 @@
+{
+ "match_id": 6831,
+ "match": {
+  "id": 6831,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Le Mans",
+  "away": "Lyon",
+  "home_crest": "https://media.api-sports.io/football/teams/1298.png",
+  "away_crest": "https://media.api-sports.io/football/teams/80.png",
+  "utc_date": "2027-01-03T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.28884002200103476,
+  "D": 0.251547897836911,
+  "A": 0.45961208016205424
+ },
+ "final_probs": {
+  "H": 0.28884002200103476,
+  "D": 0.251547897836911,
+  "A": 0.45961208016205424
+ },
+ "market_probs": {
+  "H": 0.2512034169487801,
+  "D": 0.26638604105007996,
+  "A": 0.4824105420011399
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": -25
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": -25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Loïs Openda a recouru, Mads Bidstrup et Abner Vinicius malades et incertains pour le déplacement de Lyon au Mans",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Lois-openda-a-recouru-mads-bidstrup-et-abner-vinicius-malades-et-incertains-pour-le-deplacement-de-lyon-au-mans/1754272#at_medium=RSS_feeds",
+    "published": "2027-01-02T13:09:25+00:00"
+   },
+   {
+    "title": "Verlängerung bei Bayern offen: Auch Lyon ist eine realistische Option für Gwinn",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/verlaengerung-bei-bayern-offen-auch-lyon-ist-eine-realistische-option-fuer-gwinn-1282561/artikel#omrss",
+    "published": "2026-12-31T09:15:48+00:00"
+   },
+   {
+    "title": "Australia coach urges Smith to play on - and says Lyon 'in plans' for India",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/cricket/news/12040/13628819/australia-coach-urges-steve-smith-to-play-on-amid-retirement-rumours-says-nathan-lyon-in-plans-for-india-test-tour",
+    "published": "2026-12-31T07:20:00+00:00"
+   },
+   {
+    "title": "Le Mans FC : Eyoum, Brahimi… ces joueurs qui devraient partir cet hiver",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8151830621698335600-le-mans-fc-eyoum-brahimi-ces-joueurs-qui-devraient-partir-cet-hiver",
+    "published": "2026-12-30T15:35:57+00:00"
+   },
+   {
+    "title": "Hicham Mahou set for Aberdeen contract extension as Mario Frick reveals plan to trigger option in key man's deal",
+    "source": "dailyrecord.co.uk",
+    "link": "https://www.dailyrecord.co.uk/sport/football/football-news/hicham-mahou-set-aberdeen-contract-38021389",
+    "published": "2026-12-29T18:00:00+00:00"
+   },
+   {
+    "title": "Blessé au pied depuis plus d'un mois, Mads Bidstrup a bien fait son retour à l'entraînement avec Lyon",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Blesse-au-pied-depuis-plus-d-un-mois-mads-bidstrup-a-bien-fait-son-retour-a-l-entrainement-avec-lyon/1753751#at_medium=RSS_feeds",
+    "published": "2026-12-29T18:46:42+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": -25
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.242754856275454,
+  "A": 1.4831276917195737
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 12,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Le Mans joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Le Mans : 4 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 46%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Le Mans joue le maintien (motivation forte).",
+  "Le Mans : 4 blessés ou suspendus."
+ ],
+ "why": [
+  "Lyon est nettement mieux classé à l'Elo (+74 points, terrain compris).",
+  "Forme sur 5 matchs : Le Mans 8 pts, Lyon 5 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.5.",
+  "Blessés ou suspendus : Le Mans 4, Lyon 0.",
+  "Météo au coup d'envoi : Couvert, 6 °C, pluie 0 mm, vent 10 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNVVN",
+    "points_sur_15": 8,
+    "matchs": [
+     "D 0-2 vs Le Havre",
+     "N 0-0 vs Paris FC",
+     "V 2-1 vs Lille",
+     "V 3-2 vs Marseille",
+     "N 1-1 vs Monaco"
+    ]
+   },
+   "away": {
+    "serie": "DNVDN",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 1-2 vs Marseille",
+     "N 2-2 vs Union St. Gilloise",
+     "V 2-1 vs Troyes",
+     "D 1-3 vs Monaco",
+     "N 0-0 vs Lillestrom"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "A. Bourabaa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Brahimi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Quarshie",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Sidibe",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Torrente",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "H. Voyer",
+     "motif": "Incertain"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 5.7,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.242754856275454,
+    "A": 1.4831276917195737
+   },
+   "saison": {
+    "home": {
+     "pour": 1.41,
+     "contre": 1.77
+    },
+    "away": {
+     "pour": 1.41,
+     "contre": 1.28
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.92,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Unibet (FR)"
+    },
+    "H": {
+     "price": 3.75,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.78,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.78,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.2512034169487801,
+    "D": 0.26638604105007996,
+    "A": 0.4824105420011399
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.28884002200103476,
+    "D": 0.251547897836911,
+    "A": 0.45961208016205424
+   },
+   "plus_de_2_5": 0.5126939716700393,
+   "les_deux_marquent": 0.5440750726679898,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Lyon",
+   "prob": 0.46
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 12,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Le Mans",
+    "prob": 0.289,
+    "best_price": 3.75,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 3.46,
+    "edge_pct": 8.3
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2888,
+   "label": "Victoire Le Mans"
+  },
+  "N": {
+   "p": 0.2515,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4596,
+   "label": "Victoire Lyon"
+  },
+  "1N": {
+   "p": 0.5404,
+   "label": "Le Mans ou nul"
+  },
+  "N2": {
+   "p": 0.7112,
+   "label": "Nul ou Lyon"
+  },
+  "12": {
+   "p": 0.7485,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9343,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7562,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5127,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2916,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2438,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4873,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7084,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.859,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5441,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4559,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6909,
+   "label": "Le Mans marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7875,
+   "label": "Lyon marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-02T14:47:11+00:00",
+ "sha256": "be7086d0d37220e6157bdad3d9cba1b85cde1243d2ece2fa4dacacd654976662"
+}

@@ -1,0 +1,404 @@
+{
+ "match_id": 6835,
+ "match": {
+  "id": 6835,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Monaco",
+  "away": "Nice",
+  "home_crest": "https://media.api-sports.io/football/teams/91.png",
+  "away_crest": "https://media.api-sports.io/football/teams/84.png",
+  "utc_date": "2027-01-02T20:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6169130803764715,
+  "D": 0.20257494257784336,
+  "A": 0.18051197704568533
+ },
+ "final_probs": {
+  "H": 0.6169130803764714,
+  "D": 0.2025749425778433,
+  "A": 0.1805119770456853
+ },
+ "market_probs": {
+  "H": 0.46168727513628377,
+  "D": 0.265438733116501,
+  "A": 0.2728739917472153
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 25
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Douglas Luiz di nuovo ai margini della Juventus. Piace al Monaco, ma lui preferisce la Premier",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/douglas-luiz-margini-juventus-piace-monaco-preferisce-premier-2308925",
+    "published": "2027-01-02T12:30:00+00:00"
+   },
+   {
+    "title": "Mercato Nice: Boudaoui, 8 millions cet hiver ou rien dans six mois ?",
+    "source": "livefoot.fr",
+    "link": "https://www.livefoot.fr/actualite/mercato-nice-boudaoui-8-millions-cet-hiver-ou-rien-dans-six-mois.html",
+    "published": "2027-01-02T07:00:59+00:00"
+   },
+   {
+    "title": "Monaco - Nice : sur quelle chaîne TV et à quelle heure regarder le match de Ligue 1 en direct ?",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/ligue-1/monaco-nice-sur-quelle-chaine-tv-et-a-quelle-heure-regarder-le-match-de-ligue-1-en-direct_AN-202701020005.html",
+    "published": "2027-01-02T05:20:00+00:00"
+   },
+   {
+    "title": "« Ce n'est pas un match comme les autres » : la proximité géographique suffit-elle à faire de Monaco-Nice un vrai derby ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/-ce-n-est-pas-un-match-comme-les-autres-la-proximite-geographique-suffit-elle-a-faire-de-monaco-nice-un-vrai-derby/1754196#at_medium=RSS_feeds",
+    "published": "2027-01-02T04:45:00+00:00"
+   },
+   {
+    "title": "Bayern Monaco, posizione di forza in Bundesliga. Comprando i migliori talenti",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/bayern-monaco-posizione-bundesliga-comprando-migliori-talenti-2308793",
+    "published": "2027-01-01T21:52:13+00:00"
+   },
+   {
+    "title": "Des groupes quasi au complet pour le derby entre Monaco et Nice ce samedi",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Des-groupes-quasi-au-complet-pour-le-derby-entre-monaco-et-nice-ce-samedi/1754147#at_medium=RSS_feeds",
+    "published": "2027-01-01T16:10:05+00:00"
+   },
+   {
+    "title": "Près d'une cinquantaine de jeunes supporters de Nice vont se déplacer en car pour le match à Monaco",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Pres-d-une-cinquantaine-de-jeunes-supporters-de-nice-vont-se-deplacer-en-car-pour-le-match-a-monaco/1754149#at_medium=RSS_feeds",
+    "published": "2027-01-01T16:29:32+00:00"
+   },
+   {
+    "title": "Nice : INEOS prêt à sacrifier Hicham Boudaoui cet hiver",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4710523851871553768-nice-ineos-pret-a-sacrifier-hicham-boudaoui-cet-hiver",
+    "published": "2027-01-01T14:03:31+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 25
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.9169025688486718,
+  "A": 1.2062008876845771
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 29,
+  "level": "normal",
+  "items": [
+   {
+    "item": "derby",
+    "points": 10,
+    "text": "Derby : les écarts de niveau comptent moins"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Nice : 3 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 16 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 62%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Le marché voit le match autrement (écart de 16 pts).",
+  "Derby : les écarts de niveau comptent moins.",
+  "Nice : 3 blessés ou suspendus.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Monaco est nettement mieux classé à l'Elo (+203 points, terrain compris).",
+  "Forme sur 5 matchs : Monaco 10 pts, Nice 6 pts.",
+  "Buts attendus par le modèle : 1.9 – 1.2.",
+  "Blessés ou suspendus : Monaco 1, Nice 3.",
+  "Météo au coup d'envoi : Ciel dégagé, 11 °C, pluie 0 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDNVV",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 6-0 vs Lincoln Red Imps FC",
+     "D 2-4 vs Rennes",
+     "N 2-2 vs Brighton",
+     "V 2-1 vs Angers",
+     "V 3-1 vs Lyon"
+    ]
+   },
+   "away": {
+    "serie": "DDVDV",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 1-2 vs Lens",
+     "D 0-1 vs Marseille",
+     "V 4-1 vs Troyes",
+     "D 2-3 vs Paris SG",
+     "V 2-0 vs Angers"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "P. Brunner",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "L. Abergel",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Bombito",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Mendy",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 11.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 18.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 2,
+   "away_wins": 2,
+   "goals_avg": 2.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.9169025688486718,
+    "A": 1.2062008876845771
+   },
+   "saison": {
+    "home": {
+     "pour": 1.3,
+     "contre": 1.34
+    },
+    "away": {
+     "pour": 1.43,
+     "contre": 1.7
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.75,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.65,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.92,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.56,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.05,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.46168727513628377,
+    "D": 0.265438733116501,
+    "A": 0.2728739917472153
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6169130803764714,
+    "D": 0.2025749425778433,
+    "A": 0.1805119770456853
+   },
+   "plus_de_2_5": 0.6038115046988488,
+   "les_deux_marquent": 0.558880829096082,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Monaco",
+   "prob": 0.617
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 29,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Monaco",
+    "prob": 0.617,
+    "best_price": 1.92,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 1.62,
+    "edge_pct": 18.4
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6169,
+   "label": "Victoire Monaco"
+  },
+  "N": {
+   "p": 0.2026,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1805,
+   "label": "Victoire Nice"
+  },
+  "1N": {
+   "p": 0.8195,
+   "label": "Monaco ou nul"
+  },
+  "N2": {
+   "p": 0.3831,
+   "label": "Nul ou Nice"
+  },
+  "12": {
+   "p": 0.7974,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9558,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8187,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6038,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3803,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1813,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3962,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6197,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7942,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5589,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4411,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8754,
+   "label": "Monaco marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6393,
+   "label": "Nice marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2027-01-02T14:47:10+00:00",
+ "sha256": "2dd42c0f20f00d9df2137d61bdaffed8aa729bd9dffd3d942e4e97738e57fd1d"
+}

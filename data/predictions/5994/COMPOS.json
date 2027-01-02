@@ -1,0 +1,551 @@
+{
+ "match_id": 5994,
+ "match": {
+  "id": 5994,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Brentford",
+  "away": "Crystal Palace",
+  "home_crest": "https://media.api-sports.io/football/teams/55.png",
+  "away_crest": "https://media.api-sports.io/football/teams/52.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.650404599434113,
+  "D": 0.19871470106410388,
+  "A": 0.1508806995017831
+ },
+ "final_probs": {
+  "H": 0.6231249999999999,
+  "D": 0.22,
+  "A": 0.15687500000000001
+ },
+ "market_probs": {
+  "H": 0.6137690946791713,
+  "D": 0.2224209104571309,
+  "A": 0.16380999486369777
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.61,
+   "D": 0.22,
+   "A": 0.17
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.61,
+     "D": 0.22,
+     "A": 0.17
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 4,
+      "data_ref": "elo.probs.H",
+      "reason": "Le modèle Elo donne une probabilité légèrement supérieure pour Brentford."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Les cotes sans marge réduisent légèrement la probabilité de victoire de Crystal Palace."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise (36) suggère un match plus ouvert que prévu."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Brentford a un Elo supérieur (1590 vs 1453) et une dynamique récente plus positive (3 victoires en 5 matchs).",
+     "Crystal Palace, en zone de relégation, pourrait jouer avec une forte motivation malgré son manque de repos.",
+     "Les absences majeures à Brentford (6 joueurs) pourraient déséquilibrer la composition offensive."
+    ],
+    "doubts": [
+     "Les deux équipes ont seulement 2.8 jours de repos, ce qui pourrait impacter la qualité du jeu.",
+     "Les blessures à Brentford pourraient affaiblir leur capacité à marquer malgré leur xG élevé (2.23).",
+     "Crystal Palace a montré des signes de résistance en déplacement (2 nuls, 1 victoire en 5 matchs)."
+    ],
+    "summary": "Brentford arrive en forme avec 3 victoires en 5 matchs, mais 6 absences majeures pourraient peser. Crystal Palace, en lutte pour le maintien, a montré des signes de résistance malgré un manque de régularité. Le xG (2.23 vs 1.04) favorise Brentford, mais les deux équipes ont peu de repos. Le score probable est 2-1, avec un risque de surprise lié à la motivation de Palace. Verdict : Brentford favori avec une probabilité de 61 %.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.45,
+     "BTTS": 0.62
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.61,
+     "D": 0.22,
+     "A": 0.17
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 4,
+      "data_ref": "elo.probs.H",
+      "reason": "Le modèle Elo donne une probabilité légèrement supérieure pour Brentford."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Les cotes sans marge réduisent légèrement la probabilité de victoire de Crystal Palace."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise (36) suggère un match plus ouvert que prévu."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Brentford a un Elo supérieur (1590 vs 1453) et une dynamique récente plus positive (3 victoires en 5 matchs).",
+     "Crystal Palace, en zone de relégation, pourrait jouer avec une forte motivation malgré son manque de repos.",
+     "Les absences majeures à Brentford (6 joueurs) pourraient déséquilibrer la composition offensive."
+    ],
+    "doubts": [
+     "Les deux équipes ont seulement 2.8 jours de repos, ce qui pourrait impacter la qualité du jeu.",
+     "Les blessures à Brentford pourraient affaiblir leur capacité à marquer malgré leur xG élevé (2.23).",
+     "Crystal Palace a montré des signes de résistance en déplacement (2 nuls, 1 victoire en 5 matchs)."
+    ],
+    "summary": "Brentford arrive en forme avec 3 victoires en 5 matchs, mais 6 absences majeures pourraient peser. Crystal Palace, en lutte pour le maintien, a montré des signes de résistance malgré un manque de régularité. Le xG (2.23 vs 1.04) favorise Brentford, mais les deux équipes ont peu de repos. Le score probable est 2-1, avec un risque de surprise lié à la motivation de Palace. Verdict : Brentford favori avec une probabilité de 61 %.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.45,
+     "BTTS": 0.62
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.61,
+   "D": 0.22,
+   "A": 0.17
+  },
+  "raw_average": {
+   "H": 0.61,
+   "D": 0.22,
+   "A": 0.17
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": -75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Watch Brentford vs Crystal Palace: Free Streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/brentford-vs-crystal-palace-premier-league-2026-27",
+    "published": "2027-01-02T12:10:00+00:00"
+   },
+   {
+    "title": "El Brentford se acerca a Europa a costa del Coventry",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268508/brentford-acerca-europa-costa-coventry.html",
+    "published": "2026-12-30T21:51:41+00:00"
+   },
+   {
+    "title": "El Crystal Palace vuelve a las andadas",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268514/crystal-palace-vuelve-andadas.html",
+    "published": "2026-12-30T22:13:50+00:00"
+   },
+   {
+    "title": "Thiago plays key role as Brentford overcome 10-man Coventry",
+    "source": "skysports.com",
+    "link": "https://www.skysports.com/football/coventry-city-vs-brentford/report/559615",
+    "published": "2026-12-30T21:30:00+00:00"
+   },
+   {
+    "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T22:33:08+00:00"
+   },
+   {
+    "title": "Brentford get back to winning ways after beating Coventry",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T22:28:43+00:00"
+   },
+   {
+    "title": "Premier League : Arsenal prend le large, Manchester United enchaîne enfin, Crystal Palace perd encore",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7750250942898610559-premier-league-arsenal-prend-le-large-manchester-united-enchaine-enfin-crystal-palace-perd-encore",
+    "published": "2026-12-30T21:33:09+00:00"
+   },
+   {
+    "title": "Out Calafiori e Zirkzee, Kayode dal 1': da Arsenal a Man United e Brentford, le formazioni ufficiali",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/out-calafiori-zirkzee-kayode-1-arsenal-manchester-united-brentford-formazioni-2308457",
+    "published": "2026-12-30T18:33:40+00:00"
+   }
+  ],
+  "applied_points_home": 1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": -75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 2.232341791206536,
+  "A": 1.0369809189535217
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 36,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Brentford : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Crystal Palace : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Crystal Palace joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Brentford : 6 blessés ou suspendus"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 65%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Brentford : seulement 2.8 jours de repos.",
+  "Brentford : 6 blessés ou suspendus.",
+  "Crystal Palace joue le maintien (motivation forte).",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Brentford est nettement mieux classé à l'Elo (+197 points, terrain compris).",
+  "Forme sur 5 matchs : Brentford 8 pts, Crystal Palace 6 pts.",
+  "Attention : Brentford : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Brentford 6, Crystal Palace 0.",
+  "Météo au coup d'envoi : Ciel dégagé, 4 °C, pluie 0 mm, vent 10 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNDVN",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 3-1 vs Coventry",
+     "N 0-0 vs Ipswich",
+     "D 1-4 vs Newcastle",
+     "V 2-0 vs Fulham",
+     "N 1-1 vs Man City"
+    ]
+   },
+   "away": {
+    "serie": "DNNVN",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 0-2 vs Bournemouth",
+     "N 1-1 vs Arsenal",
+     "N 2-2 vs Sunderland",
+     "V 2-1 vs Man United",
+     "N 2-2 vs Jagiellonia"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "N. Collins",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Henry",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Hickey",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Jensen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Schuster",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Wilson",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 4.3,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 2,
+   "away_wins": 2,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.232341791206536,
+    "A": 1.0369809189535217
+   },
+   "saison": {
+    "home": {
+     "pour": 1.68,
+     "contre": 1.59
+    },
+    "away": {
+     "pour": 1.24,
+     "contre": 2.08
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.75,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.2,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.55,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.48,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.23,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6137690946791713,
+    "D": 0.2224209104571309,
+    "A": 0.16380999486369777
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6231249999999999,
+    "D": 0.22,
+    "A": 0.15687500000000001
+   },
+   "plus_de_2_5": 0.6343662115010985,
+   "les_deux_marquent": 0.5741489772702107,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Brentford",
+   "prob": 0.623
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 36,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Brentford arrive en forme avec 3 victoires en 5 matchs, mais 6 absences majeures pourraient peser. Crystal Palace, en lutte pour le maintien, a montré des signes de résistance malgré un manque de régularité. Le xG (2.23 vs 1.04) favorise Brentford, mais les deux équipes ont peu de repos. Le score probable est 2-1, avec un risque de surprise lié à la motivation de Palace. Verdict : Brentford favori avec une probabilité de 61 %."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6231,
+   "label": "Victoire Brentford"
+  },
+  "N": {
+   "p": 0.22,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1569,
+   "label": "Victoire Crystal Palace"
+  },
+  "1N": {
+   "p": 0.8431,
+   "label": "Brentford ou nul"
+  },
+  "N2": {
+   "p": 0.3769,
+   "label": "Nul ou Crystal Palace"
+  },
+  "12": {
+   "p": 0.78,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.957,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8426,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6344,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4129,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1574,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3656,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5871,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7682,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5741,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4259,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8956,
+   "label": "Brentford marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6356,
+   "label": "Crystal Palace marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.61,
+   "N": 0.22,
+   "2": 0.17,
+   "1N": 0.83,
+   "N2": 0.39,
+   "12": 0.78,
+   "+1.5": 0.78,
+   "-1.5": 0.22,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.62,
+   "BTTS_N": 0.38
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2027-01-02T14:46:20+00:00",
+ "sha256": "0c937b6e91cddfd5ddf1c1974759afd0fe59ca47e91bfe5c21c615ab36298290"
+}

@@ -1,0 +1,525 @@
+{
+ "match_id": 5995,
+ "match": {
+  "id": 5995,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Arsenal",
+  "away": "Ipswich",
+  "home_crest": "https://media.api-sports.io/football/teams/42.png",
+  "away_crest": "https://media.api-sports.io/football/teams/57.png",
+  "utc_date": "2027-01-02T15:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.8839308012198948,
+  "D": 0.09111360540609786,
+  "A": 0.02495559337400737
+ },
+ "final_probs": {
+  "H": 0.845625,
+  "D": 0.11,
+  "A": 0.044375
+ },
+ "market_probs": {
+  "H": 0.839928114201206,
+  "D": 0.11444518143736811,
+  "A": 0.04562670436142592
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.85,
+   "D": 0.11,
+   "A": 0.04
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.85,
+     "D": 0.11,
+     "A": 0.04
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (1764 vs 1311) et la différence avec l'avantage domicile (513.1) justifient un ajustement à la hausse pour Arsenal."
+     },
+     {
+      "direction": "away",
+      "points": -1,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (24) et la motivation d'Ipswich pour le maintien pourraient limiter l'écart."
+     },
+     {
+      "direction": "home",
+      "points": 2,
+      "data_ref": "forme_domicile",
+      "reason": "Arsenal affiche une forme récente solide avec 3 victoires en 5 matchs, malgré une défaite face au Real Madrid."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Arsenal domine largement l'Elo et les confrontations directes (2 victoires, 0 défaite pour Arsenal).",
+     "Ipswich, lanterne rouge, est en crise avec 4 défaites en 5 matchs et des absences majeures (Furlong, Palacios, Lukic).",
+     "Les deux équipes ont seulement 2.8 jours de repos, ce qui pourrait influencer la performance."
+    ],
+    "doubts": [
+     "La motivation d'Arsenal pourrait être affectée par son statut de leader et une possible fatigue accumulée.",
+     "Les absences chez Ipswich pourraient réduire leur capacité à créer des surprises.",
+     "La forme récente d'Arsenal inclut une défaite contre le Real Madrid, ce qui tempère l'optimisme."
+    ],
+    "summary": "Arsenal arrive en tête du championnat avec une forme récente contrastée (3V-1N-1D), mais domine largement Ipswich en Elo (1764 vs 1311) et en confrontations (2V-0D). Ipswich, lanterne rouge, cumule 4 défaites en 5 matchs et des absences clés (Furlong, Palacios). Les deux équipes ont peu de repos (2.8 jours), ce qui pourrait influencer le rythme. Le modèle Elo et les xG (2.85 vs 0.55) suggèrent une large victoire d'Arsenal, mais le risque de surprise (24) et la motivation d'Ipswich tempèrent ce pronostic. Verdict : victoire probable d'Arsenal (probabilité ~85%), avec un score probable de 2-0 et une probabilité élevée de plus de 1.5 buts (82%).",
+    "goals": {
+     "O1.5": 0.82,
+     "U3.5": 0.78,
+     "BTTS": 0.65
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.85,
+     "D": 0.11,
+     "A": 0.04
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 3,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (1764 vs 1311) et la différence avec l'avantage domicile (513.1) justifient un ajustement à la hausse pour Arsenal."
+     },
+     {
+      "direction": "away",
+      "points": -1,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (24) et la motivation d'Ipswich pour le maintien pourraient limiter l'écart."
+     },
+     {
+      "direction": "home",
+      "points": 2,
+      "data_ref": "forme_domicile",
+      "reason": "Arsenal affiche une forme récente solide avec 3 victoires en 5 matchs, malgré une défaite face au Real Madrid."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Arsenal domine largement l'Elo et les confrontations directes (2 victoires, 0 défaite pour Arsenal).",
+     "Ipswich, lanterne rouge, est en crise avec 4 défaites en 5 matchs et des absences majeures (Furlong, Palacios, Lukic).",
+     "Les deux équipes ont seulement 2.8 jours de repos, ce qui pourrait influencer la performance."
+    ],
+    "doubts": [
+     "La motivation d'Arsenal pourrait être affectée par son statut de leader et une possible fatigue accumulée.",
+     "Les absences chez Ipswich pourraient réduire leur capacité à créer des surprises.",
+     "La forme récente d'Arsenal inclut une défaite contre le Real Madrid, ce qui tempère l'optimisme."
+    ],
+    "summary": "Arsenal arrive en tête du championnat avec une forme récente contrastée (3V-1N-1D), mais domine largement Ipswich en Elo (1764 vs 1311) et en confrontations (2V-0D). Ipswich, lanterne rouge, cumule 4 défaites en 5 matchs et des absences clés (Furlong, Palacios). Les deux équipes ont peu de repos (2.8 jours), ce qui pourrait influencer le rythme. Le modèle Elo et les xG (2.85 vs 0.55) suggèrent une large victoire d'Arsenal, mais le risque de surprise (24) et la motivation d'Ipswich tempèrent ce pronostic. Verdict : victoire probable d'Arsenal (probabilité ~85%), avec un score probable de 2-0 et une probabilité élevée de plus de 1.5 buts (82%).",
+    "goals": {
+     "O1.5": 0.82,
+     "U3.5": 0.78,
+     "BTTS": 0.65
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.85,
+   "D": 0.11,
+   "A": 0.04
+  },
+  "raw_average": {
+   "H": 0.85,
+   "D": 0.11,
+   "A": 0.04
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Rafael Benitez: Three reasons for shock Ipswich Town appointment revealed amid key contract detail",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/rafael-benitez-three-reasons-shock-ipswich-town-appointment-revealed",
+    "published": "2027-01-02T11:51:58+00:00"
+   },
+   {
+    "title": "Arsenal transfer OFF after breakthrough with £40m deal as Arteta gives answer on Zubimendi leaving",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/arsenal-transfer-off-breakthrough-40m-deal-arteta-gives-answer-60m-star-leaving",
+    "published": "2027-01-02T12:51:04+00:00"
+   },
+   {
+    "title": "Jose Mourinho reaches decision on selling Vinicius Junior to Arsenal in January",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/jose-mourinho-reaches-decision-selling-vinicius-junior-arsenal-january",
+    "published": "2027-01-02T13:16:44+00:00"
+   },
+   {
+    "title": "How to watch Arsenal vs Ipswich Town: Live Streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-arsenal-vs-ipswich-town-free-premier-league-2026-27",
+    "published": "2027-01-02T13:30:00+00:00"
+   },
+   {
+    "title": "Rafa Benítez vuelve a la Premier: dirigirá al Ipswich de Exequiel Palacios",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/rafa-benitez-ipswich-inglaterra-nuevo-dt_0_rWa0Bxpd1c.html",
+    "published": "2027-01-02T12:44:54+00:00"
+   },
+   {
+    "title": "Ipswich Town'un yeni teknik direktörü Rafael Benitez!",
+    "source": "sabah.com.tr",
+    "link": "https://www.sabah.com.tr/spor/futbol/2027/01/02/ipswich-townun-yeni-teknik-direktoru-rafael-benitez",
+    "published": "2027-01-02T11:50:49+00:00"
+   },
+   {
+    "title": "Fünfter Premier-League-Klub: Benitez übernimmt Schlusslicht Ipswich Town",
+    "source": "newsfeed.kicker.de",
+    "link": "https://www.kicker.de/fuenfter-premier-league-klub-benitez-uebernimmt-schlusslicht-ipswich-town-1285427/artikel#omrss",
+    "published": "2027-01-02T11:15:26+00:00"
+   },
+   {
+    "title": "Anunciado el fichaje de Rafa Benítez antes del Arsenal-Ipswich Town",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20270102/1004269114/anunciado-fichaje-rafa-benitez-arsenal-ipswich-town.html",
+    "published": "2027-01-02T11:38:38+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "2-0",
+ "expected_goals": {
+  "H": 2.8482101896683307,
+  "A": 0.5492502945054336
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Arsenal : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Ipswich : seulement 2.8 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Ipswich joue le maintien (motivation forte)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 88%, le favori perd ou fait nul environ 1 fois sur 10.",
+  "Arsenal : seulement 2.8 jours de repos.",
+  "Ipswich joue le maintien (motivation forte).",
+  "Ipswich : seulement 2.8 jours de repos."
+ ],
+ "why": [
+  "Arsenal est nettement mieux classé à l'Elo (+513 points, terrain compris).",
+  "Forme sur 5 matchs : Arsenal 10 pts, Ipswich 1 pts.",
+  "Attention : Arsenal : seulement 2.8 jours de repos.",
+  "Blessés ou suspendus : Arsenal 0, Ipswich 2.",
+  "Météo au coup d'envoi : Ciel dégagé, 4 °C, pluie 0 mm, vent 10 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNVVD",
+    "points_sur_15": 10,
+    "matchs": [
+     "V 2-1 vs Fulham",
+     "N 1-1 vs Crystal Palace",
+     "V 3-2 vs Man United",
+     "V 4-1 vs Bournemouth",
+     "D 2-4 vs Real Madrid"
+    ]
+   },
+   "away": {
+    "serie": "DNDDD",
+    "points_sur_15": 1,
+    "matchs": [
+     "D 0-4 vs Chelsea",
+     "N 0-0 vs Brentford",
+     "D 0-4 vs Brighton",
+     "D 0-3 vs Newcastle",
+     "D 1-2 vs Leeds"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "D. Furlong",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Palacios",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Lukic",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 4.3,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 2,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.8482101896683307,
+    "A": 0.5492502945054336
+   },
+   "saison": {
+    "home": {
+     "pour": 1.8,
+     "contre": 1.09
+    },
+    "away": {
+     "pour": 1.08,
+     "contre": 1.92
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 16.25,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 7.75,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.16,
+     "book": "Unibet (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.839928114201206,
+    "D": 0.11444518143736811,
+    "A": 0.04562670436142592
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.845625,
+    "D": 0.11,
+    "A": 0.044375
+   },
+   "plus_de_2_5": 0.6596604007339336,
+   "les_deux_marquent": 0.2986349067384327,
+   "score_probable": "2-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Arsenal",
+   "prob": 0.846
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Arsenal arrive en tête du championnat avec une forme récente contrastée (3V-1N-1D), mais domine largement Ipswich en Elo (1764 vs 1311) et en confrontations (2V-0D). Ipswich, lanterne rouge, cumule 4 défaites en 5 matchs et des absences clés (Furlong, Palacios). Les deux équipes ont peu de repos (2.8 jours), ce qui pourrait influencer le rythme. Le modèle Elo et les xG (2.85 vs 0.55) suggèrent une large victoire d'Arsenal, mais le risque de surprise (24) et la motivation d'Ipswich tempèrent ce pronostic. Verdict : victoire probable d'Arsenal (probabilité ~85%), avec un score probable de 2-0 et une probabilité élevée de plus de 1.5 buts (82%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.8456,
+   "label": "Victoire Arsenal"
+  },
+  "N": {
+   "p": 0.11,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0444,
+   "label": "Victoire Ipswich"
+  },
+  "1N": {
+   "p": 0.9556,
+   "label": "Arsenal ou nul"
+  },
+  "N2": {
+   "p": 0.1544,
+   "label": "Nul ou Ipswich"
+  },
+  "12": {
+   "p": 0.89,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9636,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8558,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6597,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4409,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1442,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3403,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5591,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7449,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.2986,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.7014,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9505,
+   "label": "Arsenal marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.3117,
+   "label": "Ipswich marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.85,
+   "N": 0.11,
+   "2": 0.04,
+   "1N": 0.96,
+   "N2": 0.15,
+   "12": 0.89,
+   "+1.5": 0.82,
+   "-1.5": 0.18,
+   "-3.5": 0.78,
+   "+3.5": 0.22,
+   "BTTS_O": 0.65,
+   "BTTS_N": 0.35
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2027-01-02T14:45:53+00:00",
+ "sha256": "aa76daab105d3e941ee0688f9e4c067c8e7107540cea3811efdd514aa46ef11b"
+}

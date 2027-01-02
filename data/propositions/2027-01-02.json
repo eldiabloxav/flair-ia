@@ -600,6 +600,30 @@
    "prob": 0.8535,
    "price": null,
    "noted_at": "2027-01-02T13:33:54+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5996,
+   "match": "Sunderland - Hull",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "-3.5",
+   "label": "Moins de 3,5 buts",
+   "prob": 0.8132,
+   "price": null,
+   "noted_at": "2027-01-02T14:44:51+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5994,
+   "match": "Brentford - Crystal Palace",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T15:00:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8426,
+   "price": null,
+   "noted_at": "2027-01-02T14:44:51+00:00"
   }
  ],
  "combos": [
@@ -1282,6 +1306,37 @@
    ],
    "prob": 0.427,
    "noted_at": "2027-01-02T13:33:54+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5997,
+     "12"
+    ],
+    [
+     5995,
+     "1"
+    ],
+    [
+     5996,
+     "-3.5"
+    ],
+    [
+     5994,
+     "+1.5"
+    ],
+    [
+     5998,
+     "-4.5"
+    ],
+    [
+     6204,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.383,
+   "noted_at": "2027-01-02T14:44:51+00:00"
   }
  ]
 }

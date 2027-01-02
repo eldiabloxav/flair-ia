@@ -1,0 +1,406 @@
+{
+ "match_id": 6428,
+ "match": {
+  "id": 6428,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Monza",
+  "away": "Milan",
+  "home_crest": "https://media.api-sports.io/football/teams/1579.png",
+  "away_crest": "https://media.api-sports.io/football/teams/489.png",
+  "utc_date": "2027-01-02T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.1823939821366577,
+  "D": 0.19858099094134735,
+  "A": 0.619025026921995
+ },
+ "final_probs": {
+  "H": 0.1911439821366577,
+  "D": 0.19858099094134735,
+  "A": 0.610275026921995
+ },
+ "market_probs": {
+  "H": 0.23590581376011271,
+  "D": 0.26324799702610957,
+  "A": 0.5008461892137778
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 50,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Diallo left out by Manchester United as Milan learn January asking price",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/diallo-left-out-man-united-milan-asking-price/",
+    "published": "2027-01-02T12:11:21+00:00"
+   },
+   {
+    "title": "Serie A Liveblog including Fiorentina-Lazio, Roma-Frosinone, Monza-Milan",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/serie-a-liveblog-fior-lazio-roma-fro-mon-milan/",
+    "published": "2027-01-02T12:59:58+00:00"
+   },
+   {
+    "title": "‘Om stoom af te blazen, sla ik muren en zelfs televisies kapot’: AC Milan-keeper openhartig over woedeaanvallen",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/om-stoom-af-te-blazen-sla-ik-muren-en-zelfs-televisies-kapot-ac-milan-keeper-openhartig-over-woedeaanvallen~ae9bc9a3/",
+    "published": "2027-01-02T09:22:00+00:00"
+   },
+   {
+    "title": "Te licht verklaard bij Feyenoord, maar in Engeland droomt Premier League-revelatie Milan van Ewijk hardop over Oranje",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/te-licht-verklaard-bij-feyenoord-maar-in-engeland-droomt-premier-league-revelatie-milan-van-ewijk-hardop-over-oranje~ae8734e1/",
+    "published": "2027-01-02T10:27:00+00:00"
+   },
+   {
+    "title": "Milan, Moreira: \"Derby notte speciale. Rabiot buon amico, Maignan mi dà tanti consigli\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-moreira-derby-notte-speciale-rabiot-buon-amico-maignan-da-tanti-consigli-2308932",
+    "published": "2027-01-02T11:38:00+00:00"
+   },
+   {
+    "title": "Serie A: Monza vs. Milan – Probable line-ups and where to watch on TV",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/serie-a-monza-vs-milan-probable-line-ups-2/",
+    "published": "2027-01-02T09:51:59+00:00"
+   },
+   {
+    "title": "Dove vedere Monza-Milan in tv? Dazn o Sky, orario",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2027/01/02-153623616/dove_vedere_milan-monza_in_tv_dazn_o_sky_orario/",
+    "published": "2027-01-02T10:11:32+00:00"
+   },
+   {
+    "title": "Mourinho, nuovo messaggio al Milan: \"Ora basta parlare della partenza di Endrick, non avrebbe mai lasciato il Real Madrid\"",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-estero/liga/2027/01/02-153624237/mourinho_primo_in_champions_league_e_secondo_nella_liga_il_distacco_del_real_madrid_colpa_di_arbitri_e_var/",
+    "published": "2027-01-02T10:59:24+00:00"
+   }
+  ],
+  "applied_points_home": 0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2061413391453941,
+  "A": 1.8842192823705903
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 17,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Milan (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Monza : 5 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (12 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 62%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Écart notable avec le marché (12 pts).",
+  "Milan (favori) a peu d'enjeu au classement.",
+  "Monza : 5 blessés ou suspendus."
+ ],
+ "why": [
+  "Milan est nettement mieux classé à l'Elo (+207 points, terrain compris).",
+  "Forme sur 5 matchs : Monza 12 pts, Milan 11 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.9.",
+  "Blessés ou suspendus : Monza 5, Milan 0.",
+  "Météo au coup d'envoi : Couvert, 5 °C, pluie 0 mm, vent 10 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVDV",
+    "points_sur_15": 12,
+    "matchs": [
+     "V 2-1 vs Venezia",
+     "V 2-1 vs Juventus",
+     "V 2-0 vs Como",
+     "D 0-4 vs Roma",
+     "V 3-0 vs Fiorentina"
+    ]
+   },
+   "away": {
+    "serie": "NNVVV",
+    "points_sur_15": 11,
+    "matchs": [
+     "N 1-1 vs Como",
+     "N 1-1 vs Napoli",
+     "V 3-0 vs Sunderland",
+     "V 1-0 vs Parma",
+     "V 1-0 vs Cagliari"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Birindelli",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ciurria",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Folorunsho",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Lucchesi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Ngonge",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 4.6,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 1,
+   "draws": 0,
+   "away_wins": 3,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2061413391453941,
+    "A": 1.8842192823705903
+   },
+   "saison": {
+    "home": {
+     "pour": 1.43,
+     "contre": 1.54
+    },
+    "away": {
+     "pour": 1.63,
+     "contre": 1.24
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.88,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 4.2,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.7,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.88,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.23590581376011271,
+    "D": 0.26324799702610957,
+    "A": 0.5008461892137778
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.1911439821366577,
+    "D": 0.19858099094134735,
+    "A": 0.610275026921995
+   },
+   "plus_de_2_5": 0.5967410994815359,
+   "les_deux_marquent": 0.5493953525914769,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Milan",
+   "prob": 0.61
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 17,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Milan",
+    "prob": 0.61,
+    "best_price": 1.88,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.64,
+    "edge_pct": 14.7
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1911,
+   "label": "Victoire Monza"
+  },
+  "N": {
+   "p": 0.1986,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.6103,
+   "label": "Victoire Milan"
+  },
+  "1N": {
+   "p": 0.3897,
+   "label": "Monza ou nul"
+  },
+  "N2": {
+   "p": 0.8089,
+   "label": "Nul ou Milan"
+  },
+  "12": {
+   "p": 0.8014,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9567,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8117,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5967,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.373,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1883,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4033,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.627,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7999,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5494,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4506,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6332,
+   "label": "Monza marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8729,
+   "label": "Milan marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2027-01-02T14:47:08+00:00",
+ "sha256": "caf6ebca325efe8d1cacb510210a373f71a177d05207b8043f57484f610d3b1b"
+}

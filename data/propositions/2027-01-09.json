@@ -1,0 +1,30 @@
+{
+ "day": "2027-01-09",
+ "items": [
+  {
+   "source": "value",
+   "match_id": 6653,
+   "match": "FC Koln - Freiburg",
+   "competition": "Bundesliga",
+   "utc_date": "2027-01-09T14:30:00+00:00",
+   "selection": "A",
+   "label": "Victoire Freiburg",
+   "prob": 0.501,
+   "price": 2.15,
+   "noted_at": "2027-01-02T14:44:51+00:00"
+  },
+  {
+   "source": "value",
+   "match_id": 6659,
+   "match": "Paderborn - RB Leipzig",
+   "competition": "Bundesliga",
+   "utc_date": "2027-01-09T14:30:00+00:00",
+   "selection": "H",
+   "label": "Victoire Paderborn",
+   "prob": 0.258,
+   "price": 4.3,
+   "noted_at": "2027-01-02T14:44:51+00:00"
+  }
+ ],
+ "combos": []
+}
