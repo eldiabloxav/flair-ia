@@ -600,6 +600,18 @@
    "prob": 0.521,
    "price": 1.67,
    "noted_at": "2027-01-02T20:10:56+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6000,
+   "match": "Chelsea - Newcastle",
+   "competition": "Premier League",
+   "utc_date": "2027-01-03T14:00:00+00:00",
+   "selection": "H",
+   "label": "Chelsea gagne",
+   "prob": 0.507,
+   "price": 1.72,
+   "noted_at": "2027-01-02T21:12:07+00:00"
   }
  ],
  "combos": [
@@ -1029,6 +1041,25 @@
    ],
    "prob": 0.58,
    "noted_at": "2027-01-02T20:10:56+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     6425,
+     "DA"
+    ],
+    [
+     6839,
+     "DA"
+    ],
+    [
+     6207,
+     "HD"
+    ]
+   ],
+   "prob": 0.54,
+   "noted_at": "2027-01-02T21:12:07+00:00"
   }
  ]
 }
