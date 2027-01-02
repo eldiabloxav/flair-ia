@@ -1,0 +1,379 @@
+{
+ "match_id": 6832,
+ "match": {
+  "id": 6832,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Brest",
+  "away": "Marseille",
+  "home_crest": "https://media.api-sports.io/football/teams/106.png",
+  "away_crest": "https://media.api-sports.io/football/teams/81.png",
+  "utc_date": "2027-01-02T16:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3568790647473079,
+  "D": 0.22557320840899897,
+  "A": 0.41754772684369323
+ },
+ "final_probs": {
+  "H": 0.3525040647473079,
+  "D": 0.22557320840899897,
+  "A": 0.42192272684369325
+ },
+ "market_probs": {
+  "H": 0.3488246316976188,
+  "D": 0.2678818994804918,
+  "A": 0.3832934688218894
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Mercato OM : Marseille prêt à doubler les milliardaires du Paris FC ?",
+    "source": "livefoot.fr",
+    "link": "https://www.footmarseillais.com/actualite/mercato-om-marseille-pret-a-doubler-les-milliardaires-du-paris-fc.html",
+    "published": "2027-01-02T08:00:59+00:00"
+   },
+   {
+    "title": "Les dessous de la brouille de Grégory Lorenzi à Brest",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4504683945853566107-les-dessous-de-la-brouille-de-gregory-lorenzi-a-brest",
+    "published": "2027-01-02T08:22:15+00:00"
+   },
+   {
+    "title": "DIRECT. Brest-OM: suivez le match d'ouverture de la 15e journée de Ligue 1 en live",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/ligue-1/direct-brest-om-suivez-le-match-d-ouverture-de-la-15e-journee-de-ligue-1-en-live_LS-202701020037.html",
+    "published": "2027-01-02T08:11:00+00:00"
+   },
+   {
+    "title": "À quelle heure et sur quelle chaîne voir Brest-Marseille en Ligue 1 ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-brest-marseille-en-ligue-1/1753982#at_medium=RSS_feeds",
+    "published": "2027-01-02T07:15:00+00:00"
+   },
+   {
+    "title": "Brest - Marseille : sur quelle chaîne et à quelle heure regarder le match de Ligue 1 en direct ?",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/ligue-1/brest-marseille-sur-quelle-chaine-et-a-quelle-heure-regarder-le-match-de-ligue-1-en-direct_AN-202701020004.html",
+    "published": "2027-01-02T05:00:00+00:00"
+   },
+   {
+    "title": "Discussions en cours, offre de prolongation... En fin de contrat, Ludovic Ajorque sera-t-il encore Brestois à l'issue du mercato d'hiver ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Article/Discussions-en-cours-offre-de-prolongation-en-fin-de-contrat-ludovic-ajorque-sera-t-il-encore-brestois-a-l-issue-du-mercato-d-hiver/1754209#at_medium=RSS_feeds",
+    "published": "2027-01-01T20:38:53+00:00"
+   },
+   {
+    "title": "La tempête Eric bouleverse le programme: l'OM contraint de partir en dernière minute à Brest",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/la-tempete-eric-bouleverse-le-programme-l-om-contraint-de-partir-en-derniere-minute-a-brest_AV-202701010322.html",
+    "published": "2027-01-01T18:40:48+00:00"
+   },
+   {
+    "title": "L'OM partira à Brest samedi matin à cause de la tempête Éric",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/L-om-partira-a-brest-samedi-matin-a-cause-de-la-tempete-eric/1754181#at_medium=RSS_feeds",
+    "published": "2027-01-01T18:12:39+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7032736622641473,
+  "A": 1.7014647052203657
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 11,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Marseille (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Marseille (favori) a peu d'enjeu au classement.",
+  "Pas de favori net : résultat très ouvert.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Brest 9 pts, Marseille 13 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.7.",
+  "Blessés ou suspendus : Brest 2, Marseille 0.",
+  "Météo au coup d'envoi : Couvert, 4 °C, pluie 0 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVVV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 0-1 vs Troyes",
+     "D 3-4 vs Rennes",
+     "V 1-0 vs Paris FC",
+     "V 1-0 vs Strasbourg",
+     "V 2-0 vs Lyon"
+    ]
+   },
+   "away": {
+    "serie": "VNVVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 2-1 vs Lyon",
+     "N 1-1 vs Celta",
+     "V 1-0 vs Nice",
+     "V 2-0 vs Auxerre",
+     "V 1-0 vs Levski Sofia"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Diambou",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Mboup",
+     "motif": "Suspension"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 4.3,
+   "pluie_mm": 0.0,
+   "vent_kmh": 17.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 0,
+   "away_wins": 4,
+   "goals_avg": 3.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.7032736622641473,
+    "A": 1.7014647052203657
+   },
+   "saison": {
+    "home": {
+     "pour": 1.88,
+     "contre": 1.41
+    },
+    "away": {
+     "pour": 1.69,
+     "contre": 2.09
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.43,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.55,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.8,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.55,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.08,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.3488246316976188,
+    "D": 0.2678818994804918,
+    "A": 0.3832934688218894
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.3525040647473079,
+    "D": 0.22557320840899897,
+    "A": 0.42192272684369325
+   },
+   "plus_de_2_5": 0.661171831524398,
+   "les_deux_marquent": 0.6672252924131732,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Marseille",
+   "prob": 0.422
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 11,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3525,
+   "label": "Victoire Brest"
+  },
+  "N": {
+   "p": 0.2256,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4219,
+   "label": "Victoire Marseille"
+  },
+  "1N": {
+   "p": 0.5781,
+   "label": "Brest ou nul"
+  },
+  "N2": {
+   "p": 0.6475,
+   "label": "Nul ou Marseille"
+  },
+  "12": {
+   "p": 0.7744,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9666,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8539,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6612,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4427,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1461,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3388,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5573,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7433,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6672,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3328,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8036,
+   "label": "Brest marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8303,
+   "label": "Marseille marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2027-01-02T10:43:42+00:00",
+ "sha256": "fccf8472e23fe924b531beb6c37957cc69d19d90d78f9b17c457cf3d207949a7"
+}
