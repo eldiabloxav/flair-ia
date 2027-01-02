@@ -540,6 +540,42 @@
    "prob": 0.67,
    "price": 1.57,
    "noted_at": "2027-01-02T17:43:05+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6839,
+   "match": "Lens - Paris SG",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-03T19:45:00+00:00",
+   "selection": "N2",
+   "label": "Nul ou Paris SG",
+   "prob": 0.8126,
+   "price": null,
+   "noted_at": "2027-01-02T18:40:54+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6836,
+   "match": "Paris FC - Le Havre",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-03T16:15:00+00:00",
+   "selection": "12",
+   "label": "Pas de match nul",
+   "prob": 0.801,
+   "price": null,
+   "noted_at": "2027-01-02T18:40:54+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6210,
+   "match": "Villarreal - Sevilla",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-03T13:00:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.817,
+   "price": null,
+   "noted_at": "2027-01-02T18:40:54+00:00"
   }
  ],
  "combos": [
@@ -869,6 +905,37 @@
    ],
    "prob": 0.34,
    "noted_at": "2027-01-02T17:43:05+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6423,
+     "12"
+    ],
+    [
+     6202,
+     "1"
+    ],
+    [
+     6839,
+     "N2"
+    ],
+    [
+     6836,
+     "12"
+    ],
+    [
+     6210,
+     "+1.5"
+    ],
+    [
+     6430,
+     "-4.5"
+    ]
+   ],
+   "prob": 0.332,
+   "noted_at": "2027-01-02T18:40:54+00:00"
   }
  ]
 }
