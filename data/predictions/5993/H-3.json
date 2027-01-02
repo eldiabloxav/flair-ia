@@ -1,0 +1,391 @@
+{
+ "match_id": 5993,
+ "match": {
+  "id": 5993,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Brighton",
+  "away": "Man United",
+  "home_crest": "https://media.api-sports.io/football/teams/51.png",
+  "away_crest": "https://media.api-sports.io/football/teams/33.png",
+  "utc_date": "2027-01-02T12:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6090536460150264,
+  "D": 0.21162297765415097,
+  "A": 0.17932337633082274
+ },
+ "final_probs": {
+  "H": 0.6090536460150263,
+  "D": 0.21162297765415092,
+  "A": 0.1793233763308227
+ },
+ "market_probs": {
+  "H": 0.5398443501173648,
+  "D": 0.23062562928641595,
+  "A": 0.22953002059621924
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Pochettino: Man United must accept criticism from club's former stars",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino",
+    "published": "2027-01-02T20:18:18+00:00"
+   },
+   {
+    "title": "“Door ze af te maken help je hen niet”: Paul Pogba springt in de bres voor Manchester United-spelers na veel kritiek van Engelse analisten",
+    "source": "hln.be",
+    "link": "https://www.hln.be/premier-league/door-ze-af-te-maken-help-je-hen-niet-paul-pogba-springt-in-de-bres-voor-manchester-united-spelers-na-veel-kritiek-van-engelse-analisten~a38d899a/",
+    "published": "2027-01-01T19:26:00+00:00"
+   },
+   {
+    "title": "Willem II en Man United maken vroegtijdig einde aan uitleenbeurt Obi",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/willem-ii-en-manchester-united-maken-vroegtijdig-einde-aan-uitleenbeurt-obi",
+    "published": "2027-01-01T19:20:14+00:00"
+   },
+   {
+    "title": "Willem II laat huurling terugkeren naar Manchester United, Joël Zwarts onderweg naar Parma",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/willem-ii-laat-huurling-terugkeren-naar-manchester-united-joel-zwarts-onderweg-naar-parma~abfbf81f/",
+    "published": "2027-01-01T20:09:00+00:00"
+   },
+   {
+    "title": "Manchester United : Lisandro Martínez veut rejoindre l’Atlético de Madrid",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a5959098673255264948-manchester-united-lisandro-martinez-veut-rejoindre-latletico-de-madrid",
+    "published": "2027-01-01T19:56:14+00:00"
+   },
+   {
+    "title": "\"Ce que ce club mérite\": le plan de Pochettino pour le recrutement de Manchester United",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/premier-league/ce-que-ce-club-merite-le-plan-de-pochettino-pour-le-recrutement-de-manchester-united_AV-202701010332.html",
+    "published": "2027-01-01T19:28:00+00:00"
+   },
+   {
+    "title": "Pochettino explica los planes del Manchester United en el mercado de fichajes",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20270101/1004268944/pochettino-confirma-planes-manchester-united-mercado-fichajes.html",
+    "published": "2027-01-01T17:44:29+00:00"
+   },
+   {
+    "title": "Mauricio Pochettino remercie Paul Pogba pour son soutien envers les joueurs de Manchester United",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Mauricio-pochettino-remercie-paul-pogba-pour-son-soutien-envers-les-joueurs-de-manchester-united/1754143#at_medium=RSS_feeds",
+    "published": "2027-01-01T16:06:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 2.101458460192814,
+  "A": 1.1419351563238191
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 18,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Man United : seulement 2.7 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Brighton (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Man United joue le maintien (motivation forte)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 61%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Man United joue le maintien (motivation forte).",
+  "Brighton (favori) a peu d'enjeu au classement.",
+  "Man United : seulement 2.7 jours de repos.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Brighton est nettement mieux classé à l'Elo (+170 points, terrain compris).",
+  "Forme sur 5 matchs : Brighton 11 pts, Man United 7 pts.",
+  "Attention : Man United : seulement 2.7 jours de repos.",
+  "Blessés ou suspendus : Brighton 1, Man United 0.",
+  "Météo au coup d'envoi : Ciel dégagé, 4 °C, pluie 0 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVVNV",
+    "points_sur_15": 11,
+    "matchs": [
+     "N 1-1 vs Tottenham",
+     "V 4-0 vs Fulham",
+     "V 4-0 vs Ipswich",
+     "N 1-1 vs Panathinaikos",
+     "V 2-1 vs Everton"
+    ]
+   },
+   "away": {
+    "serie": "VVDDN",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 2-0 vs Sunderland",
+     "V 2-0 vs Nott'm Forest",
+     "D 2-3 vs Arsenal",
+     "D 1-2 vs Crystal Palace",
+     "N 1-1 vs RB Leipzig"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Tzimas",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 4.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 12.2,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 0,
+   "away_wins": 3,
+   "goals_avg": 3.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 2.101458460192814,
+    "A": 1.1419351563238191
+   },
+   "saison": {
+    "home": {
+     "pour": 2.01,
+     "contre": 1.33
+    },
+    "away": {
+     "pour": 1.77,
+     "contre": 1.79
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.95,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.1,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.73,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.45,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.28,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5398443501173648,
+    "D": 0.23062562928641595,
+    "A": 0.22953002059621924
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6090536460150263,
+    "D": 0.21162297765415092,
+    "A": 0.1793233763308227
+   },
+   "plus_de_2_5": 0.6290727624667193,
+   "les_deux_marquent": 0.592601751143806,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Brighton",
+   "prob": 0.609
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 18,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Brighton",
+    "prob": 0.609,
+    "best_price": 1.73,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 1.64,
+    "edge_pct": 5.4
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6091,
+   "label": "Victoire Brighton"
+  },
+  "N": {
+   "p": 0.2116,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1793,
+   "label": "Victoire Man United"
+  },
+  "1N": {
+   "p": 0.8207,
+   "label": "Brighton ou nul"
+  },
+  "N2": {
+   "p": 0.3909,
+   "label": "Nul ou Man United"
+  },
+  "12": {
+   "p": 0.7884,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9557,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8397,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6291,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4071,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1603,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3709,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5929,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7729,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5926,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4074,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8833,
+   "label": "Brighton marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.665,
+   "label": "Man United marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2027-01-02T06:42:52+00:00",
+ "sha256": "dbc3e891b92cd28192e9280312f492091e701ef30609ddb1b0df2014c014985e"
+}
