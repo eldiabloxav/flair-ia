@@ -1,0 +1,555 @@
+{
+ "match_id": 6428,
+ "match": {
+  "id": 6428,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Monza",
+  "away": "Milan",
+  "home_crest": "https://media.api-sports.io/football/teams/1579.png",
+  "away_crest": "https://media.api-sports.io/football/teams/489.png",
+  "utc_date": "2027-01-02T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.1823939821366577,
+  "D": 0.19858099094134735,
+  "A": 0.619025026921995
+ },
+ "final_probs": {
+  "H": 0.171875,
+  "D": 0.21,
+  "A": 0.618125
+ },
+ "market_probs": {
+  "H": 0.24003899110515414,
+  "D": 0.2640428902156695,
+  "A": 0.49591811867917635
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.15,
+   "D": 0.21,
+   "A": 0.64
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.15,
+     "D": 0.21,
+     "A": 0.64
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo de 207 points en faveur de Milan suggère une probabilité accrue de victoire à l'extérieur."
+     },
+     {
+      "direction": "away",
+      "points": 2,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Le marché sans marge réduit l'écart entre les issues, renforçant la probabilité de victoire de Milan."
+     },
+     {
+      "direction": "home",
+      "points": -1,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (25) et les absences multiples à Monza pourraient limiter les chances de victoire à domicile."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Milan domine largement l'Elo (1650 vs 1383) et les confrontations directes (3 victoires à l'extérieur en 4 matchs).",
+     "Monza, privé de 5 joueurs clés, affiche une forme irrégulière avec une défaite 0-4 contre la Roma.",
+     "Le marché ajuste les probabilités à la baisse pour Monza (24% vs 18% dans le modèle), reflétant un déséquilibre perçu."
+    ],
+    "doubts": [
+     "Les absences à Monza pourraient être sous-estimées si des joueurs non listés sont également indisponibles.",
+     "La forme récente de Milan (3 victoires en 5 matchs) pourrait être surévaluée si l'équipe est en phase de transition tactique.",
+     "Les conditions météo (4,5°C, partiellement nuageux) pourraient favoriser une équipe plus technique comme Milan."
+    ],
+    "summary": "Milan, favori logique, part avec un avantage Elo marqué et une dynamique positive (3 victoires en 5 matchs). Monza, en difficulté défensive (4 buts encaissés contre la Roma) et privé de 5 joueurs, peine à s'imposer à domicile. Les confrontations récentes (3 victoires milanaises en 4 matchs) confirment cette tendance. Le modèle statistique (62% pour Milan) et le marché (49,6% pour Milan) convergent vers une victoire milanaise, probablement avec au moins 1,5 but marqué. Verdict : Milan l'emportera probablement (64%), avec une probabilité modérée de plus de 1,5 but (68%).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.35,
+     "BTTS": 0.52
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.15,
+     "D": 0.21,
+     "A": 0.64
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo de 207 points en faveur de Milan suggère une probabilité accrue de victoire à l'extérieur."
+     },
+     {
+      "direction": "away",
+      "points": 2,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Le marché sans marge réduit l'écart entre les issues, renforçant la probabilité de victoire de Milan."
+     },
+     {
+      "direction": "home",
+      "points": -1,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (25) et les absences multiples à Monza pourraient limiter les chances de victoire à domicile."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Milan domine largement l'Elo (1650 vs 1383) et les confrontations directes (3 victoires à l'extérieur en 4 matchs).",
+     "Monza, privé de 5 joueurs clés, affiche une forme irrégulière avec une défaite 0-4 contre la Roma.",
+     "Le marché ajuste les probabilités à la baisse pour Monza (24% vs 18% dans le modèle), reflétant un déséquilibre perçu."
+    ],
+    "doubts": [
+     "Les absences à Monza pourraient être sous-estimées si des joueurs non listés sont également indisponibles.",
+     "La forme récente de Milan (3 victoires en 5 matchs) pourrait être surévaluée si l'équipe est en phase de transition tactique.",
+     "Les conditions météo (4,5°C, partiellement nuageux) pourraient favoriser une équipe plus technique comme Milan."
+    ],
+    "summary": "Milan, favori logique, part avec un avantage Elo marqué et une dynamique positive (3 victoires en 5 matchs). Monza, en difficulté défensive (4 buts encaissés contre la Roma) et privé de 5 joueurs, peine à s'imposer à domicile. Les confrontations récentes (3 victoires milanaises en 4 matchs) confirment cette tendance. Le modèle statistique (62% pour Milan) et le marché (49,6% pour Milan) convergent vers une victoire milanaise, probablement avec au moins 1,5 but marqué. Verdict : Milan l'emportera probablement (64%), avec une probabilité modérée de plus de 1,5 but (68%).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.35,
+     "BTTS": 0.52
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.15,
+   "D": 0.21,
+   "A": 0.64
+  },
+  "raw_average": {
+   "H": 0.15,
+   "D": 0.21,
+   "A": 0.64
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": -75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 50,
+    "away": -75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Serie A official line-ups: Monza vs. Milan",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/serie-a-official-line-ups-monza-vs-milan-wk17/",
+    "published": "2027-01-02T18:37:14+00:00"
+   },
+   {
+    "title": "Monza - AC Milan, en directo | Serie A",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/serie-a/20270102/1004268140/monza-ac-milan-directo-serie.html",
+    "published": "2027-01-02T18:45:00+00:00"
+   },
+   {
+    "title": "Amad Diallo idea del Milan per gennaio: il punto sullo status di extracomunitario",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/amad-diallo-idea-milan-gennaio-punto-status-extracomunitario-2308988",
+    "published": "2027-01-02T15:11:00+00:00"
+   },
+   {
+    "title": "Milan, Moreira: \"Da mio nonno ho preso l'esplosività e il dribbling. Da mio papà il carattere\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/milan-moreira-da-nonno-preso-esplosivita-dribbling-papa-carattere-2308945",
+    "published": "2027-01-02T15:23:00+00:00"
+   },
+   {
+    "title": "Mourinho hits out after Endrick injury and Milan links: ‘Now stop talking about his departure’",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/mourinho-hits-out-endrick-injury-milan-links/",
+    "published": "2027-01-02T15:06:43+00:00"
+   },
+   {
+    "title": "Diallo left out by Manchester United as Milan learn January asking price",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/diallo-left-out-man-united-milan-asking-price/",
+    "published": "2027-01-02T12:11:21+00:00"
+   },
+   {
+    "title": "‘Om stoom af te blazen, sla ik muren en zelfs televisies kapot’: AC Milan-keeper openhartig over woedeaanvallen",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/om-stoom-af-te-blazen-sla-ik-muren-en-zelfs-televisies-kapot-ac-milan-keeper-openhartig-over-woedeaanvallen~ae9bc9a3/",
+    "published": "2027-01-02T09:22:00+00:00"
+   },
+   {
+    "title": "Te licht verklaard bij Feyenoord, maar in Engeland droomt Premier League-revelatie Milan van Ewijk hardop over Oranje",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/te-licht-verklaard-bij-feyenoord-maar-in-engeland-droomt-premier-league-revelatie-milan-van-ewijk-hardop-over-oranje~ae8734e1/",
+    "published": "2027-01-02T10:27:00+00:00"
+   }
+  ],
+  "applied_points_home": 2.2
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 50,
+   "away": -75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2061413391453941,
+  "A": 1.8842192823705903
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 25,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Milan (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Monza : 5 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 12 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 62%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Le marché voit le match autrement (écart de 12 pts).",
+  "Milan (favori) a peu d'enjeu au classement.",
+  "Monza : 5 blessés ou suspendus."
+ ],
+ "why": [
+  "Milan est nettement mieux classé à l'Elo (+207 points, terrain compris).",
+  "Forme sur 5 matchs : Monza 12 pts, Milan 11 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.9.",
+  "Blessés ou suspendus : Monza 5, Milan 0.",
+  "Météo au coup d'envoi : Partiellement nuageux, 4 °C, pluie 0 mm, vent 9 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.89,
+ "missing_fields": [
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVDV",
+    "points_sur_15": 12,
+    "matchs": [
+     "V 2-1 vs Venezia",
+     "V 2-1 vs Juventus",
+     "V 2-0 vs Como",
+     "D 0-4 vs Roma",
+     "V 3-0 vs Fiorentina"
+    ]
+   },
+   "away": {
+    "serie": "NNVVV",
+    "points_sur_15": 11,
+    "matchs": [
+     "N 1-1 vs Como",
+     "N 1-1 vs Napoli",
+     "V 3-0 vs Sunderland",
+     "V 1-0 vs Parma",
+     "V 1-0 vs Cagliari"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Birindelli",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ciurria",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Folorunsho",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Lucchesi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Ngonge",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 4.5,
+   "pluie_mm": 0.0,
+   "vent_kmh": 9.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 1,
+   "draws": 0,
+   "away_wins": 3,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2061413391453941,
+    "A": 1.8842192823705903
+   },
+   "saison": {
+    "home": {
+     "pour": 1.43,
+     "contre": 1.54
+    },
+    "away": {
+     "pour": 1.63,
+     "contre": 1.24
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.88,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.6,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 4.2,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.7,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.88,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.24003899110515414,
+    "D": 0.2640428902156695,
+    "A": 0.49591811867917635
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.171875,
+    "D": 0.21,
+    "A": 0.618125
+   },
+   "plus_de_2_5": 0.5967410994815359,
+   "les_deux_marquent": 0.5493953525914769,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Milan",
+   "prob": 0.618
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 25,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Milan",
+    "prob": 0.618,
+    "best_price": 1.88,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.62,
+    "edge_pct": 16.2
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Milan, favori logique, part avec un avantage Elo marqué et une dynamique positive (3 victoires en 5 matchs). Monza, en difficulté défensive (4 buts encaissés contre la Roma) et privé de 5 joueurs, peine à s'imposer à domicile. Les confrontations récentes (3 victoires milanaises en 4 matchs) confirment cette tendance. Le modèle statistique (62% pour Milan) et le marché (49,6% pour Milan) convergent vers une victoire milanaise, probablement avec au moins 1,5 but marqué. Verdict : Milan l'emportera probablement (64%), avec une probabilité modérée de plus de 1,5 but (68%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1719,
+   "label": "Victoire Monza"
+  },
+  "N": {
+   "p": 0.21,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.6181,
+   "label": "Victoire Milan"
+  },
+  "1N": {
+   "p": 0.3819,
+   "label": "Monza ou nul"
+  },
+  "N2": {
+   "p": 0.8281,
+   "label": "Nul ou Milan"
+  },
+  "12": {
+   "p": 0.79,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9567,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8117,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5967,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.373,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1883,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4033,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.627,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7999,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5494,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4506,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6332,
+   "label": "Monza marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8729,
+   "label": "Milan marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.15,
+   "N": 0.21,
+   "2": 0.64,
+   "1N": 0.36,
+   "N2": 0.85,
+   "12": 0.79,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.35,
+   "+3.5": 0.65,
+   "BTTS_O": 0.52,
+   "BTTS_N": 0.48
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2027-01-02T19:12:48+00:00",
+ "sha256": "5e867cabd3228e361012fbf4246be87bf41cd03ff17147bf6764ca952fc9db46"
+}

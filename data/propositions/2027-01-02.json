@@ -708,6 +708,42 @@
    "prob": 0.8063,
    "price": null,
    "noted_at": "2027-01-02T17:43:05+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6428,
+   "match": "Monza - Milan",
+   "competition": "Serie A",
+   "utc_date": "2027-01-02T19:45:00+00:00",
+   "selection": "N2",
+   "label": "Nul ou Milan",
+   "prob": 0.8281,
+   "price": null,
+   "noted_at": "2027-01-02T19:11:50+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6835,
+   "match": "Monaco - Nice",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "1N",
+   "label": "Monaco ou nul",
+   "prob": 0.8,
+   "price": null,
+   "noted_at": "2027-01-02T19:11:50+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6833,
+   "match": "Troyes - Rennes",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "EXT_MARQUE",
+   "label": "Rennes marque",
+   "prob": 0.8718,
+   "price": null,
+   "noted_at": "2027-01-02T19:11:50+00:00"
   }
  ],
  "combos": [
@@ -1590,6 +1626,37 @@
    ],
    "prob": 0.61,
    "noted_at": "2027-01-02T17:43:05+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6428,
+     "N2"
+    ],
+    [
+     6209,
+     "2"
+    ],
+    [
+     6835,
+     "1N"
+    ],
+    [
+     6833,
+     "EXT_MARQUE"
+    ],
+    [
+     6834,
+     "DOM_MARQUE"
+    ],
+    [
+     6837,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.325,
+   "noted_at": "2027-01-02T19:11:50+00:00"
   }
  ]
 }
