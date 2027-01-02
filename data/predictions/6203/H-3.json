@@ -1,0 +1,366 @@
+{
+ "match_id": 6203,
+ "match": {
+  "id": 6203,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Sociedad",
+  "away": "Osasuna",
+  "home_crest": "https://media.api-sports.io/football/teams/548.png",
+  "away_crest": "https://media.api-sports.io/football/teams/727.png",
+  "utc_date": "2027-01-02T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5373268675122043,
+  "D": 0.226539596242598,
+  "A": 0.23613353624519778
+ },
+ "final_probs": {
+  "H": 0.5373268675122043,
+  "D": 0.226539596242598,
+  "A": 0.23613353624519778
+ },
+ "market_probs": {
+  "H": 0.579857716586823,
+  "D": 0.2283873553537722,
+  "A": 0.1917549280594048
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "2027 empieza para la Real con un bonito y duro derbi ante Osasuna en Anoeta",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-sociedad/20270102/1004268985/2027-empieza-real-bonito-duro-derbi-osasuna-anoeta.html",
+    "published": "2027-01-02T05:55:00+00:00"
+   },
+   {
+    "title": "Arambarri, a un paso de dejar River: se reactivó lo del Osasuna",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/river-plate/river-mauroarambarri-osasuna-mercadodepases-leonardoponzio_0_RQnh7d4g62.html",
+    "published": "2027-01-01T23:07:55+00:00"
+   },
+   {
+    "title": "Alineación posible de Osasuna contra la Real Sociedad en LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/alineacion-posible-de-osasuna-contra-la-real-sociedad-en-laliga-ea-sports-f202701-n/",
+    "published": "2027-01-01T22:51:02+00:00"
+   },
+   {
+    "title": "Alineación posible de la Real Sociedad ante Osasuna en LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/alineacion-posible-de-la-real-sociedad-ante-osasuna-en-laliga-ea-sports-f202701-n/",
+    "published": "2027-01-01T22:51:38+00:00"
+   },
+   {
+    "title": "Real Sociedad - Osasuna: TV, horario y cómo ver LaLiga EA Sports online",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/real-sociedad-osasuna-tv-horario-y-como-ver-laliga-ea-sports-online-f202701-n/",
+    "published": "2027-01-01T16:00:00+00:00"
+   },
+   {
+    "title": "La Real arranca el año con un cuarteto de apercibidos de sanción ante Osasuna",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-sociedad/20261231/1004268588/real-arranca-ano-cuarteto-apercibidos-sancion-osasuna.html",
+    "published": "2026-12-31T09:25:32+00:00"
+   },
+   {
+    "title": "La última visita de Arrasate a Anoeta con Osasuna acabó en asalto rojillo",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/real-sociedad/20261231/1004268597/ultima-visita-arrasate-anoeta-osasuna-acabo-asalto-rojillo.html",
+    "published": "2026-12-31T10:08:41+00:00"
+   },
+   {
+    "title": "La carrera por el 'cupo extra' para la Champions 2026-27: en manos de Atlético, Villarreal, Real Sociedad y Celta",
+    "source": "marca.com",
+    "link": "https://www.marca.com/futbol/primera-division/2026/12/29/carrera-cupo-extra-champions-2026-27-manos-atletico-villarreal-real-sociedad-celta.html",
+    "published": "2026-12-29T12:50:34+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.8984960423632353,
+  "A": 1.2687861980869388
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 0,
+  "level": "normal",
+  "items": []
+ },
+ "devils_advocate": [
+  "Même à 54%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Sociedad est nettement mieux classé à l'Elo (+117 points, terrain compris).",
+  "Forme sur 5 matchs : Sociedad 6 pts, Osasuna 7 pts.",
+  "Buts attendus par le modèle : 1.9 – 1.3.",
+  "Blessés ou suspendus : Sociedad 0, Osasuna 2.",
+  "Météo au coup d'envoi : Bruine légère, 27 °C, pluie 0.2 mm, vent 14 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVVDD",
+    "points_sur_15": 6,
+    "matchs": [
+     "D 0-3 vs Barcelona",
+     "V 2-0 vs Getafe",
+     "V 3-2 vs Torreense",
+     "D 1-3 vs Villarreal",
+     "D 0-4 vs Real Madrid"
+    ]
+   },
+   "away": {
+    "serie": "DDVNV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 1-3 vs Villarreal",
+     "D 0-5 vs Real Madrid",
+     "V 2-0 vs Elche",
+     "N 1-1 vs Valencia",
+     "V 1-0 vs Malaga"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "F. Boyomo",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "J. Moncayola",
+     "motif": "Suspension"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 27.0,
+   "pluie_mm": 0.2,
+   "vent_kmh": 13.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 1,
+   "away_wins": 3,
+   "goals_avg": 2.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.8984960423632353,
+    "A": 1.2687861980869388
+   },
+   "saison": {
+    "home": {
+     "pour": 1.44,
+     "contre": 1.79
+    },
+    "away": {
+     "pour": 1.39,
+     "contre": 1.61
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.0,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 4.3,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.6,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.53,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.12,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.579857716586823,
+    "D": 0.2283873553537722,
+    "A": 0.1917549280594048
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.5373268675122043,
+    "D": 0.226539596242598,
+    "A": 0.23613353624519778
+   },
+   "plus_de_2_5": 0.6132236580574404,
+   "les_deux_marquent": 0.6079955518766254,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Sociedad",
+   "prob": 0.537
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 0,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.5373,
+   "label": "Victoire Sociedad"
+  },
+  "N": {
+   "p": 0.2265,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2361,
+   "label": "Victoire Osasuna"
+  },
+  "1N": {
+   "p": 0.7639,
+   "label": "Sociedad ou nul"
+  },
+  "N2": {
+   "p": 0.4627,
+   "label": "Nul ou Osasuna"
+  },
+  "12": {
+   "p": 0.7735,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9547,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8276,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6132,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3902,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1724,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3868,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6098,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7864,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.608,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.392,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8564,
+   "label": "Sociedad marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7063,
+   "label": "Osasuna marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2027-01-02T11:42:14+00:00",
+ "sha256": "593a442c5fa678204f2505e2b48f4303624b34bfc7fc1d1bc3c48252fb02d439"
+}

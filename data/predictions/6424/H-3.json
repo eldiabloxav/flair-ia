@@ -1,0 +1,376 @@
+{
+ "match_id": 6424,
+ "match": {
+  "id": 6424,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Roma",
+  "away": "Frosinone",
+  "home_crest": "https://media.api-sports.io/football/teams/497.png",
+  "away_crest": "https://media.api-sports.io/football/teams/512.png",
+  "utc_date": "2027-01-02T17:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7182049148390766,
+  "D": 0.1362193140798856,
+  "A": 0.1455757710810379
+ },
+ "final_probs": {
+  "H": 0.7269549148390766,
+  "D": 0.1362193140798856,
+  "A": 0.13682577108103788
+ },
+ "market_probs": {
+  "H": 0.6851713014480704,
+  "D": 0.16458118143812253,
+  "A": 0.15024751711380704
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 75,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Frosinone, prosegue la trattativa per il rinnovo di Kvernadze: la situazione",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/frosinone-prosegue-trattativa-rinnovo-kvernadze-situazione-2308897",
+    "published": "2027-01-02T09:15:52+00:00"
+   },
+   {
+    "title": "Serie A: Roma vs. Frosinone – Probable line-ups and where to watch on TV",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/serie-a-roma-vs-frosinone-probable-line-ups-2/",
+    "published": "2027-01-02T09:32:15+00:00"
+   },
+   {
+    "title": "Dove vedere Roma-Frosinone in tv? Dazn o Sky, orario",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2027/01/02-153622945/dove_vedere_roma-frosinone_in_tv_dazn_o_sky_orario/",
+    "published": "2027-01-02T09:27:06+00:00"
+   },
+   {
+    "title": "L’AS Roma passe à l’action pour Alejandro Garnacho",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a3724023347402728751-las-roma-passe-a-laction-pour-alejandro-garnacho",
+    "published": "2027-01-02T08:03:09+00:00"
+   },
+   {
+    "title": "Quote risultato esatto Roma-Frosinone",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/scommesse/pronostici/quote-risultato-esatto-roma-frosinone-2308432",
+    "published": "2027-01-02T07:00:47+00:00"
+   },
+   {
+    "title": "Oggi in TV, torna la Serie A: dove vedere le gare di Lazio, Roma e Milan",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/altre-notizie/i-oggi-tv-i-torna-serie-a-vedere-gare-lazio-roma-milan-2308838",
+    "published": "2027-01-02T04:30:00+00:00"
+   },
+   {
+    "title": "Roma: 2026 in review – Gasperini brings the Champions League back to the capital",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/roma-2026-in-review-gasperini-ucl/",
+    "published": "2027-01-01T15:00:00+00:00"
+   },
+   {
+    "title": "Roma-Frosinone: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153614072/roma-frosinone_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2027-01-01T12:38:27+00:00"
+   }
+  ],
+  "applied_points_home": 0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 75,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "3-1",
+ "expected_goals": {
+  "H": 3.2874673436090704,
+  "A": 1.615972344115022
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 20,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Roma (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Roma (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 72%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Roma (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Roma (favori) a peu d'enjeu au classement.",
+  "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Roma est nettement mieux classé à l'Elo (+237 points, terrain compris).",
+  "Forme sur 5 matchs : Roma 4 pts, Frosinone 7 pts.",
+  "Buts attendus par le modèle : 3.3 – 1.6.",
+  "Blessés ou suspendus : Roma 0, Frosinone 2.",
+  "Météo au coup d'envoi : Pluie faible, 14 °C, pluie 1.2 mm, vent 15 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDNDV",
+    "points_sur_15": 4,
+    "matchs": [
+     "D 0-3 vs Juventus",
+     "D 1-2 vs Lazio",
+     "N 0-0 vs Sporting CP",
+     "D 0-1 vs Bologna",
+     "V 4-0 vs Monza"
+    ]
+   },
+   "away": {
+    "serie": "DVNVD",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 2-6 vs Lazio",
+     "V 3-2 vs Udinese",
+     "N 4-4 vs Inter",
+     "V 3-0 vs Parma",
+     "D 1-5 vs Milan"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "O. Fayed",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Oyono",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 13.7,
+   "pluie_mm": 1.2,
+   "vent_kmh": 15.1,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 2,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 3.2874673436090704,
+    "A": 1.615972344115022
+   },
+   "saison": {
+    "home": {
+     "pour": 2.37,
+     "contre": 1.4
+    },
+    "away": {
+     "pour": 1.86,
+     "contre": 2.0
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 5.8,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 5.7,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.41,
+     "book": "Betclic (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.6851713014480704,
+    "D": 0.16458118143812253,
+    "A": 0.15024751711380704
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.7269549148390766,
+    "D": 0.1362193140798856,
+    "A": 0.13682577108103788
+   },
+   "plus_de_2_5": 0.8668816611695265,
+   "les_deux_marquent": 0.7611856225914431,
+   "score_probable": "3-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Roma",
+   "prob": 0.727
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 20,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.727,
+   "label": "Victoire Roma"
+  },
+  "N": {
+   "p": 0.1362,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1368,
+   "label": "Victoire Frosinone"
+  },
+  "1N": {
+   "p": 0.8632,
+   "label": "Roma ou nul"
+  },
+  "N2": {
+   "p": 0.273,
+   "label": "Nul ou Frosinone"
+  },
+  "12": {
+   "p": 0.8638,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9934,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.9553,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.8669,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.721,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.0447,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.1331,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.279,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.4579,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.7612,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.2388,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9646,
+   "label": "Roma marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.79,
+   "label": "Frosinone marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "H-3",
+ "published_at": "2027-01-02T11:42:14+00:00",
+ "sha256": "d7ed7daf0ec4c948f048e5641499f737e790b7c3083073cff43a7d1b3ce500a1"
+}

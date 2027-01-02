@@ -1,0 +1,361 @@
+{
+ "match_id": 6429,
+ "match": {
+  "id": 6429,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Inter",
+  "away": "Sassuolo",
+  "home_crest": "https://media.api-sports.io/football/teams/505.png",
+  "away_crest": "https://media.api-sports.io/football/teams/488.png",
+  "utc_date": "2027-01-03T11:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.8431519683894921,
+  "D": 0.09394796613898723,
+  "A": 0.0629000654715206
+ },
+ "final_probs": {
+  "H": 0.8387769683894921,
+  "D": 0.09394796613898723,
+  "A": 0.06727506547152061
+ },
+ "market_probs": {
+  "H": 0.7757498404594767,
+  "D": 0.12929164007657942,
+  "A": 0.09495851946394382
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "L’Inter Milan a trouvé un accord pour Gianluigi Donnarumma !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4654270004786104368-linter-milan-a-trouve-un-accord-pour-gianluigi-donnarumma",
+    "published": "2027-01-02T11:26:42+00:00"
+   },
+   {
+    "title": "Inter-Sassuolo: probabili formazioni, orario e dove vedere in tv e streaming la Serie A",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/02-153622028/inter-sassuolo_probabili_formazioni_orario_e_dove_vedere_in_tv_e_streaming_la_serie_a/",
+    "published": "2027-01-02T08:04:13+00:00"
+   },
+   {
+    "title": "Calhanoglu, il punto sul rinnovo Inter: cosa c’è dietro la frenata dell’agente",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/inter/2027/01/02-153620593/calhanoglu_il_punto_sul_rinnovo_inter_cosa_c_dietro_la_frenata_dellagente/",
+    "published": "2027-01-02T08:49:00+00:00"
+   },
+   {
+    "title": "Donnarumma, e se il City… l’Inter tra la suggestione e l’intrigo Le Normand",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calciomercato/2027/01/02-153620600/donnarumma_e_se_il_city_linter_tra_la_suggestione_e_lintrigo_le_normand/",
+    "published": "2027-01-02T09:05:00+00:00"
+   },
+   {
+    "title": "La richiesta dell’Atletico all’Inter per Le Normand può complicare l’affare. Ma la chiave può essere Luis Henrique",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/inter/2027/01/02-153621371/la_richiesta_dellatletico_allinter_per_le_normand_pu_complicare_laffare_ma_la_chiave_pu_essere_luis_henrique/",
+    "published": "2027-01-02T07:45:25+00:00"
+   },
+   {
+    "title": "Inter, Calhanoglu verso il rinnovo fino al 2029. Intesa sui 4,5 milioni, si tratta sui bonus",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/inter-calhanoglu-rinnovo-2029-intesa-4-5-milioni-tratta-bonus-2308869",
+    "published": "2027-01-01T22:47:03+00:00"
+   },
+   {
+    "title": "Milan, con Endrick out salgono le quotazioni di Diallo. Il casting per il difensore centrale continua: ecco tutte le ipotesi per sostituire Gila. Inter, non solo Le Normand. Nella lista ci sono anche Coppola, Simakan e Kabak: il punto",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/editoriale/milan-endrick-out-salgono-quotazioni-diallo-casting-difensore-centrale-continua-ipotesi-sostituire-gila-inter-normand-lista-coppola-simakan-kabak-punt-2308817",
+    "published": "2027-01-01T21:30:14+00:00"
+   },
+   {
+    "title": "Cuándo vuelve a jugar Lionel Messi en 2027: el amistoso vs. River y el calendario completo de Inter Miami en la MLS",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/messi/vuelve-jugar-lionel-messi-calendario-2027-partidos-inter-miami-mls_0_tgBkKca4SF.html",
+    "published": "2027-01-01T18:38:51+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "3-1",
+ "expected_goals": {
+  "H": 3.36742656888973,
+  "A": 1.113884974786375
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 8,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Sassuolo joue le maintien (motivation forte)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 84%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Sassuolo joue le maintien (motivation forte).",
+  "Confrontations directes : l'outsider a gagné 2 des 4 derniers duels."
+ ],
+ "why": [
+  "Inter est nettement mieux classé à l'Elo (+407 points, terrain compris).",
+  "Forme sur 5 matchs : Inter 8 pts, Sassuolo 7 pts.",
+  "Buts attendus par le modèle : 3.4 – 1.1.",
+  "Blessés ou suspendus : Inter 0, Sassuolo 1.",
+  "Météo au coup d'envoi : Couvert, 9 °C, pluie 0 mm, vent 8 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNDNV",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 5-1 vs Lecce",
+     "N 3-3 vs Torino",
+     "D 1-2 vs Dortmund",
+     "N 4-4 vs Frosinone",
+     "V 4-0 vs Genoa"
+    ]
+   },
+   "away": {
+    "serie": "VVDND",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 4-1 vs Parma",
+     "V 1-0 vs Lecce",
+     "D 1-2 vs Venezia",
+     "N 0-0 vs Napoli",
+     "D 0-2 vs Genoa"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "E. Pieragnolo",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 8.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 8.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 2,
+   "draws": 0,
+   "away_wins": 2,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 3.36742656888973,
+    "A": 1.113884974786375
+   },
+   "saison": {
+    "home": {
+     "pour": 2.6,
+     "contre": 1.24
+    },
+    "away": {
+     "pour": 1.4,
+     "contre": 1.93
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 10.5,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 7.0,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.22,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7757498404594767,
+    "D": 0.12929164007657942,
+    "A": 0.09495851946394382
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.8387769683894921,
+    "D": 0.09394796613898723,
+    "A": 0.06727506547152061
+   },
+   "plus_de_2_5": 0.8241084102667038,
+   "les_deux_marquent": 0.589667336235167,
+   "score_probable": "3-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Inter",
+   "prob": 0.839
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 8,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.8388,
+   "label": "Victoire Inter"
+  },
+  "N": {
+   "p": 0.0939,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0673,
+   "label": "Victoire Sassuolo"
+  },
+  "1N": {
+   "p": 0.9327,
+   "label": "Inter ou nul"
+  },
+  "N2": {
+   "p": 0.1612,
+   "label": "Nul ou Sassuolo"
+  },
+  "12": {
+   "p": 0.9061,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9896,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.937,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.8241,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.6541,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.063,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.1759,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.3459,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.5363,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5897,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4103,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9705,
+   "label": "Inter marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6087,
+   "label": "Sassuolo marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-1",
+ "published_at": "2027-01-02T11:42:16+00:00",
+ "sha256": "555b17c6af6697263eadc9aa5964969529453837c355513717ab0d8fec8f7a02"
+}

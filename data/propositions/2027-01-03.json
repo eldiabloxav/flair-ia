@@ -360,6 +360,18 @@
    "prob": 0.8442,
    "price": null,
    "noted_at": "2027-01-02T02:12:33+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6839,
+   "match": "Lens - Paris SG",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-03T19:45:00+00:00",
+   "selection": "DA",
+   "label": "Nul ou Paris SG (N2)",
+   "prob": 0.808,
+   "price": null,
+   "noted_at": "2027-01-02T11:41:12+00:00"
   }
  ],
  "combos": [
