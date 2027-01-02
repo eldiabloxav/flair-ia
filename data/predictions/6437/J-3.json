@@ -1,0 +1,393 @@
+{
+ "match_id": 6437,
+ "match": {
+  "id": 6437,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Milan",
+  "away": "Fiorentina",
+  "home_crest": "https://media.api-sports.io/football/teams/489.png",
+  "away_crest": "https://media.api-sports.io/football/teams/502.png",
+  "utc_date": "2027-01-05T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6719707484736352,
+  "D": 0.19149440915868254,
+  "A": 0.13653484236768215
+ },
+ "final_probs": {
+  "H": 0.6588457484736353,
+  "D": 0.19149440915868257,
+  "A": 0.14965984236768218
+ },
+ "market_probs": {
+  "H": 0.5433554224783644,
+  "D": 0.23653532073063133,
+  "A": 0.2201092567910041
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -50,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Manchester United : l’AC Milan entame des discussions pour Amad Diallo",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/manchester-united-lac-milan-entame-des-discussions-pour-amad-diallo/",
+    "published": "2027-01-02T07:23:37+00:00"
+   },
+   {
+    "title": "“Mijn teamgenoten slaan? Dat doe ik niet meer”: AC Milan-doelman Mike Maignan over zijn “onbeheersbare” woedeaanvallen op het veld",
+    "source": "hln.be",
+    "link": "https://www.hln.be/serie-a/mijn-teamgenoten-slaan-dat-doe-ik-niet-meer-ac-milan-doelman-mike-maignan-over-zijn-onbeheersbare-woedeaanvallen-op-het-veld~ae9bc9a3/",
+    "published": "2027-01-02T07:08:40+00:00"
+   },
+   {
+    "title": "Fiorentina, dai tifosi rabbia e amore: 23.000 biglietti venduti per la gara con la Lazio",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/fiorentina-tifosi-rabbia-amore-23-000-biglietti-venduti-gara-lazio-2308888",
+    "published": "2027-01-02T07:25:57+00:00"
+   },
+   {
+    "title": "L'allievo di Amorim, Kalimuendo e la novità su Scamacca: il Milan oltre Endrick",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calciomercato/2027/01/02-153620308/l_allievo_di_amorim_kalimuendo_e_la_novit_su_scamacca_il_milan_oltre_endrick/",
+    "published": "2027-01-02T07:04:00+00:00"
+   },
+   {
+    "title": "Retroscena Fiorentina, il Viola Park è una polveriera: cosa ha chiesto Commisso alla squadra. E i tifosi sono stanchi",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2027/01/02-153619937/retroscena_fiorentina_il_viola_park_una_polveriera_cosa_ha_chiesto_commisso_alla_squadra_e_i_tifosi_sono_stanchi/",
+    "published": "2027-01-02T06:39:58+00:00"
+   },
+   {
+    "title": "Tramonta l'ipotesi Endrick per il Milan: l'obiettivo adesso è Diallo. Ma ci sono anche altri tre nomi top in lista",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/milan/2027/01/02-153620694/tramonta_l_ipotesi_endrick_per_il_milan_l_obiettivo_adesso_diallo_ma_ci_sono_anche_altri_tre_nomi_top_in_lista/",
+    "published": "2027-01-02T07:16:21+00:00"
+   },
+   {
+    "title": "Oggi in TV, torna la Serie A: dove vedere le gare di Lazio, Roma e Milan",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/altre-notizie/i-oggi-tv-i-torna-serie-a-vedere-gare-lazio-roma-milan-2308838",
+    "published": "2027-01-02T04:30:00+00:00"
+   },
+   {
+    "title": "Mercado: Pérez regressa ao FC Porto, Moura interessa à Fiorentina e Ivanovic no Benfica",
+    "source": "maisfutebol.iol.pt",
+    "link": "https://maisfutebol.iol.pt/mercado-de-transferencias/mercado/tomas-perez-regressa-ao-fc-porto-moura-interessa-a-fiorentina-e-ivanovic-volta-ao-benfica",
+    "published": "2027-01-01T23:59:00+00:00"
+   }
+  ],
+  "applied_points_home": -1.3
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -50,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.833867214755079,
+  "A": 0.9721931816007109
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 29,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Milan (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fiorentina joue le maintien (motivation forte)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 13 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 67%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Le marché voit le match autrement (écart de 13 pts).",
+  "Fiorentina joue le maintien (motivation forte).",
+  "Milan (favori) a peu d'enjeu au classement.",
+  "2 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Milan est nettement mieux classé à l'Elo (+263 points, terrain compris).",
+  "Forme sur 5 matchs : Milan 11 pts, Fiorentina 3 pts.",
+  "Buts attendus par le modèle : 1.8 – 1.0.",
+  "Blessés ou suspendus : Milan 0, Fiorentina 1.",
+  "Météo au coup d'envoi : Partiellement nuageux, 1 °C, pluie 0 mm, vent 3 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NNVVV",
+    "points_sur_15": 11,
+    "matchs": [
+     "N 1-1 vs Como",
+     "N 1-1 vs Napoli",
+     "V 3-0 vs Sunderland",
+     "V 1-0 vs Parma",
+     "V 1-0 vs Cagliari"
+    ]
+   },
+   "away": {
+    "serie": "DDVDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-3 vs Bologna",
+     "D 0-1 vs Parma",
+     "V 3-1 vs Cagliari",
+     "D 0-1 vs Udinese",
+     "D 0-3 vs Monza"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "R. Sottil",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 0.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 3.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 3,
+   "draws": 2,
+   "away_wins": 1,
+   "goals_avg": 2.67
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.833867214755079,
+    "A": 0.9721931816007109
+   },
+   "saison": {
+    "home": {
+     "pour": 1.63,
+     "contre": 1.24
+    },
+    "away": {
+     "pour": 1.65,
+     "contre": 1.39
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 4.6,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.85,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.76,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.65,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.93,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5433554224783644,
+    "D": 0.23653532073063133,
+    "A": 0.2201092567910041
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.6588457484736353,
+    "D": 0.19149440915868257,
+    "A": 0.14965984236768218
+   },
+   "plus_de_2_5": 0.5319838807988838,
+   "les_deux_marquent": 0.4540582667170734,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Milan",
+   "prob": 0.659
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 29,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Milan",
+    "prob": 0.659,
+    "best_price": 1.76,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 1.52,
+    "edge_pct": 16.0
+   }
+  ],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6588,
+   "label": "Victoire Milan"
+  },
+  "N": {
+   "p": 0.1915,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1497,
+   "label": "Victoire Fiorentina"
+  },
+  "1N": {
+   "p": 0.8503,
+   "label": "Milan ou nul"
+  },
+  "N2": {
+   "p": 0.3412,
+   "label": "Nul ou Fiorentina"
+  },
+  "12": {
+   "p": 0.8085,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9419,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7676,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.532,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3094,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2324,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.468,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6906,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8467,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4541,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5459,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8683,
+   "label": "Milan marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5276,
+   "label": "Fiorentina marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2027-01-02T08:41:24+00:00",
+ "sha256": "e4bf848bf2936e1b8ecf0bc67a51b0d035d38141d7979769aff163bb1f06c8b6"
+}

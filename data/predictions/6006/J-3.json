@@ -1,0 +1,366 @@
+{
+ "match_id": 6006,
+ "match": {
+  "id": 6006,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Sunderland",
+  "away": "Liverpool",
+  "home_crest": "https://media.api-sports.io/football/teams/746.png",
+  "away_crest": "https://media.api-sports.io/football/teams/40.png",
+  "utc_date": "2027-01-05T20:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.20992114974623283,
+  "D": 0.25235208679313637,
+  "A": 0.5377267634606309
+ },
+ "final_probs": {
+  "H": 0.20117114974623282,
+  "D": 0.25235208679313637,
+  "A": 0.5464767634606309
+ },
+ "market_probs": {
+  "H": 0.1937964334580982,
+  "D": 0.22717763730734003,
+  "A": 0.5790259292345618
+ },
+ "ai_probs": {},
+ "ai_disagreements": [],
+ "ai_log": [],
+ "ai": {
+  "enabled": true,
+  "ok": null,
+  "reason": "pas encore consultées pour ce palier",
+  "per_ai": null,
+  "synthesis": null,
+  "raw_average": null,
+  "spread_points": null,
+  "disagreements": null,
+  "providers": null,
+  "max_shift_points": null,
+  "errors": null
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Chiesa could still leave Liverpool despite key goal - Iraola",
+    "source": "espn.com.au",
+    "link": "https://www.espn.com.au/football/story/_/id/50937712/federico-chiesa-liverpool-leave",
+    "published": "2027-01-02T20:16:15+00:00"
+   },
+   {
+    "title": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
+    "published": "2027-01-01T22:33:02+00:00"
+   },
+   {
+    "title": "Il Leeds di Muharemovic stende l'Everton e aggancia il Liverpool al 4° posto: Alcaraz non basta a Moyes",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/2027/01/01-153619076/il_leeds_di_muharemovic_stende_l_everton_e_aggancia_il_liverpool_al_4_posto_alcaraz_non_basta_a_moyes/",
+    "published": "2027-01-01T22:10:47+00:00"
+   },
+   {
+    "title": "Leeds déroule face à Everton et s'installe provisoirement à la quatrième place devant Liverpool",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Leeds-deroule-face-a-everton-et-s-installe-provisoirement-a-la-quatrieme-place-devant-liverpool/1754230#at_medium=RSS_feeds",
+    "published": "2027-01-01T22:01:48+00:00"
+   },
+   {
+    "title": "Ryan Gravenberch offered to Bayern Munich amid two Liverpool exit routes – report",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/ryan-gravenberch-offered-bayern-munich-liverpool-exit",
+    "published": "2027-01-01T21:03:10+00:00"
+   },
+   {
+    "title": "Leeds dendert ook in 2027 door en passeert Liverpool",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/calvert-lewin-doet-oude-liefde-pijn-en-houdt-europese-droom-leeds-levend",
+    "published": "2027-01-01T21:54:56+00:00"
+   },
+   {
+    "title": "Il Leeds batte l'Everton 3-1 e aggancia il Liverpool: decisivo Okafor",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/calcio-estero/premier-league/2027/01/01-153619070/il_leeds_batte_l_everton_3-1_e_aggancia_il_liverpool_decisivo_okafor/",
+    "published": "2027-01-01T21:59:29+00:00"
+   },
+   {
+    "title": "Liverpool, Iraola su Chiesa: \"A gennaio chi gioca poco normalmente vuole andare via\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/liverpool-iraola-chiesa-a-gennaio-gioca-normalmente-vuole-andare-via-2308816",
+    "published": "2027-01-01T15:53:18+00:00"
+   }
+  ],
+  "applied_points_home": -0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.0586592758558488,
+  "A": 1.6251781182117557
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 8,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Sunderland joue le maintien (motivation forte)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 54%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Sunderland joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Liverpool est nettement mieux classé à l'Elo (+137 points, terrain compris).",
+  "Forme sur 5 matchs : Sunderland 5 pts, Liverpool 8 pts.",
+  "Buts attendus par le modèle : 1.1 – 1.6.",
+  "Météo au coup d'envoi : Couvert, 6 °C, pluie 0 mm, vent 23 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: AH",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: BTTS",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVNND",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 0-2 vs Man United",
+     "V 2-0 vs Everton",
+     "N 2-2 vs Crystal Palace",
+     "N 2-2 vs Nott'm Forest",
+     "D 0-3 vs Milan"
+    ]
+   },
+   "away": {
+    "serie": "VNVND",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 5-2 vs Aston Villa",
+     "N 1-1 vs Hull",
+     "V 2-1 vs Tottenham",
+     "N 0-0 vs Leeds",
+     "D 1-2 vs FC Porto"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 5.6,
+   "pluie_mm": 0.0,
+   "vent_kmh": 23.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 3,
+   "home_wins": 0,
+   "draws": 1,
+   "away_wins": 2,
+   "goals_avg": 2.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.0586592758558488,
+    "A": 1.6251781182117557
+   },
+   "saison": {
+    "home": {
+     "pour": 1.28,
+     "contre": 1.6
+    },
+    "away": {
+     "pour": 1.97,
+     "contre": 1.35
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.67,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.9,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 4.75,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.62,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.97,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.1937964334580982,
+    "D": 0.22717763730734003,
+    "A": 0.5790259292345618
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.20117114974623282,
+    "D": 0.25235208679313637,
+    "A": 0.5464767634606309
+   },
+   "plus_de_2_5": 0.5024070002045405,
+   "les_deux_marquent": 0.5161849787548969,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Liverpool",
+   "prob": 0.546
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 8,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {}
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2012,
+   "label": "Victoire Sunderland"
+  },
+  "N": {
+   "p": 0.2524,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.5465,
+   "label": "Victoire Liverpool"
+  },
+  "1N": {
+   "p": 0.4535,
+   "label": "Sunderland ou nul"
+  },
+  "N2": {
+   "p": 0.7988,
+   "label": "Nul ou Liverpool"
+  },
+  "12": {
+   "p": 0.7476,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9251,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.755,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5024,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2823,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.245,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4976,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7177,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8653,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5162,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4838,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6234,
+   "label": "Sunderland marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8179,
+   "label": "Liverpool marque"
+  }
+ },
+ "ai_markets": {},
+ "lineups_official": false,
+ "palier": "J-3",
+ "published_at": "2027-01-02T08:41:24+00:00",
+ "sha256": "8c2427f170f795515f61624a4155415e6fa76cc22906a069fdad3751a020f26a"
+}
