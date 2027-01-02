@@ -1,0 +1,510 @@
+{
+ "match_id": 6839,
+ "match": {
+  "id": 6839,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Lens",
+  "away": "Paris SG",
+  "home_crest": "https://media.api-sports.io/football/teams/116.png",
+  "away_crest": "https://media.api-sports.io/football/teams/85.png",
+  "utc_date": "2027-01-03T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.18734532496349654,
+  "D": 0.20363961241715328,
+  "A": 0.6090150626193502
+ },
+ "final_probs": {
+  "H": 0.15,
+  "D": 0.18,
+  "A": 0.67
+ },
+ "market_probs": {
+  "H": 0.18654415004090882,
+  "D": 0.1952294039901819,
+  "A": 0.6182264459689093
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.15,
+   "D": 0.18,
+   "A": 0.67
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.15,
+     "D": 0.18,
+     "A": 0.67
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 6.1,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo (268 points) et la forme récente du PSG (4 victoires, 1 nul) justifient un ajustement à la hausse pour l'équipe visiteuse."
+     },
+     {
+      "direction": "home",
+      "points": -3.7,
+      "data_ref": "modele_statistique.H",
+      "reason": "Les confrontations historiques (0 victoire à domicile, 6 défaites) et la forme mitigée de Lens (2 victoires, 2 défaites) réduisent la probabilité de victoire locale."
+     },
+     {
+      "direction": "away",
+      "points": 5.2,
+      "data_ref": "buts_attendus.A",
+      "reason": "Le PSG affiche un xG supérieur (1.85 contre 1.27 pour Lens), renforçant la probabilité de victoire."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le PSG, leader du championnat, arrive en pleine confiance avec 4 victoires consécutives en Ligue 1. Lens, en milieu de tableau, peine à confirmer ses performances récentes. Les confrontations directes (0 victoire à domicile pour Lens) et l'écart Elo (268 points) favorisent clairement le Paris SG.",
+     "L'absence de nouveaux blessés pour le PSG et la stabilité de son effectif contrastent avec les rumeurs de départ de Thauvin à Lens, potentiellement déstabilisateur."
+    ],
+    "doubts": [
+     "Un possible effet 'match sans enjeu' pour le PSG en cas de victoire récente en Coupe d'Europe ou de priorité donnée à une autre compétition.",
+     "L'impact psychologique des déclarations de Luis Enrique ('trop mangé à Noël') sur la motivation des joueurs de Lens.",
+     "L'absence de données sur les compositions et absences pourrait modifier l'équilibre des forces."
+    ],
+    "summary": "Lens affiche une forme irrégulière (2V, 2D sur les 5 derniers matchs) avec une défense fragile (5 buts encaissés). Le PSG, leader, mise sur son attaque (xG de 1.85) et son expérience en déplacement (4 victoires, 1 nul). Les confrontations directes (6 défaites pour Lens) et l'écart Elo (268 points) penchent pour une victoire parisienne. Le score 1-2 semble le plus probable, avec une probabilité de plus de 1.5 buts élevée (72%).",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.41,
+     "BTTS": 0.48
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.15,
+     "D": 0.18,
+     "A": 0.67
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 6.1,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo (268 points) et la forme récente du PSG (4 victoires, 1 nul) justifient un ajustement à la hausse pour l'équipe visiteuse."
+     },
+     {
+      "direction": "home",
+      "points": -3.7,
+      "data_ref": "modele_statistique.H",
+      "reason": "Les confrontations historiques (0 victoire à domicile, 6 défaites) et la forme mitigée de Lens (2 victoires, 2 défaites) réduisent la probabilité de victoire locale."
+     },
+     {
+      "direction": "away",
+      "points": 5.2,
+      "data_ref": "buts_attendus.A",
+      "reason": "Le PSG affiche un xG supérieur (1.85 contre 1.27 pour Lens), renforçant la probabilité de victoire."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Le PSG, leader du championnat, arrive en pleine confiance avec 4 victoires consécutives en Ligue 1. Lens, en milieu de tableau, peine à confirmer ses performances récentes. Les confrontations directes (0 victoire à domicile pour Lens) et l'écart Elo (268 points) favorisent clairement le Paris SG.",
+     "L'absence de nouveaux blessés pour le PSG et la stabilité de son effectif contrastent avec les rumeurs de départ de Thauvin à Lens, potentiellement déstabilisateur."
+    ],
+    "doubts": [
+     "Un possible effet 'match sans enjeu' pour le PSG en cas de victoire récente en Coupe d'Europe ou de priorité donnée à une autre compétition.",
+     "L'impact psychologique des déclarations de Luis Enrique ('trop mangé à Noël') sur la motivation des joueurs de Lens.",
+     "L'absence de données sur les compositions et absences pourrait modifier l'équilibre des forces."
+    ],
+    "summary": "Lens affiche une forme irrégulière (2V, 2D sur les 5 derniers matchs) avec une défense fragile (5 buts encaissés). Le PSG, leader, mise sur son attaque (xG de 1.85) et son expérience en déplacement (4 victoires, 1 nul). Les confrontations directes (6 défaites pour Lens) et l'écart Elo (268 points) penchent pour une victoire parisienne. Le score 1-2 semble le plus probable, avec une probabilité de plus de 1.5 buts élevée (72%).",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.41,
+     "BTTS": 0.48
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.15,
+   "D": 0.18,
+   "A": 0.67
+  },
+  "raw_average": {
+   "H": 0.15,
+   "D": 0.18,
+   "A": 0.67
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "PSG : pas de sentiment de revanche pour Luis Enrique face à Lens",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8329367707573152160-psg-pas-de-sentiment-de-revanche-pour-luis-enrique-face-a-lens",
+    "published": "2027-01-02T16:24:15+00:00"
+   },
+   {
+    "title": "Thauvin confirme avoir refusé des offres pour quitter Lens cet hiver",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Video/Ligue-1-thauvin-confirme-avoir-refuse-des-offres-pour-quitter-le-club-cet-hiver/20248560#at_medium=RSS_feeds",
+    "published": "2027-01-02T15:39:00+00:00"
+   },
+   {
+    "title": "Mercato Lens : “On a eu des offres et on les a refusées”, Thauvin écarte les rumeurs de départ",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/transferts/video-mercato-lens-on-a-eu-des-offres-et-on-les-a-refusees-thauvin-ecarte-les-rumeurs-de-depart_VN-202701020192.html",
+    "published": "2027-01-02T13:50:10+00:00"
+   },
+   {
+    "title": "Mercato: Thauvin révèle avoir repoussé \"des offres\" cet hiver pour rester à Lens",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/clubs/rc-lens/mercato-thauvin-revele-avoir-repousse-des-offres-cet-hiver-pour-rester-a-lens_AV-202701020193.html",
+    "published": "2027-01-02T13:52:45+00:00"
+   },
+   {
+    "title": "Luis Enrique, avant le déplacement du PSG à Lens : « On va clairement voir qui a trop mangé à Noël »",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Luis-enrique-avant-le-deplacement-du-psg-a-lens-on-va-clairement-voir-qui-a-trop-mange-a-noel/1754274#at_medium=RSS_feeds",
+    "published": "2027-01-02T13:17:20+00:00"
+   },
+   {
+    "title": "Pas de nouveaux blessés dans l'effectif du PSG avant le déplacement à Lens en Ligue 1",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Pas-de-nouveaux-blesses-dans-l-effectif-du-psg-avant-le-deplacement-a-lens-en-ligue-1/1754254#at_medium=RSS_feeds",
+    "published": "2027-01-02T10:42:09+00:00"
+   },
+   {
+    "title": "DIRECT. PSG: suivez la conférence de presse de Luis Enrique avant le match contre Lens",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/direct-psg-suivez-la-conference-de-presse-de-luis-enrique-avant-le-match-contre-lens_LS-202701020114.html",
+    "published": "2027-01-02T09:18:43+00:00"
+   },
+   {
+    "title": "Ricordate Ivanovic? Il Lens si fece beffe della Lazio, ma dopo 6 mesi flop lo rimanda al Benfica",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/ricordate-ivanovic-lens-beffe-lazio-6-flop-rimanda-benfica-2308889",
+    "published": "2027-01-02T07:35:06+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.2651974231118321,
+  "A": 1.8515792281564964
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 8,
+  "level": "normal",
+  "items": [
+   {
+    "item": "qualité des données",
+    "points": 8,
+    "text": "Les deux modèles internes divergent (16.3 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 61%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Les deux modèles internes divergent (16.3 pts)."
+ ],
+ "why": [
+  "Paris SG est nettement mieux classé à l'Elo (+208 points, terrain compris).",
+  "Forme sur 5 matchs : Lens 9 pts, Paris SG 11 pts.",
+  "Buts attendus par le modèle : 1.3 – 1.9.",
+  "Météo au coup d'envoi : Couvert, 3 °C, pluie 0 mm, vent 18 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.88,
+ "missing_fields": [
+  "absences",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVDVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 2-1 vs Nice",
+     "V 4-0 vs Bodø/Glimt",
+     "D 0-1 vs Le Havre",
+     "V 5-2 vs Angers",
+     "D 1-3 vs RB Leipzig"
+    ]
+   },
+   "away": {
+    "serie": "VNVVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-0 vs Paris FC",
+     "N 1-1 vs Aston Villa",
+     "V 2-0 vs Toulouse",
+     "V 2-0 vs Lorient",
+     "N 2-2 vs Roma"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 3.1,
+   "pluie_mm": 0.0,
+   "vent_kmh": 18.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 6,
+   "goals_avg": 2.33
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.2651974231118321,
+    "A": 1.8515792281564964
+   },
+   "saison": {
+    "home": {
+     "pour": 1.82,
+     "contre": 1.37
+    },
+    "away": {
+     "pour": 2.52,
+     "contre": 1.12
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.57,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 4.5,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.8,
+     "book": "Unibet (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.18654415004090882,
+    "D": 0.1952294039901819,
+    "A": 0.6182264459689093
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.15,
+    "D": 0.18,
+    "A": 0.67
+   },
+   "plus_de_2_5": 0.6024517325571983,
+   "les_deux_marquent": 0.558824779873731,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Paris SG",
+   "prob": 0.67
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 8,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Paris SG",
+    "prob": 0.67,
+    "best_price": 1.57,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 1.49,
+    "edge_pct": 5.2
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Lens affiche une forme irrégulière (2V, 2D sur les 5 derniers matchs) avec une défense fragile (5 buts encaissés). Le PSG, leader, mise sur son attaque (xG de 1.85) et son expérience en déplacement (4 victoires, 1 nul). Les confrontations directes (6 défaites pour Lens) et l'écart Elo (268 points) penchent pour une victoire parisienne. Le score 1-2 semble le plus probable, avec une probabilité de plus de 1.5 buts élevée (72%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.15,
+   "label": "Victoire Lens"
+  },
+  "N": {
+   "p": 0.18,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.67,
+   "label": "Victoire Paris SG"
+  },
+  "1N": {
+   "p": 0.33,
+   "label": "Lens ou nul"
+  },
+  "N2": {
+   "p": 0.85,
+   "label": "Nul ou Paris SG"
+  },
+  "12": {
+   "p": 0.82,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9555,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8178,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6025,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3789,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1822,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3975,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6211,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7953,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5588,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4412,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6423,
+   "label": "Lens marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8721,
+   "label": "Paris SG marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.15,
+   "N": 0.18,
+   "2": 0.67,
+   "1N": 0.33,
+   "N2": 0.85,
+   "12": 0.82,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.41,
+   "+3.5": 0.59,
+   "BTTS_O": 0.48,
+   "BTTS_N": 0.52
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-02T17:46:34+00:00",
+ "sha256": "7a5b015f927da5df6930940514219a12ced3f2121ecb91c313c1e11f76efb48e"
+}

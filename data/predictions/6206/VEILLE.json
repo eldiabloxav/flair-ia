@@ -1,0 +1,570 @@
+{
+ "match_id": 6206,
+ "match": {
+  "id": 6206,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Malaga",
+  "away": "Elche",
+  "home_crest": "https://media.api-sports.io/football/teams/535.png",
+  "away_crest": "https://media.api-sports.io/football/teams/797.png",
+  "utc_date": "2027-01-03T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3196129386194887,
+  "D": 0.2558676231440836,
+  "A": 0.42451943823642757
+ },
+ "final_probs": {
+  "H": 0.34,
+  "D": 0.27,
+  "A": 0.39
+ },
+ "market_probs": {
+  "H": 0.3836550538646308,
+  "D": 0.2659307633637029,
+  "A": 0.35041418277166636
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.34,
+   "D": 0.27,
+   "A": 0.39
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.34,
+     "D": 0.27,
+     "A": 0.39
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo en faveur d'Elche (1427 vs 1352) et la différence de buts attendus (1.63 vs 1.19) soutiennent un léger avantage pour l'équipe visiteuse."
+     },
+     {
+      "direction": "draw",
+      "points": 3,
+      "data_ref": "modele_statistique.D",
+      "reason": "Le modèle statistique initial donne une probabilité de match nul (25.6%) proche de celle d'Elche (39.7%), suggérant un scénario équilibré."
+     },
+     {
+      "direction": "home",
+      "points": -2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (44) et la forte motivation de Malaga pour le maintien justifient une légère réduction de l'avantage d'Elche."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Malaga, en zone rouge, a une motivation maximale pour éviter la relégation, ce qui peut compenser partiellement son manque de qualité offensive.",
+     "Elche, malgré des absences importantes, conserve un avantage Elo et des buts attendus supérieurs, mais sa forme récente (2 défaites en 3 matchs) limite son potentiel.",
+     "Les confrontations directes sont inexistantes, mais Elche a historiquement mieux performé en déplacement dans ce championnat."
+    ],
+    "doubts": [
+     "L'absence massive à Malaga (11 joueurs) pourrait désorganiser l'équipe et réduire son efficacité offensive, malgré la motivation.",
+     "La forme très défensive d'Elche (3 matchs sans victoire, 2 défaites) pourrait limiter sa capacité à exploiter son avantage Elo.",
+     "Les conditions météo (couvert, vent à 23 km/h) pourraient favoriser un jeu aérien ou physique, moins adapté à Malaga."
+    ],
+    "summary": "Malaga, dernier avec seulement 15.6% de chances de maintien selon les médias, affronte Elche dans un match très ouvert. Les deux équipes, en zone rouge, ont une motivation élevée, mais Elche part avec un avantage Elo (1427 vs 1352) et des buts attendus supérieurs (1.63 vs 1.19). La forme récente d'Elche (2 défaites en 3 matchs) et les absences massives à Malaga (11 joueurs) compliquent l'analyse. Le marché donne un léger avantage à Elche (39.7% vs 35.2%), mais le risque de surprise (44) et la motivation de Malaga rendent le match incertain. Verdict : match serré avec une probabilité élevée de moins de 3.5 buts (72%) et une légère tendance vers un match nul ou une victoire d'Elche à l'extérieur.",
+    "goals": {
+     "O1.5": 0.58,
+     "U3.5": 0.72,
+     "BTTS": 0.41
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.34,
+     "D": 0.27,
+     "A": 0.39
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo en faveur d'Elche (1427 vs 1352) et la différence de buts attendus (1.63 vs 1.19) soutiennent un léger avantage pour l'équipe visiteuse."
+     },
+     {
+      "direction": "draw",
+      "points": 3,
+      "data_ref": "modele_statistique.D",
+      "reason": "Le modèle statistique initial donne une probabilité de match nul (25.6%) proche de celle d'Elche (39.7%), suggérant un scénario équilibré."
+     },
+     {
+      "direction": "home",
+      "points": -2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Le risque de surprise élevé (44) et la forte motivation de Malaga pour le maintien justifient une légère réduction de l'avantage d'Elche."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Malaga, en zone rouge, a une motivation maximale pour éviter la relégation, ce qui peut compenser partiellement son manque de qualité offensive.",
+     "Elche, malgré des absences importantes, conserve un avantage Elo et des buts attendus supérieurs, mais sa forme récente (2 défaites en 3 matchs) limite son potentiel.",
+     "Les confrontations directes sont inexistantes, mais Elche a historiquement mieux performé en déplacement dans ce championnat."
+    ],
+    "doubts": [
+     "L'absence massive à Malaga (11 joueurs) pourrait désorganiser l'équipe et réduire son efficacité offensive, malgré la motivation.",
+     "La forme très défensive d'Elche (3 matchs sans victoire, 2 défaites) pourrait limiter sa capacité à exploiter son avantage Elo.",
+     "Les conditions météo (couvert, vent à 23 km/h) pourraient favoriser un jeu aérien ou physique, moins adapté à Malaga."
+    ],
+    "summary": "Malaga, dernier avec seulement 15.6% de chances de maintien selon les médias, affronte Elche dans un match très ouvert. Les deux équipes, en zone rouge, ont une motivation élevée, mais Elche part avec un avantage Elo (1427 vs 1352) et des buts attendus supérieurs (1.63 vs 1.19). La forme récente d'Elche (2 défaites en 3 matchs) et les absences massives à Malaga (11 joueurs) compliquent l'analyse. Le marché donne un léger avantage à Elche (39.7% vs 35.2%), mais le risque de surprise (44) et la motivation de Malaga rendent le match incertain. Verdict : match serré avec une probabilité élevée de moins de 3.5 buts (72%) et une légère tendance vers un match nul ou une victoire d'Elche à l'extérieur.",
+    "goals": {
+     "O1.5": 0.58,
+     "U3.5": 0.72,
+     "BTTS": 0.41
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.34,
+   "D": 0.27,
+   "A": 0.39
+  },
+  "raw_average": {
+   "H": 0.34,
+   "D": 0.27,
+   "A": 0.39
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Málaga - Elche: TV, horario y cómo ver LaLiga EA Sports online",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/malaga-elche-tv-horario-y-como-ver-laliga-ea-sports-online-f202701-n/",
+    "published": "2027-01-02T16:30:00+00:00"
+   },
+   {
+    "title": "Willy Caballero, el ídolo que une a Málaga y Elche",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/willy-caballero-el-idolo-que-une-a-malaga-y-elche-f202701-n/",
+    "published": "2027-01-02T16:03:25+00:00"
+   },
+   {
+    "title": "El Málaga de Paco López se aferra a un 15,63% de esperanza",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/el-malaga-de-paco-lopez-se-aferra-a-un-1563-de-esperanza-f202612-n/",
+    "published": "2026-12-31T18:50:06+00:00"
+   },
+   {
+    "title": "La insólita confusión del Chacho Coudet en su presentación como DT del Elche",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/insolita-confusion-chacho-coudet-presentacion-dt-elche_0_NpTwcKRPFL.html",
+    "published": "2026-12-30T23:39:36+00:00"
+   },
+   {
+    "title": "Aznou se une a la lista de descartes del Málaga",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/malaga/20261230/1004268286/aznou-une-lista-descartes-malaga.html",
+    "published": "2026-12-30T11:02:39+00:00"
+   },
+   {
+    "title": "Hasta diez jugadores del Elche podrán negociar su futuro con otros clubs a partir de enero",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/elche-cf/20261230/1004268296/diez-jugadores-elche-podran-negociar-futuro-otros-clubs-partir-enero.html",
+    "published": "2026-12-30T11:20:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.1945962457344592,
+  "A": 1.629995437730702
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 44,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Malaga joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Elche (favori) a perdu 2 de ses 3 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Malaga : 8 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (7 pts)"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 10,
+    "text": "Le favori du marché n'est pas celui du modèle"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Elche (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Le favori du marché n'est pas celui du modèle.",
+  "Malaga joue le maintien (motivation forte)."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Malaga 0 pts, Elche 2 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.6.",
+  "Blessés ou suspendus : Malaga 8, Elche 2.",
+  "Météo au coup d'envoi : Couvert, 17 °C, pluie 0 mm, vent 23 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDDDD",
+    "points_sur_15": 0,
+    "matchs": [
+     "D 2-3 vs Vallecano",
+     "D 0-6 vs Barcelona",
+     "D 1-6 vs Sevilla",
+     "D 3-4 vs Ath Bilbao",
+     "D 0-1 vs Osasuna"
+    ]
+   },
+   "away": {
+    "serie": "DNDDN",
+    "points_sur_15": 2,
+    "matchs": [
+     "D 0-2 vs Alaves",
+     "N 0-0 vs Sevilla",
+     "D 0-2 vs Osasuna",
+     "D 2-3 vs Ath Madrid",
+     "N 1-1 vs Levante"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "H. Abaida",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "C. Dotor",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Enriquez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "R. Garrido",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Lobete",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "D. Lorenzo",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Ochoa",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Salinas",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "T. Lemar",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Y. Santiago",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Bigas",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 17.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 22.9,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.1945962457344592,
+    "A": 1.629995437730702
+   },
+   "saison": {
+    "home": {
+     "pour": 1.05,
+     "contre": 1.98
+    },
+    "away": {
+     "pour": 1.07,
+     "contre": 1.72
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.67,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.45,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 2.43,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.67,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.89,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.3836550538646308,
+    "D": 0.2659307633637029,
+    "A": 0.35041418277166636
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.34,
+    "D": 0.27,
+    "A": 0.39
+   },
+   "plus_de_2_5": 0.5363872568605208,
+   "les_deux_marquent": 0.5707740015869028,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Elche",
+   "prob": 0.39
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 44,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Malaga, dernier avec seulement 15.6% de chances de maintien selon les médias, affronte Elche dans un match très ouvert. Les deux équipes, en zone rouge, ont une motivation élevée, mais Elche part avec un avantage Elo (1427 vs 1352) et des buts attendus supérieurs (1.63 vs 1.19). La forme récente d'Elche (2 défaites en 3 matchs) et les absences massives à Malaga (11 joueurs) compliquent l'analyse. Le marché donne un léger avantage à Elche (39.7% vs 35.2%), mais le risque de surprise (44) et la motivation de Malaga rendent le match incertain. Verdict : match serré avec une probabilité élevée de moins de 3.5 buts (72%) et une légère tendance vers un match nul ou une victoire d'Elche à l'extérieur."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.34,
+   "label": "Victoire Malaga"
+  },
+  "N": {
+   "p": 0.27,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.39,
+   "label": "Victoire Elche"
+  },
+  "1N": {
+   "p": 0.61,
+   "label": "Malaga ou nul"
+  },
+  "N2": {
+   "p": 0.66,
+   "label": "Nul ou Elche"
+  },
+  "12": {
+   "p": 0.73,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9371,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7767,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5364,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3135,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2233,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4636,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6865,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8438,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5708,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4292,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7253,
+   "label": "Malaga marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7825,
+   "label": "Elche marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.34,
+   "N": 0.27,
+   "2": 0.39,
+   "1N": 0.61,
+   "N2": 0.66,
+   "12": 0.73,
+   "+1.5": 0.58,
+   "-1.5": 0.42,
+   "-3.5": 0.72,
+   "+3.5": 0.28,
+   "BTTS_O": 0.41,
+   "BTTS_N": 0.59
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-02T17:46:22+00:00",
+ "sha256": "1ce3e3d6dc8b9f4125e24ac4dd1ab762d004e66e3a5fe59349980896de8fbff9"
+}

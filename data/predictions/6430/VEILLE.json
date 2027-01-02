@@ -1,0 +1,557 @@
+{
+ "match_id": 6430,
+ "match": {
+  "id": 6430,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Bologna",
+  "away": "Juventus",
+  "home_crest": "https://media.api-sports.io/football/teams/500.png",
+  "away_crest": "https://media.api-sports.io/football/teams/496.png",
+  "utc_date": "2027-01-03T19:45:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3064438805163588,
+  "D": 0.2705880698350085,
+  "A": 0.4229680496486327
+ },
+ "final_probs": {
+  "H": 0.28437500000000004,
+  "D": 0.29,
+  "A": 0.425625
+ },
+ "market_probs": {
+  "H": 0.23631380000956959,
+  "D": 0.28165307559280095,
+  "A": 0.4820331243976295
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.28,
+   "D": 0.29,
+   "A": 0.43
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.28,
+     "D": 0.29,
+     "A": 0.43
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo favorable à la Juventus (1665 vs 1572) malgré un avantage de repos similaire."
+     },
+     {
+      "direction": "draw",
+      "points": 3,
+      "data_ref": "risque_surprise.elements.2",
+      "reason": "Résultat très ouvert avec Bologna affaibli par 6 absences et marché peu net."
+     },
+     {
+      "direction": "home",
+      "points": -4,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Cote implicite du modèle marché sans marge défavorable à Bologna."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Bologna perd 6 titulaires et affiche une forme irrégulière (2V, 2N, 1D).",
+     "Juventus, malgré une série de 2 défaites, a un Elo supérieur et une attaque potentiellement renforcée par Yildiz.",
+     "Confrontations récentes très équilibrées (4N, 2V Juve) avec une moyenne de 2,83 buts par match."
+    ],
+    "doubts": [
+     "L'impact réel des absences de Bologna sur sa performance offensive.",
+     "La capacité de Juventus à concrétiser son avantage Elo en buts.",
+     "Les déclarations de Spalletti sur Yildiz pourraient influencer la motivation des deux équipes."
+    ],
+    "summary": "Bologna, privé de 6 joueurs clés, alterne victoires et matchs nuls (2V, 2N, 1D). Juventus, en difficulté défensive récemment, mise sur son Elo supérieur (1665 vs 1572) et une attaque potentielle renforcée. Les confrontations passées (4N, 2V Juve) et un xG attendu légèrement favorable à l'extérieur (1.34 vs 1.03) suggèrent un match ouvert. Verdict : match serré avec une légère préférence pour un match nul ou une victoire de la Juventus, mais avec un risque de surprise élevé en raison des absences de Bologna.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.41,
+     "BTTS": 0.52
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.28,
+     "D": 0.29,
+     "A": 0.43
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo favorable à la Juventus (1665 vs 1572) malgré un avantage de repos similaire."
+     },
+     {
+      "direction": "draw",
+      "points": 3,
+      "data_ref": "risque_surprise.elements.2",
+      "reason": "Résultat très ouvert avec Bologna affaibli par 6 absences et marché peu net."
+     },
+     {
+      "direction": "home",
+      "points": -4,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Cote implicite du modèle marché sans marge défavorable à Bologna."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Bologna perd 6 titulaires et affiche une forme irrégulière (2V, 2N, 1D).",
+     "Juventus, malgré une série de 2 défaites, a un Elo supérieur et une attaque potentiellement renforcée par Yildiz.",
+     "Confrontations récentes très équilibrées (4N, 2V Juve) avec une moyenne de 2,83 buts par match."
+    ],
+    "doubts": [
+     "L'impact réel des absences de Bologna sur sa performance offensive.",
+     "La capacité de Juventus à concrétiser son avantage Elo en buts.",
+     "Les déclarations de Spalletti sur Yildiz pourraient influencer la motivation des deux équipes."
+    ],
+    "summary": "Bologna, privé de 6 joueurs clés, alterne victoires et matchs nuls (2V, 2N, 1D). Juventus, en difficulté défensive récemment, mise sur son Elo supérieur (1665 vs 1572) et une attaque potentielle renforcée. Les confrontations passées (4N, 2V Juve) et un xG attendu légèrement favorable à l'extérieur (1.34 vs 1.03) suggèrent un match ouvert. Verdict : match serré avec une légère préférence pour un match nul ou une victoire de la Juventus, mais avec un risque de surprise élevé en raison des absences de Bologna.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.41,
+     "BTTS": 0.52
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.28,
+   "D": 0.29,
+   "A": 0.43
+  },
+  "raw_average": {
+   "H": 0.28,
+   "D": 0.29,
+   "A": 0.43
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Torino, infortunio per Patterson: le prime sensazioni in vista del derby con la Juventus",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/torino-infortunio-patterson-prime-sensazioni-vista-derby-juventus-2309055",
+    "published": "2027-01-02T17:12:06+00:00"
+   },
+   {
+    "title": "Spalletti: ‘Nobody asked Juventus for Kenan Yildiz, he might start with Bologna’",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/spalletti-nobody-asked-juventus-kenan-yildiz/",
+    "published": "2027-01-02T16:27:15+00:00"
+   },
+   {
+    "title": "Spalletti: \"Yildiz? Non ce lo hanno chiesto ma vi spiego. Autodisciplina Juve, Bologna interroga\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2027/01/02-153624934/spalletti_yildiz_non_ce_lo_hanno_chiesto_ma_vi_spiego_autodisciplina_juve_bologna_interroga/",
+    "published": "2027-01-02T16:00:00+00:00"
+   },
+   {
+    "title": "Juventus : Luciano Spalletti refroidit le PSG dans le dossier Kenan Yildiz",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a5290189896029252241-juventus-luciano-spalletti-refroidit-le-psg-dans-le-dossier-kenan-yildiz",
+    "published": "2027-01-02T16:16:09+00:00"
+   },
+   {
+    "title": "Abate espulso al 45' di Torino-Venezia: il tecnico salterà il suo primo derby con la Juventus",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/abate-espulso-45-torino-venezia-tecnico-saltera-derby-juventus-2309022",
+    "published": "2027-01-02T14:53:48+00:00"
+   },
+   {
+    "title": "Juventus, Spalletti: \"Yildiz piace a tutti, ma nessuno l'ha chiesto\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/spalletti-presenta-sfida-bologna-16-conferenza-2309000",
+    "published": "2027-01-02T15:34:07+00:00"
+   },
+   {
+    "title": "Spalletti, diretta conferenza Bologna-Juventus: le dichiarazioni",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2027/01/02-153624934/spalletti_diretta_conferenza_bologna-juventus_le_dichiarazioni/",
+    "published": "2027-01-02T14:30:02+00:00"
+   },
+   {
+    "title": "Palladino, sfida e ricordi Juve: \"Due allenatori a cui ho rubato qualcosa. Bologna, io alla Gattuso\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/bologna/2027/01/02-153624736/palladino_sfida_e_ricordi_juve_due_allenatori_a_cui_ho_rubato_qualcosa_bologna_io_alla_gattuso/",
+    "published": "2027-01-02T11:30:17+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "0-1",
+ "expected_goals": {
+  "H": 1.030865551218709,
+  "A": 1.3379113359508503
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 16,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Bologna : 6 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (7 pts)"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Écart notable avec le marché (7 pts).",
+  "Pas de favori net : résultat très ouvert.",
+  "Bologna : 6 blessés ou suspendus.",
+  "4 nuls sur les 6 dernières confrontations."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Bologna 8 pts, Juventus 9 pts.",
+  "Buts attendus par le modèle : 1.0 – 1.3.",
+  "Blessés ou suspendus : Bologna 6, Juventus 0.",
+  "Météo au coup d'envoi : Partiellement nuageux, 4 °C, pluie 0 mm, vent 6 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDVNN",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 3-1 vs Fiorentina",
+     "D 1-2 vs Como",
+     "V 1-0 vs Roma",
+     "N 0-0 vs Venezia",
+     "N 1-1 vs Udinese"
+    ]
+   },
+   "away": {
+    "serie": "VDVVD",
+    "points_sur_15": 9,
+    "matchs": [
+     "V 3-0 vs Roma",
+     "D 1-2 vs Monza",
+     "V 5-1 vs Hapoel Beer Sheva",
+     "V 4-0 vs Udinese",
+     "D 0-3 vs Como"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "R. Alhassane",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Dovbyk",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Enem",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Ferguson",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "T. Gillier",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "E. Holm",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 4.4,
+   "pluie_mm": 0.0,
+   "vent_kmh": 6.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 4,
+   "away_wins": 2,
+   "goals_avg": 2.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.030865551218709,
+    "A": 1.3379113359508503
+   },
+   "saison": {
+    "home": {
+     "pour": 1.6,
+     "contre": 1.44
+    },
+    "away": {
+     "pour": 1.5,
+     "contre": 0.74
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.98,
+     "book": "Unibet (FR)"
+    },
+    "D": {
+     "price": 3.45,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.9,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 2.04,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.57,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.23631380000956959,
+    "D": 0.28165307559280095,
+    "A": 0.4820331243976295
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.28437500000000004,
+    "D": 0.29,
+    "A": 0.425625
+   },
+   "plus_de_2_5": 0.42211277045156226,
+   "les_deux_marquent": 0.47433487998934765,
+   "score_probable": "0-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Juventus",
+   "prob": 0.426
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 16,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Bologna",
+    "prob": 0.284,
+    "best_price": 3.9,
+    "bookmaker": "Unibet (FR)",
+    "fair_price": 3.52,
+    "edge_pct": 10.9
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Bologna, privé de 6 joueurs clés, alterne victoires et matchs nuls (2V, 2N, 1D). Juventus, en difficulté défensive récemment, mise sur son Elo supérieur (1665 vs 1572) et une attaque potentielle renforcée. Les confrontations passées (4N, 2V Juve) et un xG attendu légèrement favorable à l'extérieur (1.34 vs 1.03) suggèrent un match ouvert. Verdict : match serré avec une légère préférence pour un match nul ou une victoire de la Juventus, mais avec un risque de surprise élevé en raison des absences de Bologna."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.2844,
+   "label": "Victoire Bologna"
+  },
+  "N": {
+   "p": 0.29,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4256,
+   "label": "Victoire Juventus"
+  },
+  "1N": {
+   "p": 0.5744,
+   "label": "Bologna ou nul"
+  },
+  "N2": {
+   "p": 0.7156,
+   "label": "Nul ou Juventus"
+  },
+  "12": {
+   "p": 0.71,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9092,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6819,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4221,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2148,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3181,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5779,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7852,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.908,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4743,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5257,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.655,
+   "label": "Bologna marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7285,
+   "label": "Juventus marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.28,
+   "N": 0.29,
+   "2": 0.43,
+   "1N": 0.57,
+   "N2": 0.72,
+   "12": 0.71,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.41,
+   "+3.5": 0.59,
+   "BTTS_O": 0.52,
+   "BTTS_N": 0.48
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-02T17:46:43+00:00",
+ "sha256": "a41e852faf72635deb1ff087191bb44dc443e2709669d68fefe3d93bc393e54a"
+}

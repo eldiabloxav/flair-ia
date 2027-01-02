@@ -1,0 +1,507 @@
+{
+ "match_id": 6429,
+ "match": {
+  "id": 6429,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Inter",
+  "away": "Sassuolo",
+  "home_crest": "https://media.api-sports.io/football/teams/505.png",
+  "away_crest": "https://media.api-sports.io/football/teams/488.png",
+  "utc_date": "2027-01-03T11:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.8431519683894921,
+  "D": 0.09394796613898723,
+  "A": 0.0629000654715206
+ },
+ "final_probs": {
+  "H": 0.775625,
+  "D": 0.11,
+  "A": 0.114375
+ },
+ "market_probs": {
+  "H": 0.7770083102493076,
+  "D": 0.12880886426592797,
+  "A": 0.09418282548476455
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.78,
+   "D": 0.11,
+   "A": 0.11
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.78,
+     "D": 0.11,
+     "A": 0.11
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -6,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (407 points) et la forme récente de l'Inter suggèrent une probabilité plus élevée que le modèle statistique."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Sassuolo, en lutte pour le maintien, pourrait limiter l'écart malgré une probabilité faible."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "buts_attendus.H",
+      "reason": "Le xG de l'Inter (3.37) est très supérieur à celui de Sassuolo (1.11), renforçant la tendance offensive."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "L'Inter, en course pour le titre, a une dynamique offensive marquée (5 victoires en 5 matchs récents).",
+     "Sassuolo, en difficulté au classement, pourrait adopter une stratégie défensive malgré une motivation élevée.",
+     "L'écart Elo (407 points) et le xG déséquilibré (3.37 vs 1.11) favorisent clairement l'Inter."
+    ],
+    "doubts": [
+     "L'absence de Stones et Martinez pourrait fragiliser la défense de l'Inter, malgré une attaque solide.",
+     "Sassuolo a déjà tenu le nul contre Naples (0-0) et pourrait surprendre avec une défense organisée.",
+     "La motivation de Sassuolo pour éviter la relégation pourrait compenser son manque de moyens offensifs."
+    ],
+    "summary": "L'Inter arrive en forme avec 5 victoires en 5 matchs, mais des absences défensives (Stones, Martinez) pourraient peser. Sassuolo, en lutte pour le maintien, a montré une bonne résistance (0-0 vs Naples, 1-2 vs Venezia). Le xG (3.37 vs 1.11) et l'écart Elo (407 points) penchent fortement pour l'Inter. Le score le plus probable est 2-1, avec une probabilité de plus de 1.5 buts élevée (82 %).",
+    "goals": {
+     "O1.5": 0.82,
+     "U3.5": 0.25,
+     "BTTS": 0.68
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.78,
+     "D": 0.11,
+     "A": 0.11
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": -6,
+      "data_ref": "elo.probs.H",
+      "reason": "L'écart Elo (407 points) et la forme récente de l'Inter suggèrent une probabilité plus élevée que le modèle statistique."
+     },
+     {
+      "direction": "away",
+      "points": -2,
+      "data_ref": "risque_surprise.score",
+      "reason": "Sassuolo, en lutte pour le maintien, pourrait limiter l'écart malgré une probabilité faible."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "buts_attendus.H",
+      "reason": "Le xG de l'Inter (3.37) est très supérieur à celui de Sassuolo (1.11), renforçant la tendance offensive."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "L'Inter, en course pour le titre, a une dynamique offensive marquée (5 victoires en 5 matchs récents).",
+     "Sassuolo, en difficulté au classement, pourrait adopter une stratégie défensive malgré une motivation élevée.",
+     "L'écart Elo (407 points) et le xG déséquilibré (3.37 vs 1.11) favorisent clairement l'Inter."
+    ],
+    "doubts": [
+     "L'absence de Stones et Martinez pourrait fragiliser la défense de l'Inter, malgré une attaque solide.",
+     "Sassuolo a déjà tenu le nul contre Naples (0-0) et pourrait surprendre avec une défense organisée.",
+     "La motivation de Sassuolo pour éviter la relégation pourrait compenser son manque de moyens offensifs."
+    ],
+    "summary": "L'Inter arrive en forme avec 5 victoires en 5 matchs, mais des absences défensives (Stones, Martinez) pourraient peser. Sassuolo, en lutte pour le maintien, a montré une bonne résistance (0-0 vs Naples, 1-2 vs Venezia). Le xG (3.37 vs 1.11) et l'écart Elo (407 points) penchent fortement pour l'Inter. Le score le plus probable est 2-1, avec une probabilité de plus de 1.5 buts élevée (82 %).",
+    "goals": {
+     "O1.5": 0.82,
+     "U3.5": 0.25,
+     "BTTS": 0.68
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.78,
+   "D": 0.11,
+   "A": 0.11
+  },
+  "raw_average": {
+   "H": 0.78,
+   "D": 0.11,
+   "A": 0.11
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Inter senza Stones e Josep Martinez, Spalletti parla di Yildiz: le top news delle 18",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/inter-stones-josep-martinez-spalletti-parla-yildiz-top-news-18-2309078",
+    "published": "2027-01-02T17:05:20+00:00"
+   },
+   {
+    "title": "Sassuolo, D'Aversa su Volpato: \"Titolare contro l'Inter. Vi spiego perché ha giocato poco\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/sassuolo-aversa-volpato-titolare-inter-spiego-giocato-poco-2308969",
+    "published": "2027-01-02T15:00:32+00:00"
+   },
+   {
+    "title": "Chivu: ‘Inter want to create a legacy, but can’t plan too far ahead’",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/chivu-inter-want-to-create-a-legacy/",
+    "published": "2027-01-02T14:28:26+00:00"
+   },
+   {
+    "title": "Chivu non ci sta: \"Demeriti Inter? No, vi spiego. 48 gol fatti, non si può parlare solo di...\"",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/inter/2027/01/02-153628813/chivu_non_ci_sta_demeriti_inter_no_vi_spiego_48_gol_fatti_non_si_pu_parlare_solo_di_/",
+    "published": "2027-01-02T14:05:43+00:00"
+   },
+   {
+    "title": "Scommesse, l'Inter favorita sul Sassuolo. I gol restano una questione quasi esclusiva della famiglia Esposito",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2027/01/02-153626780/scommesse_l_inter_favorita_sul_sassuolo_i_gol_restano_una_questione_quasi_esclusiva_della_famiglia_esposito/",
+    "published": "2027-01-02T12:21:03+00:00"
+   },
+   {
+    "title": "L’Inter Milan a trouvé un accord pour Gianluigi Donnarumma !",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a4654270004786104368-linter-milan-a-trouve-un-accord-pour-gianluigi-donnarumma",
+    "published": "2027-01-02T11:26:42+00:00"
+   },
+   {
+    "title": "Inter-Sassuolo: probabili formazioni, orario e dove vedere in tv e streaming la Serie A",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/02-153622028/inter-sassuolo_probabili_formazioni_orario_e_dove_vedere_in_tv_e_streaming_la_serie_a/",
+    "published": "2027-01-02T08:04:13+00:00"
+   },
+   {
+    "title": "Calhanoglu, il punto sul rinnovo Inter: cosa c’è dietro la frenata dell’agente",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/inter/2027/01/02-153620593/calhanoglu_il_punto_sul_rinnovo_inter_cosa_c_dietro_la_frenata_dellagente/",
+    "published": "2027-01-02T08:49:00+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 25
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "3-1",
+ "expected_goals": {
+  "H": 3.36742656888973,
+  "A": 1.113884974786375
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 8,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Sassuolo joue le maintien (motivation forte)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 84%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Sassuolo joue le maintien (motivation forte).",
+  "Confrontations directes : l'outsider a gagné 2 des 4 derniers duels."
+ ],
+ "why": [
+  "Inter est nettement mieux classé à l'Elo (+407 points, terrain compris).",
+  "Forme sur 5 matchs : Inter 8 pts, Sassuolo 7 pts.",
+  "Buts attendus par le modèle : 3.4 – 1.1.",
+  "Blessés ou suspendus : Inter 0, Sassuolo 1.",
+  "Météo au coup d'envoi : Plutôt dégagé, 8 °C, pluie 0 mm, vent 3 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNDNV",
+    "points_sur_15": 8,
+    "matchs": [
+     "V 5-1 vs Lecce",
+     "N 3-3 vs Torino",
+     "D 1-2 vs Dortmund",
+     "N 4-4 vs Frosinone",
+     "V 4-0 vs Genoa"
+    ]
+   },
+   "away": {
+    "serie": "VVDND",
+    "points_sur_15": 7,
+    "matchs": [
+     "V 4-1 vs Parma",
+     "V 1-0 vs Lecce",
+     "D 1-2 vs Venezia",
+     "N 0-0 vs Napoli",
+     "D 0-2 vs Genoa"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "E. Pieragnolo",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Plutôt dégagé",
+   "temp_c": 7.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 3.1,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 2,
+   "draws": 0,
+   "away_wins": 2,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 3.36742656888973,
+    "A": 1.113884974786375
+   },
+   "saison": {
+    "home": {
+     "pour": 2.6,
+     "contre": 1.24
+    },
+    "away": {
+     "pour": 1.4,
+     "contre": 1.93
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 10.5,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 7.0,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.23,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7770083102493076,
+    "D": 0.12880886426592797,
+    "A": 0.09418282548476455
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.775625,
+    "D": 0.11,
+    "A": 0.114375
+   },
+   "plus_de_2_5": 0.8241084102667038,
+   "les_deux_marquent": 0.589667336235167,
+   "score_probable": "3-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Inter",
+   "prob": 0.776
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 8,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "L'Inter arrive en forme avec 5 victoires en 5 matchs, mais des absences défensives (Stones, Martinez) pourraient peser. Sassuolo, en lutte pour le maintien, a montré une bonne résistance (0-0 vs Naples, 1-2 vs Venezia). Le xG (3.37 vs 1.11) et l'écart Elo (407 points) penchent fortement pour l'Inter. Le score le plus probable est 2-1, avec une probabilité de plus de 1.5 buts élevée (82 %)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7756,
+   "label": "Victoire Inter"
+  },
+  "N": {
+   "p": 0.11,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1144,
+   "label": "Victoire Sassuolo"
+  },
+  "1N": {
+   "p": 0.8856,
+   "label": "Inter ou nul"
+  },
+  "N2": {
+   "p": 0.2244,
+   "label": "Nul ou Sassuolo"
+  },
+  "12": {
+   "p": 0.89,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9896,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.937,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.8241,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.6541,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.063,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.1759,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.3459,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.5363,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5897,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4103,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.9705,
+   "label": "Inter marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6087,
+   "label": "Sassuolo marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.78,
+   "N": 0.11,
+   "2": 0.11,
+   "1N": 0.89,
+   "N2": 0.22,
+   "12": 0.89,
+   "+1.5": 0.82,
+   "-1.5": 0.18,
+   "-3.5": 0.25,
+   "+3.5": 0.75,
+   "BTTS_O": 0.68,
+   "BTTS_N": 0.32
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-02T17:44:06+00:00",
+ "sha256": "97bd1241ed2d8a10de56a19f12617c4c48d247b0ae5dbf3041a7d3d9005bfac3"
+}

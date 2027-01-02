@@ -1,0 +1,576 @@
+{
+ "match_id": 6210,
+ "match": {
+  "id": 6210,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Villarreal",
+  "away": "Sevilla",
+  "home_crest": "https://media.api-sports.io/football/teams/533.png",
+  "away_crest": "https://media.api-sports.io/football/teams/536.png",
+  "utc_date": "2027-01-03T13:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6127549792718215,
+  "D": 0.21158080144228397,
+  "A": 0.17566421928589454
+ },
+ "final_probs": {
+  "H": 0.68,
+  "D": 0.19,
+  "A": 0.13
+ },
+ "market_probs": {
+  "H": 0.5072688473755117,
+  "D": 0.24041774156010604,
+  "A": 0.25231341106438215
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.68,
+   "D": 0.19,
+   "A": 0.13
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.68,
+     "D": 0.19,
+     "A": 0.13
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 7,
+      "data_ref": "elo.rating_home",
+      "reason": "Avantage Elo significatif (1632 vs 1511) malgré les absences sévères du Sevilla."
+     },
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "confrontations.home_wins",
+      "reason": "4 victoires en 6 confrontations récentes contre le Sevilla."
+     },
+     {
+      "direction": "away",
+      "points": -3,
+      "data_ref": "absences",
+      "reason": "Sevilla aligne 6 absents majeurs (dont 2 ACL) et 2 incertains."
+     },
+     {
+      "direction": "home",
+      "points": 4,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Écart de 11 points entre le modèle statistique et le marché sans marge."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Villarreal a remporté ses 5 derniers matchs à domicile avec une moyenne de 2,8 buts marqués.",
+     "Sevilla, malgré son invincibilité récente, affiche une défense très fragilisée par les absences.",
+     "L'écart Elo de 180 points en faveur de Villarreal suggère une domination attendue."
+    ],
+    "doubts": [
+     "La forme récente du Sevilla (4 matchs sans défaite) pourrait compenser partiellement les absences.",
+     "Aucune composition officielle n'est disponible pour évaluer l'impact réel des absences.",
+     "Les confrontations passées pourraient être biaisées par des effectifs différents."
+    ],
+    "summary": "Villarreal arrive en pleine confiance avec 5 victoires consécutives à domicile, dont des scores larges (3-1, 4-2). Le Sevilla, malgré son invincibilité récente, subit un déficit défensif majeur avec 6 absents (dont 2 ACL) et 2 incertains, ce qui pourrait fragiliser leur structure. Les xG (1.99 vs 1.10) et l'avantage Elo (1632 vs 1511) penchent clairement en faveur de Villarreal. Le marché sans marge (50.7% vs 25.2% pour l'extérieur) confirme cette tendance. Verdict : Villarreal a de bonnes chances de l'emporter à domicile, mais la défense du Sevilla pourrait limiter l'écart. Probabilité estimée : 68% pour la victoire de Villarreal.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.45,
+     "BTTS": 0.81
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.68,
+     "D": 0.19,
+     "A": 0.13
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 7,
+      "data_ref": "elo.rating_home",
+      "reason": "Avantage Elo significatif (1632 vs 1511) malgré les absences sévères du Sevilla."
+     },
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "confrontations.home_wins",
+      "reason": "4 victoires en 6 confrontations récentes contre le Sevilla."
+     },
+     {
+      "direction": "away",
+      "points": -3,
+      "data_ref": "absences",
+      "reason": "Sevilla aligne 6 absents majeurs (dont 2 ACL) et 2 incertains."
+     },
+     {
+      "direction": "home",
+      "points": 4,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Écart de 11 points entre le modèle statistique et le marché sans marge."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Villarreal a remporté ses 5 derniers matchs à domicile avec une moyenne de 2,8 buts marqués.",
+     "Sevilla, malgré son invincibilité récente, affiche une défense très fragilisée par les absences.",
+     "L'écart Elo de 180 points en faveur de Villarreal suggère une domination attendue."
+    ],
+    "doubts": [
+     "La forme récente du Sevilla (4 matchs sans défaite) pourrait compenser partiellement les absences.",
+     "Aucune composition officielle n'est disponible pour évaluer l'impact réel des absences.",
+     "Les confrontations passées pourraient être biaisées par des effectifs différents."
+    ],
+    "summary": "Villarreal arrive en pleine confiance avec 5 victoires consécutives à domicile, dont des scores larges (3-1, 4-2). Le Sevilla, malgré son invincibilité récente, subit un déficit défensif majeur avec 6 absents (dont 2 ACL) et 2 incertains, ce qui pourrait fragiliser leur structure. Les xG (1.99 vs 1.10) et l'avantage Elo (1632 vs 1511) penchent clairement en faveur de Villarreal. Le marché sans marge (50.7% vs 25.2% pour l'extérieur) confirme cette tendance. Verdict : Villarreal a de bonnes chances de l'emporter à domicile, mais la défense du Sevilla pourrait limiter l'écart. Probabilité estimée : 68% pour la victoire de Villarreal.",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.45,
+     "BTTS": 0.81
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.68,
+   "D": 0.19,
+   "A": 0.13
+  },
+  "raw_average": {
+   "H": 0.68,
+   "D": 0.19,
+   "A": 0.13
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Villarreal - Sevilla: TV, horario y cómo ver LaLiga EA Sports online",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/villarreal-sevilla-tv-horario-y-como-ver-laliga-ea-sports-online-f202701-n/",
+    "published": "2027-01-02T16:00:00+00:00"
+   },
+   {
+    "title": "Alineación posible del Sevilla ante el Villarreal en LaLiga EA Sports",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/alineacion-posible-del-sevilla-ante-el-villarreal-en-laliga-ea-sports-f202701-n/",
+    "published": "2027-01-02T16:11:31+00:00"
+   },
+   {
+    "title": "Iñigo Pérez: “Espero un Sevilla atrevido, vienen en buen momento”",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/inigo-perez-espero-un-sevilla-atrevido-vienen-en-buen-momento-f202701-n/",
+    "published": "2027-01-02T13:27:32+00:00"
+   },
+   {
+    "title": "\"El Villarreal es uno de los mejores equipos de la Liga\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/sevilla/20270102/1004269130/villarreal-mejores-equipos-liga.html",
+    "published": "2027-01-02T13:00:26+00:00"
+   },
+   {
+    "title": "Íñigo Pérez: \"El Sevilla no especula\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/villarreal/20270102/1004269135/inigo-perez-sevilla-no-especula.html",
+    "published": "2027-01-02T13:12:24+00:00"
+   },
+   {
+    "title": "Valencia, subito un colpo ad inizio mercato: dal Villarreal ecco l'arrivo di Akhomach",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/valencia-colpo-inizio-mercato-villarreal-arrivo-akhomach-2308906",
+    "published": "2027-01-02T09:05:21+00:00"
+   },
+   {
+    "title": "Gorosabel, opción que gusta en el Sevilla para el lateral derecho",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261231/1004268668/gorosabel-opcion-gusta-sevilla-lateral-derecho.html",
+    "published": "2026-12-31T12:24:25+00:00"
+   },
+   {
+    "title": "Cambuur-recordverkoop Hamache verklaart keuze voor Villarreal",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/nieuws/cambuur-recordverkoop-hamache-verklaart-keuze-voor-villarreal",
+    "published": "2026-12-31T09:42:48+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.9912453473195884,
+  "A": 1.098891583712063
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 17,
+  "level": "normal",
+  "items": [
+   {
+    "item": "moral",
+    "points": 6,
+    "text": "Sevilla est invaincu sur ses 4 derniers matchs"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Sevilla : 6 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (11 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 61%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Écart notable avec le marché (11 pts).",
+  "Sevilla est invaincu sur ses 4 derniers matchs.",
+  "Sevilla : 6 blessés ou suspendus."
+ ],
+ "why": [
+  "Villarreal est nettement mieux classé à l'Elo (+181 points, terrain compris).",
+  "Forme sur 5 matchs : Villarreal 15 pts, Sevilla 11 pts.",
+  "Buts attendus par le modèle : 2.0 – 1.1.",
+  "Blessés ou suspendus : Villarreal 0, Sevilla 6.",
+  "Météo au coup d'envoi : Couvert, 14 °C, pluie 0 mm, vent 16 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VVVVV",
+    "points_sur_15": 15,
+    "matchs": [
+     "V 3-1 vs Osasuna",
+     "V 2-0 vs Vallecano",
+     "V 4-2 vs Sabah FK",
+     "V 3-1 vs Sociedad",
+     "V 2-1 vs Celta"
+    ]
+   },
+   "away": {
+    "serie": "VNVVN",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 4-0 vs Santander",
+     "N 0-0 vs Elche",
+     "V 6-1 vs Malaga",
+     "V 4-2 vs Sociedad",
+     "N 1-1 vs Betis"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "L. Agoume",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "F. Cardoso",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Carmona",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Fernandez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Gonzalez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Guillen",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Marcao",
+     "motif": "Incertain"
+    },
+    {
+     "joueur": "M. Sierra",
+     "motif": "Incertain"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 14.3,
+   "pluie_mm": 0.0,
+   "vent_kmh": 15.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 4.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.9912453473195884,
+    "A": 1.098891583712063
+   },
+   "saison": {
+    "home": {
+     "pour": 1.87,
+     "contre": 1.25
+    },
+    "away": {
+     "pour": 1.35,
+     "contre": 1.17
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.7,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 3.9,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.86,
+     "book": "Winamax (FR)"
+    },
+    "O25": {
+     "price": 1.47,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.28,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.5072688473755117,
+    "D": 0.24041774156010604,
+    "A": 0.25231341106438215
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.68,
+    "D": 0.19,
+    "A": 0.13
+   },
+   "plus_de_2_5": 0.5966933615833876,
+   "les_deux_marquent": 0.5605552445227642,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Villarreal",
+   "prob": 0.68
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 17,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Villarreal",
+    "prob": 0.68,
+    "best_price": 1.86,
+    "bookmaker": "Winamax (FR)",
+    "fair_price": 1.47,
+    "edge_pct": 26.5
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Villarreal arrive en pleine confiance avec 5 victoires consécutives à domicile, dont des scores larges (3-1, 4-2). Le Sevilla, malgré son invincibilité récente, subit un déficit défensif majeur avec 6 absents (dont 2 ACL) et 2 incertains, ce qui pourrait fragiliser leur structure. Les xG (1.99 vs 1.10) et l'avantage Elo (1632 vs 1511) penchent clairement en faveur de Villarreal. Le marché sans marge (50.7% vs 25.2% pour l'extérieur) confirme cette tendance. Verdict : Villarreal a de bonnes chances de l'emporter à domicile, mais la défense du Sevilla pourrait limiter l'écart. Probabilité estimée : 68% pour la victoire de Villarreal."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.68,
+   "label": "Victoire Villarreal"
+  },
+  "N": {
+   "p": 0.19,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.13,
+   "label": "Victoire Sevilla"
+  },
+  "1N": {
+   "p": 0.87,
+   "label": "Villarreal ou nul"
+  },
+  "N2": {
+   "p": 0.32,
+   "label": "Nul ou Sevilla"
+  },
+  "12": {
+   "p": 0.81,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9514,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.817,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5967,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3729,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.183,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4033,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6271,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7999,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.5606,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.4394,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8737,
+   "label": "Villarreal marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.6383,
+   "label": "Sevilla marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.68,
+   "N": 0.19,
+   "2": 0.13,
+   "1N": 0.87,
+   "N2": 0.32,
+   "12": 0.81,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.45,
+   "+3.5": 0.55,
+   "BTTS_O": 0.81,
+   "BTTS_N": 0.19
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-02T17:44:15+00:00",
+ "sha256": "2f4998d9a026f792cc670eda64da36277df9c767326f431b14efaf924c43db48"
+}

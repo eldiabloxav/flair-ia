@@ -1,0 +1,531 @@
+{
+ "match_id": 6836,
+ "match": {
+  "id": 6836,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Paris FC",
+  "away": "Le Havre",
+  "home_crest": "https://media.api-sports.io/football/teams/114.png",
+  "away_crest": "https://media.api-sports.io/football/teams/111.png",
+  "utc_date": "2027-01-03T16:15:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.6783078282023491,
+  "D": 0.19904079517598777,
+  "A": 0.12265137662166314
+ },
+ "final_probs": {
+  "H": 0.644375,
+  "D": 0.21,
+  "A": 0.145625
+ },
+ "market_probs": {
+  "H": 0.7148254381981252,
+  "D": 0.17513871897776206,
+  "A": 0.11003584282411277
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.64,
+   "D": 0.21,
+   "A": 0.15
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.64,
+     "D": 0.21,
+     "A": 0.15
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "elo.rating_away",
+      "reason": "Le Havre, en zone rouge, a un Elo inférieur mais une motivation accrue pour le maintien."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "home",
+      "points": -2,
+      "data_ref": "forme_domicile[3]",
+      "reason": "Paris FC a perdu 2 de ses 3 derniers matchs, malgré une forme globalement positive."
+     }
+    ],
+    "arguments": [
+     "Paris FC reste favori selon le modèle statistique et l'Elo (différence de 231 points).",
+     "Le Havre, en difficulté au classement, pourrait jouer un match engagé malgré son Elo défavorable.",
+     "Les absences de Zagadou (Le Havre) et Chergui (Paris FC) pourraient influencer la composition et la dynamique."
+    ],
+    "doubts": [
+     "La motivation réelle de Paris FC, peu enjeu au classement, pourrait affecter sa performance.",
+     "Les rumeurs de mercato pourraient perturber la concentration des deux équipes.",
+     "Les données de composition indisponibles limitent l'analyse des ajustements tactiques."
+    ],
+    "summary": "Paris FC alterne victoires et défaites (4V-1N-2D sur 7 matchs), avec une attaque efficace (1.96 xG) mais une défense fragile. Le Havre, en crise (2V-3D sur 5 matchs), mise sur Landry Dimata pour sortir de la zone rouge. Les confrontations récentes (1N-1V pour Paris FC) et l'absence de Zagadou (Le Havre) pourraient favoriser les Parisiens. Le modèle Elo et les xG donnent un avantage net à Paris FC, mais la motivation du Havre et les absences pourraient créer du suspense. Verdict : victoire probable de Paris FC (64%), avec un score probable de 2-1 et plus de 1.5 buts (72%).",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.58,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.64,
+     "D": 0.21,
+     "A": 0.15
+    },
+    "likely_score": "2-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 3,
+      "data_ref": "elo.rating_away",
+      "reason": "Le Havre, en zone rouge, a un Elo inférieur mais une motivation accrue pour le maintien."
+     }
+    ],
+    "rejected_adjustments": [
+     {
+      "direction": "home",
+      "points": -2,
+      "data_ref": "forme_domicile[3]",
+      "reason": "Paris FC a perdu 2 de ses 3 derniers matchs, malgré une forme globalement positive."
+     }
+    ],
+    "arguments": [
+     "Paris FC reste favori selon le modèle statistique et l'Elo (différence de 231 points).",
+     "Le Havre, en difficulté au classement, pourrait jouer un match engagé malgré son Elo défavorable.",
+     "Les absences de Zagadou (Le Havre) et Chergui (Paris FC) pourraient influencer la composition et la dynamique."
+    ],
+    "doubts": [
+     "La motivation réelle de Paris FC, peu enjeu au classement, pourrait affecter sa performance.",
+     "Les rumeurs de mercato pourraient perturber la concentration des deux équipes.",
+     "Les données de composition indisponibles limitent l'analyse des ajustements tactiques."
+    ],
+    "summary": "Paris FC alterne victoires et défaites (4V-1N-2D sur 7 matchs), avec une attaque efficace (1.96 xG) mais une défense fragile. Le Havre, en crise (2V-3D sur 5 matchs), mise sur Landry Dimata pour sortir de la zone rouge. Les confrontations récentes (1N-1V pour Paris FC) et l'absence de Zagadou (Le Havre) pourraient favoriser les Parisiens. Le modèle Elo et les xG donnent un avantage net à Paris FC, mais la motivation du Havre et les absences pourraient créer du suspense. Verdict : victoire probable de Paris FC (64%), avec un score probable de 2-1 et plus de 1.5 buts (72%).",
+    "goals": {
+     "O1.5": 0.72,
+     "U3.5": 0.58,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.64,
+   "D": 0.21,
+   "A": 0.15
+  },
+  "raw_average": {
+   "H": 0.64,
+   "D": 0.21,
+   "A": 0.15
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Mercato: Liam Rosenior répond aux rumeurs Kevin De Bruyne au Paris FC",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/ligue-1/mercato-liam-rosenior-repond-aux-rumeurs-kevin-de-bruyne-au-paris-fc_AN-202701020207.html",
+    "published": "2027-01-02T14:41:54+00:00"
+   },
+   {
+    "title": "Liam Rosenior au sujet du mercato du Paris FC : « Se renforcer sans déstabiliser l'effectif en place »",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Liam-rosenior-au-sujet-du-mercato-du-paris-fc-se-renforcer-sans-destabiliser-l-effectif-en-place/1754277#at_medium=RSS_feeds",
+    "published": "2027-01-02T13:50:18+00:00"
+   },
+   {
+    "title": "Mercato OM : Marseille prêt à doubler les milliardaires du Paris FC ?",
+    "source": "livefoot.fr",
+    "link": "https://www.footmarseillais.com/actualite/mercato-om-marseille-pret-a-doubler-les-milliardaires-du-paris-fc.html",
+    "published": "2027-01-02T08:00:59+00:00"
+   },
+   {
+    "title": "Mercato PSG : huit jours pour convaincre Paris à seulement 17 ans !",
+    "source": "livefoot.fr",
+    "link": "https://www.footparisien.com/actualite/mercato-psg-huit-jours-pour-convaincre-paris-a-seulement-17-ans.html",
+    "published": "2027-01-02T09:00:59+00:00"
+   },
+   {
+    "title": "'Paris FC wil op termijn de concurrentie aangaan met PSG'",
+    "source": "vi.nl",
+    "link": "https://www.vi.nl/video/paris-fc-wil-op-termijn-de-concurrentie-aangaan-met-psg",
+    "published": "2027-01-01T09:36:11+00:00"
+   },
+   {
+    "title": "Paris Saint Germain, quasi 1,5 miliardi di acquisti. Per poi vincere con il progetto",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/calcio-estero/paris-saint-germain-1-5-acquisti-vincere-progetto-2308388",
+    "published": "2026-12-31T19:45:42+00:00"
+   },
+   {
+    "title": "Le Havre cible l’explosif Landry Dimata",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a6008669833508716629-le-havre-cible-lexplosif-landry-dimata",
+    "published": "2026-12-31T17:08:15+00:00"
+   },
+   {
+    "title": "Man Utd centre-back transfer approved as INEOS accelerate contract talks for Paris star",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/man-utd-transfer-approved-sylla-paris-accelerate-contract-talks",
+    "published": "2026-12-31T14:18:21+00:00"
+   }
+  ],
+  "applied_points_home": 0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.963654164310918,
+  "A": 0.7696466404632906
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 24,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Paris FC (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Le Havre joue le maintien (motivation forte)"
+   },
+   {
+    "item": "moral",
+    "points": 10,
+    "text": "Paris FC (favori) a perdu 2 de ses 3 derniers matchs"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 68%, le favori perd ou fait nul environ 3 fois sur 10.",
+  "Paris FC (favori) a perdu 2 de ses 3 derniers matchs.",
+  "Le Havre joue le maintien (motivation forte).",
+  "Paris FC (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Paris FC est nettement mieux classé à l'Elo (+231 points, terrain compris).",
+  "Forme sur 5 matchs : Paris FC 7 pts, Le Havre 6 pts.",
+  "Buts attendus par le modèle : 2.0 – 0.8.",
+  "Blessés ou suspendus : Paris FC 1, Le Havre 1.",
+  "Météo au coup d'envoi : Couvert, 5 °C, pluie 0 mm, vent 12 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDVV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-2 vs Paris SG",
+     "N 0-0 vs Le Mans",
+     "D 0-1 vs Brest",
+     "V 4-0 vs Angers",
+     "V 1-0 vs Auxerre"
+    ]
+   },
+   "away": {
+    "serie": "VVDDD",
+    "points_sur_15": 6,
+    "matchs": [
+     "V 2-0 vs Le Mans",
+     "V 1-0 vs Lens",
+     "D 1-3 vs Strasbourg",
+     "D 1-3 vs Troyes",
+     "D 0-2 vs Lorient"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "S. Chergui",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "Stephan Zagadou",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Couvert",
+   "temp_c": 4.8,
+   "pluie_mm": 0.0,
+   "vent_kmh": 12.5,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.963654164310918,
+    "A": 0.7696466404632906
+   },
+   "saison": {
+    "home": {
+     "pour": 1.82,
+     "contre": 1.11
+    },
+    "away": {
+     "pour": 1.32,
+     "contre": 2.02
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 8.5,
+     "book": "PMU (FR)"
+    },
+    "D": {
+     "price": 5.4,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.33,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.44,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.3,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.7148254381981252,
+    "D": 0.17513871897776206,
+    "A": 0.11003584282411277
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.644375,
+    "D": 0.21,
+    "A": 0.145625
+   },
+   "plus_de_2_5": 0.5144930643639988,
+   "les_deux_marquent": 0.44310784871538234,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Paris FC",
+   "prob": 0.644
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 24,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "U25",
+    "label": "Moins de 2,5 buts",
+    "prob": 0.486,
+    "best_price": 2.3,
+    "bookmaker": "PMU (FR)",
+    "fair_price": 2.06,
+    "edge_pct": 11.7
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Paris FC alterne victoires et défaites (4V-1N-2D sur 7 matchs), avec une attaque efficace (1.96 xG) mais une défense fragile. Le Havre, en crise (2V-3D sur 5 matchs), mise sur Landry Dimata pour sortir de la zone rouge. Les confrontations récentes (1N-1V pour Paris FC) et l'absence de Zagadou (Le Havre) pourraient favoriser les Parisiens. Le modèle Elo et les xG donnent un avantage net à Paris FC, mais la motivation du Havre et les absences pourraient créer du suspense. Verdict : victoire probable de Paris FC (64%), avec un score probable de 2-1 et plus de 1.5 buts (72%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.6444,
+   "label": "Victoire Paris FC"
+  },
+  "N": {
+   "p": 0.21,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.1456,
+   "label": "Victoire Le Havre"
+  },
+  "1N": {
+   "p": 0.8544,
+   "label": "Paris FC ou nul"
+  },
+  "N2": {
+   "p": 0.3556,
+   "label": "Nul ou Le Havre"
+  },
+  "12": {
+   "p": 0.79,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9348,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7575,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5145,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2933,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2425,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4855,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7067,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8579,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4431,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5569,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8668,
+   "label": "Paris FC marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5112,
+   "label": "Le Havre marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.64,
+   "N": 0.21,
+   "2": 0.15,
+   "1N": 0.85,
+   "N2": 0.36,
+   "12": 0.79,
+   "+1.5": 0.72,
+   "-1.5": 0.28,
+   "-3.5": 0.58,
+   "+3.5": 0.42,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-02T17:45:12+00:00",
+ "sha256": "ae3e7c7aae58a5fb48edaa5a55c22ed18f08b1acf27170e6f5408589e033b6ce"
+}

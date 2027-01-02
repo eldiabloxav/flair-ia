@@ -1,0 +1,544 @@
+{
+ "match_id": 6425,
+ "match": {
+  "id": 6425,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Parma",
+  "away": "Napoli",
+  "home_crest": "https://media.api-sports.io/football/teams/523.png",
+  "away_crest": "https://media.api-sports.io/football/teams/492.png",
+  "utc_date": "2027-01-03T17:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.16780536995882356,
+  "D": 0.2528155052056825,
+  "A": 0.5793791248354941
+ },
+ "final_probs": {
+  "H": 0.13125,
+  "D": 0.22,
+  "A": 0.64875
+ },
+ "market_probs": {
+  "H": 0.12931814071260625,
+  "D": 0.19515283052993304,
+  "A": 0.6755290287574607
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.14,
+   "D": 0.22,
+   "A": 0.64
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.14,
+     "D": 0.22,
+     "A": 0.64
+    },
+    "likely_score": "0-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 6.5,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo de 199 points en faveur de Naples, avec une probabilité de victoire à l'extérieur de 55,9%."
+     },
+     {
+      "direction": "home",
+      "points": -3.8,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Probabilité à domicile réduite de 3,9 points par rapport au modèle statistique après ajustement marché."
+     },
+     {
+      "direction": "draw",
+      "points": -3.3,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Probabilité de match nul diminuée de 3,3 points après exclusion des marges."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Napoli, favori logique avec un Elo supérieur de 199 points et une dynamique offensive attendue (xG de 1,58).",
+     "Parma, dernier du classement, joue sa survie avec 4 absences majeures et une forme très irrégulière (1V-4D sur 5 matchs).",
+     "Confrontations historiques défavorables (0V-3N-1D) et contexte de match sans enjeu pour Naples."
+    ],
+    "doubts": [
+     "Motivation extrême de Parma pour éviter la relégation, pouvant compenser partiellement les absences.",
+     "Présence possible d'André pour Naples malgré son statut incertain, ce qui pourrait renforcer leur attaque.",
+     "Risque de surprise lié à l'écart de 10 points entre le modèle et le marché, suggérant une sous-estimation des outsiders."
+    ],
+    "summary": "Parma, lanterne rouge, affronte Naples avec 4 absents (dont Diego Carlos) et une forme catastrophique (1V-4D). Naples, 11e mais avec un Elo bien supérieur (1596 vs 1397), mise sur une attaque attendue à 1,58 xG. Les confrontations passées (0V-3N-1D) et l'écart de 10 points entre modèle et marché renforcent l'avis sur Naples. Pronostic : victoire extérieure probable (64%), avec un score probable de 0-2 et une probabilité élevée de plus de 1,5 buts (68%).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.35,
+     "BTTS": 0.41
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.14,
+     "D": 0.22,
+     "A": 0.64
+    },
+    "likely_score": "0-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 6.5,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo de 199 points en faveur de Naples, avec une probabilité de victoire à l'extérieur de 55,9%."
+     },
+     {
+      "direction": "home",
+      "points": -3.8,
+      "data_ref": "marche_sans_marge.H",
+      "reason": "Probabilité à domicile réduite de 3,9 points par rapport au modèle statistique après ajustement marché."
+     },
+     {
+      "direction": "draw",
+      "points": -3.3,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Probabilité de match nul diminuée de 3,3 points après exclusion des marges."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Napoli, favori logique avec un Elo supérieur de 199 points et une dynamique offensive attendue (xG de 1,58).",
+     "Parma, dernier du classement, joue sa survie avec 4 absences majeures et une forme très irrégulière (1V-4D sur 5 matchs).",
+     "Confrontations historiques défavorables (0V-3N-1D) et contexte de match sans enjeu pour Naples."
+    ],
+    "doubts": [
+     "Motivation extrême de Parma pour éviter la relégation, pouvant compenser partiellement les absences.",
+     "Présence possible d'André pour Naples malgré son statut incertain, ce qui pourrait renforcer leur attaque.",
+     "Risque de surprise lié à l'écart de 10 points entre le modèle et le marché, suggérant une sous-estimation des outsiders."
+    ],
+    "summary": "Parma, lanterne rouge, affronte Naples avec 4 absents (dont Diego Carlos) et une forme catastrophique (1V-4D). Naples, 11e mais avec un Elo bien supérieur (1596 vs 1397), mise sur une attaque attendue à 1,58 xG. Les confrontations passées (0V-3N-1D) et l'écart de 10 points entre modèle et marché renforcent l'avis sur Naples. Pronostic : victoire extérieure probable (64%), avec un score probable de 0-2 et une probabilité élevée de plus de 1,5 buts (68%).",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.35,
+     "BTTS": 0.41
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.14,
+   "D": 0.22,
+   "A": 0.64
+  },
+  "raw_average": {
+   "H": 0.14,
+   "D": 0.22,
+   "A": 0.64
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 50
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 50
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Pronostico Parma-Napoli, Allegri inaugura il 2027 sul campo dell'ultima in classifica",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/scommesse/pronostici/pronostico-parma-napoli-2308940",
+    "published": "2027-01-02T17:00:48+00:00"
+   },
+   {
+    "title": "PSV’s latest De Bruyne offer not enough to convince Napoli into selling",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/psv-latest-de-bruyne-bid-not-enough-for-napoli/",
+    "published": "2027-01-02T14:52:50+00:00"
+   },
+   {
+    "title": "Parma, Gilardino: \"Gennaio mese particolare ma non pensiamo al mercato. E su Romero...\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/parma-gilardino-gennaio-mese-particolare-pensiamo-mercato-romero-2308964",
+    "published": "2027-01-02T12:38:00+00:00"
+   },
+   {
+    "title": "Napoli, André ancora ai box: è in attesa del visto, c'è speranza per la gara col Cagliari",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/napoli-andre-box-visto-speranza-gara-cagliari-2308938",
+    "published": "2027-01-02T13:15:58+00:00"
+   },
+   {
+    "title": "FC Utrecht haalt middenvelder terug uit Leeuwarden, ‘Ajax wil Noa Lang huren van Napoli’",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/fc-utrecht-haalt-middenvelder-terug-uit-leeuwarden-ajax-wil-noa-lang-huren-van-napoli~abfbf81f/",
+    "published": "2027-01-02T11:20:00+00:00"
+   },
+   {
+    "title": "‘Ajax wil Noa Lang huren van Napoli’, andere Nederlandse aanvaller onderweg naar Serie A",
+    "source": "ad.nl",
+    "link": "https://www.ad.nl/voetbal/ajax-wil-noa-lang-huren-van-napoli-andere-nederlandse-aanvaller-onderweg-naar-serie-a~abfbf81f/",
+    "published": "2027-01-01T20:09:00+00:00"
+   },
+   {
+    "title": "Parma-Napoli: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/02-153622017/parma-napoli_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2027-01-02T07:57:55+00:00"
+   },
+   {
+    "title": "Fagioli in uscita, Esposito-Napoli, irruzione su Cambiaghi: le novità sul calciomercato di Serie A",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/calciomercato/2027/01/02-153620791/fagioli_in_uscita_esposito-napoli_irruzione_su_cambiaghi_le_novit_sul_calciomercato_di_serie_a/",
+    "published": "2027-01-02T09:33:00+00:00"
+   }
+  ],
+  "applied_points_home": -0.9
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 50
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "0-1",
+ "expected_goals": {
+  "H": 0.6288007374031376,
+  "A": 1.5758862640458082
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 25,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Parma joue le maintien (motivation forte)"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Napoli (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Parma : 4 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (10 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 58%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Parma joue le maintien (motivation forte).",
+  "Écart notable avec le marché (10 pts).",
+  "Napoli (favori) a peu d'enjeu au classement.",
+  "3 nuls sur les 4 dernières confrontations."
+ ],
+ "why": [
+  "Napoli est nettement mieux classé à l'Elo (+140 points, terrain compris).",
+  "Forme sur 5 matchs : Parma 3 pts, Napoli 6 pts.",
+  "Buts attendus par le modèle : 0.6 – 1.6.",
+  "Blessés ou suspendus : Parma 4, Napoli 0.",
+  "Météo au coup d'envoi : Ciel dégagé, 3 °C, pluie 0 mm, vent 5 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DVDDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-4 vs Sassuolo",
+     "V 1-0 vs Fiorentina",
+     "D 0-1 vs Milan",
+     "D 0-3 vs Frosinone",
+     "D 1-5 vs Roma"
+    ]
+   },
+   "away": {
+    "serie": "NNVDN",
+    "points_sur_15": 6,
+    "matchs": [
+     "N 2-2 vs Atalanta",
+     "N 1-1 vs Milan",
+     "V 2-1 vs Club Brugge KV",
+     "D 0-1 vs Lecce",
+     "N 0-0 vs Sassuolo"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "P. Almqvist",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Britschgi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "Diego Carlos",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "L. Valenti",
+     "motif": "Blessure"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 3.2,
+   "pluie_mm": 0.0,
+   "vent_kmh": 4.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 0,
+   "draws": 3,
+   "away_wins": 1,
+   "goals_avg": 1.25
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 0.6288007374031376,
+    "A": 1.5758862640458082
+   },
+   "saison": {
+    "home": {
+     "pour": 0.87,
+     "contre": 2.11
+    },
+    "away": {
+     "pour": 1.81,
+     "contre": 1.18
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.39,
+     "book": "Winamax (FR)"
+    },
+    "D": {
+     "price": 4.8,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 7.5,
+     "book": "PMU (FR)"
+    },
+    "O25": {
+     "price": 1.53,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.12,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.12931814071260625,
+    "D": 0.19515283052993304,
+    "A": 0.6755290287574607
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.13125,
+    "D": 0.22,
+    "A": 0.64875
+   },
+   "plus_de_2_5": 0.37854235371792677,
+   "les_deux_marquent": 0.3827186953124775,
+   "score_probable": "0-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Napoli",
+   "prob": 0.649
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 25,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Parma, lanterne rouge, affronte Naples avec 4 absents (dont Diego Carlos) et une forme catastrophique (1V-4D). Naples, 11e mais avec un Elo bien supérieur (1596 vs 1397), mise sur une attaque attendue à 1,58 xG. Les confrontations passées (0V-3N-1D) et l'écart de 10 points entre modèle et marché renforcent l'avis sur Naples. Pronostic : victoire extérieure probable (64%), avec un score probable de 0-2 et une probabilité élevée de plus de 1,5 buts (68%)."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.1313,
+   "label": "Victoire Parma"
+  },
+  "N": {
+   "p": 0.22,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.6488,
+   "label": "Victoire Napoli"
+  },
+  "1N": {
+   "p": 0.3513,
+   "label": "Parma ou nul"
+  },
+  "N2": {
+   "p": 0.8688,
+   "label": "Nul ou Napoli"
+  },
+  "12": {
+   "p": 0.78,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.8921,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.6442,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.3785,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.1816,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.3558,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.6215,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.8184,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.927,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.3827,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.6173,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.4924,
+   "label": "Parma marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7824,
+   "label": "Napoli marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.14,
+   "N": 0.22,
+   "2": 0.64,
+   "1N": 0.36,
+   "N2": 0.86,
+   "12": 0.78,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.35,
+   "+3.5": 0.65,
+   "BTTS_O": 0.41,
+   "BTTS_N": 0.59
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-02T17:45:57+00:00",
+ "sha256": "8ed8879aef52f8a9ac637b5ff8c59987bbcbecd79251783330589dadb9e52ef5"
+}

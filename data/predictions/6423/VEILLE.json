@@ -1,0 +1,530 @@
+{
+ "match_id": 6423,
+ "match": {
+  "id": 6423,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Como",
+  "away": "Lecce",
+  "home_crest": "https://media.api-sports.io/football/teams/895.png",
+  "away_crest": "https://media.api-sports.io/football/teams/867.png",
+  "utc_date": "2027-01-03T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.7753208709612014,
+  "D": 0.16037844146279498,
+  "A": 0.06430068757600356
+ },
+ "final_probs": {
+  "H": 0.735625,
+  "D": 0.17,
+  "A": 0.094375
+ },
+ "market_probs": {
+  "H": 0.763319907248556,
+  "D": 0.1459458396256723,
+  "A": 0.09073425312577177
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.74,
+   "D": 0.17,
+   "A": 0.09
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.74,
+     "D": 0.17,
+     "A": 0.09
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 15,
+      "data_ref": "elo.rating_home",
+      "reason": "Écart Elo très favorable (1692 vs 1381) avec une différence de 370.9 points."
+     },
+     {
+      "direction": "away",
+      "points": -20,
+      "data_ref": "absences",
+      "reason": "Lecce perd 4 joueurs clés (blessures) ce qui réduit significativement son potentiel offensif."
+     },
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "confrontations.home_wins",
+      "reason": "Como n'a jamais perdu contre Lecce en confrontation directe (4 victoires, 0 nul, 0 défaite)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Como évolue à domicile avec une forme irrégulière (2 victoires, 2 nuls, 1 défaite sur les 5 derniers matchs), mais reste bien classé (5e en Serie A).",
+     "Lecce, 17e et en lutte pour le maintien, a une motivation élevée mais souffre de 4 absences majeures en défense.",
+     "L'écart Elo et les confrontations historiques favorisent clairement Como, malgré une météo défavorable (bruine forte)."
+    ],
+    "doubts": [
+     "La météo (bruine forte) pourrait perturber le jeu de Como, habitué à un style plus technique.",
+     "L'absence de données sur les compositions exactes pourrait masquer un déséquilibre tactique.",
+     "Lecce pourrait compenser ses absences par un pressing intense en début de match."
+    ],
+    "summary": "Como arrive avec une dynamique mitigée (2V, 2N, 1D sur 5 matchs) mais bénéficie d'un avantage Elo écrasant (1692 vs 1381) et d'une domination historique face à Lecce (4 victoires en 4 confrontations). Lecce, 17e et en danger de relégation, aligne 4 absents en défense mais pourrait jouer avec un pressing haut pour compenser. Les xG (1.94 pour Como vs 0.58 pour Lecce) et les cotes suggèrent une nette préférence pour la victoire de Como. Verdict : Como l'emporte probablement (2-0), avec un risque modéré de surprise lié à la météo et aux absences de Lecce.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.82,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.74,
+     "D": 0.17,
+     "A": 0.09
+    },
+    "likely_score": "2-0",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "home",
+      "points": 15,
+      "data_ref": "elo.rating_home",
+      "reason": "Écart Elo très favorable (1692 vs 1381) avec une différence de 370.9 points."
+     },
+     {
+      "direction": "away",
+      "points": -20,
+      "data_ref": "absences",
+      "reason": "Lecce perd 4 joueurs clés (blessures) ce qui réduit significativement son potentiel offensif."
+     },
+     {
+      "direction": "home",
+      "points": 5,
+      "data_ref": "confrontations.home_wins",
+      "reason": "Como n'a jamais perdu contre Lecce en confrontation directe (4 victoires, 0 nul, 0 défaite)."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Como évolue à domicile avec une forme irrégulière (2 victoires, 2 nuls, 1 défaite sur les 5 derniers matchs), mais reste bien classé (5e en Serie A).",
+     "Lecce, 17e et en lutte pour le maintien, a une motivation élevée mais souffre de 4 absences majeures en défense.",
+     "L'écart Elo et les confrontations historiques favorisent clairement Como, malgré une météo défavorable (bruine forte)."
+    ],
+    "doubts": [
+     "La météo (bruine forte) pourrait perturber le jeu de Como, habitué à un style plus technique.",
+     "L'absence de données sur les compositions exactes pourrait masquer un déséquilibre tactique.",
+     "Lecce pourrait compenser ses absences par un pressing intense en début de match."
+    ],
+    "summary": "Como arrive avec une dynamique mitigée (2V, 2N, 1D sur 5 matchs) mais bénéficie d'un avantage Elo écrasant (1692 vs 1381) et d'une domination historique face à Lecce (4 victoires en 4 confrontations). Lecce, 17e et en danger de relégation, aligne 4 absents en défense mais pourrait jouer avec un pressing haut pour compenser. Les xG (1.94 pour Como vs 0.58 pour Lecce) et les cotes suggèrent une nette préférence pour la victoire de Como. Verdict : Como l'emporte probablement (2-0), avec un risque modéré de surprise lié à la météo et aux absences de Lecce.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.82,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.74,
+   "D": 0.17,
+   "A": 0.09
+  },
+  "raw_average": {
+   "H": 0.74,
+   "D": 0.17,
+   "A": 0.09
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Con Soulé y Balerdi como titulares, la Roma cae por 1-0 ante Frosinone",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/futbol-internacional/italia/roma-soule-balerdi-dybala-castro-frosinone-argentinos-serie_0_GoV4ZRTm4w.html",
+    "published": "2027-01-02T16:29:15+00:00"
+   },
+   {
+    "title": "Dabove, oficializado como nuevo DT de Unión",
+    "source": "ole.com.ar",
+    "link": "https://www.ole.com.ar/union/dabove-nuevo-dt-union-oficializado_0_YZLufb5EpM.html",
+    "published": "2027-01-02T16:49:20+00:00"
+   },
+   {
+    "title": "Simeone: \"Defendimos como hay que defender\"",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20270102/1004269180/simeone-defendimos-hay-defender.html",
+    "published": "2027-01-02T15:45:56+00:00"
+   },
+   {
+    "title": "Gayà iguala a Mestre como quinto jugador con más partidos en la historia del Valencia",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/valencia/20270102/1004269185/gaya-iguala-mestre-quinto-jugador-partidos-historia-valencia.html",
+    "published": "2027-01-02T15:58:37+00:00"
+   },
+   {
+    "title": "Real Madrid - Getafe: TV, horario y cómo ver LaLiga EA Sports online hoy",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/real-madrid-getafe-tv-horario-y-como-ver-laliga-ea-sports-online-hoy-f202701-n/",
+    "published": "2027-01-02T16:00:00+00:00"
+   },
+   {
+    "title": "Villarreal - Sevilla: TV, horario y cómo ver LaLiga EA Sports online",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/villarreal-sevilla-tv-horario-y-como-ver-laliga-ea-sports-online-f202701-n/",
+    "published": "2027-01-02T16:00:00+00:00"
+   },
+   {
+    "title": "Málaga - Elche: TV, horario y cómo ver LaLiga EA Sports online",
+    "source": "feeds.as.com",
+    "link": "https://as.com/futbol/primera/malaga-elche-tv-horario-y-como-ver-laliga-ea-sports-online-f202701-n/",
+    "published": "2027-01-02T16:30:00+00:00"
+   },
+   {
+    "title": "Como, Fabregas: \"Fra poco Kean toglierà il tutore, Baturina resta. Mercato? Con opportunità...\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/como-fabregas-fra-kean-togliera-tutore-baturina-resta-mercato-opportunita-2309035",
+    "published": "2027-01-02T15:37:42+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.939652986026331,
+  "A": 0.584171486299581
+ },
+ "confidence": "élevé",
+ "surprise_risk": {
+  "score": 16,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Lecce joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Lecce : 4 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Bruine forte) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 78%, le favori perd ou fait nul environ 2 fois sur 10.",
+  "Lecce joue le maintien (motivation forte).",
+  "Lecce : 4 blessés ou suspendus.",
+  "Météo (Bruine forte) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Como est nettement mieux classé à l'Elo (+371 points, terrain compris).",
+  "Forme sur 5 matchs : Como 8 pts, Lecce 3 pts.",
+  "Buts attendus par le modèle : 1.9 – 0.6.",
+  "Blessés ou suspendus : Como 0, Lecce 4.",
+  "Météo au coup d'envoi : Bruine forte, 21 °C, pluie 1.2 mm, vent 4 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "NVNDV",
+    "points_sur_15": 8,
+    "matchs": [
+     "N 1-1 vs Milan",
+     "V 2-1 vs Bologna",
+     "N 0-0 vs Betis",
+     "D 0-2 vs Monza",
+     "V 3-0 vs Juventus"
+    ]
+   },
+   "away": {
+    "serie": "DDVDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-5 vs Inter",
+     "D 0-1 vs Sassuolo",
+     "V 1-0 vs Napoli",
+     "D 1-2 vs Atalanta",
+     "D 0-3 vs Lazio"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": [
+    {
+     "joueur": "M. Berisha",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "O. Gandelman",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Ilic",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "S. Pierotti",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine forte",
+   "temp_c": 20.9,
+   "pluie_mm": 1.2,
+   "vent_kmh": 3.8,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 4,
+   "home_wins": 4,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 3.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.939652986026331,
+    "A": 0.584171486299581
+   },
+   "saison": {
+    "home": {
+     "pour": 1.56,
+     "contre": 1.28
+    },
+    "away": {
+     "pour": 1.26,
+     "contre": 1.82
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 9.75,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 6.25,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 1.25,
+     "book": "Winamax (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.763319907248556,
+    "D": 0.1459458396256723,
+    "A": 0.09073425312577177
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.735625,
+    "D": 0.17,
+    "A": 0.094375
+   },
+   "plus_de_2_5": 0.4622747306648231,
+   "les_deux_marquent": 0.2830117788166657,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Como",
+   "prob": 0.736
+  },
+  "confiance": "élevé",
+  "risque_surprise": {
+   "score": 16,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Como arrive avec une dynamique mitigée (2V, 2N, 1D sur 5 matchs) mais bénéficie d'un avantage Elo écrasant (1692 vs 1381) et d'une domination historique face à Lecce (4 victoires en 4 confrontations). Lecce, 17e et en danger de relégation, aligne 4 absents en défense mais pourrait jouer avec un pressing haut pour compenser. Les xG (1.94 pour Como vs 0.58 pour Lecce) et les cotes suggèrent une nette préférence pour la victoire de Como. Verdict : Como l'emporte probablement (2-0), avec un risque modéré de surprise lié à la météo et aux absences de Lecce."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.7356,
+   "label": "Victoire Como"
+  },
+  "N": {
+   "p": 0.17,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.0944,
+   "label": "Victoire Lecce"
+  },
+  "1N": {
+   "p": 0.9056,
+   "label": "Como ou nul"
+  },
+  "N2": {
+   "p": 0.2644,
+   "label": "Nul ou Lecce"
+  },
+  "12": {
+   "p": 0.83,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9218,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7156,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4623,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2475,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2844,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5377,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7525,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.888,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.283,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.717,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8785,
+   "label": "Como marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.3263,
+   "label": "Lecce marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.74,
+   "N": 0.17,
+   "2": 0.09,
+   "1N": 0.91,
+   "N2": 0.26,
+   "12": 0.83,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.82,
+   "+3.5": 0.18,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-02T17:44:53+00:00",
+ "sha256": "59863a4a0d66036965b18239b2f9a282fba2149dba06ea01f56edc07a4151231"
+}

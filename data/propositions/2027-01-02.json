@@ -684,6 +684,30 @@
    "prob": 0.8248,
    "price": null,
    "noted_at": "2027-01-02T16:41:43+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6835,
+   "match": "Monaco - Nice",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8187,
+   "price": null,
+   "noted_at": "2027-01-02T17:43:05+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6837,
+   "match": "Lorient - Auxerre",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "DOM_MARQUE",
+   "label": "Lorient marque",
+   "prob": 0.8063,
+   "price": null,
+   "noted_at": "2027-01-02T17:43:05+00:00"
   }
  ],
  "combos": [
@@ -1516,6 +1540,56 @@
    ],
    "prob": 0.664,
    "noted_at": "2027-01-02T16:41:43+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6833,
+     "+1.5"
+    ],
+    [
+     6834,
+     "DOM_MARQUE"
+    ],
+    [
+     6209,
+     "+1.5"
+    ],
+    [
+     6835,
+     "+1.5"
+    ],
+    [
+     6837,
+     "DOM_MARQUE"
+    ],
+    [
+     6428,
+     "12"
+    ]
+   ],
+   "prob": 0.329,
+   "noted_at": "2027-01-02T17:43:05+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     6834,
+     "HD"
+    ],
+    [
+     6001,
+     "HD"
+    ],
+    [
+     6835,
+     "HD"
+    ]
+   ],
+   "prob": 0.61,
+   "noted_at": "2027-01-02T17:43:05+00:00"
   }
  ]
 }

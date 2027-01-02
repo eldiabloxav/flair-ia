@@ -1,0 +1,575 @@
+{
+ "match_id": 6205,
+ "match": {
+  "id": 6205,
+  "competition": "LaLiga",
+  "competition_id": "PD",
+  "home": "Santander",
+  "away": "Ath Bilbao",
+  "home_crest": "https://media.api-sports.io/football/teams/4665.png",
+  "away_crest": "https://media.api-sports.io/football/teams/531.png",
+  "utc_date": "2027-01-03T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.2708976941061606,
+  "D": 0.20843896588704236,
+  "A": 0.5206633400067971
+ },
+ "final_probs": {
+  "H": 0.25,
+  "D": 0.21,
+  "A": 0.54
+ },
+ "market_probs": {
+  "H": 0.22826511228499308,
+  "D": 0.210361966223425,
+  "A": 0.5613729214915819
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.25,
+   "D": 0.21,
+   "A": 0.54
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.25,
+     "D": 0.21,
+     "A": 0.54
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 2,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo en faveur de l'Athletic (1565 vs 1444) et la forme récente plus régulière de l'équipe visiteuse justifient un ajustement à la hausse."
+     },
+     {
+      "direction": "home",
+      "points": -1.5,
+      "data_ref": "absences",
+      "reason": "L'absence de 5 joueurs clés (dont 2 titulaires réguliers) affaiblit significativement la capacité offensive de Santander."
+     },
+     {
+      "direction": "away",
+      "points": 1,
+      "data_ref": "absences",
+      "reason": "L'Athletic perd 9 joueurs, mais son effectif reste plus profond et son attaque moins dépendante de ses absents."
+     },
+     {
+      "direction": "away",
+      "points": 0.5,
+      "data_ref": "buts_attendus.A",
+      "reason": "L'Athletic affiche un xG moyen de 2.34, bien supérieur à celui de Santander (1.40), renforçant son avantage."
+     },
+     {
+      "direction": "away",
+      "points": 0.3,
+      "data_ref": "risque_surprise.elements",
+      "reason": "La pluie faible pourrait favoriser l'équipe en meilleure possession, typiquement l'Athletic."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "L'Athletic, malgré ses absences, conserve un avantage Elo net et une forme plus stable (3 victoires, 2 nuls en 5 matchs).",
+     "Santander, privé de 5 joueurs dont des titulaires, montre une irrégularité marquée (2 victoires, 3 défaites en 5 matchs).",
+     "Les confrontations passées (0 victoire à domicile pour Santander) suggèrent une dynamique défavorable pour l'équipe locale."
+    ],
+    "doubts": [
+     "La pluie pourrait perturber le jeu rapide de l'Athletic, habitué à une possession élevée.",
+     "L'absence de données sur les compositions pourrait masquer des ajustements tactiques majeurs.",
+     "Les absences massives des deux côtés rendent les projections incertaines."
+    ],
+    "summary": "Santander, 11e avec 21 matchs restants, enchaîne une série contrastée (2V, 3D) et perd 5 joueurs clés, dont des titulaires. L'Athletic, 5e à 1 point de l'Europe, affiche une forme plus régulière (3V, 2N) malgré 9 absences, mais son attaque reste solide (xG 2.34). Les confrontations passées (0 victoire à domicile pour Santander) et l'écart Elo (-61.5) penchent en faveur de l'Athletic. La pluie faible pourrait perturber le jeu, mais l'avantage Elo et la profondeur de banc de l'Athletic suggèrent une victoire 1-2. Probabilité estimée : 54%.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.45
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.25,
+     "D": 0.21,
+     "A": 0.54
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 2,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo en faveur de l'Athletic (1565 vs 1444) et la forme récente plus régulière de l'équipe visiteuse justifient un ajustement à la hausse."
+     },
+     {
+      "direction": "home",
+      "points": -1.5,
+      "data_ref": "absences",
+      "reason": "L'absence de 5 joueurs clés (dont 2 titulaires réguliers) affaiblit significativement la capacité offensive de Santander."
+     },
+     {
+      "direction": "away",
+      "points": 1,
+      "data_ref": "absences",
+      "reason": "L'Athletic perd 9 joueurs, mais son effectif reste plus profond et son attaque moins dépendante de ses absents."
+     },
+     {
+      "direction": "away",
+      "points": 0.5,
+      "data_ref": "buts_attendus.A",
+      "reason": "L'Athletic affiche un xG moyen de 2.34, bien supérieur à celui de Santander (1.40), renforçant son avantage."
+     },
+     {
+      "direction": "away",
+      "points": 0.3,
+      "data_ref": "risque_surprise.elements",
+      "reason": "La pluie faible pourrait favoriser l'équipe en meilleure possession, typiquement l'Athletic."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "L'Athletic, malgré ses absences, conserve un avantage Elo net et une forme plus stable (3 victoires, 2 nuls en 5 matchs).",
+     "Santander, privé de 5 joueurs dont des titulaires, montre une irrégularité marquée (2 victoires, 3 défaites en 5 matchs).",
+     "Les confrontations passées (0 victoire à domicile pour Santander) suggèrent une dynamique défavorable pour l'équipe locale."
+    ],
+    "doubts": [
+     "La pluie pourrait perturber le jeu rapide de l'Athletic, habitué à une possession élevée.",
+     "L'absence de données sur les compositions pourrait masquer des ajustements tactiques majeurs.",
+     "Les absences massives des deux côtés rendent les projections incertaines."
+    ],
+    "summary": "Santander, 11e avec 21 matchs restants, enchaîne une série contrastée (2V, 3D) et perd 5 joueurs clés, dont des titulaires. L'Athletic, 5e à 1 point de l'Europe, affiche une forme plus régulière (3V, 2N) malgré 9 absences, mais son attaque reste solide (xG 2.34). Les confrontations passées (0 victoire à domicile pour Santander) et l'écart Elo (-61.5) penchent en faveur de l'Athletic. La pluie faible pourrait perturber le jeu, mais l'avantage Elo et la profondeur de banc de l'Athletic suggèrent une victoire 1-2. Probabilité estimée : 54%.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.45
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.25,
+   "D": 0.21,
+   "A": 0.54
+  },
+  "raw_average": {
+   "H": 0.25,
+   "D": 0.21,
+   "A": 0.54
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 0,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Peio Canales ya está inscrito como jugador del primer equipo del Athletic",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20270102/1004269128/peio-canales-inscrito-jugador-primer-equipo-athletic.html",
+    "published": "2027-01-02T12:38:59+00:00"
+   },
+   {
+    "title": "El ataque del Athletic se resiente para Santander",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20270102/1004268938/ataque-athletic-resiente-santander.html",
+    "published": "2027-01-02T08:00:00+00:00"
+   },
+   {
+    "title": "El Athletic se prepara para una exigente entrada de 2027",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20270102/1004268735/athletic-prepara-exigente-entrada-2027.html",
+    "published": "2027-01-02T06:00:00+00:00"
+   },
+   {
+    "title": "Londrina anuncia Alexandre Pena, ex-Athletic, como reforço para 2027",
+    "source": "ge.globo.com",
+    "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/12/30/londrina-anuncia-alexandre-pena-ex-athletic-como-reforco-para-2027.ghtml",
+    "published": "2026-12-30T18:21:19+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 0,
+   "away": 0
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-2",
+ "expected_goals": {
+  "H": 1.4027975490639268,
+  "A": 2.339223616092508
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 20,
+  "level": "normal",
+  "items": [
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Santander : 5 blessés ou suspendus"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Ath Bilbao : 9 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 52%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Ath Bilbao : 9 blessés ou suspendus.",
+  "Santander : 5 blessés ou suspendus.",
+  "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles.."
+ ],
+ "why": [
+  "Ath Bilbao est nettement mieux classé à l'Elo (+62 points, terrain compris).",
+  "Forme sur 5 matchs : Santander 7 pts, Ath Bilbao 11 pts.",
+  "Buts attendus par le modèle : 1.4 – 2.3.",
+  "Blessés ou suspendus : Santander 5, Ath Bilbao 9.",
+  "Météo au coup d'envoi : Pluie faible, 10 °C, pluie 2.0 mm, vent 13 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "compositions",
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DNDVV",
+    "points_sur_15": 7,
+    "matchs": [
+     "D 0-4 vs Sevilla",
+     "N 1-1 vs Betis",
+     "D 1-2 vs La Coruna",
+     "V 3-1 vs Levante",
+     "V 3-2 vs Sociedad"
+    ]
+   },
+   "away": {
+    "serie": "VNVNV",
+    "points_sur_15": 11,
+    "matchs": [
+     "V 2-1 vs Betis",
+     "N 1-1 vs La Coruna",
+     "V 5-0 vs Vallecano",
+     "N 1-1 vs Real Madrid",
+     "V 4-3 vs Malaga"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "P. Garcia",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Mantilla",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Martin",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Ramon",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Vicente",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "M. Gueye",
+     "motif": "Incertain"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "Y. Alvarez",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Berenguer",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "U. Egiluz",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Gerenabarrena",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "G. Guruzeta",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Laporte",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "B. Prados Diaz",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Ruiz de Galarreta",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "I. Williams",
+     "motif": "Suspension"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 9.5,
+   "pluie_mm": 2.0,
+   "vent_kmh": 13.0,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 0,
+   "home_wins": 0,
+   "draws": 0,
+   "away_wins": 0,
+   "goals_avg": 0.0
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.4027975490639268,
+    "A": 2.339223616092508
+   },
+   "saison": {
+    "home": {
+     "pour": 1.51,
+     "contre": 2.33
+    },
+    "away": {
+     "pour": 1.75,
+     "contre": 1.11
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.67,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 4.2,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 4.25,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.22826511228499308,
+    "D": 0.210361966223425,
+    "A": 0.5613729214915819
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.25,
+    "D": 0.21,
+    "A": 0.54
+   },
+   "plus_de_2_5": 0.7216035476585689,
+   "les_deux_marquent": 0.6998909312707289,
+   "score_probable": "1-2"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Ath Bilbao",
+   "prob": 0.54
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 20,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Santander, 11e avec 21 matchs restants, enchaîne une série contrastée (2V, 3D) et perd 5 joueurs clés, dont des titulaires. L'Athletic, 5e à 1 point de l'Europe, affiche une forme plus régulière (3V, 2N) malgré 9 absences, mais son attaque reste solide (xG 2.34). Les confrontations passées (0 victoire à domicile pour Santander) et l'écart Elo (-61.5) penchent en faveur de l'Athletic. La pluie faible pourrait perturber le jeu, mais l'avantage Elo et la profondeur de banc de l'Athletic suggèrent une victoire 1-2. Probabilité estimée : 54%."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.25,
+   "label": "Victoire Santander"
+  },
+  "N": {
+   "p": 0.21,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.54,
+   "label": "Victoire Ath Bilbao"
+  },
+  "1N": {
+   "p": 0.46,
+   "label": "Santander ou nul"
+  },
+  "N2": {
+   "p": 0.75,
+   "label": "Nul ou Ath Bilbao"
+  },
+  "12": {
+   "p": 0.79,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9739,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.89,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.7216,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.5146,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.11,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.2784,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.4854,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.6791,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6999,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3001,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.7863,
+   "label": "Santander marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8874,
+   "label": "Ath Bilbao marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.25,
+   "N": 0.21,
+   "2": 0.54,
+   "1N": 0.46,
+   "N2": 0.75,
+   "12": 0.79,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.45,
+   "BTTS_N": 0.55
+  }
+ },
+ "lineups_official": false,
+ "palier": "VEILLE",
+ "published_at": "2027-01-02T17:46:11+00:00",
+ "sha256": "b30bea086e6ba7675ca1260a4a21964c96a24ba7514a931b552ca91bb7ce0662"
+}
