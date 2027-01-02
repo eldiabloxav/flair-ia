@@ -384,6 +384,18 @@
    "prob": 0.779,
    "price": null,
    "noted_at": "2027-01-02T15:43:38+00:00"
+  },
+  {
+   "source": "moyen",
+   "match_id": 6001,
+   "match": "Man City - Tottenham",
+   "competition": "Premier League",
+   "utc_date": "2027-01-03T16:30:00+00:00",
+   "selection": "HD",
+   "label": "Man City ou nul (1N)",
+   "prob": 0.9,
+   "price": null,
+   "noted_at": "2027-01-02T16:41:43+00:00"
   }
  ],
  "combos": [

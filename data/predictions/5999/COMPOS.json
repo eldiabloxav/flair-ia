@@ -1,0 +1,531 @@
+{
+ "match_id": 5999,
+ "match": {
+  "id": 5999,
+  "competition": "Premier League",
+  "competition_id": "PL",
+  "home": "Bournemouth",
+  "away": "Aston Villa",
+  "home_crest": "https://media.api-sports.io/football/teams/35.png",
+  "away_crest": "https://media.api-sports.io/football/teams/66.png",
+  "utc_date": "2027-01-02T17:30:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.45474961819499793,
+  "D": 0.24542243300608763,
+  "A": 0.29982794879891433
+ },
+ "final_probs": {
+  "H": 0.435625,
+  "D": 0.27,
+  "A": 0.294375
+ },
+ "market_probs": {
+  "H": 0.44790384890542284,
+  "D": 0.26825010731148946,
+  "A": 0.28384604378308775
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.44,
+   "D": 0.27,
+   "A": 0.29
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.44,
+     "D": 0.27,
+     "A": 0.29
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 2.5,
+      "data_ref": "confrontations.draws",
+      "reason": "3 matchs nuls en 6 confrontations directes"
+     },
+     {
+      "direction": "home",
+      "points": -1.5,
+      "data_ref": "contexte.home.rest_days",
+      "reason": "seulement 2.9 jours de repos pour Bournemouth"
+     },
+     {
+      "direction": "away",
+      "points": 1,
+      "data_ref": "forme_exterieur",
+      "reason": "5 victoires en 5 derniers matchs à l'extérieur"
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Aston Villa affiche une forme très solide à l'extérieur avec 5 victoires en 5 matchs.",
+     "Les confrontations directes montrent une tendance aux matchs serrés (3 nuls en 6 rencontres).",
+     "Les deux équipes partagent un manque de repos similaire (2.9 jours), limitant leur potentiel offensif."
+    ],
+    "doubts": [
+     "Les données manquantes sur les compositions pourraient masquer des absences clés.",
+     "L'actualité récente évoque des transferts en cours qui pourraient perturber la préparation.",
+     "Les xG moyens des deux équipes (1.71 vs 1.41) suggèrent un match équilibré mais peu spectaculaire."
+    ],
+    "summary": "Bournemouth et Aston Villa arrivent avec une forme contrastée : les locaux ont alterné victoires et défaites en PL, tandis que les visiteurs dominent largement à l'extérieur. Les deux équipes ont un repos minimal (2.9 jours), ce qui pourrait limiter leur intensité. Les confrontations passées penchent vers des matchs serrés (3 nuls en 6), et les xG moyens (1.71 vs 1.41) confirment un duel équilibré. Verdict : match tendu avec une légère préférence pour le nul, mais la dynamique d'Aston Villa à l'extérieur pourrait faire pencher la balance. Probabilité estimée : 44 % pour la victoire à domicile, 27 % pour le nul, 29 % pour la victoire à l'extérieur.",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.58,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.44,
+     "D": 0.27,
+     "A": 0.29
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 2.5,
+      "data_ref": "confrontations.draws",
+      "reason": "3 matchs nuls en 6 confrontations directes"
+     },
+     {
+      "direction": "home",
+      "points": -1.5,
+      "data_ref": "contexte.home.rest_days",
+      "reason": "seulement 2.9 jours de repos pour Bournemouth"
+     },
+     {
+      "direction": "away",
+      "points": 1,
+      "data_ref": "forme_exterieur",
+      "reason": "5 victoires en 5 derniers matchs à l'extérieur"
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Aston Villa affiche une forme très solide à l'extérieur avec 5 victoires en 5 matchs.",
+     "Les confrontations directes montrent une tendance aux matchs serrés (3 nuls en 6 rencontres).",
+     "Les deux équipes partagent un manque de repos similaire (2.9 jours), limitant leur potentiel offensif."
+    ],
+    "doubts": [
+     "Les données manquantes sur les compositions pourraient masquer des absences clés.",
+     "L'actualité récente évoque des transferts en cours qui pourraient perturber la préparation.",
+     "Les xG moyens des deux équipes (1.71 vs 1.41) suggèrent un match équilibré mais peu spectaculaire."
+    ],
+    "summary": "Bournemouth et Aston Villa arrivent avec une forme contrastée : les locaux ont alterné victoires et défaites en PL, tandis que les visiteurs dominent largement à l'extérieur. Les deux équipes ont un repos minimal (2.9 jours), ce qui pourrait limiter leur intensité. Les confrontations passées penchent vers des matchs serrés (3 nuls en 6), et les xG moyens (1.71 vs 1.41) confirment un duel équilibré. Verdict : match tendu avec une légère préférence pour le nul, mais la dynamique d'Aston Villa à l'extérieur pourrait faire pencher la balance. Probabilité estimée : 44 % pour la victoire à domicile, 27 % pour le nul, 29 % pour la victoire à l'extérieur.",
+    "goals": {
+     "O1.5": 0.62,
+     "U3.5": 0.58,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.44,
+   "D": 0.27,
+   "A": 0.29
+  },
+  "raw_average": {
+   "H": 0.44,
+   "D": 0.27,
+   "A": 0.29
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -100,
+   "away": -75
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -100,
+    "away": -75
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Watch Bournemouth vs Aston Villa for Free: Live streams",
+    "source": "fourfourtwo.com",
+    "link": "https://www.fourfourtwo.com/competition/watch-bournemouth-vs-aston-villa-free-premier-league-2026-27",
+    "published": "2027-01-02T14:30:00+00:00"
+   },
+   {
+    "title": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/alejandro-garnacho-aston-villa-now-buy-chelsea-outcast-shock-u-turn-transfer-very-close",
+    "published": "2027-01-02T07:51:36+00:00"
+   },
+   {
+    "title": "Mercato : Aston Villa bloque le départ de Modou Kéba Cissé, courtisé par trois clubs",
+    "source": "africatopsports.com",
+    "link": "https://africatopsports.com/football-europe/mercato-aston-villa-bloque-le-depart-de-modou-keba-cisse-courtise-par-trois-clubs/",
+    "published": "2027-01-02T08:54:05+00:00"
+   },
+   {
+    "title": "Bournemouth vs Aston Villa prediction: Unai Emery’s side to bounce back with a win",
+    "source": "football365.com",
+    "link": "https://www.football365.com/match-preview/bournemouth-vs-aston-villa-prediction-unai-emerys-side-to-bounce-back-with-a-win",
+    "published": "2027-01-01T21:30:45+00:00"
+   },
+   {
+    "title": "Rival manager gives green light to sign Aston Villa striker in January",
+    "source": "football365.com",
+    "link": "https://www.football365.com/news/coventry-frank-lampard-green-light-tammy-abraham-aston-villa",
+    "published": "2027-01-01T19:46:14+00:00"
+   },
+   {
+    "title": "Aston Villa : Modou Kéba Cissé suscite des convoitises",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a3400550754917999521-aston-villa-modou-keba-cisse-suscite-des-convoitises",
+    "published": "2027-01-01T15:53:36+00:00"
+   },
+   {
+    "title": "Aston Villa : Unai Emery dénonce le manque de cohérence de l’arbitrage",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a8629222667919490193-aston-villa-unai-emery-denonce-le-manque-de-coherence-de-larbitrage",
+    "published": "2027-01-01T08:06:02+00:00"
+   },
+   {
+    "title": "Jersey sign homegrown ex-Bournemouth striker Pitman",
+    "source": "feeds.bbci.co.uk",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T16:07:04+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -100,
+   "away": -75
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7118489794240992,
+  "A": 1.4115063495560605
+ },
+ "confidence": "moyen",
+ "surprise_risk": {
+  "score": 28,
+  "level": "normal",
+  "items": [
+   {
+    "item": "fatigue",
+    "points": 12,
+    "text": "Bournemouth : seulement 2.9 jours de repos"
+   },
+   {
+    "item": "fatigue",
+    "points": 4,
+    "text": "Aston Villa : seulement 2.9 jours de repos"
+   },
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Bournemouth (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "qualité des données",
+    "points": 6,
+    "text": "Quelques données manquantes"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 45%, le favori perd ou fait nul environ 5 fois sur 10.",
+  "Bournemouth : seulement 2.9 jours de repos.",
+  "Bournemouth (favori) a peu d'enjeu au classement.",
+  "Quelques données manquantes.",
+  "Confrontations directes : l'outsider a gagné 3 des 6 derniers duels."
+ ],
+ "why": [
+  "Bournemouth est nettement mieux classé à l'Elo (+60 points, terrain compris).",
+  "Forme sur 5 matchs : Bournemouth 4 pts, Aston Villa 10 pts.",
+  "Attention : Bournemouth : seulement 2.9 jours de repos.",
+  "Météo au coup d'envoi : Partiellement nuageux, 4 °C, pluie 0 mm, vent 10 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 0.78,
+ "missing_fields": [
+  "absences",
+  "compositions_officielles",
+  "compositions",
+  "entraineurs",
+  "absences",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [
+  "compositions officielles pas encore publiées"
+ ],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VDNDD",
+    "points_sur_15": 4,
+    "matchs": [
+     "V 2-0 vs Crystal Palace",
+     "D 0-1 vs Tottenham",
+     "N 1-1 vs Coventry",
+     "D 1-4 vs Arsenal",
+     "D 2-3 vs Plzen"
+    ]
+   },
+   "away": {
+    "serie": "DVVVN",
+    "points_sur_15": 10,
+    "matchs": [
+     "D 2-5 vs Liverpool",
+     "V 2-0 vs Leeds",
+     "V 2-0 vs Chelsea",
+     "V 6-0 vs Coventry",
+     "N 1-1 vs Paris SG"
+    ]
+   }
+  },
+  "absents": {
+   "home": [],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Partiellement nuageux",
+   "temp_c": 4.0,
+   "pluie_mm": 0.0,
+   "vent_kmh": 10.4,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": false,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 0,
+   "draws": 3,
+   "away_wins": 3,
+   "goals_avg": 2.83
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.7118489794240992,
+    "A": 1.4115063495560605
+   },
+   "saison": {
+    "home": {
+     "pour": 1.85,
+     "contre": 1.33
+    },
+    "away": {
+     "pour": 1.63,
+     "contre": 1.59
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.25,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.68,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.08,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.5,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.17,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.44790384890542284,
+    "D": 0.26825010731148946,
+    "A": 0.28384604378308775
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.435625,
+    "D": 0.27,
+    "A": 0.294375
+   },
+   "plus_de_2_5": 0.6038703787908543,
+   "les_deux_marquent": 0.6234846762538562,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Bournemouth",
+   "prob": 0.436
+  },
+  "confiance": "moyen",
+  "risque_surprise": {
+   "score": 28,
+   "niveau": "normal"
+  },
+  "value_bets": [],
+  "avis_ia": {
+   "Mistral": "Bournemouth et Aston Villa arrivent avec une forme contrastée : les locaux ont alterné victoires et défaites en PL, tandis que les visiteurs dominent largement à l'extérieur. Les deux équipes ont un repos minimal (2.9 jours), ce qui pourrait limiter leur intensité. Les confrontations passées penchent vers des matchs serrés (3 nuls en 6), et les xG moyens (1.71 vs 1.41) confirment un duel équilibré. Verdict : match tendu avec une légère préférence pour le nul, mais la dynamique d'Aston Villa à l'extérieur pourrait faire pencher la balance. Probabilité estimée : 44 % pour la victoire à domicile, 27 % pour le nul, 29 % pour la victoire à l'extérieur."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.4356,
+   "label": "Victoire Bournemouth"
+  },
+  "N": {
+   "p": 0.27,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.2944,
+   "label": "Victoire Aston Villa"
+  },
+  "1N": {
+   "p": 0.7056,
+   "label": "Bournemouth ou nul"
+  },
+  "N2": {
+   "p": 0.5644,
+   "label": "Nul ou Aston Villa"
+  },
+  "12": {
+   "p": 0.73,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.95,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8245,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6039,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3804,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1755,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3961,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6196,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7941,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6235,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3765,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8248,
+   "label": "Bournemouth marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.7487,
+   "label": "Aston Villa marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.44,
+   "N": 0.27,
+   "2": 0.29,
+   "1N": 0.71,
+   "N2": 0.56,
+   "12": 0.73,
+   "+1.5": 0.62,
+   "-1.5": 0.38,
+   "-3.5": 0.58,
+   "+3.5": 0.42,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": false,
+ "palier": "COMPOS",
+ "published_at": "2027-01-02T16:44:30+00:00",
+ "sha256": "23a4f890768da67820750a9e5f356c861bb5ad0bc71c0463872ae0ff51427548"
+}
