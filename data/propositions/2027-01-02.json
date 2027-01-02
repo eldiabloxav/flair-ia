@@ -588,6 +588,18 @@
    "prob": 0.797,
    "price": 1.22,
    "noted_at": "2027-01-02T02:12:33+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6834,
+   "match": "Toulouse - Angers",
+   "competition": "Ligue 1",
+   "utc_date": "2027-01-02T20:00:00+00:00",
+   "selection": "DOM_MARQUE",
+   "label": "Toulouse marque",
+   "prob": 0.8535,
+   "price": null,
+   "noted_at": "2027-01-02T13:33:54+00:00"
   }
  ],
  "combos": [
@@ -1239,6 +1251,37 @@
    ],
    "prob": 0.405,
    "noted_at": "2027-01-02T12:40:26+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     5998,
+     "-4.5"
+    ],
+    [
+     6204,
+     "-4.5"
+    ],
+    [
+     6833,
+     "+1.5"
+    ],
+    [
+     6424,
+     "1N"
+    ],
+    [
+     5995,
+     "+1.5"
+    ],
+    [
+     6834,
+     "DOM_MARQUE"
+    ]
+   ],
+   "prob": 0.427,
+   "noted_at": "2027-01-02T13:33:54+00:00"
   }
  ]
 }

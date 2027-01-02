@@ -1,0 +1,565 @@
+{
+ "match_id": 6427,
+ "match": {
+  "id": 6427,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Torino",
+  "away": "Venezia",
+  "home_crest": "https://media.api-sports.io/football/teams/503.png",
+  "away_crest": "https://media.api-sports.io/football/teams/517.png",
+  "utc_date": "2027-01-02T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.5636460135056773,
+  "D": 0.2382242314842014,
+  "A": 0.19812975501012142
+ },
+ "final_probs": {
+  "H": 0.52,
+  "D": 0.26,
+  "A": 0.22
+ },
+ "market_probs": {
+  "H": 0.4160401002506265,
+  "D": 0.2919799498746867,
+  "A": 0.2919799498746867
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.52,
+   "D": 0.26,
+   "A": 0.22
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.52,
+     "D": 0.26,
+     "A": 0.22
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 2.2,
+      "data_ref": "risque_surprise.elements[0]",
+      "reason": "Torino a peu d'enjeu au classement, ce qui peut réduire son intensité."
+     },
+     {
+      "direction": "away",
+      "points": 2.3,
+      "data_ref": "risque_surprise.elements[1]",
+      "reason": "Venezia joue le maintien avec une motivation forte."
+     },
+     {
+      "direction": "away",
+      "points": 1.5,
+      "data_ref": "absences.length",
+      "reason": "Venezia compte 3 absents majeurs (dont Juan Jesus suspendu), ce qui affaiblit son effectif."
+     },
+     {
+      "direction": "draw",
+      "points": 1.8,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Le marché sans marge accorde une probabilité élevée au match nul."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Torino a une légère supériorité Elo (1468 vs 1351) et une forme à domicile correcte malgré 2 défaites récentes.",
+     "Venezia, en zone rouge, pourrait jouer un match défensif mais avec des occasions.",
+     "Les absences côté veneziens (3 joueurs clés) réduisent leur capacité offensive."
+    ],
+    "doubts": [
+     "La fatigue de Torino après 2 défaites consécutives pourrait limiter son efficacité.",
+     "L'absence de Pellegri (blessé) chez les locaux pourrait affaiblir leur attaque.",
+     "Le contexte de match peu décisif pour Torino pourrait réduire son engagement."
+    ],
+    "summary": "Torino montre une forme irrégulière avec 2 défaites et 2 matchs nuls en 5 matchs à domicile, mais conserve un avantage Elo notable. Venezia, en difficulté au classement, pourrait adopter une tactique prudente malgré ses absences (3 joueurs clés). Les xG (1.46 vs 1.01) favorisent légèrement les locaux, mais le marché sans marge et le contexte de faible enjeu pour Torino réduisent l'écart. Le score le plus probable est un match serré, avec une légère tendance au nul. Verdict : match équilibré avec une probabilité modérée de plus de 1.5 buts.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.72,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.52,
+     "D": 0.26,
+     "A": 0.22
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "draw",
+      "points": 2.2,
+      "data_ref": "risque_surprise.elements[0]",
+      "reason": "Torino a peu d'enjeu au classement, ce qui peut réduire son intensité."
+     },
+     {
+      "direction": "away",
+      "points": 2.3,
+      "data_ref": "risque_surprise.elements[1]",
+      "reason": "Venezia joue le maintien avec une motivation forte."
+     },
+     {
+      "direction": "away",
+      "points": 1.5,
+      "data_ref": "absences.length",
+      "reason": "Venezia compte 3 absents majeurs (dont Juan Jesus suspendu), ce qui affaiblit son effectif."
+     },
+     {
+      "direction": "draw",
+      "points": 1.8,
+      "data_ref": "marche_sans_marge.D",
+      "reason": "Le marché sans marge accorde une probabilité élevée au match nul."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Torino a une légère supériorité Elo (1468 vs 1351) et une forme à domicile correcte malgré 2 défaites récentes.",
+     "Venezia, en zone rouge, pourrait jouer un match défensif mais avec des occasions.",
+     "Les absences côté veneziens (3 joueurs clés) réduisent leur capacité offensive."
+    ],
+    "doubts": [
+     "La fatigue de Torino après 2 défaites consécutives pourrait limiter son efficacité.",
+     "L'absence de Pellegri (blessé) chez les locaux pourrait affaiblir leur attaque.",
+     "Le contexte de match peu décisif pour Torino pourrait réduire son engagement."
+    ],
+    "summary": "Torino montre une forme irrégulière avec 2 défaites et 2 matchs nuls en 5 matchs à domicile, mais conserve un avantage Elo notable. Venezia, en difficulté au classement, pourrait adopter une tactique prudente malgré ses absences (3 joueurs clés). Les xG (1.46 vs 1.01) favorisent légèrement les locaux, mais le marché sans marge et le contexte de faible enjeu pour Torino réduisent l'écart. Le score le plus probable est un match serré, avec une légère tendance au nul. Verdict : match équilibré avec une probabilité modérée de plus de 1.5 buts.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.72,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.52,
+   "D": 0.26,
+   "A": 0.22
+  },
+  "raw_average": {
+   "H": 0.52,
+   "D": 0.26,
+   "A": 0.22
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 25
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 25,
+    "away": 25
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Torino-Venezia, le formazioni ufficiali: Gineitis in difesa, sorpresa Pellegri per Simeone",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/torino-venezia-formazioni-ufficiali-gineitis-difesa-sorpresa-pellegri-simeone-2308974",
+    "published": "2027-01-02T13:00:28+00:00"
+   },
+   {
+    "title": "Torino - Venezia, en directo | Serie A",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/serie-a/20270102/1004268138/torino-venezia-directo-serie.html",
+    "published": "2027-01-02T13:00:00+00:00"
+   },
+   {
+    "title": "Dove vedere Torino-Venezia in tv? Dazn o Sky, orario",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2027/01/02-153622841/dove_vedere_torino-venezia_in_tv_dazn_o_sky_orario/",
+    "published": "2027-01-02T08:58:39+00:00"
+   },
+   {
+    "title": "Venezia, Nicola ritrova il Torino: \"Ho grande rispetto per loro, ma ora lotto per questa realtà\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/venezia-nicola-ritrova-torino-ho-loro-lotto-realta-2308790",
+    "published": "2027-01-01T21:45:56+00:00"
+   },
+   {
+    "title": "Venezia, la lettera di Juan Jesus: \"Professionalmente sono ripartito, personalmente sono rinato\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/venezia-lettera-juan-jesus-professionalmente-ripartito-personalmente-rinato-2308814",
+    "published": "2027-01-01T18:22:01+00:00"
+   },
+   {
+    "title": "Nicola: \"Torino squadra importante, hanno giocatori competitivi\". E sul passato in granata...",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/venezia/2027/01/01-153615278/nicola_torino_squadra_importante_hanno_giocatori_competitivi_e_sul_passato_in_granata_/",
+    "published": "2027-01-01T15:17:20+00:00"
+   },
+   {
+    "title": "Torino-Venezia: probabili formazioni e diretta. Dove si vede in tv e streaming",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153613692/torino-venezia_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming/",
+    "published": "2027-01-01T12:48:44+00:00"
+   },
+   {
+    "title": "Gineitis, il Bologna bussa: la posizione del Torino",
+    "source": "tuttosport.com",
+    "link": "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/31-153605631/gineitis_il_bologna_bussa_la_posizione_del_torino/",
+    "published": "2026-12-31T11:05:00+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 25,
+   "away": 25
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-0",
+ "expected_goals": {
+  "H": 1.4593076504973586,
+  "A": 1.0134217297174883
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 33,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Torino (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Venezia joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 4,
+    "text": "Venezia : 3 blessés ou suspendus"
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 15,
+    "text": "Le marché voit le match autrement (écart de 15 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 56%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Le marché voit le match autrement (écart de 15 pts).",
+  "Venezia joue le maintien (motivation forte).",
+  "Torino (favori) a peu d'enjeu au classement."
+ ],
+ "why": [
+  "Torino est nettement mieux classé à l'Elo (+176 points, terrain compris).",
+  "Forme sur 5 matchs : Torino 5 pts, Venezia 5 pts.",
+  "Buts attendus par le modèle : 1.5 – 1.0.",
+  "Blessés ou suspendus : Torino 1, Venezia 3.",
+  "Météo au coup d'envoi : Ciel dégagé, 7 °C, pluie 0 mm, vent 4 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "VNNDD",
+    "points_sur_15": 5,
+    "matchs": [
+     "V 1-0 vs Cagliari",
+     "N 3-3 vs Inter",
+     "N 2-2 vs Genoa",
+     "D 1-2 vs Lazio",
+     "D 0-1 vs Napoli"
+    ]
+   },
+   "away": {
+    "serie": "DNVND",
+    "points_sur_15": 5,
+    "matchs": [
+     "D 1-2 vs Monza",
+     "N 0-0 vs Cagliari",
+     "V 2-1 vs Sassuolo",
+     "N 0-0 vs Bologna",
+     "D 0-4 vs Juventus"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "P. Pellegri",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "Juan Jesus",
+     "motif": "Suspension"
+    },
+    {
+     "joueur": "S. Sohm",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "M. Sverko",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Ciel dégagé",
+   "temp_c": 6.9,
+   "pluie_mm": 0.0,
+   "vent_kmh": 4.3,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 2,
+   "home_wins": 1,
+   "draws": 1,
+   "away_wins": 0,
+   "goals_avg": 1.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.4593076504973586,
+    "A": 1.0134217297174883
+   },
+   "saison": {
+    "home": {
+     "pour": 1.13,
+     "contre": 1.51
+    },
+    "away": {
+     "pour": 1.49,
+     "contre": 1.73
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 3.27,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.25,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.25,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.83,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 1.73,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.4160401002506265,
+    "D": 0.2919799498746867,
+    "A": 0.2919799498746867
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.52,
+    "D": 0.26,
+    "A": 0.22
+   },
+   "plus_de_2_5": 0.4491718336773155,
+   "les_deux_marquent": 0.4484154642238989,
+   "score_probable": "1-0"
+  },
+  "favori": {
+   "issue": "H",
+   "label": "Victoire Torino",
+   "prob": 0.52
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 33,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "H",
+    "label": "Victoire Torino",
+    "prob": 0.52,
+    "best_price": 2.25,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.92,
+    "edge_pct": 17.0
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Torino montre une forme irrégulière avec 2 défaites et 2 matchs nuls en 5 matchs à domicile, mais conserve un avantage Elo notable. Venezia, en difficulté au classement, pourrait adopter une tactique prudente malgré ses absences (3 joueurs clés). Les xG (1.46 vs 1.01) favorisent légèrement les locaux, mais le marché sans marge et le contexte de faible enjeu pour Torino réduisent l'écart. Le score le plus probable est un match serré, avec une légère tendance au nul. Verdict : match équilibré avec une probabilité modérée de plus de 1.5 buts."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.52,
+   "label": "Victoire Torino"
+  },
+  "N": {
+   "p": 0.26,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.22,
+   "label": "Victoire Venezia"
+  },
+  "1N": {
+   "p": 0.78,
+   "label": "Torino ou nul"
+  },
+  "N2": {
+   "p": 0.48,
+   "label": "Nul ou Venezia"
+  },
+  "12": {
+   "p": 0.74,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9183,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7044,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.4492,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.2366,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2956,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.5508,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.7634,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8948,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.4484,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.5516,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8026,
+   "label": "Torino marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.5642,
+   "label": "Venezia marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.52,
+   "N": 0.26,
+   "2": 0.22,
+   "1N": 0.78,
+   "N2": 0.48,
+   "12": 0.74,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.72,
+   "+3.5": 0.28,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2027-01-02T13:35:00+00:00",
+ "sha256": "b10c37a311c771417bc2d3136be77bba8ffc3228ea40ee62037036eff884ef97"
+}

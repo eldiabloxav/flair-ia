@@ -1,0 +1,558 @@
+{
+ "match_id": 6431,
+ "match": {
+  "id": 6431,
+  "competition": "Serie A",
+  "competition_id": "SA",
+  "home": "Fiorentina",
+  "away": "Lazio",
+  "home_crest": "https://media.api-sports.io/football/teams/502.png",
+  "away_crest": "https://media.api-sports.io/football/teams/487.png",
+  "utc_date": "2027-01-02T14:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.21605468072634054,
+  "D": 0.2216238912395419,
+  "A": 0.5623214280341176
+ },
+ "final_probs": {
+  "H": 0.22,
+  "D": 0.23,
+  "A": 0.55
+ },
+ "market_probs": {
+  "H": 0.2717452689728819,
+  "D": 0.2456026861349844,
+  "A": 0.48265204489213365
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.22,
+   "D": 0.23,
+   "A": 0.55
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.22,
+     "D": 0.23,
+     "A": 0.55
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 12,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo défavorable à la Fiorentina (-158.9) et avantage net pour la Lazio."
+     },
+     {
+      "direction": "away",
+      "points": 7,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Le marché sans marge donne un avantage clair à l'équipe visiteuse."
+     },
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Absences multiples à la Lazio (4 joueurs) et motivation forte de la Fiorentina pour le maintien."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "La Lazio, leader du championnat, affiche une forme solide à l'extérieur avec 4 victoires en 5 matchs.",
+     "La Fiorentina, en lutte pour le maintien, a une forme irrégulière mais une motivation accrue.",
+     "Les confrontations récentes montrent une tendance aux matchs ouverts (4 buts en moyenne) et aux deux équipes qui marquent."
+    ],
+    "doubts": [
+     "La pluie faible pourrait perturber le jeu technique de la Lazio, habituée à un jeu plus posé.",
+     "La motivation extrême de la Fiorentina pourrait compenser l'écart Elo.",
+     "Les absences à la Lazio pourraient réduire leur efficacité offensive malgré leur statut de leader."
+    ],
+    "summary": "La Lazio arrive en tête avec une dynamique offensive solide (1.68 buts attendus), malgré 4 absences notables. La Fiorentina, en crise institutionnelle, mise sur son collectif pour éviter la relégation. Les confrontations passées (2.5 buts en moyenne) et les xG suggèrent un match ouvert. Les cotes du marché sans marge favorisent légèrement l'extérieur. Verdict : un match à buts, avec un léger avantage pour la Lazio, mais la Fiorentina pourrait surprendre par son engagement.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.35,
+     "BTTS": 0.72
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.22,
+     "D": 0.23,
+     "A": 0.55
+    },
+    "likely_score": "1-2",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 12,
+      "data_ref": "elo.probs.A",
+      "reason": "Écart Elo défavorable à la Fiorentina (-158.9) et avantage net pour la Lazio."
+     },
+     {
+      "direction": "away",
+      "points": 7,
+      "data_ref": "marche_sans_marge.A",
+      "reason": "Le marché sans marge donne un avantage clair à l'équipe visiteuse."
+     },
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "risque_surprise.elements",
+      "reason": "Absences multiples à la Lazio (4 joueurs) et motivation forte de la Fiorentina pour le maintien."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "La Lazio, leader du championnat, affiche une forme solide à l'extérieur avec 4 victoires en 5 matchs.",
+     "La Fiorentina, en lutte pour le maintien, a une forme irrégulière mais une motivation accrue.",
+     "Les confrontations récentes montrent une tendance aux matchs ouverts (4 buts en moyenne) et aux deux équipes qui marquent."
+    ],
+    "doubts": [
+     "La pluie faible pourrait perturber le jeu technique de la Lazio, habituée à un jeu plus posé.",
+     "La motivation extrême de la Fiorentina pourrait compenser l'écart Elo.",
+     "Les absences à la Lazio pourraient réduire leur efficacité offensive malgré leur statut de leader."
+    ],
+    "summary": "La Lazio arrive en tête avec une dynamique offensive solide (1.68 buts attendus), malgré 4 absences notables. La Fiorentina, en crise institutionnelle, mise sur son collectif pour éviter la relégation. Les confrontations passées (2.5 buts en moyenne) et les xG suggèrent un match ouvert. Les cotes du marché sans marge favorisent légèrement l'extérieur. Verdict : un match à buts, avec un léger avantage pour la Lazio, mais la Fiorentina pourrait surprendre par son engagement.",
+    "goals": {
+     "O1.5": 0.78,
+     "U3.5": 0.35,
+     "BTTS": 0.72
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.22,
+   "D": 0.23,
+   "A": 0.55
+  },
+  "raw_average": {
+   "H": 0.22,
+   "D": 0.23,
+   "A": 0.55
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": 100,
+   "away": 100
+  },
+  "consensus": "faible",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": 100,
+    "away": 100
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Fiorentina-Lazio, le formazioni ufficiali: Gattuso conferma l'undici tipo, la scelta su Mastantuono",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/fiorentina-lazio-formazioni-ufficiali-gattuso-conferma-undici-tipo-out-mastantuono-2308973",
+    "published": "2027-01-02T12:53:57+00:00"
+   },
+   {
+    "title": "Fiorentina, Vanoli su Mastantuono: \"Caso chiuso, siamo fortunati ad averlo con noi\"",
+    "source": "tuttomercatoweb.com",
+    "link": "https://www.tuttomercatoweb.com/serie-a/fiorentina-vanoli-mastantuono-caso-chiuso-fortunati-noi-2308960",
+    "published": "2027-01-02T13:29:12+00:00"
+   },
+   {
+    "title": "Serie A Liveblog including Fiorentina-Lazio, Roma-Frosinone, Monza-Milan",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/serie-a-liveblog-fior-lazio-roma-fro-mon-milan/",
+    "published": "2027-01-02T12:59:58+00:00"
+   },
+   {
+    "title": "Serie A official line-ups: Fiorentina vs. Lazio",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/serie-a-official-line-ups-fiorentina-lazio-17/",
+    "published": "2027-01-02T13:00:39+00:00"
+   },
+   {
+    "title": "Fiorentina-Lazio diretta Serie A: contestazione al Franchi. Segui la partita di oggi tra Vanoli e Gattuso",
+    "source": "corrieredellosport.it",
+    "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2027/01/02-153627258/fiorentina-lazio_diretta_serie_a_contestazione_al_franchi_segui_la_partita_di_oggi_tra_vanoli_e_gattuso/",
+    "published": "2027-01-02T12:49:10+00:00"
+   },
+   {
+    "title": "Fiorentina - Lazio, en directo | Serie A",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/serie-a/20270102/1004268137/fiorentina-lazio-directo-serie.html",
+    "published": "2027-01-02T13:00:00+00:00"
+   },
+   {
+    "title": "Du fumier, des couches et un cirque installé devant le centre d'entraînement: les tifosi de la Fiorentina grondent contre les dirigeants de leur club, miné par une crise inédite",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/serie-a/du-fumier-des-couches-et-un-cirque-installe-devant-le-centre-d-entrainement-les-tifosi-de-la-fiorentina-grondent-contre-les-dirigeants-de-leur-club-mine-par-une-crise-inedite_AN-202701020165.html",
+    "published": "2027-01-02T11:57:10+00:00"
+   },
+   {
+    "title": "Serie A: Fiorentina vs. Lazio – Probable line-ups and where to watch on TV",
+    "source": "football-italia.net",
+    "link": "https://football-italia.net/serie-a-fiorentina-lazio-probable-line-ups-2/",
+    "published": "2027-01-02T09:14:03+00:00"
+   }
+  ],
+  "applied_points_home": 0.0
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": 100,
+   "away": 100
+  },
+  "consensus": "faible"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.180130019460299,
+  "A": 1.683867739965511
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 31,
+  "level": "à surveiller",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 8,
+    "text": "Fiorentina joue le maintien (motivation forte)"
+   },
+   {
+    "item": "absences",
+    "points": 12,
+    "text": "Lazio : 4 blessés ou suspendus"
+   },
+   {
+    "item": "conditions",
+    "points": 4,
+    "text": "Météo (Pluie faible) : pluie : ballon plus rapide, quelques erreurs possibles."
+   },
+   {
+    "item": "désaccord modèle / marché",
+    "points": 7,
+    "text": "Écart notable avec le marché (8 pts)"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 56%, le favori perd ou fait nul environ 4 fois sur 10.",
+  "Lazio : 4 blessés ou suspendus.",
+  "Fiorentina joue le maintien (motivation forte).",
+  "Écart notable avec le marché (8 pts).",
+  "Confrontations directes : l'outsider a gagné 4 des 6 derniers duels."
+ ],
+ "why": [
+  "Lazio est nettement mieux classé à l'Elo (+159 points, terrain compris).",
+  "Forme sur 5 matchs : Fiorentina 3 pts, Lazio 13 pts.",
+  "Buts attendus par le modèle : 1.2 – 1.7.",
+  "Blessés ou suspendus : Fiorentina 1, Lazio 4.",
+  "Météo au coup d'envoi : Pluie faible, 14 °C, pluie 0.4 mm, vent 19 km/h. Pluie : ballon plus rapide, quelques erreurs possibles."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVDD",
+    "points_sur_15": 3,
+    "matchs": [
+     "D 1-3 vs Bologna",
+     "D 0-1 vs Parma",
+     "V 3-1 vs Cagliari",
+     "D 0-1 vs Udinese",
+     "D 0-3 vs Monza"
+    ]
+   },
+   "away": {
+    "serie": "VVNVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 6-2 vs Frosinone",
+     "V 2-1 vs Roma",
+     "N 2-2 vs Atalanta",
+     "V 2-1 vs Torino",
+     "V 3-0 vs Lecce"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "R. Sottil",
+     "motif": "Blessure"
+    }
+   ],
+   "away": [
+    {
+     "joueur": "D. Doekhi",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "A. Furlanetto",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "N. Rovella",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "J. Sutalo",
+     "motif": "Blessure"
+    }
+   ]
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Pluie faible",
+   "temp_c": 13.8,
+   "pluie_mm": 0.4,
+   "vent_kmh": 19.1,
+   "niveau": 1,
+   "effet": "Pluie : ballon plus rapide, quelques erreurs possibles."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 4,
+   "draws": 1,
+   "away_wins": 1,
+   "goals_avg": 2.5
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.180130019460299,
+    "A": 1.683867739965511
+   },
+   "saison": {
+    "home": {
+     "pour": 1.65,
+     "contre": 1.39
+    },
+    "away": {
+     "pour": 1.68,
+     "contre": 1.37
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 1.97,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.85,
+     "book": "Winamax (FR)"
+    },
+    "H": {
+     "price": 3.47,
+     "book": "Betclic (FR)"
+    },
+    "O25": {
+     "price": 1.51,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.16,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.2717452689728819,
+    "D": 0.2456026861349844,
+    "A": 0.48265204489213365
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.22,
+    "D": 0.23,
+    "A": 0.55
+   },
+   "plus_de_2_5": 0.5456586682849243,
+   "les_deux_marquent": 0.5349557998253294,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Lazio",
+   "prob": 0.55
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 31,
+   "niveau": "à surveiller"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Lazio",
+    "prob": 0.55,
+    "best_price": 1.97,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 1.82,
+    "edge_pct": 8.4
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "La Lazio arrive en tête avec une dynamique offensive solide (1.68 buts attendus), malgré 4 absences notables. La Fiorentina, en crise institutionnelle, mise sur son collectif pour éviter la relégation. Les confrontations passées (2.5 buts en moyenne) et les xG suggèrent un match ouvert. Les cotes du marché sans marge favorisent légèrement l'extérieur. Verdict : un match à buts, avec un léger avantage pour la Lazio, mais la Fiorentina pourrait surprendre par son engagement."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.22,
+   "label": "Victoire Fiorentina"
+  },
+  "N": {
+   "p": 0.23,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.55,
+   "label": "Victoire Lazio"
+  },
+  "1N": {
+   "p": 0.45,
+   "label": "Fiorentina ou nul"
+  },
+  "N2": {
+   "p": 0.78,
+   "label": "Nul ou Lazio"
+  },
+  "12": {
+   "p": 0.77,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9454,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.7772,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.5457,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.3223,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.2228,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.4543,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.6777,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.8376,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.535,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.465,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.6419,
+   "label": "Fiorentina marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8384,
+   "label": "Lazio marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.22,
+   "N": 0.23,
+   "2": 0.55,
+   "1N": 0.45,
+   "N2": 0.78,
+   "12": 0.77,
+   "+1.5": 0.78,
+   "-1.5": 0.22,
+   "-3.5": 0.35,
+   "+3.5": 0.65,
+   "BTTS_O": 0.72,
+   "BTTS_N": 0.28
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2027-01-02T13:36:35+00:00",
+ "sha256": "f974b5658466b4ce0f29bc2e217cc61f709358f68e1d0642c422db6b2d362582"
+}
