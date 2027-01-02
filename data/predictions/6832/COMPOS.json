@@ -1,0 +1,534 @@
+{
+ "match_id": 6832,
+ "match": {
+  "id": 6832,
+  "competition": "Ligue 1",
+  "competition_id": "FL1",
+  "home": "Brest",
+  "away": "Marseille",
+  "home_crest": "https://media.api-sports.io/football/teams/106.png",
+  "away_crest": "https://media.api-sports.io/football/teams/81.png",
+  "utc_date": "2027-01-02T16:00:00+00:00",
+  "status": "programmé",
+  "score": null
+ },
+ "model_version": "flair-stat-1.0 (DC 40 % + Elo 60 %)",
+ "model_probs": {
+  "H": 0.3568745327601023,
+  "D": 0.22557421749123496,
+  "A": 0.41755124974866287
+ },
+ "final_probs": {
+  "H": 0.315625,
+  "D": 0.24,
+  "A": 0.444375
+ },
+ "market_probs": {
+  "H": 0.3362628321397184,
+  "D": 0.2657117747153088,
+  "A": 0.3980253931449727
+ },
+ "ai_probs": {
+  "Mistral": {
+   "H": 0.32,
+   "D": 0.24,
+   "A": 0.44
+  }
+ },
+ "ai_disagreements": [],
+ "ai_log": [
+  {
+   "step": "avis indépendant",
+   "ai": "Gemini",
+   "error": "Gemini mise de côté pour ce passage : quota épuisé"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Claude",
+   "error": "Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  },
+  {
+   "step": "avis indépendant",
+   "ai": "Mistral",
+   "answer": {
+    "probs": {
+     "H": 0.32,
+     "D": 0.24,
+     "A": 0.44
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo en faveur de Marseille (1600 vs 1505) et sa forme récente légèrement supérieure justifient un ajustement à la hausse pour l'équipe visiteuse."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "Brest alterne victoires et défaites, avec une défense fragile (3 buts encaissés en 2 matchs), ce qui réduit légèrement son avantage à domicile."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "confrontations.over25",
+      "reason": "Les confrontations récentes montrent une tendance à des scores ouverts (3 matchs avec plus de 2.5 buts), soutenant un ajustement vers le match nul."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Marseille, favori Elo, a une dynamique offensive solide (5 victoires en 5 matchs à l'extérieur).",
+     "Brest, en difficulté défensive, a perdu deux titulaires clés (Diambou et Mboup), ce qui affaiblit son milieu.",
+     "Les confrontations passées (4 victoires marseillaises en 6 matchs) et l'absence de favori net rendent le match très ouvert."
+    ],
+    "doubts": [
+     "La fatigue de Marseille après un match en Coupe d'Europe (Levski Sofia) pourrait peser sur sa performance.",
+     "Brest, en course pour l'Europe, pourrait se battre pour un résultat positif malgré ses absences.",
+     "La météo (bruine légère) pourrait favoriser un jeu plus physique, avantageux pour Marseille."
+    ],
+    "summary": "Brest alterne victoires et défaites (3V-2D sur les 5 derniers matchs), avec une défense perméable (3 buts encaissés en 2 matchs). Marseille, en forme (5V en 5 matchs à l'extérieur), domine les confrontations (4 victoires en 6 matchs). Les absences de Diambou (blessure) et Mboup (suspension) affaiblissent Brest, tandis que Marseille aligne une équipe compétitive. Les xG (1.70 pour les deux équipes) et les cotes (1.70 pour l'over 1.5) suggèrent un match ouvert. Verdict : match serré avec une légère préférence pour Marseille, mais Brest pourrait résister grâce à son enjeu européen.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  }
+ ],
+ "ai": {
+  "enabled": true,
+  "ok": true,
+  "reason": null,
+  "per_ai": {
+   "Mistral": {
+    "probs": {
+     "H": 0.32,
+     "D": 0.24,
+     "A": 0.44
+    },
+    "likely_score": "1-1",
+    "confidence": "moyen",
+    "adjustments": [
+     {
+      "direction": "away",
+      "points": 5,
+      "data_ref": "elo.probs.A",
+      "reason": "L'écart Elo en faveur de Marseille (1600 vs 1505) et sa forme récente légèrement supérieure justifient un ajustement à la hausse pour l'équipe visiteuse."
+     },
+     {
+      "direction": "home",
+      "points": -3,
+      "data_ref": "forme_domicile",
+      "reason": "Brest alterne victoires et défaites, avec une défense fragile (3 buts encaissés en 2 matchs), ce qui réduit légèrement son avantage à domicile."
+     },
+     {
+      "direction": "draw",
+      "points": 2,
+      "data_ref": "confrontations.over25",
+      "reason": "Les confrontations récentes montrent une tendance à des scores ouverts (3 matchs avec plus de 2.5 buts), soutenant un ajustement vers le match nul."
+     }
+    ],
+    "rejected_adjustments": [],
+    "arguments": [
+     "Marseille, favori Elo, a une dynamique offensive solide (5 victoires en 5 matchs à l'extérieur).",
+     "Brest, en difficulté défensive, a perdu deux titulaires clés (Diambou et Mboup), ce qui affaiblit son milieu.",
+     "Les confrontations passées (4 victoires marseillaises en 6 matchs) et l'absence de favori net rendent le match très ouvert."
+    ],
+    "doubts": [
+     "La fatigue de Marseille après un match en Coupe d'Europe (Levski Sofia) pourrait peser sur sa performance.",
+     "Brest, en course pour l'Europe, pourrait se battre pour un résultat positif malgré ses absences.",
+     "La météo (bruine légère) pourrait favoriser un jeu plus physique, avantageux pour Marseille."
+    ],
+    "summary": "Brest alterne victoires et défaites (3V-2D sur les 5 derniers matchs), avec une défense perméable (3 buts encaissés en 2 matchs). Marseille, en forme (5V en 5 matchs à l'extérieur), domine les confrontations (4 victoires en 6 matchs). Les absences de Diambou (blessure) et Mboup (suspension) affaiblissent Brest, tandis que Marseille aligne une équipe compétitive. Les xG (1.70 pour les deux équipes) et les cotes (1.70 pour l'over 1.5) suggèrent un match ouvert. Verdict : match serré avec une légère préférence pour Marseille, mais Brest pourrait résister grâce à son enjeu européen.",
+    "goals": {
+     "O1.5": 0.68,
+     "U3.5": 0.42,
+     "BTTS": 0.55
+    }
+   }
+  },
+  "synthesis": {
+   "H": 0.32,
+   "D": 0.24,
+   "A": 0.44
+  },
+  "raw_average": {
+   "H": 0.32,
+   "D": 0.24,
+   "A": 0.44
+  },
+  "spread_points": 0.0,
+  "disagreements": [],
+  "providers": [
+   "Gemini",
+   "Claude",
+   "Mistral"
+  ],
+  "max_shift_points": 10.0,
+  "errors": [
+   "Gemini : Gemini mise de côté pour ce passage : quota épuisé",
+   "Claude : Claude indisponible : Claude HTTP 401 clé API refusée : invalid x-api-key"
+  ]
+ },
+ "intuition_full": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen",
+  "signals": [
+   {
+    "source": "actualité (lexique simple)",
+    "home": -25,
+    "away": 0
+   }
+  ],
+  "weight_in_prediction": 5.0,
+  "weight_note": "L'intuition humaine peut déplacer le pronostic de ±5 points au maximum. Son effet réel est mesuré sur la page Performance (calcul seul contre calcul + intuition).",
+  "ai_arguments": [],
+  "key_facts": [],
+  "experts": [],
+  "live_search": false,
+  "headlines": [
+   {
+    "title": "Brest - Marsella, en directo | Ligue 1",
+    "source": "mundodeportivo.com",
+    "link": "https://www.mundodeportivo.com/futbol/ligue-1/20270102/1004268085/brest-marsella-directo-ligue-1.html",
+    "published": "2027-01-02T15:00:00+00:00"
+   },
+   {
+    "title": "Brest - Marseille : les compositions officielles",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a3772070351778537820-brest-marseille-les-compositions-officielles",
+    "published": "2027-01-02T15:09:08+00:00"
+   },
+   {
+    "title": "Brest - OM : les compositions probables",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a3140494810081627638-brest-om-les-compositions-probables",
+    "published": "2027-01-02T11:40:23+00:00"
+   },
+   {
+    "title": "OM : le groupe de Bruno Genesio pour affronter Brest",
+    "source": "footmercato.net",
+    "link": "https://www.footmercato.net/a7615450327270332858-om-le-groupe-de-bruno-genesio-pour-affronter-brest",
+    "published": "2027-01-02T10:17:33+00:00"
+   },
+   {
+    "title": "Derek Cornelius et Ulisses Garcia absents pour le déplacement de l'OM à Brest en Ligue 1",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/Derek-cornelius-et-ulisses-garcia-absents-pour-le-deplacement-de-l-om-a-brest-en-ligue-1/1754248#at_medium=RSS_feeds",
+    "published": "2027-01-02T10:02:32+00:00"
+   },
+   {
+    "title": "Mercato OM : Marseille prêt à doubler les milliardaires du Paris FC ?",
+    "source": "livefoot.fr",
+    "link": "https://www.footmarseillais.com/actualite/mercato-om-marseille-pret-a-doubler-les-milliardaires-du-paris-fc.html",
+    "published": "2027-01-02T08:00:59+00:00"
+   },
+   {
+    "title": "DIRECT. Brest-OM: suivez le match d'ouverture de la 15e journée de Ligue 1 en live",
+    "source": "rmcsport.bfmtv.com",
+    "link": "https://rmcsport.bfmtv.com/football/ligue-1/direct-brest-om-suivez-le-match-d-ouverture-de-la-15e-journee-de-ligue-1-en-live_LS-202701020037.html",
+    "published": "2027-01-02T08:11:00+00:00"
+   },
+   {
+    "title": "À quelle heure et sur quelle chaîne voir Brest-Marseille en Ligue 1 ?",
+    "source": "dwh.lequipe.fr",
+    "link": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-brest-marseille-en-ligue-1/1753982#at_medium=RSS_feeds",
+    "published": "2027-01-02T07:15:00+00:00"
+   }
+  ],
+  "applied_points_home": -0.4
+ },
+ "intuition": {
+  "available": true,
+  "score": {
+   "home": -25,
+   "away": 0
+  },
+  "consensus": "moyen"
+ },
+ "likely_score": "1-1",
+ "expected_goals": {
+  "H": 1.7032284438877001,
+  "A": 1.7014679747410166
+ },
+ "confidence": "faible",
+ "surprise_risk": {
+  "score": 11,
+  "level": "normal",
+  "items": [
+   {
+    "item": "enjeu",
+    "points": 6,
+    "text": "Marseille (favori) a peu d'enjeu au classement"
+   },
+   {
+    "item": "style",
+    "points": 5,
+    "text": "Pas de favori net : résultat très ouvert"
+   }
+  ]
+ },
+ "devils_advocate": [
+  "Même à 42%, le favori perd ou fait nul environ 6 fois sur 10.",
+  "Marseille (favori) a peu d'enjeu au classement.",
+  "Pas de favori net : résultat très ouvert.",
+  "Confrontations directes : l'outsider a gagné 2 des 6 derniers duels."
+ ],
+ "why": [
+  "Niveaux très proches (Elo presque égal, avantage du terrain compris).",
+  "Forme sur 5 matchs : Brest 9 pts, Marseille 13 pts.",
+  "Buts attendus par le modèle : 1.7 – 1.7.",
+  "Blessés ou suspendus : Brest 2, Marseille 0.",
+  "Météo au coup d'envoi : Bruine légère, 4 °C, pluie 0.2 mm, vent 17 km/h. Conditions normales : pas d'effet attendu sur le match."
+ ],
+ "data_quality": 1.0,
+ "missing_fields": [
+  "entraineurs",
+  "cotes: Handicap européen",
+  "cotes: Score exact",
+  "cotes: Mi-temps / fin de match",
+  "cotes: Buts par équipe",
+  "cotes: Buteur",
+  "cotes: Cartons",
+  "cotes: Corners",
+  "cotes: Tirs"
+ ],
+ "unverified": [],
+ "compte_rendu": {
+  "forme": {
+   "home": {
+    "serie": "DDVVV",
+    "points_sur_15": 9,
+    "matchs": [
+     "D 0-1 vs Troyes",
+     "D 3-4 vs Rennes",
+     "V 1-0 vs Paris FC",
+     "V 1-0 vs Strasbourg",
+     "V 2-0 vs Lyon"
+    ]
+   },
+   "away": {
+    "serie": "VNVVV",
+    "points_sur_15": 13,
+    "matchs": [
+     "V 2-1 vs Lyon",
+     "N 1-1 vs Celta",
+     "V 1-0 vs Nice",
+     "V 2-0 vs Auxerre",
+     "V 1-0 vs Levski Sofia"
+    ]
+   }
+  },
+  "absents": {
+   "home": [
+    {
+     "joueur": "M. Diambou",
+     "motif": "Blessure"
+    },
+    {
+     "joueur": "P. Mboup",
+     "motif": "Suspension"
+    }
+   ],
+   "away": []
+  },
+  "meteo": {
+   "disponible": true,
+   "ciel": "Bruine légère",
+   "temp_c": 4.3,
+   "pluie_mm": 0.2,
+   "vent_kmh": 16.6,
+   "niveau": 0,
+   "effet": "Conditions normales : pas d'effet attendu sur le match."
+  },
+  "compositions_officielles": true,
+  "confrontations": {
+   "n": 6,
+   "home_wins": 2,
+   "draws": 0,
+   "away_wins": 4,
+   "goals_avg": 3.17
+  },
+  "xg": {
+   "attendus_modele": {
+    "H": 1.7032284438877001,
+    "A": 1.7014679747410166
+   },
+   "saison": {
+    "home": {
+     "pour": 1.88,
+     "contre": 1.41
+    },
+    "away": {
+     "pour": 1.69,
+     "contre": 2.09
+    }
+   }
+  },
+  "cotes": {
+   "meilleures": {
+    "A": {
+     "price": 2.43,
+     "book": "Betclic (FR)"
+    },
+    "D": {
+     "price": 3.55,
+     "book": "Betclic (FR)"
+    },
+    "H": {
+     "price": 2.8,
+     "book": "Unibet (FR)"
+    },
+    "O25": {
+     "price": 1.55,
+     "book": "PMU (FR)"
+    },
+    "U25": {
+     "price": 2.08,
+     "book": "PMU (FR)"
+    }
+   },
+   "marche_sans_marge": {
+    "H": 0.3362628321397184,
+    "D": 0.2657117747153088,
+    "A": 0.3980253931449727
+   },
+   "reference": "Pinnacle"
+  },
+  "probabilites": {
+   "final": {
+    "H": 0.315625,
+    "D": 0.24,
+    "A": 0.444375
+   },
+   "plus_de_2_5": 0.6611637555412193,
+   "les_deux_marquent": 0.667218755491241,
+   "score_probable": "1-1"
+  },
+  "favori": {
+   "issue": "A",
+   "label": "Victoire Marseille",
+   "prob": 0.444
+  },
+  "confiance": "faible",
+  "risque_surprise": {
+   "score": 11,
+   "niveau": "normal"
+  },
+  "value_bets": [
+   {
+    "selection": "A",
+    "label": "Victoire Marseille",
+    "prob": 0.444,
+    "best_price": 2.43,
+    "bookmaker": "Betclic (FR)",
+    "fair_price": 2.25,
+    "edge_pct": 8.0
+   }
+  ],
+  "avis_ia": {
+   "Mistral": "Brest alterne victoires et défaites (3V-2D sur les 5 derniers matchs), avec une défense perméable (3 buts encaissés en 2 matchs). Marseille, en forme (5V en 5 matchs à l'extérieur), domine les confrontations (4 victoires en 6 matchs). Les absences de Diambou (blessure) et Mboup (suspension) affaiblissent Brest, tandis que Marseille aligne une équipe compétitive. Les xG (1.70 pour les deux équipes) et les cotes (1.70 pour l'over 1.5) suggèrent un match ouvert. Verdict : match serré avec une légère préférence pour Marseille, mais Brest pourrait résister grâce à son enjeu européen."
+  }
+ },
+ "markets_all": {
+  "1": {
+   "p": 0.3156,
+   "label": "Victoire Brest"
+  },
+  "N": {
+   "p": 0.24,
+   "label": "Match nul"
+  },
+  "2": {
+   "p": 0.4444,
+   "label": "Victoire Marseille"
+  },
+  "1N": {
+   "p": 0.5556,
+   "label": "Brest ou nul"
+  },
+  "N2": {
+   "p": 0.6844,
+   "label": "Nul ou Marseille"
+  },
+  "12": {
+   "p": 0.76,
+   "label": "Pas de match nul"
+  },
+  "+0.5": {
+   "p": 0.9666,
+   "label": "Plus de 0,5 buts"
+  },
+  "+1.5": {
+   "p": 0.8538,
+   "label": "Plus de 1,5 buts"
+  },
+  "+2.5": {
+   "p": 0.6612,
+   "label": "Plus de 2,5 buts"
+  },
+  "+3.5": {
+   "p": 0.4427,
+   "label": "Plus de 3,5 buts"
+  },
+  "-1.5": {
+   "p": 0.1462,
+   "label": "Moins de 1,5 buts"
+  },
+  "-2.5": {
+   "p": 0.3388,
+   "label": "Moins de 2,5 buts"
+  },
+  "-3.5": {
+   "p": 0.5573,
+   "label": "Moins de 3,5 buts"
+  },
+  "-4.5": {
+   "p": 0.7433,
+   "label": "Moins de 4,5 buts"
+  },
+  "BTTS_O": {
+   "p": 0.6672,
+   "label": "Les deux équipes marquent"
+  },
+  "BTTS_N": {
+   "p": 0.3328,
+   "label": "Au moins une équipe ne marque pas"
+  },
+  "DOM_MARQUE": {
+   "p": 0.8035,
+   "label": "Brest marque"
+  },
+  "EXT_MARQUE": {
+   "p": 0.8303,
+   "label": "Marseille marque"
+  }
+ },
+ "ai_markets": {
+  "Mistral": {
+   "1": 0.32,
+   "N": 0.24,
+   "2": 0.44,
+   "1N": 0.56,
+   "N2": 0.68,
+   "12": 0.76,
+   "+1.5": 0.68,
+   "-1.5": 0.32,
+   "-3.5": 0.42,
+   "+3.5": 0.58,
+   "BTTS_O": 0.55,
+   "BTTS_N": 0.45
+  }
+ },
+ "lineups_official": true,
+ "palier": "COMPOS",
+ "published_at": "2027-01-02T15:44:41+00:00",
+ "sha256": "ae6847d6f9d0834207fdd499c83572839a9179d7e9f2cbabfc690cfa7f435785"
+}

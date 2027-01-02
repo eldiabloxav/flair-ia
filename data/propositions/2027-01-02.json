@@ -624,6 +624,30 @@
    "prob": 0.8426,
    "price": null,
    "noted_at": "2027-01-02T14:44:51+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 6203,
+   "match": "Sociedad - Osasuna",
+   "competition": "LaLiga",
+   "utc_date": "2027-01-02T17:30:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8276,
+   "price": null,
+   "noted_at": "2027-01-02T15:43:38+00:00"
+  },
+  {
+   "source": "selection",
+   "match_id": 5999,
+   "match": "Bournemouth - Aston Villa",
+   "competition": "Premier League",
+   "utc_date": "2027-01-02T17:30:00+00:00",
+   "selection": "+1.5",
+   "label": "Plus de 1,5 buts",
+   "prob": 0.8245,
+   "price": null,
+   "noted_at": "2027-01-02T15:43:38+00:00"
   }
  ],
  "combos": [
@@ -1337,6 +1361,75 @@
    ],
    "prob": 0.383,
    "noted_at": "2027-01-02T14:44:51+00:00"
+  },
+  {
+   "source": "selection",
+   "legs": [
+    [
+     6833,
+     "+1.5"
+    ],
+    [
+     6424,
+     "1N"
+    ],
+    [
+     6834,
+     "DOM_MARQUE"
+    ],
+    [
+     6209,
+     "+1.5"
+    ],
+    [
+     6203,
+     "+1.5"
+    ],
+    [
+     5999,
+     "+1.5"
+    ]
+   ],
+   "prob": 0.365,
+   "noted_at": "2027-01-02T15:43:38+00:00"
+  },
+  {
+   "source": "sur",
+   "legs": [
+    [
+     6429,
+     "H"
+    ],
+    [
+     6202,
+     "H"
+    ],
+    [
+     6209,
+     "A"
+    ]
+   ],
+   "prob": 0.529,
+   "noted_at": "2027-01-02T15:43:38+00:00"
+  },
+  {
+   "source": "moyen",
+   "legs": [
+    [
+     6834,
+     "HD"
+    ],
+    [
+     6425,
+     "DA"
+    ],
+    [
+     6210,
+     "HD"
+    ]
+   ],
+   "prob": 0.608,
+   "noted_at": "2027-01-02T15:43:38+00:00"
   }
  ]
 }
